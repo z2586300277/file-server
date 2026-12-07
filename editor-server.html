@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>编辑器管理</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 16px; max-width: 900px; margin: 0 auto; }
+        h1 { font-size: 1.25rem; }
+        .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; align-items: center; }
+        input, button, textarea, select { padding: 8px 12px; border-radius: 6px; border: 1px solid #444; background: #222; color: #eee; font-size: 14px; font-family: inherit; }
+        button { cursor: pointer; background: #333; }
+        button.primary { background: #2563eb; border-color: #2563eb; }
+        button.on { background: #2563eb; border-color: #2563eb; }
+        textarea { width: 100%; min-height: 120px; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #333; vertical-align: top; }
+        .muted { color: #888; font-size: 12px; }
+        .panel { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+        label { display: block; margin: 12px 0 6px; font-size: 13px; color: #aaa; }
+        .hidden { display: none !important; }
+        .msg { padding: 10px; border-radius: 6px; margin-bottom: 12px; font-size: 13px; }
+        .msg.err { background: #3f1515; color: #fca5a5; }
+        .msg.ok { background: #14321f; color: #86efac; }
+        input[type="text"], input[type="password"], select { width: 100%; }
+        .drop { position: relative; display: flex; align-items: center; gap: 12px; margin-top: 8px; padding: 14px; border: 1px dashed #3f3f3f; border-radius: 8px; background: #161616; cursor: pointer; }
+        .drop:hover, .drop.over { border-color: #2563eb; background: #182033; }
+        .drop input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; padding: 0; border: 0; }
+        .drop b { flex: none; padding: 6px 10px; border-radius: 6px; background: #2c2c2c; border: 1px solid #4a4a4a; font-size: 13px; font-weight: 500; }
+        .drop span { min-width: 0; color: #8d8d8d; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .drop span.picked { color: #f2f2f2; }
+        .notes { margin: 0 0 12px; color: #8d8d8d; font: 12px/1.6 ui-monospace, monospace; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <div id="login" class="panel">
+        <h1>登录</h1>
+        <label>口令</label>
+        <input id="pass" type="password" placeholder="管理口令">
+        <label>GitHub Token</label>
+        <input id="gh-token" type="password" placeholder="Fine-grained PAT（需 Contents 读写）" autocomplete="off">
+        <label class="bar" style="cursor:pointer;font-weight:normal;color:#aaa">
+            <input id="remember-token" type="checkbox" checked style="width:auto"> 在本机记住 Token
+        </label>
+        <div class="bar"><button class="primary" id="btn-login">进入</button></div>
+    </div>
+
+    <div id="app" class="hidden">
+        <div class="bar">
+            <h1 style="flex:1">编辑器管理</h1>
+            <button id="tab-assets" class="on">文件</button>
+            <button id="tab-scenes">列表</button>
+            <button id="btn-new" class="primary">+ 新增</button>
+            <button id="btn-sync">已同步</button>
+            <button id="btn-refresh">重新拉取</button>
+            <button id="btn-logout">退出</button>
+        </div>
+        <p class="muted" id="rule"></p>
+        <pre id="notes" class="notes"></pre>
+        <div id="msg"></div>
+        <div id="view-list">
+            <input id="search" placeholder="搜索 id 或名称" style="width:100%;margin-bottom:12px">
+            <table>
+                <thead><tr id="thead"></tr></thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+        <div id="view-form" class="panel hidden">
+            <h1 id="form-title" style="margin-bottom:8px">新增</h1>
+            <label>ID <span class="muted">字母数字 _ -</span></label>
+            <input id="fid" type="text" placeholder="例如 fox、room">
+            <label>名称</label>
+            <input id="fname" type="text">
+            <div id="asset-fields">
+                <label>类型</label>
+                <select id="ftype"></select>
+                <input id="ftype-new" type="text" class="hidden" placeholder="输入新类型" style="margin-top:8px">
+                <label>封面 <span class="muted">可上传，也可直接填地址，可空</span></label>
+                <input id="fassetcover" type="text" placeholder="https://... 或 /assets/cover/skybox0.webp">
+                <label class="drop">
+                    <b>选择图片</b>
+                    <span id="fassetcoverfile-name">或拖到这里，可空</span>
+                    <input id="fassetcoverfile" type="file" accept="image/*">
+                </label>
+                <label>文件 <span class="muted">可多选。也可以在下面直接填已有地址，一行一个</span></label>
+                <label class="drop">
+                    <b>选择文件</b>
+                    <span id="ffile-name">可多选，或拖到这里</span>
+                    <input id="ffile" type="file" multiple>
+                </label>
+                <textarea id="furls" placeholder="https://... 或 /assets/model/skybox0.glb"></textarea>
+            </div>
+            <div id="scene-fields" class="hidden">
+                <label>描述</label>
+                <input id="fdesc" type="text">
+                <label>封面 <span class="muted">可上传，也可直接填地址，可空</span></label>
+                <input id="fcoverurl" type="text" placeholder="https://... 或 /scenes/cover/room.webp">
+                <label class="drop">
+                    <b>选择图片</b>
+                    <span id="fcover-name">或拖到这里，可空</span>
+                    <input id="fcover" type="file" accept="image/*">
+                </label>
+                <label>场景 JSON <span class="muted">可上传，也可直接填地址</span></label>
+                <input id="fsceneurl" type="text" placeholder="https://... 或 /scenes/json/room.json">
+                <label class="drop">
+                    <b>选择 JSON</b>
+                    <span id="fscene-name">或拖到这里</span>
+                    <input id="fscene" type="file" accept=".json,application/json">
+                </label>
+            </div>
+            <div class="bar">
+                <button class="primary" id="btn-save">保存</button>
+                <button id="btn-cancel">取消</button>
+            </div>
+        </div>
+    </div>
+
+<script>
+const MASTER_KEY = 'file_server_key_z2586300277';
+const ENC_PASS = 'aFreRsqn0xRLXiiHGI86gVHeavMaCSONrPJGO/+AXXmwovzL6vv7bX3D1x+D';
+const GITHUB_REPO = 'z2586300277/file-server';
+const BRANCH = 'main';
+// 文件 editor-assets.json → 上传到 assets/{类型}/ ，url 一个是字符串、多个是数组，也可直接填地址
+// 列表 editor-scenes.json → 场景 JSON 在 scenes/json/ ，封面在 scenes/cover/ ，也可直接填地址
+
+const enc = new TextEncoder(), dec = new TextDecoder();
+const $ = id => document.getElementById(id);
+const LS = { auth: 'es_auth', token: 'es_gh_token_enc' };
+const PRESETS = ['component', 'effect', 'script', 'model', 'texture', 'video', 'json', 'sky'];
+const ext = n => { const i = String(n).lastIndexOf('.'); return i >= 0 ? n.slice(i + 1).toLowerCase() : ''; };
+const validId = id => /^[a-zA-Z0-9_-]+$/.test(id);
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const gitPath = rel => rel;
+
+let PASS = '', GITHUB_TOKEN = '', tab = 'assets', assets = [], scenes = [], editId = null, saving = false;
+let pending = [], dirty = false;
+
+async function cryptoKey(secret, usages) {
+    const raw = await crypto.subtle.digest('SHA-256', enc.encode(secret));
+    return crypto.subtle.importKey('raw', raw, 'AES-GCM', false, usages);
+}
+async function encrypt(plain, secret) {
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const cipher = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await cryptoKey(secret, ['encrypt']), enc.encode(plain));
+    const out = new Uint8Array(iv.length + cipher.byteLength);
+    out.set(iv, 0); out.set(new Uint8Array(cipher), iv.length);
+    return btoa(String.fromCharCode(...out));
+}
+async function decrypt(b64, secret) {
+    const buf = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+    const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, await cryptoKey(secret, ['decrypt']), buf.slice(12));
+    return dec.decode(plain);
+}
+
+function msg(text, ok) {
+    const el = $('msg');
+    if (!text) { el.className = 'msg hidden'; el.textContent = ''; return; }
+    el.className = 'msg ' + (ok ? 'ok' : 'err');
+    el.textContent = text;
+}
+function now() {
+    const d = new Date(), p = n => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+}
+function b64ToUtf8(b64) {
+    const bin = atob(b64.replace(/\n/g, ''));
+    return dec.decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+}
+async function gh(method, path, body) {
+    let r;
+    try {
+        r = await fetch('https://api.github.com' + path, {
+            method,
+            headers: { Authorization: 'Bearer ' + GITHUB_TOKEN, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+            body: body ? JSON.stringify(body) : undefined,
+        });
+    } catch (e) {
+        throw new Error(e.message === 'Failed to fetch' ? '无法连接 GitHub API' : e.message);
+    }
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) {
+        const err = new Error(data.message || r.statusText);
+        err.status = r.status;
+        throw err;
+    }
+    return data;
+}
+async function remoteHas(path) {
+    const encoded = String(path).split('/').map(encodeURIComponent).join('/');
+    try {
+        await gh('GET', `/repos/${GITHUB_REPO}/contents/${encoded}?ref=${BRANCH}`);
+        return true;
+    } catch (e) {
+        if (e.status === 404) return false;
+        throw e;
+    }
+}
+const toBase64 = file => new Promise((ok, err) => { const r = new FileReader(); r.onload = () => ok(r.result.split(',')[1]); r.onerror = err; r.readAsDataURL(file); });
+function idb(mode, run) {
+    return new Promise((resolve, reject) => {
+        const open = indexedDB.open('editor-server', 1);
+        open.onupgradeneeded = () => open.result.createObjectStore('kv');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+            const db = open.result;
+            const tx = db.transaction('kv', mode);
+            const req = run(tx.objectStore('kv'));
+            tx.oncomplete = () => { db.close(); resolve(req.result); };
+            tx.onerror = () => reject(tx.error);
+        };
+    });
+}
+const draftGet = () => idb('readonly', store => store.get('draft'));
+const draftPut = value => idb('readwrite', store => store.put(value, 'draft'));
+const draftClear = () => idb('readwrite', store => store.delete('draft'));
+
+const NOTES = {
+    assets: `// id         标识，如 skybox0
+// name       名称，如 skybox0
+// type       类型：component / effect / script / model / texture / video / json / sky，也可自定义
+// cover      封面，如 /assets/cover/skybox0.webp ，也可填 https://... ，没有则空字符串
+// file_id    文件 id，多个用逗号，如 10,11,12
+// url        一个文件是字符串，如 /assets/model/skybox0.glb ；多个是数组，如 /assets/sky/skybox0-1.jpg 。也可填 https://...
+// created_at 创建时间，如 2026-10-08 09:28:19
+`,
+    scenes: `// id          标识，如 room
+// name        名称，如 房间
+// description 描述
+// cover       封面，如 /scenes/cover/room.webp ，也可填 https://... ，没有则空字符串
+// url         场景 JSON，如 /scenes/json/room.json ，也可填 https://...
+// created_at  创建时间，如 2026-12-07 13:00:00
+// updated_at  更新时间，如 2026-12-07 13:00:00
+`,
+};
+const parseDoc = text => JSON.parse(text.replace(/^\s*\/\/.*$/gm, ''));
+const dump = list => JSON.stringify(list, null, 2) + '\n';
+
+async function readDoc(name) {
+    const parseList = (text) => {
+        const data = parseDoc(text);
+        if (!Array.isArray(data)) throw new Error(name + ' 应该是数组');
+        return data;
+    };
+    try {
+        const f = await gh('GET', `/repos/${GITHUB_REPO}/contents/${gitPath(name)}?ref=${BRANCH}`);
+        if (!f.content) throw new Error(name + ' 内容为空');
+        return parseList(b64ToUtf8(f.content));
+    } catch (e) {
+        if (e.status !== 404) throw e;
+        const r = await fetch('./' + name);
+        if (!r.ok) throw e;
+        return parseList(await r.text());
+    }
+}
+async function commit(texts, blobs, deletes, message) {
+    const ref = await gh('GET', `/repos/${GITHUB_REPO}/git/ref/heads/${BRANCH}`);
+    const base = await gh('GET', `/repos/${GITHUB_REPO}/git/commits/${ref.object.sha}`);
+    const tree = [];
+    for (const [path, text] of Object.entries(texts)) {
+        const blob = await gh('POST', `/repos/${GITHUB_REPO}/git/blobs`, { content: text, encoding: 'utf-8' });
+        tree.push({ path, mode: '100644', type: 'blob', sha: blob.sha });
+    }
+    const files = new Map();
+    for (const b of blobs) files.set(b.path, b);
+    for (const b of files.values()) {
+        const blob = await gh('POST', `/repos/${GITHUB_REPO}/git/blobs`, { content: b.base64, encoding: 'base64' });
+        tree.push({ path: b.path, mode: '100644', type: 'blob', sha: blob.sha });
+    }
+    const writing = new Set([...Object.keys(texts), ...files.keys()]);
+    for (const p of [...new Set(deletes)]) {
+        if (p && !writing.has(p)) tree.push({ path: p, mode: '100644', type: 'blob', sha: null });
+    }
+    const newTree = await gh('POST', `/repos/${GITHUB_REPO}/git/trees`, { base_tree: base.tree.sha, tree });
+    const made = await gh('POST', `/repos/${GITHUB_REPO}/git/commits`, { message, tree: newTree.sha, parents: [ref.object.sha] });
+    await gh('PATCH', `/repos/${GITHUB_REPO}/git/refs/heads/${BRANCH}`, { sha: made.sha });
+}
+const rows = () => tab === 'assets' ? assets : scenes;
+
+function paintSync() {
+    $('btn-sync').textContent = dirty ? '同步到 GitHub' : '已同步';
+    $('btn-sync').disabled = saving || !dirty;
+    $('btn-sync').classList.toggle('primary', dirty);
+}
+function render() {
+    paintSync();
+    $('rule').textContent = (tab === 'assets'
+        ? 'editor-assets.json ：文件在 assets/{类型}/ ，一个 url 是字符串，多个是数组'
+        : 'editor-scenes.json ：场景 JSON 在 scenes/json/ ，封面在 scenes/cover/')
+        + '。先改本地，再点同步一次提交';
+    $('notes').textContent = NOTES[tab].trim();
+    $('tab-assets').classList.toggle('on', tab === 'assets');
+    $('tab-scenes').classList.toggle('on', tab === 'scenes');
+    $('thead').innerHTML = tab === 'assets'
+        ? '<th>ID</th><th>名称</th><th>类型</th><th>路径</th><th></th>'
+        : '<th>ID</th><th>名称</th><th>描述</th><th>url</th><th></th>';
+    const q = $('search').value.trim().toLowerCase();
+    $('tbody').innerHTML = rows().filter(row => !q || (row.id + row.name).toLowerCase().includes(q)).map(row => {
+        const mid = tab === 'assets'
+            ? `<td>${esc(row.type)}</td><td class="muted">${esc(Array.isArray(row.url) ? row.url.join(' , ') : (row.url || ''))}</td>`
+            : `<td>${esc(row.description || '')}</td><td class="muted">${esc(row.url || '')}</td>`;
+        return `<tr><td class="muted">${esc(row.id)}</td><td>${esc(row.name)}</td>${mid}<td><button data-edit="${esc(row.id)}">编辑</button> <button data-del="${esc(row.id)}">删除</button></td></tr>`;
+    }).join('');
+}
+
+function fillTypes(value) {
+    const types = [...new Set([...PRESETS, ...assets.map(row => row.type).filter(Boolean)])];
+    $('ftype').innerHTML = types.map(type => `<option value="${esc(type)}">${esc(type)}</option>`).join('') + '<option value="__new__">自定义…</option>';
+    const custom = value && !types.includes(value);
+    $('ftype').value = custom ? '__new__' : (types.includes(value) ? value : types[0]);
+    $('ftype-new').classList.toggle('hidden', $('ftype').value !== '__new__');
+    $('ftype-new').value = custom ? value : '';
+}
+function chosenType() {
+    return $('ftype').value === '__new__' ? $('ftype-new').value.trim() : $('ftype').value;
+}
+function urlsOf(row) {
+    if (!row || row.url == null || row.url === '') return [];
+    return Array.isArray(row.url) ? row.url.slice() : [row.url];
+}
+function fileIdsOf(row) {
+    return String(row?.file_id || '').split(',').map((item) => item.trim()).filter(Boolean);
+}
+function nextFileId() {
+    let max = 0;
+    for (const row of assets) {
+        for (const id of fileIdsOf(row)) {
+            const n = Number(id);
+            if (n > max) max = n;
+        }
+    }
+    return max + 1;
+}
+function assetOf(id, name, type, ids, urls, cover, old) {
+    return {
+        id, name, type,
+        cover: cover || '',
+        file_id: ids.join(','),
+        url: urls.length > 1 ? urls : (urls[0] || ''),
+        created_at: old?.created_at || now(),
+    };
+}
+const sameId = (a, b) => String(a).toLowerCase() === String(b).toLowerCase();
+function typeDir(type) {
+    const name = String(type || '').trim().replace(/[\\/:*?"<>|\s.]+/g, '-').replace(/^-+|-+$/g, '');
+    return name || 'file';
+}
+function uploadUrl(id, filename, dir, n) {
+    const rel = `${dir}/${id}${n ? '-' + n : ''}.${ext(filename)}`;
+    return { rel, url: `/${rel}` };
+}
+const reEsc = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function nextIndex(urls, id, dir) {
+    let max = 0;
+    const re = new RegExp(`^/${reEsc(dir)}/${reEsc(id)}-(\\d+)\\.`, 'i');
+    for (const url of urls) {
+        const found = String(url).match(re);
+        if (found) max = Math.max(max, Number(found[1]));
+    }
+    return max + 1;
+}
+function generated(url) {
+    const parts = String(url || '').split('/');
+    if (parts[0] !== '' || parts.slice(1).some(part => !part || part === '.' || part === '..')) return false;
+    const file = parts[parts.length - 1];
+    const idFile = /^[a-zA-Z0-9_-]+\.[a-z0-9]+$/i.test(file);
+    const oldFile = /^\d{13}-\d+-[a-z0-9]{6}\.[a-z0-9]+$/i.test(file);
+    if (parts.length === 4 && parts[1] === 'assets' && (idFile || oldFile)) return true;
+    if (parts.length === 4 && parts[1] === 'scenes' && (parts[2] === 'json' || parts[2] === 'cover') && (idFile || oldFile)) return true;
+    return parts.length === 3 && parts[1] === 'uploads' && oldFile;
+}
+function usedUrls(list) {
+    const urls = [];
+    for (const row of list) urls.push(...urlsOf(row), row.cover);
+    return urls.filter(Boolean);
+}
+const blobUrl = item => '/' + item.path;
+async function remember() {
+    dirty = true;
+    const live = new Set([...usedUrls(assets), ...usedUrls(scenes)]);
+    const kept = new Map();
+    for (const item of pending) if (live.has(blobUrl(item))) kept.set(item.path, item);
+    pending = [...kept.values()];
+    await draftPut({ assets, scenes, pending, dirty: true });
+    paintSync();
+}
+const FILE_HINTS = {
+    fassetcoverfile: '或拖到这里，可空',
+    ffile: '可多选，或拖到这里',
+    fcover: '或拖到这里，可空',
+    fscene: '或拖到这里',
+};
+function paintFile(id) {
+    const files = [...$(id).files];
+    const name = $(id + '-name');
+    name.textContent = files.length ? files.map(file => file.name).join('、') : FILE_HINTS[id];
+    name.title = files.map(file => file.name).join('\n');
+    name.classList.toggle('picked', files.length > 0);
+}
+function paintFiles() {
+    for (const id of Object.keys(FILE_HINTS)) paintFile(id);
+}
+function hookDrop(id) {
+    const input = $(id);
+    const zone = input.closest('.drop');
+    input.addEventListener('change', () => paintFile(id));
+    zone.addEventListener('dragover', (e) => { e.preventDefault(); zone.classList.add('over'); });
+    zone.addEventListener('dragleave', () => zone.classList.remove('over'));
+    zone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        zone.classList.remove('over');
+        const incoming = [...e.dataTransfer.files];
+        if (!incoming.length) return;
+        const picked = input.multiple ? incoming : incoming.slice(0, 1);
+        const data = new DataTransfer();
+        for (const file of picked) data.items.add(file);
+        input.files = data.files;
+        paintFile(id);
+    });
+}
+function showForm(id) {
+    editId = id || null;
+    const row = id ? rows().find(item => sameId(item.id, id)) : null;
+    $('view-list').classList.add('hidden');
+    $('view-form').classList.remove('hidden');
+    $('form-title').textContent = id ? '编辑' : '新增';
+    $('fid').value = row ? row.id : '';
+    $('fid').readOnly = !!id;
+    $('fname').value = row ? row.name : '';
+    $('ffile').value = '';
+    $('furls').value = tab === 'assets' && row ? urlsOf(row).join('\n') : '';
+    if (tab === 'assets') {
+        fillTypes(row ? row.type : '');
+        $('fassetcover').value = row ? (row.cover || '') : '';
+        $('fassetcoverfile').value = '';
+    }
+    $('asset-fields').classList.toggle('hidden', tab !== 'assets');
+    $('scene-fields').classList.toggle('hidden', tab !== 'scenes');
+    if (tab === 'scenes') {
+        $('fdesc').value = row ? (row.description || '') : '';
+        $('fcoverurl').value = row ? (row.cover || '') : '';
+        $('fcover').value = '';
+        $('fsceneurl').value = row ? (row.url || '') : '';
+        $('fscene').value = '';
+    }
+    paintFiles();
+}
+function closeForm() {
+    editId = null;
+    $('view-form').classList.add('hidden');
+    $('view-list').classList.remove('hidden');
+}
+
+async function save() {
+    if (saving) return;
+    const id = $('fid').value.trim(), name = $('fname').value.trim();
+    if (!validId(id)) return msg('ID 只能是字母、数字、_ -');
+    if (!name) return msg('请填写名称');
+    if (rows().some(row => sameId(row.id, id) && !sameId(row.id, editId))) return msg('ID 已存在');
+    const old = editId ? rows().find(row => sameId(row.id, editId)) : null;
+    saving = true;
+    $('btn-save').disabled = true;
+    try {
+        if (tab === 'assets') {
+            const type = chosenType();
+            if (!type) return msg('请选择或填写类型');
+            const picked = [...$('ffile').files];
+            const urls = [];
+            for (const item of $('furls').value.split(/\n/).map((line) => line.trim()).filter(Boolean)) {
+                if (!urls.includes(item)) urls.push(item);
+            }
+            if (!picked.length && !urls.length) return msg('请上传文件或填写 url');
+            const oldUrls = urlsOf(old);
+            const oldIds = fileIdsOf(old);
+            let next = nextFileId();
+            const assetDir = `assets/${typeDir(type)}`;
+            let index = nextIndex(urls, id, assetDir);
+            const bareTaken = urls.some(item => new RegExp(`^/${reEsc(assetDir)}/${reEsc(id)}\\.[a-z0-9]+$`, 'i').test(item));
+            for (const file of picked) {
+                if (!ext(file.name)) return msg(file.name + ' 需要扩展名');
+                if (file.size > 25 * 1024 * 1024) return msg(file.name + ' 超过 25MB');
+                const saved = uploadUrl(id, file.name, assetDir, bareTaken || picked.length > 1 ? index++ : 0);
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
+                if (!urls.includes(saved.url)) urls.push(saved.url);
+            }
+            const coverFile = $('fassetcoverfile').files[0];
+            let cover = $('fassetcover').value.trim();
+            if (coverFile) {
+                if (!ext(coverFile.name)) return msg('封面需要扩展名');
+                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB');
+                const saved = uploadUrl(id, coverFile.name, 'assets/cover', 0);
+                cover = saved.url;
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
+            }
+            const ids = urls.map((url) => {
+                const index = oldUrls.indexOf(url);
+                if (index >= 0 && oldIds[index]) return oldIds[index];
+                return String(next++);
+            });
+            const list = assets.filter(row => !sameId(row.id, id));
+            list.unshift(assetOf(id, name, type, ids, urls, cover, old));
+            assets = list;
+        } else {
+            const sceneFile = $('fscene').files[0];
+            const typedUrl = $('fsceneurl').value.trim();
+            let url = '';
+            if (sceneFile) {
+                if (ext(sceneFile.name) !== 'json') return msg('场景文件需要是 json');
+                if (sceneFile.size > 25 * 1024 * 1024) return msg('场景 JSON 超过 25MB');
+                const saved = uploadUrl(id, sceneFile.name, 'scenes/json', 0);
+                url = saved.url;
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(sceneFile) });
+            } else if (typedUrl) url = typedUrl;
+            else return msg('请上传场景 JSON 或填写 url');
+            const coverFile = $('fcover').files[0];
+            let cover = $('fcoverurl').value.trim();
+            if (coverFile) {
+                if (!ext(coverFile.name)) return msg('封面需要扩展名');
+                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB');
+                const saved = uploadUrl(id, coverFile.name, 'scenes/cover', 0);
+                cover = saved.url;
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
+            }
+            const list = scenes.filter(row => !sameId(row.id, id));
+            list.unshift({
+                id, name, description: $('fdesc').value, cover, url,
+                created_at: old?.created_at || now(), updated_at: now(),
+            });
+            scenes = list;
+        }
+        await remember();
+        closeForm();
+        render();
+        msg('已保存到本地', true);
+    } catch (e) { msg(e.message); }
+    finally { saving = false; $('btn-save').disabled = false; }
+}
+
+async function remove(id) {
+    if (saving) return;
+    const row = rows().find(item => sameId(item.id, id));
+    if (!row || !confirm('从本地删除 ' + id + ' ？同步后才会从 GitHub 去掉')) return;
+    saving = true;
+    try {
+        if (tab === 'assets') assets = assets.filter(item => !sameId(item.id, row.id));
+        else scenes = scenes.filter(item => !sameId(item.id, row.id));
+        await remember();
+        render();
+        msg('已从本地删除', true);
+    } catch (e) { msg(e.message); }
+    finally { saving = false; }
+}
+
+async function sync() {
+    if (saving || !dirty) return;
+    saving = true;
+    paintSync();
+    msg('同步到 GitHub...', true);
+    try {
+        const remoteAssets = await readDoc('editor-assets.json');
+        const remoteScenes = await readDoc('editor-scenes.json');
+        const remote = new Set([...usedUrls(remoteAssets), ...usedUrls(remoteScenes)].filter(generated));
+        const local = new Set([...usedUrls(assets), ...usedUrls(scenes)]);
+        const deletes = [];
+        for (const url of remote) {
+            if (local.has(url)) continue;
+            const path = url.slice(1);
+            if (await remoteHas(path)) deletes.push(path);
+        }
+        const blobs = pending.filter(item => local.has(blobUrl(item)));
+        await commit({
+            [gitPath('editor-assets.json')]: dump(assets),
+            [gitPath('editor-scenes.json')]: dump(scenes),
+        }, blobs, deletes, 'sync editor-server');
+        pending = [];
+        dirty = false;
+        await draftClear();
+        render();
+        msg('已同步', true);
+    } catch (e) { msg(e.message); }
+    finally { saving = false; paintSync(); }
+}
+
+async function load(fromRemote) {
+    if (saving) return;
+    if (fromRemote && dirty && !confirm('放弃未同步的修改，重新从 GitHub 拉取？')) return;
+    msg('加载中...', true);
+    try {
+        if (!fromRemote) {
+            const draft = await draftGet().catch(() => null);
+            if (draft?.dirty && Array.isArray(draft.assets) && Array.isArray(draft.scenes)) {
+                assets = draft.assets;
+                scenes = draft.scenes;
+                pending = Array.isArray(draft.pending) ? draft.pending : [];
+                dirty = true;
+                render();
+                msg('已恢复未同步的本地修改', true);
+                return;
+            }
+        }
+        assets = await readDoc('editor-assets.json');
+        scenes = await readDoc('editor-scenes.json');
+        pending = [];
+        dirty = false;
+        await draftClear();
+        render();
+        msg('');
+    } catch (e) { msg(e.message); }
+}
+
+function logout() {
+    localStorage.removeItem(LS.auth);
+    localStorage.removeItem(LS.token);
+    GITHUB_TOKEN = '';
+    $('app').classList.add('hidden');
+    $('login').classList.remove('hidden');
+}
+
+async function enter() {
+    if ($('pass').value !== PASS) return alert('口令错误');
+    const token = $('gh-token').value.trim();
+    if (!token) return alert('请填写 GitHub Token');
+    GITHUB_TOKEN = token;
+    if ($('remember-token').checked) localStorage.setItem(LS.token, await encrypt(token, MASTER_KEY));
+    else localStorage.removeItem(LS.token);
+    localStorage.setItem(LS.auth, '1');
+    $('gh-token').value = '';
+    $('login').classList.add('hidden');
+    $('app').classList.remove('hidden');
+    load();
+}
+
+$('btn-login').onclick = () => { enter(); };
+$('tab-assets').onclick = () => { tab = 'assets'; closeForm(); render(); };
+$('tab-scenes').onclick = () => { tab = 'scenes'; closeForm(); render(); };
+$('ftype').onchange = () => {
+    const custom = $('ftype').value === '__new__';
+    $('ftype-new').classList.toggle('hidden', !custom);
+    if (custom) $('ftype-new').focus();
+};
+$('btn-new').onclick = () => showForm(null);
+for (const id of Object.keys(FILE_HINTS)) hookDrop(id);
+$('btn-cancel').onclick = closeForm;
+$('btn-save').onclick = save;
+$('btn-sync').onclick = sync;
+$('btn-refresh').onclick = () => load(true);
+window.onbeforeunload = (e) => { if (!dirty) return; e.preventDefault(); e.returnValue = ''; };
+$('btn-logout').onclick = logout;
+$('search').oninput = render;
+$('tbody').onclick = e => {
+    const edit = e.target.dataset.edit, del = e.target.dataset.del;
+    if (edit) showForm(edit);
+    if (del) remove(del);
+};
+
+(async () => {
+    try {
+    PASS = await decrypt(ENC_PASS, MASTER_KEY);
+    if (localStorage.getItem(LS.auth) === '1') {
+        const saved = localStorage.getItem(LS.token);
+        if (saved) GITHUB_TOKEN = await decrypt(saved, MASTER_KEY);
+    }
+    if (GITHUB_TOKEN) {
+        $('login').classList.add('hidden');
+        $('app').classList.remove('hidden');
+        load();
+    }
+    } catch (e) { alert(e.message); }
+})();
+</script>
+</body>
+</html>
