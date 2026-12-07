@@ -1,5 +1,37 @@
 [
   {
+    "id": "treeSky",
+    "name": "森林",
+    "type": "sky",
+    "cover": "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
+    "file_id": "16,17,18,19,20,21",
+    "url": [
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/2.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/3.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/4.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/5.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/6.png"
+    ],
+    "created_at": "2026-12-07 15:00:39"
+  },
+  {
+    "id": "sky1",
+    "name": "蓝天",
+    "type": "sky",
+    "cover": "https://z2586300277.github.io/file-server/cover/hdrSky.webp",
+    "file_id": "10,11,12,13,14,15",
+    "url": [
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/3.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/4.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/5.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/6.png"
+    ],
+    "created_at": "2026-12-07 14:57:30"
+  },
+  {
     "id": "whiteModel",
     "name": "城市",
     "type": "model",
