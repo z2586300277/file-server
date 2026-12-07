@@ -1,5 +1,50 @@
 [
   {
+    "id": "whiteModel",
+    "name": "城市",
+    "type": "model",
+    "cover": "https://z2586300277.github.io/file-server/cover/city_white_model.webp",
+    "file_id": "9",
+    "url": "https://z2586300277.github.io/file-server/model/city_white_model.fbx",
+    "created_at": "2026-12-07 14:49:32"
+  },
+  {
+    "id": "fox",
+    "name": "狐狸",
+    "type": "model",
+    "cover": "https://z2586300277.github.io/file-server/cover/fox.webp",
+    "file_id": "8",
+    "url": "https://z2586300277.github.io/file-server/model/fox.glb",
+    "created_at": "2026-12-07 14:48:23"
+  },
+  {
+    "id": "screenPass",
+    "name": "屏幕遮罩",
+    "type": "effect",
+    "cover": "/assets/cover/screenPass.jpg",
+    "file_id": "5",
+    "url": "/assets/component/screenPass.js",
+    "created_at": "2026-12-07 14:41:16"
+  },
+  {
+    "id": "fanguang",
+    "name": "泛光通道",
+    "type": "effect",
+    "cover": "/assets/cover/fanguang.jpg",
+    "file_id": "6",
+    "url": "/assets/component/fanguang.js",
+    "created_at": "2026-12-07 14:41:41"
+  },
+  {
+    "id": "cameraFrame",
+    "name": "相机动画",
+    "type": "script",
+    "cover": "",
+    "file_id": "7",
+    "url": "/assets/script/cameraFrame.js",
+    "created_at": "2026-12-07 14:46:39"
+  },
+  {
     "id": "mirror",
     "name": "镜面",
     "type": "component",
