@@ -1,5 +1,13 @@
 [
   {
+    "id": "fox",
+    "name": "狐狸",
+    "type": "model",
+    "cover": "https://z2586300277.github.io/file-server/cover/fox.webp",
+    "url": "https://z2586300277.github.io/file-server/model/Fox.glb",
+    "created_at": "2026-12-07 14:48:23"
+  },
+  {
     "id": "music",
     "name": "音乐",
     "type": "mp3",
@@ -84,14 +92,6 @@
     "cover": "https://z2586300277.github.io/file-server/cover/city_white_model.webp",
     "url": "https://z2586300277.github.io/file-server/model/city_white_model.fbx",
     "created_at": "2026-12-07 14:49:32"
-  },
-  {
-    "id": "fox",
-    "name": "狐狸",
-    "type": "model",
-    "cover": "https://z2586300277.github.io/file-server/cover/fox.webp",
-    "url": "https://z2586300277.github.io/file-server/model/fox.glb",
-    "created_at": "2026-12-07 14:48:23"
   },
   {
     "id": "screenPass",
