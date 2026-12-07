@@ -31,6 +31,14 @@
         .drop span { min-width: 0; color: #8d8d8d; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .drop span.picked { color: #f2f2f2; }
         .notes { margin: 0 0 12px; color: #8d8d8d; font: 12px/1.6 ui-monospace, monospace; white-space: pre-wrap; }
+        .thumb { width: 42px; height: 42px; object-fit: cover; border-radius: 6px; background: #222; display: block; }
+        .previews { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .previews figure { margin: 0; width: 96px; }
+        .previews img { width: 96px; height: 72px; object-fit: cover; border-radius: 6px; background: #111; border: 1px solid #333; display: block; }
+        a.open { display: inline-block; margin-left: 6px; padding: 2px 8px; border: 1px solid #444; border-radius: 6px; color: #93c5fd; background: #222; text-decoration: none; font-size: 12px; white-space: nowrap; }
+        a.open:hover { border-color: #2563eb; }
+        .path { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+        .path span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
     </style>
 </head>
 <body>
@@ -109,6 +117,8 @@
                     <input id="fscene" type="file" accept=".json,application/json">
                 </label>
             </div>
+            <div id="open-links"></div>
+            <div id="previews" class="previews"></div>
             <div class="bar">
                 <button class="primary" id="btn-save">保存</button>
                 <button id="btn-cancel">取消</button>
@@ -277,10 +287,12 @@ async function commit(texts, blobs, deletes, message) {
 }
 const rows = () => tab === 'assets' ? assets : scenes;
 
+const formOpen = () => !$('view-form').classList.contains('hidden');
 function paintSync() {
-    $('btn-sync').textContent = dirty ? '同步到 GitHub' : '已同步';
-    $('btn-sync').disabled = saving || !dirty;
-    $('btn-sync').classList.toggle('primary', dirty);
+    const ready = dirty || formOpen();
+    $('btn-sync').textContent = ready ? '同步到 GitHub' : '已同步';
+    $('btn-sync').disabled = saving;
+    $('btn-sync').classList.toggle('primary', ready);
 }
 function render() {
     paintSync();
@@ -292,15 +304,61 @@ function render() {
     $('tab-assets').classList.toggle('on', tab === 'assets');
     $('tab-scenes').classList.toggle('on', tab === 'scenes');
     $('thead').innerHTML = tab === 'assets'
-        ? '<th>ID</th><th>名称</th><th>类型</th><th>路径</th><th></th>'
-        : '<th>ID</th><th>名称</th><th>描述</th><th>url</th><th></th>';
+        ? '<th></th><th>ID</th><th>名称</th><th>类型</th><th>路径</th><th></th>'
+        : '<th></th><th>ID</th><th>名称</th><th>描述</th><th>url</th><th></th>';
     const q = $('search').value.trim().toLowerCase();
     $('tbody').innerHTML = rows().filter(row => !q || (row.id + row.name).toLowerCase().includes(q)).map(row => {
+        const links = tab === 'assets' ? [...urlsOf(row)] : [row.url];
+        if (row.cover && !links.includes(row.cover)) links.push(row.cover);
         const mid = tab === 'assets'
-            ? `<td>${esc(row.type)}</td><td class="muted">${esc(Array.isArray(row.url) ? row.url.join(' , ') : (row.url || ''))}</td>`
-            : `<td>${esc(row.description || '')}</td><td class="muted">${esc(row.url || '')}</td>`;
-        return `<tr><td class="muted">${esc(row.id)}</td><td>${esc(row.name)}</td>${mid}<td><button data-edit="${esc(row.id)}">编辑</button> <button data-del="${esc(row.id)}">删除</button></td></tr>`;
+            ? `<td>${esc(row.type)}</td><td>${fileLinks(links)}</td>`
+            : `<td>${esc(row.description || '')}</td><td>${fileLinks(links)}</td>`;
+        return `<tr><td>${thumb(row)}</td><td class="muted">${esc(row.id)}</td><td>${esc(row.name)}</td>${mid}<td><button data-edit="${esc(row.id)}">编辑</button> <button data-del="${esc(row.id)}">删除</button></td></tr>`;
     }).join('');
+}
+const IMG = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico)$/i;
+const isImg = url => IMG.test(String(url || '').split(/[?#]/)[0]);
+function mediaSrc(url) {
+    const hit = pending.find(item => blobUrl(item) === url && isImg(url));
+    if (hit) {
+        const kind = { jpg: 'jpeg', svg: 'svg+xml' }[ext(url)] || ext(url);
+        return `data:image/${kind};base64,${hit.base64}`;
+    }
+    if (/^(https?:|blob:|data:)/i.test(url)) return url;
+    return location.href.replace(/[^/]*$/, '') + String(url).replace(/^\//, '');
+}
+function fileLinks(urls) {
+    return urls.filter(Boolean).map(url => `<div class="path"><span title="${esc(url)}">${esc(url)}</span><a class="open" href="${esc(mediaSrc(url))}" target="_blank" rel="noopener">打开</a></div>`).join('');
+}
+function thumb(row) {
+    const url = [row.cover, ...urlsOf(row)].find(isImg);
+    return url ? `<img class="thumb" src="${esc(mediaSrc(url))}" alt="">` : '';
+}
+let previewBlobs = [];
+function showPreviews() {
+    for (const url of previewBlobs) URL.revokeObjectURL(url);
+    previewBlobs = [];
+    const items = [];
+    const add = (src, label) => { if (src) items.push({ src, label }); };
+    const addFile = file => {
+        if (!file || !file.type.startsWith('image/')) return;
+        const src = URL.createObjectURL(file);
+        previewBlobs.push(src);
+        add(src, file.name);
+    };
+    if (!$('previews')) return;
+    if (tab === 'assets') {
+        if ($('fassetcoverfile').files[0]) addFile($('fassetcoverfile').files[0]);
+        else if (isImg($('fassetcover').value.trim())) add(mediaSrc($('fassetcover').value.trim()), '封面');
+        for (const file of $('ffile').files) addFile(file);
+        for (const url of $('furls').value.split(/\n/).map(line => line.trim()).filter(isImg)) add(mediaSrc(url), url);
+    } else if ($('fcover').files[0]) addFile($('fcover').files[0]);
+    else if (isImg($('fcoverurl').value.trim())) add(mediaSrc($('fcoverurl').value.trim()), '封面');
+    const typed = tab === 'assets'
+        ? [$('fassetcover').value.trim(), ...$('furls').value.split(/\n/).map(line => line.trim())]
+        : [$('fsceneurl').value.trim(), $('fcoverurl').value.trim()];
+    $('open-links').innerHTML = fileLinks(typed.filter(Boolean));
+    $('previews').innerHTML = items.map(item => `<figure><img src="${esc(item.src)}" alt=""><figcaption>${esc(item.label)}</figcaption></figure>`).join('');
 }
 
 function fillTypes(value) {
@@ -396,6 +454,7 @@ function paintFile(id) {
     name.textContent = files.length ? files.map(file => file.name).join('、') : FILE_HINTS[id];
     name.title = files.map(file => file.name).join('\n');
     name.classList.toggle('picked', files.length > 0);
+    showPreviews();
 }
 function paintFiles() {
     for (const id of Object.keys(FILE_HINTS)) paintFile(id);
@@ -444,32 +503,36 @@ function showForm(id) {
         $('fscene').value = '';
     }
     paintFiles();
+    showPreviews();
+    paintSync();
 }
 function closeForm() {
     editId = null;
     $('view-form').classList.add('hidden');
     $('view-list').classList.remove('hidden');
+    showPreviews();
+    paintSync();
 }
 
-async function save() {
-    if (saving) return;
+async function save(opts = {}) {
+    if (saving) return false;
     const id = $('fid').value.trim(), name = $('fname').value.trim();
-    if (!validId(id)) return msg('ID 只能是字母、数字、_ -');
-    if (!name) return msg('请填写名称');
-    if (rows().some(row => sameId(row.id, id) && !sameId(row.id, editId))) return msg('ID 已存在');
+    if (!validId(id)) return msg('ID 只能是字母、数字、_ -'), false;
+    if (!name) return msg('请填写名称'), false;
+    if (rows().some(row => sameId(row.id, id) && !sameId(row.id, editId))) return msg('ID 已存在'), false;
     const old = editId ? rows().find(row => sameId(row.id, editId)) : null;
     saving = true;
     $('btn-save').disabled = true;
     try {
         if (tab === 'assets') {
             const type = chosenType();
-            if (!type) return msg('请选择或填写类型');
+            if (!type) return msg('请选择或填写类型'), false;
             const picked = [...$('ffile').files];
             const urls = [];
             for (const item of $('furls').value.split(/\n/).map((line) => line.trim()).filter(Boolean)) {
                 if (!urls.includes(item)) urls.push(item);
             }
-            if (!picked.length && !urls.length) return msg('请上传文件或填写 url');
+            if (!picked.length && !urls.length) return msg('请上传文件或填写 url'), false;
             const oldUrls = urlsOf(old);
             const oldIds = fileIdsOf(old);
             let next = nextFileId();
@@ -477,8 +540,8 @@ async function save() {
             let index = nextIndex(urls, id, assetDir);
             const bareTaken = urls.some(item => new RegExp(`^/${reEsc(assetDir)}/${reEsc(id)}\\.[a-z0-9]+$`, 'i').test(item));
             for (const file of picked) {
-                if (!ext(file.name)) return msg(file.name + ' 需要扩展名');
-                if (file.size > 25 * 1024 * 1024) return msg(file.name + ' 超过 25MB');
+                if (!ext(file.name)) return msg(file.name + ' 需要扩展名'), false;
+                if (file.size > 25 * 1024 * 1024) return msg(file.name + ' 超过 25MB'), false;
                 const saved = uploadUrl(id, file.name, assetDir, bareTaken || picked.length > 1 ? index++ : 0);
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
                 if (!urls.includes(saved.url)) urls.push(saved.url);
@@ -486,8 +549,8 @@ async function save() {
             const coverFile = $('fassetcoverfile').files[0];
             let cover = $('fassetcover').value.trim();
             if (coverFile) {
-                if (!ext(coverFile.name)) return msg('封面需要扩展名');
-                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB');
+                if (!ext(coverFile.name)) return msg('封面需要扩展名'), false;
+                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB'), false;
                 const saved = uploadUrl(id, coverFile.name, 'assets/cover', 0);
                 cover = saved.url;
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
@@ -505,18 +568,18 @@ async function save() {
             const typedUrl = $('fsceneurl').value.trim();
             let url = '';
             if (sceneFile) {
-                if (ext(sceneFile.name) !== 'json') return msg('场景文件需要是 json');
-                if (sceneFile.size > 25 * 1024 * 1024) return msg('场景 JSON 超过 25MB');
+                if (ext(sceneFile.name) !== 'json') return msg('场景文件需要是 json'), false;
+                if (sceneFile.size > 25 * 1024 * 1024) return msg('场景 JSON 超过 25MB'), false;
                 const saved = uploadUrl(id, sceneFile.name, 'scenes/json', 0);
                 url = saved.url;
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(sceneFile) });
             } else if (typedUrl) url = typedUrl;
-            else return msg('请上传场景 JSON 或填写 url');
+            else return msg('请上传场景 JSON 或填写 url'), false;
             const coverFile = $('fcover').files[0];
             let cover = $('fcoverurl').value.trim();
             if (coverFile) {
-                if (!ext(coverFile.name)) return msg('封面需要扩展名');
-                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB');
+                if (!ext(coverFile.name)) return msg('封面需要扩展名'), false;
+                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB'), false;
                 const saved = uploadUrl(id, coverFile.name, 'scenes/cover', 0);
                 cover = saved.url;
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
@@ -531,8 +594,9 @@ async function save() {
         await remember();
         closeForm();
         render();
-        msg('已保存到本地', true);
-    } catch (e) { msg(e.message); }
+        if (!opts.quiet) msg('已保存到本地', true);
+        return true;
+    } catch (e) { msg(e.message); return false; }
     finally { saving = false; $('btn-save').disabled = false; }
 }
 
@@ -552,7 +616,15 @@ async function remove(id) {
 }
 
 async function sync() {
-    if (saving || !dirty) return;
+    if (saving) return;
+    const editing = formOpen();
+    if (!editing && !dirty) return msg('没有要同步的修改');
+    if (!confirm('确认同步到 GitHub？')) return;
+    if (editing) {
+        const ok = await save({ quiet: true });
+        if (!ok) return;
+    }
+    if (!dirty) return msg('没有要同步的修改');
     saving = true;
     paintSync();
     msg('同步到 GitHub...', true);
@@ -641,7 +713,8 @@ $('ftype').onchange = () => {
 $('btn-new').onclick = () => showForm(null);
 for (const id of Object.keys(FILE_HINTS)) hookDrop(id);
 $('btn-cancel').onclick = closeForm;
-$('btn-save').onclick = save;
+$('btn-save').onclick = () => save();
+for (const id of ['fassetcover', 'furls', 'fcoverurl', 'fsceneurl']) $(id).addEventListener('input', showPreviews);
 $('btn-sync').onclick = sync;
 $('btn-refresh').onclick = () => load(true);
 window.onbeforeunload = (e) => { if (!dirty) return; e.preventDefault(); e.returnValue = ''; };
