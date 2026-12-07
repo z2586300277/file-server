@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "ice",
+    "name": "冰面",
+    "type": "component",
+    "cover": "/assets/cover/ice.jpg",
+    "file_id": "1",
+    "url": "/assets/component/ice.js",
+    "created_at": "2026-12-07 14:04:19"
+  }
+]
