@@ -6,7 +6,8 @@
     <title>编辑器管理</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 16px; max-width: 900px; margin: 0 auto; }
+        body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 16px; max-width: 1100px; margin: 0 auto; }
+        .top { position: sticky; top: 0; z-index: 5; background: #111; }
         h1 { font-size: 1.25rem; }
         .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; align-items: center; }
         input, button, textarea, select { padding: 8px 12px; border-radius: 6px; border: 1px solid #444; background: #222; color: #eee; font-size: 14px; font-family: inherit; }
@@ -33,12 +34,23 @@
         .notes { margin: 0 0 12px; color: #8d8d8d; font: 12px/1.6 ui-monospace, monospace; white-space: pre-wrap; }
         .thumb { width: 42px; height: 42px; object-fit: cover; border-radius: 6px; background: #222; display: block; }
         .previews { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-        .previews figure { margin: 0; width: 96px; }
-        .previews img { width: 96px; height: 72px; object-fit: cover; border-radius: 6px; background: #111; border: 1px solid #333; display: block; }
-        a.open { display: inline-block; margin-left: 6px; padding: 2px 8px; border: 1px solid #444; border-radius: 6px; color: #93c5fd; background: #222; text-decoration: none; font-size: 12px; white-space: nowrap; }
-        a.open:hover { border-color: #2563eb; }
-        .path { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
-        .path span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+        .previews figure { margin: 0; width: 72px; }
+        .previews figure[data-url] { cursor: pointer; }
+        .previews img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; background: #111; border: 1px solid #333; display: block; }
+        .previews figcaption { margin-top: 2px; color: #888; font-size: 10px; text-align: center; }
+        .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 8px 14px; border-radius: 999px; background: #14321f; color: #86efac; font-size: 13px; z-index: 20; opacity: 0; pointer-events: none; transition: opacity .15s; }
+        .toast.show { opacity: 1; }
+        .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+        .filters button { padding: 3px 8px; font-size: 12px; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 108px)); gap: 6px; align-items: start; justify-content: start; }
+        .card { background: #2d2d2d; border: 1px solid #404040; border-radius: 6px; padding: 4px; display: flex; flex-direction: column; min-width: 0; }
+        .card .preview { height: 48px; border-radius: 3px; background: #1a1a1a; overflow: hidden; display: flex; align-items: center; justify-content: center; margin-bottom: 3px; color: #777; font-size: 11px; font-weight: 700; cursor: pointer; }
+        .card .preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .card .name { font-size: 11px; font-weight: 600; text-align: center; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .card .sub { margin: 1px 0 3px; color: #888; font-size: 10px; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .card .actions, .actions { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; align-items: center; }
+        .card .actions button, .actions button { padding: 1px 4px; font-size: 10px; line-height: 1.4; }
+        .card .tag { color: #777; font-size: 10px; line-height: 1; }
     </style>
 </head>
 <body>
@@ -55,7 +67,7 @@
     </div>
 
     <div id="app" class="hidden">
-        <div class="bar">
+        <div class="bar top">
             <h1 style="flex:1">编辑器管理</h1>
             <button id="tab-assets" class="on">文件</button>
             <button id="tab-scenes">列表</button>
@@ -68,11 +80,9 @@
         <pre id="notes" class="notes"></pre>
         <div id="msg"></div>
         <div id="view-list">
+            <div id="filters" class="filters"></div>
             <input id="search" placeholder="搜索 id 或名称" style="width:100%;margin-bottom:12px">
-            <table>
-                <thead><tr id="thead"></tr></thead>
-                <tbody id="tbody"></tbody>
-            </table>
+            <div id="cards" class="cards"></div>
         </div>
         <div id="view-form" class="panel hidden">
             <h1 id="form-title" style="margin-bottom:8px">新增</h1>
@@ -117,7 +127,6 @@
                     <input id="fscene" type="file" accept=".json,application/json">
                 </label>
             </div>
-            <div id="open-links"></div>
             <div id="previews" class="previews"></div>
             <div class="bar">
                 <button class="primary" id="btn-save">保存</button>
@@ -125,6 +134,7 @@
             </div>
         </div>
     </div>
+    <div id="toast" class="toast"></div>
 
 <script>
 const MASTER_KEY = 'file_server_key_z2586300277';
@@ -143,7 +153,7 @@ const validId = id => /^[a-zA-Z0-9_-]+$/.test(id);
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const gitPath = rel => rel;
 
-let PASS = '', GITHUB_TOKEN = '', tab = 'assets', assets = [], scenes = [], editId = null, saving = false;
+let PASS = '', GITHUB_TOKEN = '', tab = 'assets', typeFilter = '', assets = [], scenes = [], editId = null, saving = false;
 let pending = [], dirty = false;
 
 async function cryptoKey(secret, usages) {
@@ -230,7 +240,6 @@ const NOTES = {
 // name       名称，如 skybox0
 // type       类型：component / effect / script / model / texture / video / json / sky，也可自定义
 // cover      封面，如 /assets/cover/skybox0.webp ，也可填 https://... ，没有则空字符串
-// file_id    文件 id，多个用逗号，如 10,11,12
 // url        一个文件是字符串，如 /assets/model/skybox0.glb ；多个是数组，如 /assets/sky/skybox0-1.jpg 。也可填 https://...
 // created_at 创建时间，如 2026-10-08 09:28:19
 `,
@@ -285,6 +294,11 @@ async function commit(texts, blobs, deletes, message) {
     const made = await gh('POST', `/repos/${GITHUB_REPO}/git/commits`, { message, tree: newTree.sha, parents: [ref.object.sha] });
     await gh('PATCH', `/repos/${GITHUB_REPO}/git/refs/heads/${BRANCH}`, { sha: made.sha });
 }
+const dropFileId = list => list.map(row => {
+    if (!row || row.file_id == null) return row;
+    const { file_id, ...rest } = row;
+    return rest;
+});
 const rows = () => tab === 'assets' ? assets : scenes;
 
 const formOpen = () => !$('view-form').classList.contains('hidden');
@@ -303,17 +317,26 @@ function render() {
     $('notes').textContent = NOTES[tab].trim();
     $('tab-assets').classList.toggle('on', tab === 'assets');
     $('tab-scenes').classList.toggle('on', tab === 'scenes');
-    $('thead').innerHTML = tab === 'assets'
-        ? '<th></th><th>ID</th><th>名称</th><th>类型</th><th>路径</th><th></th>'
-        : '<th></th><th>ID</th><th>名称</th><th>描述</th><th>url</th><th></th>';
     const q = $('search').value.trim().toLowerCase();
-    $('tbody').innerHTML = rows().filter(row => !q || (row.id + row.name).toLowerCase().includes(q)).map(row => {
-        const links = tab === 'assets' ? [...urlsOf(row)] : [row.url];
-        if (row.cover && !links.includes(row.cover)) links.push(row.cover);
-        const mid = tab === 'assets'
-            ? `<td>${esc(row.type)}</td><td>${fileLinks(links)}</td>`
-            : `<td>${esc(row.description || '')}</td><td>${fileLinks(links)}</td>`;
-        return `<tr><td>${thumb(row)}</td><td class="muted">${esc(row.id)}</td><td>${esc(row.name)}</td>${mid}<td><button data-edit="${esc(row.id)}">编辑</button> <button data-del="${esc(row.id)}">删除</button></td></tr>`;
+    const types = tab === 'assets'
+        ? [...PRESETS.filter(type => rows().some(row => row.type === type)), ...new Set(rows().map(row => row.type).filter(type => type && !PRESETS.includes(type)))]
+        : [];
+    if (typeFilter && !types.includes(typeFilter)) typeFilter = '';
+    $('filters').classList.toggle('hidden', tab !== 'assets');
+    $('filters').innerHTML = types.length
+        ? `<button type="button" data-type="" class="${typeFilter ? '' : 'on'}">全部</button>` + types.map(type => `<button type="button" data-type="${esc(type)}" class="${typeFilter === type ? 'on' : ''}">${esc(type)}</button>`).join('')
+        : '';
+    $('cards').innerHTML = rows().filter(row => {
+        if (typeFilter && row.type !== typeFilter) return false;
+        return !q || (row.id + row.name).toLowerCase().includes(q);
+    }).map(row => {
+        const urls = [...urlsOf(row)].filter(url => url !== row.cover);
+        const pic = [row.cover, ...urlsOf(row)].find(isImg);
+        const preview = pic
+            ? `<img src="${esc(mediaSrc(pic))}" alt="">`
+            : esc((ext(urls[0] || row.cover) || 'FILE').slice(0, 4));
+        const sub = tab === 'assets' ? `${row.id} · ${row.type || ''}` : row.id;
+        return `<article class="card"><div class="preview" data-copy="${esc(row.id)}" title="点击复制链接">${preview}</div><div class="name">${esc(row.name)}</div><div class="sub">${esc(sub)}</div><div class="actions"><button type="button" data-edit="${esc(row.id)}">编辑</button><button type="button" data-del="${esc(row.id)}">删除</button></div></article>`;
     }).join('');
 }
 const IMG = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico)$/i;
@@ -327,38 +350,50 @@ function mediaSrc(url) {
     if (/^(https?:|blob:|data:)/i.test(url)) return url;
     return location.href.replace(/[^/]*$/, '') + String(url).replace(/^\//, '');
 }
-function fileLinks(urls) {
-    return urls.filter(Boolean).map(url => `<div class="path"><span title="${esc(url)}">${esc(url)}</span><a class="open" href="${esc(mediaSrc(url))}" target="_blank" rel="noopener">打开</a></div>`).join('');
+function publicSrc(url) {
+    if (!url) return '';
+    if (/^(https?:|blob:|data:)/i.test(url)) return url;
+    return location.href.replace(/[^/]*$/, '') + String(url).replace(/^\//, '');
 }
-function thumb(row) {
-    const url = [row.cover, ...urlsOf(row)].find(isImg);
-    return url ? `<img class="thumb" src="${esc(mediaSrc(url))}" alt="">` : '';
+let toastTimer;
+function toast(text) {
+    const el = $('toast');
+    el.textContent = text;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 1200);
+}
+function copyText(value) {
+    if (!value) return toast('没有链接');
+    const done = () => toast('已复制');
+    if (navigator.clipboard) navigator.clipboard.writeText(value).then(done).catch(() => toast('复制失败'));
+    else toast('复制失败');
 }
 let previewBlobs = [];
 function showPreviews() {
     for (const url of previewBlobs) URL.revokeObjectURL(url);
     previewBlobs = [];
     const items = [];
-    const add = (src, label) => { if (src) items.push({ src, label }); };
+    const add = (src, url, label) => { if (src) items.push({ src, url: url || '', label: label || '' }); };
     const addFile = file => {
         if (!file || !file.type.startsWith('image/')) return;
         const src = URL.createObjectURL(file);
         previewBlobs.push(src);
-        add(src, file.name);
+        add(src, '');
     };
     if (!$('previews')) return;
     if (tab === 'assets') {
+        const cover = $('fassetcover').value.trim();
         if ($('fassetcoverfile').files[0]) addFile($('fassetcoverfile').files[0]);
-        else if (isImg($('fassetcover').value.trim())) add(mediaSrc($('fassetcover').value.trim()), '封面');
+        else if (isImg(cover)) add(mediaSrc(cover), cover, '封面');
         for (const file of $('ffile').files) addFile(file);
         for (const url of $('furls').value.split(/\n/).map(line => line.trim()).filter(isImg)) add(mediaSrc(url), url);
-    } else if ($('fcover').files[0]) addFile($('fcover').files[0]);
-    else if (isImg($('fcoverurl').value.trim())) add(mediaSrc($('fcoverurl').value.trim()), '封面');
-    const typed = tab === 'assets'
-        ? [$('fassetcover').value.trim(), ...$('furls').value.split(/\n/).map(line => line.trim())]
-        : [$('fsceneurl').value.trim(), $('fcoverurl').value.trim()];
-    $('open-links').innerHTML = fileLinks(typed.filter(Boolean));
-    $('previews').innerHTML = items.map(item => `<figure><img src="${esc(item.src)}" alt=""><figcaption>${esc(item.label)}</figcaption></figure>`).join('');
+    } else {
+        const cover = $('fcoverurl').value.trim();
+        if ($('fcover').files[0]) addFile($('fcover').files[0]);
+        else if (isImg(cover)) add(mediaSrc(cover), cover, '封面');
+    }
+    $('previews').innerHTML = items.map(item => `<figure${item.url ? ` data-url="${esc(item.url)}"` : ''}><img src="${esc(item.src)}" alt="">${item.label ? `<figcaption>${esc(item.label)}</figcaption>` : ''}</figure>`).join('');
 }
 
 function fillTypes(value) {
@@ -376,24 +411,10 @@ function urlsOf(row) {
     if (!row || row.url == null || row.url === '') return [];
     return Array.isArray(row.url) ? row.url.slice() : [row.url];
 }
-function fileIdsOf(row) {
-    return String(row?.file_id || '').split(',').map((item) => item.trim()).filter(Boolean);
-}
-function nextFileId() {
-    let max = 0;
-    for (const row of assets) {
-        for (const id of fileIdsOf(row)) {
-            const n = Number(id);
-            if (n > max) max = n;
-        }
-    }
-    return max + 1;
-}
-function assetOf(id, name, type, ids, urls, cover, old) {
+function assetOf(id, name, type, urls, cover, old) {
     return {
         id, name, type,
         cover: cover || '',
-        file_id: ids.join(','),
         url: urls.length > 1 ? urls : (urls[0] || ''),
         created_at: old?.created_at || now(),
     };
@@ -533,9 +554,6 @@ async function save(opts = {}) {
                 if (!urls.includes(item)) urls.push(item);
             }
             if (!picked.length && !urls.length) return msg('请上传文件或填写 url'), false;
-            const oldUrls = urlsOf(old);
-            const oldIds = fileIdsOf(old);
-            let next = nextFileId();
             const assetDir = `assets/${typeDir(type)}`;
             let index = nextIndex(urls, id, assetDir);
             const bareTaken = urls.some(item => new RegExp(`^/${reEsc(assetDir)}/${reEsc(id)}\\.[a-z0-9]+$`, 'i').test(item));
@@ -555,13 +573,8 @@ async function save(opts = {}) {
                 cover = saved.url;
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
             }
-            const ids = urls.map((url) => {
-                const index = oldUrls.indexOf(url);
-                if (index >= 0 && oldIds[index]) return oldIds[index];
-                return String(next++);
-            });
             const list = assets.filter(row => !sameId(row.id, id));
-            list.unshift(assetOf(id, name, type, ids, urls, cover, old));
+            list.unshift(assetOf(id, name, type, urls, cover, old));
             assets = list;
         } else {
             const sceneFile = $('fscene').files[0];
@@ -661,7 +674,7 @@ async function load(fromRemote) {
         if (!fromRemote) {
             const draft = await draftGet().catch(() => null);
             if (draft?.dirty && Array.isArray(draft.assets) && Array.isArray(draft.scenes)) {
-                assets = draft.assets;
+                assets = dropFileId(draft.assets);
                 scenes = draft.scenes;
                 pending = Array.isArray(draft.pending) ? draft.pending : [];
                 dirty = true;
@@ -670,7 +683,7 @@ async function load(fromRemote) {
                 return;
             }
         }
-        assets = await readDoc('editor-assets.json');
+        assets = dropFileId(await readDoc('editor-assets.json'));
         scenes = await readDoc('editor-scenes.json');
         pending = [];
         dirty = false;
@@ -703,8 +716,14 @@ async function enter() {
 }
 
 $('btn-login').onclick = () => { enter(); };
-$('tab-assets').onclick = () => { tab = 'assets'; closeForm(); render(); };
-$('tab-scenes').onclick = () => { tab = 'scenes'; closeForm(); render(); };
+$('tab-assets').onclick = () => { tab = 'assets'; typeFilter = ''; closeForm(); render(); };
+$('tab-scenes').onclick = () => { tab = 'scenes'; typeFilter = ''; closeForm(); render(); };
+$('filters').onclick = e => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    typeFilter = btn.dataset.type || '';
+    render();
+};
 $('ftype').onchange = () => {
     const custom = $('ftype').value === '__new__';
     $('ftype-new').classList.toggle('hidden', !custom);
@@ -720,10 +739,20 @@ $('btn-refresh').onclick = () => load(true);
 window.onbeforeunload = (e) => { if (!dirty) return; e.preventDefault(); e.returnValue = ''; };
 $('btn-logout').onclick = logout;
 $('search').oninput = render;
-$('tbody').onclick = e => {
-    const edit = e.target.dataset.edit, del = e.target.dataset.del;
-    if (edit) showForm(edit);
-    if (del) remove(del);
+$('previews').onclick = e => {
+    const fig = e.target.closest('figure');
+    if (fig?.dataset.url) copyText(publicSrc(fig.dataset.url));
+};
+$('cards').onclick = e => {
+    const btn = e.target.closest('button');
+    if (btn?.dataset.edit) return showForm(btn.dataset.edit);
+    if (btn?.dataset.del) return remove(btn.dataset.del);
+    const preview = e.target.closest('.preview');
+    if (!preview) return;
+    const row = rows().find(item => sameId(item.id, preview.dataset.copy));
+    if (!row) return;
+    const urls = urlsOf(row).filter(Boolean);
+    copyText((urls.length ? urls : [row.cover]).filter(Boolean).map(publicSrc).join('\n'));
 };
 
 (async () => {

@@ -4,7 +4,6 @@
     "name": "森林",
     "type": "sky",
     "cover": "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
-    "file_id": "16,17,18,19,20,21",
     "url": [
       "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
       "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/2.png",
@@ -20,7 +19,6 @@
     "name": "蓝天",
     "type": "sky",
     "cover": "https://z2586300277.github.io/file-server/cover/hdrSky.webp",
-    "file_id": "10,11,12,13,14,15",
     "url": [
       "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
       "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
@@ -36,7 +34,6 @@
     "name": "城市",
     "type": "model",
     "cover": "https://z2586300277.github.io/file-server/cover/city_white_model.webp",
-    "file_id": "9",
     "url": "https://z2586300277.github.io/file-server/model/city_white_model.fbx",
     "created_at": "2026-12-07 14:49:32"
   },
@@ -45,7 +42,6 @@
     "name": "狐狸",
     "type": "model",
     "cover": "https://z2586300277.github.io/file-server/cover/fox.webp",
-    "file_id": "8",
     "url": "https://z2586300277.github.io/file-server/model/fox.glb",
     "created_at": "2026-12-07 14:48:23"
   },
@@ -54,7 +50,6 @@
     "name": "屏幕遮罩",
     "type": "effect",
     "cover": "/assets/cover/screenPass.jpg",
-    "file_id": "5",
     "url": "/assets/component/screenPass.js",
     "created_at": "2026-12-07 14:41:16"
   },
@@ -63,7 +58,6 @@
     "name": "泛光通道",
     "type": "effect",
     "cover": "/assets/cover/fanguang.jpg",
-    "file_id": "6",
     "url": "/assets/component/fanguang.js",
     "created_at": "2026-12-07 14:41:41"
   },
@@ -72,7 +66,6 @@
     "name": "相机动画",
     "type": "script",
     "cover": "",
-    "file_id": "7",
     "url": "/assets/script/cameraFrame.js",
     "created_at": "2026-12-07 14:46:39"
   },
@@ -81,7 +74,6 @@
     "name": "镜面",
     "type": "component",
     "cover": "",
-    "file_id": "4",
     "url": "/assets/component/mirror.js",
     "created_at": "2026-12-07 14:18:43"
   },
@@ -90,7 +82,6 @@
     "name": "光柱",
     "type": "component",
     "cover": "https://z2586300277.github.io/three-cesium-examples/threeExamples/application/lightBar.jpg",
-    "file_id": "3",
     "url": "/assets/component/lightColumn.js",
     "created_at": "2026-12-07 14:18:09"
   },
@@ -99,7 +90,6 @@
     "name": "智慧城市",
     "type": "component",
     "cover": "/assets/cover/smartCity.jpg",
-    "file_id": "2",
     "url": "/assets/component/smartCity.js",
     "created_at": "2026-12-07 14:15:55"
   },
@@ -108,7 +98,6 @@
     "name": "冰面",
     "type": "component",
     "cover": "/assets/cover/ice.jpg",
-    "file_id": "1",
     "url": "/assets/component/ice.js",
     "created_at": "2026-12-07 14:04:19"
   }
