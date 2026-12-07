@@ -31,7 +31,10 @@
         .drop b { flex: none; padding: 6px 10px; border-radius: 6px; background: #2c2c2c; border: 1px solid #4a4a4a; font-size: 13px; font-weight: 500; }
         .drop span { min-width: 0; color: #8d8d8d; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .drop span.picked { color: #f2f2f2; }
-        .notes { margin: 0 0 12px; color: #8d8d8d; font: 12px/1.6 ui-monospace, monospace; white-space: pre-wrap; }
+        .notes { margin: 8px 0 0; color: #8d8d8d; font: 12px/1.6 ui-monospace, monospace; white-space: pre-wrap; }
+        .foot { margin-top: 20px; }
+        .tools { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        #search { width: 200px; flex: none; }
         .thumb { width: 42px; height: 42px; object-fit: cover; border-radius: 6px; background: #222; display: block; }
         .previews { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
         .previews figure { margin: 0; width: 72px; }
@@ -40,17 +43,18 @@
         .previews figcaption { margin-top: 2px; color: #888; font-size: 10px; text-align: center; }
         .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 8px 14px; border-radius: 999px; background: #14321f; color: #86efac; font-size: 13px; z-index: 20; opacity: 0; pointer-events: none; transition: opacity .15s; }
         .toast.show { opacity: 1; }
-        .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+        .filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
         .filters button { padding: 3px 8px; font-size: 12px; }
-        .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 108px)); gap: 6px; align-items: start; justify-content: start; }
-        .card { background: #2d2d2d; border: 1px solid #404040; border-radius: 6px; padding: 4px; display: flex; flex-direction: column; min-width: 0; }
-        .card .preview { height: 48px; border-radius: 3px; background: #1a1a1a; overflow: hidden; display: flex; align-items: center; justify-content: center; margin-bottom: 3px; color: #777; font-size: 11px; font-weight: 700; cursor: pointer; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 120px)); gap: 8px; align-items: start; justify-content: start; }
+        .card { position: relative; background: #2d2d2d; border: 1px solid #404040; border-radius: 6px; padding: 5px 5px 2px; display: flex; flex-direction: column; min-width: 0; }
+        .card .type { position: absolute; top: 8px; right: 8px; z-index: 1; max-width: calc(100% - 16px); padding: 0 4px; border-radius: 3px; background: rgba(0, 0, 0, .62); color: #eee; font-size: 9px; line-height: 1.6; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .card .preview { height: 76px; border-radius: 4px; background: #1a1a1a; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #777; font-size: 11px; font-weight: 700; cursor: pointer; }
         .card .preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .card .name { font-size: 11px; font-weight: 600; text-align: center; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-        .card .sub { margin: 1px 0 3px; color: #888; font-size: 10px; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-        .card .actions, .actions { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; align-items: center; }
-        .card .actions button, .actions button { padding: 1px 4px; font-size: 10px; line-height: 1.4; }
-        .card .tag { color: #777; font-size: 10px; line-height: 1; }
+        .card .name { margin: 6px 2px 4px; font-size: 12px; font-weight: 600; text-align: center; line-height: 1.35; letter-spacing: .02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .card .actions { display: flex; align-items: center; justify-content: center; border-top: 1px solid #3a3a3a; }
+        .card .actions button { flex: 1; margin: 0; padding: 5px 0; border: 0; border-radius: 0; background: transparent; color: #b5b5b5; font-size: 11px; line-height: 1.2; }
+        .card .actions button + button { border-left: 1px solid #3a3a3a; }
+        .card .actions button[data-del] { color: #e0a8a8; }
     </style>
 </head>
 <body>
@@ -74,14 +78,13 @@
             <button id="btn-new" class="primary">+ 新增</button>
             <button id="btn-sync">已同步</button>
             <button id="btn-refresh">重新拉取</button>
-            <button id="btn-logout">退出</button>
         </div>
-        <p class="muted" id="rule"></p>
-        <pre id="notes" class="notes"></pre>
         <div id="msg"></div>
         <div id="view-list">
-            <div id="filters" class="filters"></div>
-            <input id="search" placeholder="搜索 id 或名称" style="width:100%;margin-bottom:12px">
+            <div class="tools">
+                <input id="search" type="text" placeholder="搜索 id 或名称">
+                <div id="filters" class="filters"></div>
+            </div>
             <div id="cards" class="cards"></div>
         </div>
         <div id="view-form" class="panel hidden">
@@ -132,6 +135,10 @@
                 <button class="primary" id="btn-save">保存</button>
                 <button id="btn-cancel">取消</button>
             </div>
+        </div>
+        <div class="foot">
+            <p class="muted" id="rule"></p>
+            <pre id="notes" class="notes"></pre>
         </div>
     </div>
     <div id="toast" class="toast"></div>
@@ -335,8 +342,8 @@ function render() {
         const preview = pic
             ? `<img src="${esc(mediaSrc(pic))}" alt="">`
             : esc((ext(urls[0] || row.cover) || 'FILE').slice(0, 4));
-        const sub = tab === 'assets' ? `${row.id} · ${row.type || ''}` : row.id;
-        return `<article class="card"><div class="preview" data-copy="${esc(row.id)}" title="点击复制链接">${preview}</div><div class="name">${esc(row.name)}</div><div class="sub">${esc(sub)}</div><div class="actions"><button type="button" data-edit="${esc(row.id)}">编辑</button><button type="button" data-del="${esc(row.id)}">删除</button></div></article>`;
+        const type = row.type ? `<span class="type">${esc(row.type)}</span>` : '';
+        return `<article class="card">${type}<div class="preview" data-copy="${esc(row.id)}" title="点击复制链接">${preview}</div><div class="name">${esc(row.name)}</div><div class="actions"><button type="button" data-edit="${esc(row.id)}">编辑</button><button type="button" data-del="${esc(row.id)}">删除</button></div></article>`;
     }).join('');
 }
 const IMG = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico)$/i;
@@ -693,14 +700,6 @@ async function load(fromRemote) {
     } catch (e) { msg(e.message); }
 }
 
-function logout() {
-    localStorage.removeItem(LS.auth);
-    localStorage.removeItem(LS.token);
-    GITHUB_TOKEN = '';
-    $('app').classList.add('hidden');
-    $('login').classList.remove('hidden');
-}
-
 async function enter() {
     if ($('pass').value !== PASS) return alert('口令错误');
     const token = $('gh-token').value.trim();
@@ -737,7 +736,6 @@ for (const id of ['fassetcover', 'furls', 'fcoverurl', 'fsceneurl']) $(id).addEv
 $('btn-sync').onclick = sync;
 $('btn-refresh').onclick = () => load(true);
 window.onbeforeunload = (e) => { if (!dirty) return; e.preventDefault(); e.returnValue = ''; };
-$('btn-logout').onclick = logout;
 $('search').oninput = render;
 $('previews').onclick = e => {
     const fig = e.target.closest('figure');
