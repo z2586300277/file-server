@@ -1,5 +1,32 @@
 [
   {
+    "id": "mirror",
+    "name": "镜面",
+    "type": "component",
+    "cover": "",
+    "file_id": "4",
+    "url": "/assets/component/mirror.js",
+    "created_at": "2026-12-07 14:18:43"
+  },
+  {
+    "id": "lightColumn",
+    "name": "光柱",
+    "type": "component",
+    "cover": "https://z2586300277.github.io/three-cesium-examples/threeExamples/application/lightBar.jpg",
+    "file_id": "3",
+    "url": "/assets/component/lightColumn.js",
+    "created_at": "2026-12-07 14:18:09"
+  },
+  {
+    "id": "smartCity",
+    "name": "智慧城市",
+    "type": "component",
+    "cover": "/assets/cover/smartCity.jpg",
+    "file_id": "2",
+    "url": "/assets/component/smartCity.js",
+    "created_at": "2026-12-07 14:15:55"
+  },
+  {
     "id": "ice",
     "name": "冰面",
     "type": "component",
