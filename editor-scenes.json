@@ -1,5 +1,14 @@
 [
   {
+    "id": "basicFox",
+    "name": "基础场景",
+    "description": "",
+    "cover": "/scenes/cover/basicFox.jpg",
+    "url": "/scenes/json/basicFox.json",
+    "created_at": "2026-12-07 16:37:23",
+    "updated_at": "2026-12-07 16:37:23"
+  },
+  {
     "id": "caodi",
     "name": "草地场景",
     "description": "",

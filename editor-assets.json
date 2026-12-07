@@ -1,5 +1,53 @@
 [
   {
+    "id": "music",
+    "name": "音乐",
+    "type": "mp3",
+    "cover": "",
+    "url": "https://z2586300277.github.io/file-server/audio/bg_music.mp3",
+    "created_at": "2026-12-07 16:44:31"
+  },
+  {
+    "id": "fontEn",
+    "name": "英文字体",
+    "type": "json",
+    "cover": "",
+    "url": "https://z2586300277.github.io/file-server/data/font_en.json",
+    "created_at": "2026-12-07 16:44:07"
+  },
+  {
+    "id": "chinaGeo",
+    "name": "中国区块",
+    "type": "json",
+    "cover": "https://z2586300277.github.io/file-server/cover/china_geo_json.webp",
+    "url": "https://z2586300277.github.io/file-server/data/china_geo_json.json",
+    "created_at": "2026-12-07 16:43:13"
+  },
+  {
+    "id": "logo",
+    "name": "logo",
+    "type": "image",
+    "cover": "https://z2586300277.github.io/file-server/images/company-logo.png",
+    "url": "https://z2586300277.github.io/file-server/images/company-logo.png",
+    "created_at": "2026-12-07 16:41:40"
+  },
+  {
+    "id": "business",
+    "name": "企业展示",
+    "type": "texture",
+    "cover": "https://z2586300277.github.io/file-server/images/business.png",
+    "url": "https://z2586300277.github.io/file-server/images/business.png",
+    "created_at": "2026-12-07 16:40:58"
+  },
+  {
+    "id": "jiankong",
+    "name": "监控视频",
+    "type": "video",
+    "cover": "",
+    "url": "https://z2586300277.github.io/file-server/video/camera_video.mp4",
+    "created_at": "2026-12-07 16:38:52"
+  },
+  {
     "id": "treeSky",
     "name": "森林",
     "type": "sky",
