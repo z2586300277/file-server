@@ -1,0 +1,255 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": [
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/3.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/4.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/5.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/6.png"
+    ],
+    "envBackgroundUrls": [
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/3.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/4.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/5.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/6.png"
+    ],
+    "environmentEnabled": true,
+    "background": {
+      "colorSpace": "srgb"
+    }
+  },
+  "camera": {
+    "fov": 50,
+    "near": 0.1,
+    "far": 100000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -18.009072897152333,
+      "y": 93.18338849383387,
+      "z": 122.43302996513019
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 0,
+    "toneMappingExposure": 1,
+    "shadowMap": {
+      "enabled": false,
+      "type": 1
+    },
+    "color": 0,
+    "opacity": 0,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 7.57796195163213,
+      "y": 42.161839395009075,
+      "z": 28.66168050390277
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": 0,
+    "rotationSnap": 0,
+    "scaleSnap": 0
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": true,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": true,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "model": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "group": {
+          "name": "",
+          "visible": true,
+          "renderOrder": 0,
+          "castShadow": false,
+          "frustumCulled": true,
+          "receiveShadow": false,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "order": "XYZ"
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "layers": 1,
+          "modelConfig": {
+            "useGlobalShadow": false,
+            "useGlobalMaterial": false,
+            "isSaveChildren": false,
+            "isSaveMaterials": false,
+            "castShadow": false,
+            "receiveShadow": false,
+            "envMap": false,
+            "envMapIntensity": 1,
+            "reflectivity": 0.98,
+            "isGlobalMap": true
+          },
+          "animationPlayParams": {
+            "initPlay": true,
+            "speed": 1,
+            "actionIndexs": [
+              true,
+              true,
+              false
+            ],
+            "startTime": 0,
+            "loop": true
+          },
+          "axesAnimationParams": {
+            "axis": "y",
+            "enable": false,
+            "speed": 1,
+            "loop": true
+          }
+        },
+        "modelInfo": {
+          "url": "https://z2586300277.github.io/file-server/model/Fox.glb",
+          "type": "GLB"
+        }
+      }
+    ]
+  },
+  "SOUREC_CODE": []
+}

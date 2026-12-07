@@ -1,5 +1,14 @@
 [
   {
+    "id": "basic",
+    "name": "演示场景",
+    "description": "",
+    "cover": "/scenes/cover/basic.jpg",
+    "url": "/scenes/json/basic.json",
+    "created_at": "2026-12-07 20:11:45",
+    "updated_at": "2026-12-07 20:11:45"
+  },
+  {
     "id": "caodi",
     "name": "草地场景",
     "description": "",
