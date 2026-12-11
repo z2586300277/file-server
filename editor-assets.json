@@ -1,5 +1,37 @@
 [
   {
+    "id": "douyin",
+    "name": "抖音",
+    "type": "image",
+    "cover": "https://z2586300277.github.io/files/gfdy.jpg",
+    "url": "https://z2586300277.github.io/files/gfdy.jpg",
+    "created_at": "2026-12-11 19:26:31"
+  },
+  {
+    "id": "qq",
+    "name": "QQ",
+    "type": "image",
+    "cover": "https://z2586300277.github.io/files/qq.png",
+    "url": "https://z2586300277.github.io/files/qq.png",
+    "created_at": "2026-12-11 19:25:58"
+  },
+  {
+    "id": "weixin",
+    "name": "微信",
+    "type": "image",
+    "cover": "https://z2586300277.github.io/3d-file-server/images/elegant.jpg",
+    "url": "https://z2586300277.github.io/3d-file-server/images/elegant.jpg",
+    "created_at": "2026-12-11 19:24:49"
+  },
+  {
+    "id": "shipinhao",
+    "name": "视频号",
+    "type": "image",
+    "cover": "https://z2586300277.github.io/files/sph.jpg",
+    "url": "https://z2586300277.github.io/files/sph.jpg",
+    "created_at": "2026-12-11 19:25:23"
+  },
+  {
     "id": "wajueji",
     "name": "挖掘机",
     "type": "model",

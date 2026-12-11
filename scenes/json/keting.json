@@ -1,0 +1,266 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 50,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -0.28717447956531433,
+      "y": 4.150673744023877,
+      "z": 7.474228861933754
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 15265267,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": -0.2725015326730118,
+      "y": 1.290007363871116,
+      "z": 0.6408964217121096
+    }
+  },
+  "transformControls": {
+    "mode": "scale",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "环境光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 0.45
+      }
+    ],
+    "livingRoom": [
+      {
+        "name": "客厅",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "roomWidth": 8,
+        "roomDepth": 7,
+        "roomHeight": 3,
+        "ceiling": false,
+        "sofaColor": 10126708,
+        "wallColor": 16117228,
+        "woodColor": 9140804,
+        "rugColor": 14275270,
+        "lightIntensity": 1
+      }
+    ],
+    "brandLightBox": [
+      {
+        "name": "品牌灯箱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 2.72,
+          "z": -3.43
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "北京优悦幻光科技",
+        "subText": "微信 z2586300277",
+        "url": "threehub.cn",
+        "badge": "场景全部使用 AI 驱动生成",
+        "plateColor": 16248285,
+        "inkColor": 3351834,
+        "accentColor": 9069110,
+        "linkColor": 11565620,
+        "emissiveIntensity": 0.42
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "livingRoom",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: 'roomWidth', type: 'number', label: '房间宽度(米)', min: 5, max: 16, step: 0.5 },\n    { key: 'roomDepth', type: 'number', label: '房间进深(米)', min: 5, max: 16, step: 0.5 },\n    { key: 'roomHeight', type: 'number', label: '房间高度(米)', min: 2.4, max: 6, step: 0.1 },\n    { key: 'ceiling', type: 'boolean', label: '显示天花板' }\n  ],\n  props: [\n    { key: 'userData.sofaColor', type: 'color', label: '沙发颜色' },\n    { key: 'userData.wallColor', type: 'color', label: '墙面颜色' },\n    { key: 'userData.woodColor', type: 'color', label: '家具木色' },\n    { key: 'userData.rugColor', type: 'color', label: '地毯颜色' },\n    { key: 'userData.lightIntensity', type: 'number', label: '灯光强度', min: 0, max: 3, step: 0.05 }\n  ]\n};\n\nconst initParams = {\n  roomWidth: 8,\n  roomDepth: 7,\n  roomHeight: 3,\n  ceiling: false,\n  sofaColor: 0x9a8574,\n  wallColor: 0xf5f2ec,\n  woodColor: 0x8b6644,\n  rugColor: 0xd9d2c6,\n  lightIntensity: 1\n};\n\nfunction toNumber(value, fallback) {\n  return typeof value === 'number' && Number.isFinite(value) ? value : fallback;\n}\n\nfunction create(storage) {\n  const s = storage ?? {};\n  const root = new THREE.Group();\n  root.name = '客厅';\n  const ud = root.userData;\n  ud.roomWidth = toNumber(s.roomWidth, initParams.roomWidth);\n  ud.roomDepth = toNumber(s.roomDepth, initParams.roomDepth);\n  ud.roomHeight = toNumber(s.roomHeight, initParams.roomHeight);\n  ud.ceiling = typeof s.ceiling === 'boolean' ? s.ceiling : initParams.ceiling;\n  ud.sofaColor = toNumber(s.sofaColor, initParams.sofaColor);\n  ud.wallColor = toNumber(s.wallColor, initParams.wallColor);\n  ud.woodColor = toNumber(s.woodColor, initParams.woodColor);\n  ud.rugColor = toNumber(s.rugColor, initParams.rugColor);\n  ud.lightIntensity = toNumber(s.lightIntensity, initParams.lightIntensity);\n  Object.defineProperty(ud, '__internal', { value: {}, enumerable: false, writable: true, configurable: true });\n  build(root);\n  return root;\n}\n\nfunction clearGroup(group) {\n  for (let i = group.children.length - 1; i >= 0; i -= 1) {\n    group.remove(group.children[i]);\n  }\n}\n\nfunction build(root) {\n  const ud = root.userData;\n  const internal = ud.__internal;\n\n  if (typeof internal.dispose === 'function') {\n    internal.dispose();\n  }\n  internal.dispose = null;\n  clearGroup(root);\n\n  const W = ud.roomWidth;\n  const D = ud.roomDepth;\n  const H = ud.roomHeight;\n  const halfW = W / 2;\n  const halfD = D / 2;\n  const wallT = 0.16;\n  const scale = Math.min(1, W / 8, D / 7);\n  const fW = 4;\n  const fD = 3.5;\n\n  const geometries = [];\n  const materials = [];\n  const G = (geo) => { geometries.push(geo); return geo; };\n  const M = (material) => { materials.push(material); return material; };\n  const mesh = (geo, material) => new THREE.Mesh(geo, material);\n\n  const bookColors = [0xc46b5a, 0x7b8fa3, 0xd8b071, 0x6f8f6a, 0x8a6a9a, 0xe0dbd0];\n\n  const mats = {\n    floor: M(new THREE.MeshStandardMaterial({ color: 0xc7a37a, roughness: 0.55, metalness: 0.02 })),\n    wall: M(new THREE.MeshStandardMaterial({ color: ud.wallColor, roughness: 0.95, side: THREE.DoubleSide })),\n    trim: M(new THREE.MeshStandardMaterial({ color: 0xf4f1ea, roughness: 0.7 })),\n    sofa: M(new THREE.MeshStandardMaterial({ color: ud.sofaColor, roughness: 0.9 })),\n    cushion: M(new THREE.MeshStandardMaterial({ color: 0xe4d6c3, roughness: 0.95 })),\n    wood: M(new THREE.MeshStandardMaterial({ color: ud.woodColor, roughness: 0.45, metalness: 0.05 })),\n    panel: M(new THREE.MeshStandardMaterial({ color: 0xa8845f, roughness: 0.6 })),\n    dark: M(new THREE.MeshStandardMaterial({ color: 0x23272c, roughness: 0.55, metalness: 0.35 })),\n    metal: M(new THREE.MeshStandardMaterial({ color: 0xb8bcc2, roughness: 0.28, metalness: 0.9 })),\n    screen: M(new THREE.MeshStandardMaterial({ color: 0x14181d, roughness: 0.12, metalness: 0.65 })),\n    rug: M(new THREE.MeshStandardMaterial({ color: ud.rugColor, roughness: 1 })),\n    glow: M(new THREE.MeshStandardMaterial({ color: 0xfff1da, emissive: 0xffcf95, emissiveIntensity: 1.4, roughness: 0.55 })),\n    glass: M(new THREE.MeshStandardMaterial({ color: 0xeaf4ff, emissive: 0xc9dff7, emissiveIntensity: 0.8, roughness: 0.1, transparent: true, opacity: 0.4 })),\n    curtain: M(new THREE.MeshStandardMaterial({ color: 0xe7ded0, roughness: 1 })),\n    plant: M(new THREE.MeshStandardMaterial({ color: 0x3f7d4e, roughness: 0.85 })),\n    pot: M(new THREE.MeshStandardMaterial({ color: 0xd9d4ca, roughness: 0.75 })),\n    soil: M(new THREE.MeshStandardMaterial({ color: 0x3b2b20, roughness: 1 })),\n    white: M(new THREE.MeshStandardMaterial({ color: 0xfaf8f4, roughness: 0.45 })),\n    books: bookColors.map((color) => M(new THREE.MeshStandardMaterial({ color, roughness: 0.85 })))\n  };\n  internal.mats = mats;\n\n  // 地板\n  const floor = mesh(G(new THREE.BoxGeometry(W, 0.12, D)), mats.floor);\n  floor.position.y = -0.06;\n  floor.receiveShadow = true;\n  root.add(floor);\n\n  // 墙面\n  const backWall = mesh(G(new THREE.BoxGeometry(W + wallT * 2, H, wallT)), mats.wall);\n  backWall.position.set(0, H / 2, -halfD - wallT / 2);\n  backWall.receiveShadow = true;\n  root.add(backWall);\n\n  const sideWallGeo = G(new THREE.BoxGeometry(wallT, H, D));\n  const leftWall = mesh(sideWallGeo, mats.wall);\n  leftWall.position.set(-halfW - wallT / 2, H / 2, 0);\n  leftWall.receiveShadow = true;\n  root.add(leftWall);\n\n  const rightWall = mesh(sideWallGeo, mats.wall);\n  rightWall.position.set(halfW + wallT / 2, H / 2, 0);\n  rightWall.receiveShadow = true;\n  root.add(rightWall);\n\n  if (ud.ceiling) {\n    const ceiling = mesh(G(new THREE.BoxGeometry(W + wallT * 2, wallT, D + wallT * 2)), mats.wall);\n    ceiling.position.set(0, H + wallT / 2, 0);\n    root.add(ceiling);\n  }\n\n  // 踢脚线\n  const trimBack = mesh(G(new THREE.BoxGeometry(W, 0.11, 0.03)), mats.trim);\n  trimBack.position.set(0, 0.055, -halfD + 0.015);\n  root.add(trimBack);\n  const trimSideGeo = G(new THREE.BoxGeometry(0.03, 0.11, D));\n  const trimLeft = mesh(trimSideGeo, mats.trim);\n  trimLeft.position.set(-halfW + 0.015, 0.055, 0);\n  root.add(trimLeft);\n  const trimRight = mesh(trimSideGeo, mats.trim);\n  trimRight.position.set(halfW - 0.015, 0.055, 0);\n  root.add(trimRight);\n\n  // 左墙落地窗与窗帘\n  const winH = Math.min(1.9, H * 0.62);\n  const winD = D * 0.5;\n  const winZ = 0.2 * scale;\n  const winFrame = mesh(G(new THREE.BoxGeometry(0.06, winH + 0.16, winD + 0.16)), mats.trim);\n  winFrame.position.set(-halfW + 0.03, 1.55, winZ);\n  root.add(winFrame);\n  const winGlass = mesh(G(new THREE.BoxGeometry(0.02, winH, winD)), mats.glass);\n  winGlass.position.set(-halfW + 0.06, 1.55, winZ);\n  root.add(winGlass);\n  const mullionGeo = G(new THREE.BoxGeometry(0.05, winH, 0.05));\n  [-winD / 6, winD / 6].forEach((dz) => {\n    const mullion = mesh(mullionGeo, mats.trim);\n    mullion.position.set(-halfW + 0.05, 1.55, winZ + dz);\n    root.add(mullion);\n  });\n\n  const curtainRod = mesh(G(new THREE.CylinderGeometry(0.025, 0.025, winD + 0.9, 10)), mats.dark);\n  curtainRod.rotation.x = Math.PI / 2;\n  curtainRod.position.set(-halfW + 0.2, 2.62, winZ);\n  root.add(curtainRod);\n\n  const curtainGeo = G(new THREE.BoxGeometry(0.1, 2.2, 0.42));\n  [-1, 1].forEach((sign) => {\n    const curtain = mesh(curtainGeo, mats.curtain);\n    curtain.position.set(-halfW + 0.22, 1.5, winZ + sign * (winD / 2 + 0.18));\n    root.add(curtain);\n  });\n\n  // 吸顶灯\n  const ceilingY = H - 0.12;\n  const ceilingDisc = mesh(G(new THREE.CylinderGeometry(0.46, 0.42, 0.1, 28)), mats.glow);\n  ceilingDisc.position.set(0, ceilingY, 0.5 * scale);\n  root.add(ceilingDisc);\n  const ceilingRim = mesh(G(new THREE.CylinderGeometry(0.5, 0.5, 0.04, 28)), mats.dark);\n  ceilingRim.position.set(0, ceilingY + 0.07, 0.5 * scale);\n  root.add(ceilingRim);\n\n  // 家具组（随房间尺寸整体缩放）\n  const furniture = new THREE.Group();\n  furniture.scale.setScalar(scale);\n  root.add(furniture);\n\n  const rug = mesh(G(new THREE.BoxGeometry(3.4, 0.02, 2.5)), mats.rug);\n  rug.position.set(0, 0.012, 0.6);\n  rug.receiveShadow = true;\n  furniture.add(rug);\n\n  // 电视墙木饰面与格栅\n  const tvPanel = mesh(G(new THREE.BoxGeometry(4.0, 2.0, 0.05)), mats.panel);\n  tvPanel.position.set(0, 1.45, -fD + 0.03);\n  tvPanel.receiveShadow = true;\n  furniture.add(tvPanel);\n\n  const slatGeo = G(new THREE.BoxGeometry(0.05, 1.95, 0.04));\n  for (let i = 0; i < 4; i += 1) {\n    [-1, 1].forEach((sign) => {\n      const slat = mesh(slatGeo, mats.wood);\n      slat.position.set(sign * (1.05 + i * 0.3), 1.45, -fD + 0.07);\n      furniture.add(slat);\n    });\n  }\n\n  // 电视与电视柜\n  const tvFrame = mesh(G(new THREE.BoxGeometry(1.8, 1.06, 0.06)), mats.dark);\n  tvFrame.position.set(0, 1.6, -fD + 0.12);\n  tvFrame.castShadow = true;\n  furniture.add(tvFrame);\n  const tvScreen = mesh(G(new THREE.BoxGeometry(1.7, 0.96, 0.02)), mats.screen);\n  tvScreen.position.set(0, 1.6, -fD + 0.16);\n  furniture.add(tvScreen);\n\n  const cabinet = mesh(G(new THREE.BoxGeometry(2.9, 0.45, 0.5)), mats.wood);\n  cabinet.position.set(0, 0.225, -fD + 0.3);\n  cabinet.castShadow = true;\n  cabinet.receiveShadow = true;\n  furniture.add(cabinet);\n\n  const cabinetBase = mesh(G(new THREE.BoxGeometry(3.0, 0.05, 0.55)), mats.dark);\n  cabinetBase.position.set(0, 0.025, -fD + 0.3);\n  furniture.add(cabinetBase);\n\n  const doorGapGeo = G(new THREE.BoxGeometry(0.012, 0.4, 0.02));\n  [-0.72, 0, 0.72].forEach((gx) => {\n    const gap = mesh(doorGapGeo, mats.dark);\n    gap.position.set(gx, 0.23, -fD + 0.55);\n    furniture.add(gap);\n  });\n\n  const decoVase = mesh(G(new THREE.CylinderGeometry(0.07, 0.05, 0.2, 16)), mats.white);\n  decoVase.position.set(-1.0, 0.55, -fD + 0.3);\n  decoVase.castShadow = true;\n  furniture.add(decoVase);\n\n  const decoPot = mesh(G(new THREE.CylinderGeometry(0.09, 0.07, 0.14, 14)), mats.pot);\n  decoPot.position.set(1.05, 0.52, -fD + 0.3);\n  decoPot.castShadow = true;\n  furniture.add(decoPot);\n\n  for (let i = 0; i < 3; i += 1) {\n    const leaf = mesh(G(new THREE.IcosahedronGeometry(0.07, 0)), mats.plant);\n    leaf.position.set(1.05 + Math.cos(i * 2.1) * 0.05, 0.65 + i * 0.04, -fD + 0.3 + Math.sin(i * 2.1) * 0.05);\n    furniture.add(leaf);\n  }\n\n  const photoFrame = mesh(G(new THREE.BoxGeometry(0.22, 0.28, 0.03)), mats.dark);\n  photoFrame.position.set(0.55, 0.59, -fD + 0.3);\n  photoFrame.rotation.y = 0.25;\n  photoFrame.castShadow = true;\n  furniture.add(photoFrame);\n\n  // 后墙装饰画\n  [-2.6, 2.6].forEach((ax, index) => {\n    const art = mesh(G(new THREE.BoxGeometry(0.85, 1.1, 0.04)), mats.dark);\n    art.position.set(ax, 1.7, -fD + 0.035);\n    furniture.add(art);\n    const canvas = mesh(G(new THREE.BoxGeometry(0.72, 0.97, 0.02)), index === 0 ? mats.cushion : mats.rug);\n    canvas.position.set(ax, 1.7, -fD + 0.055);\n    furniture.add(canvas);\n  });\n\n  // 沙发\n  const sofa = new THREE.Group();\n  const sofaBase = mesh(G(new THREE.BoxGeometry(2.5, 0.26, 1.0)), mats.sofa);\n  sofaBase.position.y = 0.26;\n  sofaBase.castShadow = true;\n  sofaBase.receiveShadow = true;\n  sofa.add(sofaBase);\n\n  const sofaLegGeo = G(new THREE.CylinderGeometry(0.03, 0.025, 0.14, 8));\n  [[-1.14, -0.4], [1.14, -0.4], [-1.14, 0.4], [1.14, 0.4]].forEach((pair) => {\n    const leg = mesh(sofaLegGeo, mats.wood);\n    leg.position.set(pair[0], 0.07, pair[1]);\n    leg.castShadow = true;\n    sofa.add(leg);\n  });\n\n  const seatGeoS = G(new THREE.BoxGeometry(0.78, 0.18, 0.88));\n  [-0.82, 0, 0.82].forEach((cx) => {\n    const seat = mesh(seatGeoS, mats.cushion);\n    seat.position.set(cx, 0.48, -0.02);\n    seat.castShadow = true;\n    seat.receiveShadow = true;\n    sofa.add(seat);\n  });\n\n  const sofaBack = mesh(G(new THREE.BoxGeometry(2.5, 0.52, 0.22)), mats.sofa);\n  sofaBack.position.set(0, 0.72, 0.39);\n  sofaBack.castShadow = true;\n  sofa.add(sofaBack);\n\n  const backCushionGeo = G(new THREE.BoxGeometry(0.78, 0.42, 0.16));\n  [-0.82, 0, 0.82].forEach((cx) => {\n    const cushion = mesh(backCushionGeo, mats.cushion);\n    cushion.position.set(cx, 0.7, 0.25);\n    cushion.rotation.x = 0.12;\n    cushion.castShadow = true;\n    sofa.add(cushion);\n  });\n\n  const sofaArmGeo = G(new THREE.BoxGeometry(0.16, 0.34, 1.0));\n  [-1.17, 1.17].forEach((ax) => {\n    const arm = mesh(sofaArmGeo, mats.sofa);\n    arm.position.set(ax, 0.56, 0);\n    arm.castShadow = true;\n    sofa.add(arm);\n  });\n\n  const pillowGeo = G(new THREE.BoxGeometry(0.38, 0.38, 0.14));\n  [-0.85, 0.85].forEach((px, index) => {\n    const pillow = mesh(pillowGeo, mats.cushion);\n    pillow.position.set(px, 0.68, 0.1);\n    pillow.rotation.z = index === 0 ? 0.18 : -0.18;\n    pillow.rotation.x = 0.15;\n    pillow.castShadow = true;\n    sofa.add(pillow);\n  });\n\n  sofa.position.set(0, 0, 1.7);\n  furniture.add(sofa);\n\n  // 单人扶手椅\n  const addArmchair = (x, z, rotY) => {\n    const chair = new THREE.Group();\n\n    const base = mesh(G(new THREE.BoxGeometry(0.82, 0.24, 0.82)), mats.sofa);\n    base.position.y = 0.32;\n    base.castShadow = true;\n    base.receiveShadow = true;\n    chair.add(base);\n\n    const seat = mesh(G(new THREE.BoxGeometry(0.72, 0.14, 0.74)), mats.cushion);\n    seat.position.set(0, 0.51, -0.02);\n    seat.castShadow = true;\n    chair.add(seat);\n\n    const back = mesh(G(new THREE.BoxGeometry(0.82, 0.6, 0.14)), mats.sofa);\n    back.position.set(0, 0.68, 0.34);\n    back.castShadow = true;\n    chair.add(back);\n\n    const armGeo = G(new THREE.BoxGeometry(0.1, 0.2, 0.74));\n    [-0.36, 0.36].forEach((ax) => {\n      const arm = mesh(armGeo, mats.sofa);\n      arm.position.set(ax, 0.6, 0);\n      arm.castShadow = true;\n      chair.add(arm);\n    });\n\n    const legGeo = G(new THREE.CylinderGeometry(0.028, 0.024, 0.2, 8));\n    [[-0.32, -0.3], [0.32, -0.3], [-0.32, 0.3], [0.32, 0.3]].forEach((pair) => {\n      const leg = mesh(legGeo, mats.wood);\n      leg.position.set(pair[0], 0.1, pair[1]);\n      leg.castShadow = true;\n      chair.add(leg);\n    });\n\n    chair.position.set(x, 0, z);\n    chair.rotation.y = rotY;\n    furniture.add(chair);\n  };\n\n  addArmchair(-2.45, 0.75, -Math.PI / 2 + 0.22);\n  addArmchair(2.45, 0.75, Math.PI / 2 - 0.22);\n\n  // 茶几\n  const coffee = new THREE.Group();\n  const coffeeTop = mesh(G(new THREE.BoxGeometry(1.4, 0.07, 0.8)), mats.wood);\n  coffeeTop.position.y = 0.42;\n  coffeeTop.castShadow = true;\n  coffeeTop.receiveShadow = true;\n  coffee.add(coffeeTop);\n\n  const coffeeShelf = mesh(G(new THREE.BoxGeometry(1.2, 0.05, 0.62)), mats.wood);\n  coffeeShelf.position.y = 0.16;\n  coffeeShelf.castShadow = true;\n  coffee.add(coffeeShelf);\n\n  const coffeeLegGeo = G(new THREE.BoxGeometry(0.09, 0.4, 0.72));\n  [-0.62, 0.62].forEach((lx) => {\n    const leg = mesh(coffeeLegGeo, mats.dark);\n    leg.position.set(lx, 0.2, 0);\n    leg.castShadow = true;\n    coffee.add(leg);\n  });\n\n  coffee.position.set(0, 0, 0.55);\n  furniture.add(coffee);\n\n  // 茶几陈设\n  [\n    { size: [0.32, 0.05, 0.24], y: 0.48, material: mats.books[0] },\n    { size: [0.28, 0.04, 0.21], y: 0.525, material: mats.books[2] }\n  ].forEach((item) => {\n    const book = mesh(G(new THREE.BoxGeometry(item.size[0], item.size[1], item.size[2])), item.material);\n    book.position.set(-0.32, item.y, 0.45);\n    book.rotation.y = 0.2;\n    book.castShadow = true;\n    furniture.add(book);\n  });\n\n  const tray = mesh(G(new THREE.CylinderGeometry(0.17, 0.17, 0.02, 20)), mats.dark);\n  tray.position.set(0.3, 0.465, 0.6);\n  tray.castShadow = true;\n  furniture.add(tray);\n\n  const mugGeo = G(new THREE.CylinderGeometry(0.045, 0.038, 0.09, 16));\n  [-0.05, 0.06].forEach((dz) => {\n    const mug = mesh(mugGeo, mats.white);\n    mug.position.set(0.3, 0.51, 0.6 + dz);\n    mug.castShadow = true;\n    furniture.add(mug);\n  });\n\n  const coffeeVase = mesh(G(new THREE.CylinderGeometry(0.08, 0.06, 0.24, 16)), mats.white);\n  coffeeVase.position.set(0.78, 0.575, 0.5);\n  coffeeVase.castShadow = true;\n  furniture.add(coffeeVase);\n\n  for (let i = 0; i < 3; i += 1) {\n    const flower = mesh(G(new THREE.IcosahedronGeometry(0.06, 0)), mats.plant);\n    flower.position.set(0.78 + Math.cos(i * 2.1) * 0.06, 0.75 + i * 0.03, 0.5 + Math.sin(i * 2.1) * 0.06);\n    furniture.add(flower);\n  }\n\n  // 落地灯\n  const floorLampX = -2.6;\n  const floorLampZ = 2.3;\n  const lampBase = mesh(G(new THREE.CylinderGeometry(0.24, 0.26, 0.04, 20)), mats.dark);\n  lampBase.position.set(floorLampX, 0.02, floorLampZ);\n  lampBase.castShadow = true;\n  furniture.add(lampBase);\n\n  const lampPole = mesh(G(new THREE.CylinderGeometry(0.02, 0.02, 1.55, 10)), mats.metal);\n  lampPole.position.set(floorLampX, 0.8, floorLampZ);\n  lampPole.castShadow = true;\n  furniture.add(lampPole);\n\n  const lampShade = mesh(G(new THREE.CylinderGeometry(0.26, 0.32, 0.34, 20, 1, true)), mats.glow);\n  lampShade.position.set(floorLampX, 1.66, floorLampZ);\n  furniture.add(lampShade);\n\n  // 边几与台灯\n  const sideX = 2.5;\n  const sideZ = 2.2;\n  const sideTop = mesh(G(new THREE.CylinderGeometry(0.32, 0.32, 0.05, 24)), mats.wood);\n  sideTop.position.set(sideX, 0.55, sideZ);\n  sideTop.castShadow = true;\n  furniture.add(sideTop);\n\n  const sidePole = mesh(G(new THREE.CylinderGeometry(0.04, 0.04, 0.55, 10)), mats.metal);\n  sidePole.position.set(sideX, 0.275, sideZ);\n  sidePole.castShadow = true;\n  furniture.add(sidePole);\n\n  const sideBase = mesh(G(new THREE.CylinderGeometry(0.24, 0.24, 0.04, 20)), mats.metal);\n  sideBase.position.set(sideX, 0.02, sideZ);\n  furniture.add(sideBase);\n\n  const tableLampBase = mesh(G(new THREE.CylinderGeometry(0.08, 0.1, 0.06, 16)), mats.dark);\n  tableLampBase.position.set(sideX, 0.605, sideZ);\n  furniture.add(tableLampBase);\n\n  const tableLampStem = mesh(G(new THREE.CylinderGeometry(0.015, 0.015, 0.22, 8)), mats.metal);\n  tableLampStem.position.set(sideX, 0.73, sideZ);\n  furniture.add(tableLampStem);\n\n  const tableLampShade = mesh(G(new THREE.CylinderGeometry(0.13, 0.17, 0.2, 20, 1, true)), mats.glow);\n  tableLampShade.position.set(sideX, 0.92, sideZ);\n  furniture.add(tableLampShade);\n\n  // 书架\n  const shelfX = fW - 0.26;\n  const shelfZ = -1.2;\n  const shelfW = 0.42;\n  const shelfLen = 1.7;\n\n  const shelfSideGeo = G(new THREE.BoxGeometry(shelfW, 1.9, 0.06));\n  [-1, 1].forEach((sign) => {\n    const side = mesh(shelfSideGeo, mats.wood);\n    side.position.set(shelfX, 0.96, shelfZ + sign * (shelfLen / 2));\n    side.castShadow = true;\n    furniture.add(side);\n  });\n\n  const shelfBoardGeo = G(new THREE.BoxGeometry(shelfW, 0.05, shelfLen));\n  for (let i = 0; i < 4; i += 1) {\n    const board = mesh(shelfBoardGeo, mats.wood);\n    board.position.set(shelfX, 0.1 + i * 0.58, shelfZ);\n    board.castShadow = true;\n    board.receiveShadow = true;\n    furniture.add(board);\n  }\n\n  const shelfBack = mesh(G(new THREE.BoxGeometry(0.04, 1.9, shelfLen)), mats.panel);\n  shelfBack.position.set(shelfX + shelfW / 2 - 0.02, 0.96, shelfZ);\n  furniture.add(shelfBack);\n\n  const bookGeo = G(new THREE.BoxGeometry(shelfW * 0.7, 0.28, 0.07));\n  for (let row = 0; row < 3; row += 1) {\n    const baseY = 0.125 + row * 0.58;\n    for (let i = 0; i < 7; i += 1) {\n      const book = mesh(bookGeo, mats.books[(row * 7 + i) % mats.books.length]);\n      book.position.set(shelfX, baseY + 0.14, shelfZ - shelfLen / 2 + 0.16 + i * 0.2);\n      book.rotation.z = ((i % 3) - 1) * 0.04;\n      book.castShadow = true;\n      furniture.add(book);\n    }\n  }\n\n  // 绿植\n  const potGeo = G(new THREE.CylinderGeometry(0.28, 0.22, 0.46, 20));\n  const soilGeo = G(new THREE.CylinderGeometry(0.26, 0.26, 0.06, 20));\n  const stemGeo = G(new THREE.CylinderGeometry(0.022, 0.03, 0.7, 8));\n  const leafGeo = G(new THREE.SphereGeometry(0.22, 10, 8));\n\n  const addPlant = (x, z, sc) => {\n    const group = new THREE.Group();\n\n    const pot = mesh(potGeo, mats.pot);\n    pot.position.y = 0.23;\n    pot.castShadow = true;\n    pot.receiveShadow = true;\n    group.add(pot);\n\n    const soil = mesh(soilGeo, mats.soil);\n    soil.position.y = 0.45;\n    group.add(soil);\n\n    const stem = mesh(stemGeo, mats.plant);\n    stem.position.y = 0.8;\n    stem.castShadow = true;\n    group.add(stem);\n\n    for (let i = 0; i < 6; i += 1) {\n      const angle = (i / 6) * Math.PI * 2;\n      const leaf = mesh(leafGeo, mats.plant);\n      leaf.scale.set(1, 0.62, 1);\n      leaf.position.set(Math.cos(angle) * 0.2, 1.2 + (i % 3) * 0.13, Math.sin(angle) * 0.2);\n      leaf.castShadow = true;\n      group.add(leaf);\n    }\n\n    group.position.set(x, 0, z);\n    group.scale.setScalar(sc);\n    furniture.add(group);\n  };\n\n  addPlant(-fW + 0.85, -fD + 0.95, 1.15);\n  addPlant(fW - 0.7, fD - 0.6, 0.95);\n\n  // 灯光\n  const sun = new THREE.DirectionalLight(0xfff0dd, 2 * ud.lightIntensity);\n  sun.position.set(W * 0.2, H * 0.95, D * 0.32);\n  sun.castShadow = true;\n  sun.shadow.mapSize.width = 2048;\n  sun.shadow.mapSize.height = 2048;\n  const shadowCam = sun.shadow.camera;\n  shadowCam.left = -W * 0.8;\n  shadowCam.right = W * 0.8;\n  shadowCam.top = D * 0.8;\n  shadowCam.bottom = -D * 0.8;\n  shadowCam.near = 0.5;\n  shadowCam.far = 30;\n  shadowCam.updateProjectionMatrix();\n  sun.shadow.bias = -0.0006;\n  sun.shadow.normalBias = 0.02;\n  sun.target.position.set(0, 0.6, 0.5);\n  root.add(sun);\n  root.add(sun.target);\n\n  const ceilingLight = new THREE.PointLight(0xffe4bd, 9 * ud.lightIntensity, 14, 2);\n  ceilingLight.position.set(0, H - 0.35, 0.5 * scale);\n  root.add(ceilingLight);\n\n  const floorLampLight = new THREE.PointLight(0xffc38a, 6 * ud.lightIntensity, 9, 2);\n  floorLampLight.position.set(floorLampX * scale, 1.5 * scale, floorLampZ * scale);\n  root.add(floorLampLight);\n\n  const tableLampLight = new THREE.PointLight(0xffcf9e, 3 * ud.lightIntensity, 6, 2);\n  tableLampLight.position.set(sideX * scale, 1.0 * scale, sideZ * scale);\n  root.add(tableLampLight);\n\n  internal.lights = { sun, points: [ceilingLight, floorLampLight, tableLampLight], base: [9, 6, 3] };\n  internal.dispose = () => {\n    if (sun.shadow && sun.shadow.map) sun.shadow.map.dispose();\n    geometries.forEach((geo) => geo.dispose());\n    materials.forEach((material) => material.dispose());\n  };\n}\n\nfunction applyLook(root) {\n  const ud = root.userData;\n  const internal = ud.__internal;\n  const mats = internal.mats;\n  if (mats) {\n    mats.sofa.color.setHex(ud.sofaColor);\n    mats.wall.color.setHex(ud.wallColor);\n    mats.wood.color.setHex(ud.woodColor);\n    mats.rug.color.setHex(ud.rugColor);\n    mats.glow.emissiveIntensity = 0.3 + 0.9 * ud.lightIntensity;\n  }\n  const lights = internal.lights;\n  if (lights) {\n    lights.sun.intensity = 2 * ud.lightIntensity;\n    lights.points.forEach((light, index) => {\n      light.intensity = lights.base[index] * ud.lightIntensity;\n    });\n  }\n}\n\nfunction setStorage(root, storage) {\n  const ud = root.userData;\n  const s = {};\n  if (storage && typeof storage === 'object') {\n    Object.assign(s, storage);\n    if (s.userData && typeof s.userData === 'object') Object.assign(s, s.userData);\n  }\n\n  let rebuild = false;\n  const applyNumber = (key, value, min, max) => {\n    if (typeof value !== 'number' || !Number.isFinite(value)) return;\n    const next = Math.max(min, Math.min(max, value));\n    if (ud[key] !== next) {\n      ud[key] = next;\n      rebuild = true;\n    }\n  };\n\n  applyNumber('roomWidth', s.roomWidth, 5, 16);\n  applyNumber('roomDepth', s.roomDepth, 5, 16);\n  applyNumber('roomHeight', s.roomHeight, 2.4, 6);\n\n  if (typeof s.ceiling === 'boolean' && s.ceiling !== ud.ceiling) {\n    ud.ceiling = s.ceiling;\n    rebuild = true;\n  }\n\n  if (typeof s.sofaColor === 'number') ud.sofaColor = s.sofaColor;\n  if (typeof s.wallColor === 'number') ud.wallColor = s.wallColor;\n  if (typeof s.woodColor === 'number') ud.woodColor = s.woodColor;\n  if (typeof s.rugColor === 'number') ud.rugColor = s.rugColor;\n  if (typeof s.lightIntensity === 'number') ud.lightIntensity = Math.max(0, Math.min(3, s.lightIntensity));\n\n  if (rebuild) build(root);\n  applyLook(root);\n}\n\nfunction getStorage(root) {\n  const ud = root.userData;\n  return {\n    roomWidth: ud.roomWidth,\n    roomDepth: ud.roomDepth,\n    roomHeight: ud.roomHeight,\n    ceiling: ud.ceiling,\n    sofaColor: ud.sofaColor,\n    wallColor: ud.wallColor,\n    woodColor: ud.woodColor,\n    rugColor: ud.rugColor,\n    lightIntensity: ud.lightIntensity\n  };\n}\n\nexport default {\n  id: 'livingRoom',\n  name: '客厅',\n  description: '程序化生成带沙发、茶几、电视墙、书架、落地灯与绿植的现代客厅',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage\n};"
+    },
+    {
+      "id": "brandLightBox",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { CSS3DObject } from \"three/addons/renderers/CSS3DRenderer.js\";\n\nconst initParams = {\n  text: \"北京优悦幻光科技\",\n  subText: \"微信 z2586300277\",\n  url: \"threehub.cn\",\n  badge: \"场景全部使用 AI 驱动生成\",\n};\n\nconst meta = {\n  init: [\n    { key: \"text\", type: \"string\", label: \"主文字\" },\n    { key: \"subText\", type: \"string\", label: \"微信文字\" },\n    { key: \"url\", type: \"string\", label: \"网址\" },\n    { key: \"badge\", type: \"string\", label: \"说明文字\" },\n  ],\n  props: [\n    { key: \"userData.text\", type: \"string\", label: \"主文字\" },\n    { key: \"userData.subText\", type: \"string\", label: \"微信文字\" },\n    { key: \"userData.url\", type: \"string\", label: \"网址\" },\n    { key: \"userData.badge\", type: \"string\", label: \"说明文字\" },\n    { key: \"userData.plateColor\", type: \"color\", label: \"灯箱底色\" },\n    { key: \"userData.inkColor\", type: \"color\", label: \"主文字颜色\" },\n    { key: \"userData.accentColor\", type: \"color\", label: \"微信/说明颜色\" },\n    { key: \"userData.linkColor\", type: \"color\", label: \"网址颜色\" },\n    { key: \"userData.emissiveIntensity\", type: \"number\", label: \"灯箱亮度\", min: 0, max: 2, step: 0.02 },\n  ],\n};\n\nconst PX_W = 1440;\nconst PX_H = 110;\nconst BOX_W = 7.2;\nconst BOX_H = 0.55;\nconst DEPTH = 0.07;\n\nconst STYLE_ID = \"blb-brand-lightbox-style\";\n\nconst STYLE_TEXT = `\n.blb{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;\ngap:7px;border-radius:16px;overflow:hidden;pointer-events:none;user-select:none;\nfont-family:\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",\"Hiragino Sans GB\",sans-serif;\n-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;will-change:transform}\n.blb-row1{display:flex;align-items:center;gap:14px;white-space:nowrap;line-height:1}\n.blb-logo{position:relative;width:42px;height:42px;flex:0 0 auto;border-radius:50%;\nborder:3px solid var(--blb-brass-strong);box-shadow:0 0 10px var(--blb-brass-glow)}\n.blb-logo::before{content:\"\";position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;\nborder-radius:50%;background:var(--blb-brass-strong)}\n.blb-logo::after{content:\"\";position:absolute;inset:6px;border-radius:50%;\nborder:2px dotted var(--blb-brass);opacity:.85}\n.blb-brand{font-size:44px;font-weight:700;letter-spacing:3px;line-height:1;\ntext-shadow:0 2px 3px rgba(90,60,30,.18)}\n.blb-wechat{font-size:31px;font-weight:500;letter-spacing:2px;line-height:1}\n.blb-url{font-size:33px;font-weight:700;letter-spacing:.5px;line-height:1;padding-bottom:3px;\nfont-family:\"SF Mono\",\"Consolas\",\"Menlo\",monospace;border-bottom:2px solid var(--blb-link-line)}\n.blb-dot{width:7px;height:7px;flex:0 0 auto;border-radius:50%;background:var(--blb-brass)}\n.blb-row2{display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1}\n.blb-badge{font-size:20px;font-weight:500;letter-spacing:2px;padding:5px 20px;border-radius:999px;\nborder:1.5px solid var(--blb-brass-line);background:var(--blb-brass-fill)}\n`;\n\nfunction ensureStyle() {\n  if (typeof document === \"undefined\") return;\n  if (document.getElementById(STYLE_ID)) return;\n  const node = document.createElement(\"style\");\n  node.id = STYLE_ID;\n  node.textContent = STYLE_TEXT;\n  document.head.appendChild(node);\n}\n\nconst rgbOf = (hex) => ({ r: (hex >> 16) & 255, g: (hex >> 8) & 255, b: hex & 255 });\nconst css = (hex) => {\n  const c = rgbOf(hex);\n  return `rgb(${c.r},${c.g},${c.b})`;\n};\nconst rgba = (hex, a) => {\n  const c = rgbOf(hex);\n  return `rgba(${c.r},${c.g},${c.b},${a})`;\n};\nconst tint = (hex, target, t) => {\n  const a = rgbOf(hex);\n  const b = rgbOf(target);\n  const f = (x, y) => Math.round(x + (y - x) * t);\n  return `rgb(${f(a.r, b.r)},${f(a.g, b.g)},${f(a.b, b.b)})`;\n};\n\nfunction buildElement() {\n  const el = document.createElement(\"div\");\n  el.className = \"blb\";\n  el.dataset.brandLightbox = \"1\";\n  el.style.width = `${PX_W}px`;\n  el.style.height = `${PX_H}px`;\n\n  const row1 = document.createElement(\"div\");\n  row1.className = \"blb-row1\";\n\n  const logo = document.createElement(\"span\");\n  logo.className = \"blb-logo\";\n  const brand = document.createElement(\"span\");\n  brand.className = \"blb-brand\";\n  const dot1 = document.createElement(\"span\");\n  dot1.className = \"blb-dot\";\n  const wechat = document.createElement(\"span\");\n  wechat.className = \"blb-wechat\";\n  const dot2 = document.createElement(\"span\");\n  dot2.className = \"blb-dot\";\n  const url = document.createElement(\"span\");\n  url.className = \"blb-url\";\n\n  row1.append(logo, brand, dot1, wechat, dot2, url);\n\n  const row2 = document.createElement(\"div\");\n  row2.className = \"blb-row2\";\n  const badge = document.createElement(\"span\");\n  badge.className = \"blb-badge\";\n  row2.appendChild(badge);\n\n  el.append(row1, row2);\n\n  el.__parts = { brand, wechat, url, badge };\n  return el;\n}\n\nfunction drawBacking(root) {\n  const ud = root.userData;\n  const { canvas, texture } = ud.canvasInfo;\n  const ctx = canvas.getContext(\"2d\");\n  const W = canvas.width;\n  const H = canvas.height;\n  const plate = ud._plateColor;\n\n  const grad = ctx.createLinearGradient(0, 0, 0, H);\n  grad.addColorStop(0, tint(plate, 0xffffff, 0.5));\n  grad.addColorStop(0.55, css(plate));\n  grad.addColorStop(1, tint(plate, 0x000000, 0.08));\n  ctx.clearRect(0, 0, W, H);\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, W, H);\n\n  const halo = ctx.createRadialGradient(W / 2, H + 30, 10, W / 2, H + 30, W * 0.55);\n  halo.addColorStop(0, \"rgba(255,255,255,0.5)\");\n  halo.addColorStop(1, \"rgba(255,255,255,0)\");\n  ctx.fillStyle = halo;\n  ctx.fillRect(0, 0, W, H);\n\n  ctx.strokeStyle = rgba(0xb98c4e, 0.5);\n  ctx.lineWidth = 5;\n  ctx.strokeRect(3, 3, W - 6, H - 6);\n\n  texture.needsUpdate = true;\n}\n\nfunction applyLook(root) {\n  const ud = root.userData;\n  const el = ud.el;\n  const b = Math.max(0, Math.min(2, ud._emissiveIntensity));\n  const plate = ud._plateColor;\n\n  el.style.background = `linear-gradient(180deg, ${tint(plate, 0xffffff, 0.5)} 0%, ${css(plate)} 55%, ${tint(\n    plate,\n    0x000000,\n    0.08\n  )} 100%)`;\n  el.style.boxShadow = `inset 0 0 0 2px ${rgba(0xb98c4e, 0.55)}, 0 0 ${12 + 26 * b}px ${rgba(\n    0xffcf95,\n    0.18 + 0.28 * b\n  )}`;\n\n  el.style.setProperty(\"--blb-brass\", rgba(0xb98c4e, 0.8));\n  el.style.setProperty(\"--blb-brass-strong\", rgba(0xb98c4e, 0.95));\n  el.style.setProperty(\"--blb-brass-glow\", rgba(0xb98c4e, 0.35));\n  el.style.setProperty(\"--blb-brass-line\", rgba(0xb98c4e, 0.5));\n  el.style.setProperty(\"--blb-brass-fill\", rgba(0xb98c4e, 0.13));\n  el.style.setProperty(\"--blb-link-line\", rgba(ud._linkColor, 0.45));\n\n  const parts = el.__parts;\n  parts.brand.textContent = ud._text;\n  parts.brand.style.color = css(ud._inkColor);\n  parts.wechat.textContent = ud._subText;\n  parts.wechat.style.color = css(ud._accentColor);\n  parts.url.textContent = ud._url;\n  parts.url.style.color = css(ud._linkColor);\n  parts.badge.textContent = ud._badge;\n  parts.badge.style.color = css(ud._accentColor);\n\n  ud.glowMat.opacity = 0.28 + 0.22 * b;\n  ud.frontMat.emissiveIntensity = b;\n  drawBacking(root);\n}\n\nfunction defineState(root) {\n  const ud = root.userData;\n  [\"text\", \"subText\", \"url\", \"badge\", \"plateColor\", \"inkColor\", \"accentColor\", \"linkColor\", \"emissiveIntensity\"].forEach(\n    (key) => {\n      let value = ud[`_${key}`];\n      Object.defineProperty(ud, key, {\n        enumerable: true,\n        configurable: true,\n        get() {\n          return value;\n        },\n        set(next) {\n          if (next === undefined || next === value) return;\n          value = next;\n          ud[`_${key}`] = next;\n          applyLook(root);\n        },\n      });\n    }\n  );\n}\n\nfunction create(storage) {\n  const data = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const root = new THREE.Group();\n  root.name = \"品牌灯箱\";\n\n  const ud = root.userData;\n  ud._text = data.text ?? initParams.text;\n  ud._subText = data.subText ?? initParams.subText;\n  ud._url = data.url ?? initParams.url;\n  ud._badge = data.badge ?? initParams.badge;\n  ud._plateColor = data.plateColor ?? 0xf7eddd;\n  ud._inkColor = data.inkColor ?? 0x33251a;\n  ud._accentColor = data.accentColor ?? 0x8a6236;\n  ud._linkColor = data.linkColor ?? 0xb07a34;\n  ud._emissiveIntensity = data.emissiveIntensity ?? 0.42;\n\n  // 灯箱实体边框\n  const frameMat = new THREE.MeshStandardMaterial({\n    color: 0x7a5a36,\n    metalness: 0.85,\n    roughness: 0.32,\n  });\n  const frame = new THREE.Mesh(new THREE.BoxGeometry(BOX_W, BOX_H, DEPTH), frameMat);\n  frame.castShadow = true;\n  root.add(frame);\n\n  // 背光面板（兼作 CSS 未渲染时的底色）\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 2048;\n  canvas.height = 156;\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.colorSpace = THREE.SRGBColorSpace;\n  ud.canvasInfo = { canvas, texture };\n\n  const frontMat = new THREE.MeshStandardMaterial({\n    map: texture,\n    emissive: 0xfff3e2,\n    emissiveMap: texture,\n    emissiveIntensity: ud._emissiveIntensity,\n    metalness: 0.05,\n    roughness: 0.45,\n  });\n  const front = new THREE.Mesh(new THREE.PlaneGeometry(BOX_W, BOX_H), frontMat);\n  front.position.z = DEPTH / 2 + 0.002;\n  root.add(front);\n\n  // 暖光晕\n  const glowCanvas = document.createElement(\"canvas\");\n  glowCanvas.width = 64;\n  glowCanvas.height = 64;\n  const gctx = glowCanvas.getContext(\"2d\");\n  const grad = gctx.createRadialGradient(32, 32, 2, 32, 32, 32);\n  grad.addColorStop(0, \"rgba(255,214,160,0.5)\");\n  grad.addColorStop(0.55, \"rgba(255,205,150,0.14)\");\n  grad.addColorStop(1, \"rgba(255,200,150,0)\");\n  gctx.fillStyle = grad;\n  gctx.fillRect(0, 0, 64, 64);\n  const glowTex = new THREE.CanvasTexture(glowCanvas);\n  glowTex.colorSpace = THREE.SRGBColorSpace;\n  const glowMat = new THREE.MeshBasicMaterial({\n    map: glowTex,\n    transparent: true,\n    depthWrite: false,\n    blending: THREE.AdditiveBlending,\n    toneMapped: false,\n    opacity: 0.4,\n  });\n  const glow = new THREE.Mesh(new THREE.PlaneGeometry(BOX_W * 1.06, BOX_H * 1.12), glowMat);\n  glow.position.z = -DEPTH / 2 - 0.002;\n  root.add(glow);\n\n  // CSS3D 矢量文字层\n  ensureStyle();\n  const el = buildElement();\n  const cssObj = new CSS3DObject(el);\n  cssObj.scale.setScalar(BOX_W / PX_W);\n  cssObj.position.z = DEPTH / 2 + 0.004;\n  root.add(cssObj);\n\n  ud.el = el;\n  ud.cssObj = cssObj;\n  ud.frameMat = frameMat;\n  ud.frontMat = frontMat;\n  ud.glowMat = glowMat;\n\n  defineState(root);\n  applyLook(root);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const ud = root.userData;\n  storage ??= {};\n  if (storage.text !== undefined) ud._text = storage.text;\n  if (storage.subText !== undefined) ud._subText = storage.subText;\n  if (storage.url !== undefined) ud._url = storage.url;\n  if (storage.badge !== undefined) ud._badge = storage.badge;\n  if (storage.plateColor !== undefined) ud._plateColor = storage.plateColor;\n  if (storage.inkColor !== undefined) ud._inkColor = storage.inkColor;\n  if (storage.accentColor !== undefined) ud._accentColor = storage.accentColor;\n  if (storage.linkColor !== undefined) ud._linkColor = storage.linkColor;\n  if (storage.emissiveIntensity !== undefined) ud._emissiveIntensity = storage.emissiveIntensity;\n  applyLook(root);\n}\n\nfunction getStorage(root) {\n  const ud = root.userData;\n  return {\n    text: ud._text,\n    subText: ud._subText,\n    url: ud._url,\n    badge: ud._badge,\n    plateColor: ud._plateColor,\n    inkColor: ud._inkColor,\n    accentColor: ud._accentColor,\n    linkColor: ud._linkColor,\n    emissiveIntensity: ud._emissiveIntensity,\n  };\n}\n\nexport default {\n  id: \"brandLightBox\",\n  name: \"品牌灯箱\",\n  description: \"CSS3D 矢量文字灯箱：品牌名、微信、开源案例网址与 AI 生成说明，任意视角都清晰锐利\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    }
+  ]
+}
