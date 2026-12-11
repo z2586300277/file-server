@@ -1,0 +1,2115 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": [
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/3.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/4.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/5.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/6.png"
+    ],
+    "envBackgroundUrls": [
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/1.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/2.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/3.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/4.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/5.png",
+      "https://z2586300277.github.io/3d-file-server/files/sky/skyBox1/6.png"
+    ],
+    "fog": {
+      "type": "exp2",
+      "density": 0.0009,
+      "color": 393746
+    },
+    "environmentEnabled": false,
+    "background": {
+      "colorSpace": "srgb"
+    }
+  },
+  "camera": {
+    "fov": 45,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": 182.05680337068452,
+      "y": 76.88188954496223,
+      "z": -3.6379867107095967
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 393746,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 37.16171131533503,
+      "y": 1.5264884134230032,
+      "z": -0.6762439707212462
+    }
+  },
+  "transformControls": {
+    "mode": "scale",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": false,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": false,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 9674948,
+        "intensity": 0.4
+      },
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": true,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 180,
+          "y": 260,
+          "z": 140
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 16772848,
+        "intensity": 2.4,
+        "shadow": {
+          "bias": -0.0006,
+          "radius": 2,
+          "mapSize": {
+            "x": 2048,
+            "y": 2048
+          },
+          "normalBias": 0.6,
+          "camera": {
+            "near": 1,
+            "far": 1400,
+            "left": -280,
+            "right": 280,
+            "top": 280,
+            "bottom": -280
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -160,
+          "y": 120,
+          "z": -180
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 10079487,
+        "intensity": 0.9,
+        "shadow": {
+          "bias": 0,
+          "radius": 1,
+          "mapSize": {
+            "x": 512,
+            "y": 512
+          },
+          "normalBias": 0,
+          "camera": {
+            "near": 0.5,
+            "far": 500,
+            "left": -5,
+            "right": 5,
+            "top": 5,
+            "bottom": -5
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -140,
+          "y": 110,
+          "z": 300
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 10469088,
+        "intensity": 0.8,
+        "shadow": {
+          "bias": 0,
+          "radius": 1,
+          "mapSize": {
+            "x": 512,
+            "y": 512
+          },
+          "normalBias": 0,
+          "camera": {
+            "near": 0.5,
+            "far": 500,
+            "left": -5,
+            "right": 5,
+            "top": 5,
+            "bottom": -5
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "gantryFrame": [
+      {
+        "name": "出线构架",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 0,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "span": 34,
+        "height": 21,
+        "steelColor": 11055807,
+        "insulatorCount": 3,
+        "showConductor": true
+      },
+      {
+        "name": "出线构架",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "span": 34,
+        "height": 21,
+        "steelColor": 11055807,
+        "insulatorCount": 3,
+        "showConductor": true
+      },
+      {
+        "name": "出线构架",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 0,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "span": 34,
+        "height": 21,
+        "steelColor": 11055807,
+        "insulatorCount": 3,
+        "showConductor": true
+      }
+    ],
+    "secondaryCabin": [
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 0,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 34,
+        "height": 8,
+        "wallColor": 14673388,
+        "lineColor": 9413560
+      },
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 34,
+        "height": 8,
+        "wallColor": 14673388,
+        "lineColor": 9413560
+      },
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 0,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 34,
+        "height": 8,
+        "wallColor": 14673388,
+        "lineColor": 9413560
+      },
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -118,
+          "y": 0,
+          "z": -40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 62,
+        "height": 12,
+        "wallColor": 15132390,
+        "lineColor": 10000536
+      },
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -116,
+          "y": 0,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 40,
+        "height": 9,
+        "wallColor": 14211288,
+        "lineColor": 9211020
+      },
+      {
+        "name": "二次设备舱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 118,
+          "y": 0,
+          "z": -46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "length": 46,
+        "height": 10,
+        "wallColor": 14474460,
+        "lineColor": 9474192
+      }
+    ],
+    "substationGround": [
+      {
+        "name": "变电站场地",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "width": 280,
+        "depth": 260,
+        "groundColor": 1514532,
+        "roadColor": 2041649,
+        "arrowColor": 5235703,
+        "flowSpeed": 0.85,
+        "showFence": true
+      }
+    ],
+    "reactorBank": [
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      },
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      },
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      },
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      },
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      },
+      {
+        "name": "高压并联电抗器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 0,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10068911,
+        "bushingColor": 15524566,
+        "bushingHeight": 7.6,
+        "showCooling": true
+      }
+    ],
+    "disconnectSwitch": [
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      },
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      },
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      },
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      },
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      },
+      {
+        "name": "隔离开关",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 0,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "poleCount": 3,
+        "insulatorColor": 15331060,
+        "metalColor": 10134705,
+        "poleHeight": 5.2,
+        "openAngle": 0.35
+      }
+    ],
+    "powerTransformer": [
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      },
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      },
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      },
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      },
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      },
+      {
+        "name": "主变压器",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 0,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 10200497,
+        "tankColor": 9213603,
+        "bushingColor": 15331060,
+        "bushingCount": 3,
+        "bodyHeight": 5.2,
+        "showRadiator": true
+      }
+    ],
+    "busSupportRow": [
+      {
+        "name": "管母线支柱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 80
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "count": 22,
+        "spacing": 10,
+        "height": 7,
+        "insulatorColor": 15265525,
+        "showBus": true
+      },
+      {
+        "name": "管母线支柱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -96
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "count": 16,
+        "spacing": 12,
+        "height": 6,
+        "insulatorColor": 15265525,
+        "showBus": true
+      }
+    ],
+    "steelTower": [
+      {
+        "name": "输电铁塔",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -55,
+          "y": 0,
+          "z": 124
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "height": 46,
+        "steelColor": 11976908,
+        "showConductor": true
+      },
+      {
+        "name": "输电铁塔",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 126
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "height": 50,
+        "steelColor": 11976908,
+        "showConductor": true
+      },
+      {
+        "name": "输电铁塔",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 55,
+          "y": 0,
+          "z": 124
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "height": 46,
+        "steelColor": 11976908,
+        "showConductor": true
+      }
+    ],
+    "deviceLabel": [
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "1# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "2# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "3# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "4# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "5# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 19,
+          "z": -25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "6# 变压器",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 22,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "1# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "2# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "3# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "4# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "5# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 18,
+          "z": -72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "6# 550KV I线高抗",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 32,
+        "height": 5.5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -75,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "1# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "2# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -15,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "3# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 15,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "4# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "5# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 75,
+          "y": 13.5,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "6# 隔离开关",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 26,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 5
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -45,
+          "y": 17,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "220KV 二次设备舱",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 36,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 4
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 17,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "220KV 二次设备舱",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 36,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 4
+      },
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 45,
+          "y": 17,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "220KV 二次设备舱",
+        "color": 2060240,
+        "textColor": 16777215,
+        "width": 36,
+        "height": 5,
+        "showLeader": true,
+        "leaderLength": 4
+      }
+    ],
+    "qrCard": [
+      {
+        "name": "项目合作二维码",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 108,
+          "y": 16.96006277491736,
+          "z": -48.518186604765816
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "title": "项目合作",
+        "subtitle": "微信扫码 · z2586300277",
+        "imageUrl": "https://z2586300277.github.io/3d-file-server/images/elegant.jpg",
+        "accentColor": 5227511,
+        "width": 16,
+        "height": 22,
+        "billboard": true
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "gantryFrame",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"span\", type: \"number\", label: \"跨度\", min: 10, max: 80, step: 1 },\n    { key: \"height\", type: \"number\", label: \"高度\", min: 8, max: 45, step: 0.5 },\n  ],\n  props: [\n    { key: \"span\", type: \"number\", label: \"跨度\", min: 10, max: 80, step: 1 },\n    { key: \"height\", type: \"number\", label: \"高度\", min: 8, max: 45, step: 0.5 },\n    { key: \"steelColor\", type: \"color\", label: \"钢结构颜色\" },\n    { key: \"insulatorCount\", type: \"number\", label: \"绝缘子串数\", min: 1, max: 8, step: 1 },\n    { key: \"showConductor\", type: \"boolean\", label: \"显示导线\" },\n  ],\n};\n\nconst initParams = {\n  span: 34,\n  height: 21,\n  steelColor: 0xa8b2bf,\n  insulatorCount: 3,\n  showConductor: true,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction strut(parent, material, a, b, radius) {\n  const start = new THREE.Vector3(a[0], a[1], a[2]);\n  const end = new THREE.Vector3(b[0], b[1], b[2]);\n  const dir = new THREE.Vector3().subVectors(end, start);\n  const len = dir.length();\n  const mesh = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, len, 6), material);\n  mesh.position.copy(start).add(end).multiplyScalar(0.5);\n  mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());\n  mesh.castShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction addMesh(parent, geometry, material, position) {\n  const mesh = new THREE.Mesh(geometry, material);\n  if (position) mesh.position.set(position[0], position[1], position[2]);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction latticeColumn(root, steelMat, x, height, baseHalf, topHalf) {\n  const corners = [[1, 1], [1, -1], [-1, -1], [-1, 1]];\n  const levels = Math.max(2, Math.round(height / 3.2));\n  for (let l = 0; l < levels; l += 1) {\n    const y0 = (height / levels) * l;\n    const y1 = (height / levels) * (l + 1);\n    const h0 = baseHalf + (topHalf - baseHalf) * (l / levels);\n    const h1 = baseHalf + (topHalf - baseHalf) * ((l + 1) / levels);\n    corners.forEach(([cx, cz], index) => {\n      const next = corners[(index + 1) % corners.length];\n      strut(root, steelMat, [x + cx * h0, y0, cz * h0], [x + cx * h1, y1, cz * h1], 0.17);\n      strut(root, steelMat, [x + cx * h1, y1, cz * h1], [x + next[0] * h1, y1, next[1] * h1], 0.09);\n      if (index % 2 === 0) {\n        strut(root, steelMat, [x + cx * h0, y0, cz * h0], [x + next[0] * h1, y1, next[1] * h1], 0.06);\n      }\n    });\n  }\n  addMesh(root, new THREE.BoxGeometry(baseHalf * 3.2, 1.2, baseHalf * 3.2), new THREE.MeshStandardMaterial({ color: 0x6b7280, roughness: 0.95 }), [x, 0.6, 0]);\n  addMesh(root, new THREE.BoxGeometry(0.5, 0.5, topHalf * 2.4), steelMat, [x, height, 0]);\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const steelMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.steelColor), roughness: 0.45, metalness: 0.85 });\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: 0xe8eef5, roughness: 0.32, metalness: 0.1 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x8a95a3, roughness: 0.4, metalness: 0.9 });\n\n  const H = p.height;\n  const span = p.span;\n\n  latticeColumn(root, steelMat, -span / 2, H, 1.5, 0.75);\n  latticeColumn(root, steelMat, span / 2, H, 1.5, 0.75);\n\n  const beamTop = H + 2.6;\n  strut(root, steelMat, [-span / 2, H, -0.7], [span / 2, H, -0.7], 0.16);\n  strut(root, steelMat, [-span / 2, H, 0.7], [span / 2, H, 0.7], 0.16);\n  strut(root, steelMat, [-span / 2, beamTop, 0], [span / 2, beamTop, 0], 0.18);\n\n  const segments = 12;\n  for (let i = 0; i < segments; i += 1) {\n    const x0 = -span / 2 + (span / segments) * i;\n    const x1 = -span / 2 + (span / segments) * (i + 1);\n    strut(root, steelMat, [x0, H, -0.7], [x1, beamTop, 0], 0.07);\n    strut(root, steelMat, [x0, H, 0.7], [x1, beamTop, 0], 0.07);\n    strut(root, steelMat, [x0, beamTop, 0], [x1, H, 0.7], 0.06);\n    strut(root, steelMat, [x0, H, -0.7], [x0, H, 0.7], 0.06);\n  }\n\n  const hangCount = Math.max(1, Math.round(p.insulatorCount));\n  const dropLen = 5.5;\n  for (let i = 0; i < hangCount; i += 1) {\n    const x = hangCount === 1 ? 0 : (i - (hangCount - 1) / 2) * (span / (hangCount + 0.6));\n    addMesh(root, new THREE.CylinderGeometry(0.09, 0.09, 1.2, 8), metalMat, [x, H - 0.6, 0]);\n    for (let k = 0; k < 12; k += 1) {\n      addMesh(root, new THREE.CylinderGeometry(0.3, 0.3, 0.09, 10), porcelainMat, [x, H - 1.2 - k * 0.36, 0]);\n    }\n    addMesh(root, new THREE.SphereGeometry(0.22, 10, 8), metalMat, [x, H - 1.2 - dropLen, 0]);\n\n    if (p.showConductor) {\n      const points = [];\n      const from = new THREE.Vector3(x, H - 1.2 - dropLen, 0);\n      for (let s = 0; s <= 10; s += 1) {\n        const t = s / 10;\n        const z = -Math.sin(t * Math.PI * 0.5) * 26;\n        points.push(new THREE.Vector3(x + Math.sin(t * 3) * 0.4, from.y - Math.sin(t * Math.PI) * 1.6, z));\n      }\n      const geo = new THREE.BufferGeometry().setFromPoints(points);\n      root.add(new THREE.Line(geo, new THREE.LineBasicMaterial({ color: 0xb9c6d4, transparent: true, opacity: 0.75 })));\n    }\n  }\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"出线构架\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    span: p.span,\n    height: p.height,\n    steelColor: p.steelColor,\n    insulatorCount: p.insulatorCount,\n    showConductor: p.showConductor,\n  };\n}\n\nexport default {\n  id: \"gantryFrame\",\n  name: \"出线构架\",\n  description: \"格构式钢结构出线构架，含桁架横梁、悬垂绝缘子串与导线\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "secondaryCabin",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"length\", type: \"number\", label: \"舱体长度\", min: 6, max: 60, step: 1 },\n  ],\n  props: [\n    { key: \"length\", type: \"number\", label: \"舱体长度\", min: 6, max: 60, step: 1 },\n    { key: \"height\", type: \"number\", label: \"舱体高度\", min: 3, max: 16, step: 0.1 },\n    { key: \"wallColor\", type: \"color\", label: \"墙面颜色\" },\n    { key: \"lineColor\", type: \"color\", label: \"装饰线颜色\" },\n  ],\n};\n\nconst initParams = {\n  length: 38,\n  height: 8,\n  wallColor: 0xdfe5ec,\n  lineColor: 0x8fa3b8,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => {\n        Object.keys(m).forEach((key) => {\n          const value = m[key];\n          if (value && value.isTexture) value.dispose();\n        });\n        m.dispose();\n      });\n    });\n  }\n}\n\nfunction facadeTexture(wallColor, lineColor, withDoor) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 1024;\n  canvas.height = 256;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.fillStyle = \"#\" + new THREE.Color(wallColor).getHexString();\n  ctx.fillRect(0, 0, 1024, 256);\n  ctx.strokeStyle = \"#\" + new THREE.Color(lineColor).getHexString();\n  ctx.lineWidth = 2.5;\n  ctx.globalAlpha = 0.75;\n  for (let row = 0; row < 5; row += 1) {\n    ctx.beginPath();\n    for (let x = 0; x <= 1024; x += 6) {\n      const y = 56 + row * 38 + Math.sin((x / 1024) * Math.PI * 8 + row * 0.9) * 11;\n      if (x === 0) ctx.moveTo(x, y);\n      else ctx.lineTo(x, y);\n    }\n    ctx.stroke();\n  }\n  ctx.globalAlpha = 1;\n  if (withDoor) {\n    ctx.fillStyle = \"#93a0af\";\n    ctx.fillRect(70, 118, 96, 138);\n    ctx.fillStyle = \"#c6d2de\";\n    ctx.fillRect(84, 132, 68, 60);\n    ctx.fillStyle = \"#93a0af\";\n    ctx.fillRect(300, 120, 12, 136);\n    ctx.fillRect(620, 120, 12, 136);\n  }\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 4;\n  return tex;\n}\n\nfunction addMesh(parent, geometry, material, position) {\n  const mesh = new THREE.Mesh(geometry, material);\n  if (position) mesh.position.set(position[0], position[1], position[2]);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const L = p.length;\n  const H = p.height;\n  const D = Math.max(8, L * 0.35);\n\n  const plainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.wallColor), roughness: 0.72, metalness: 0.12 });\n  const frontTex = facadeTexture(p.wallColor, p.lineColor, true);\n  const backTex = facadeTexture(p.wallColor, p.lineColor, false);\n  const frontMat = new THREE.MeshStandardMaterial({ map: frontTex, roughness: 0.72, metalness: 0.12 });\n  const backMat = new THREE.MeshStandardMaterial({ map: backTex, roughness: 0.72, metalness: 0.12 });\n  const darkMat = new THREE.MeshStandardMaterial({ color: 0x8e9aa8, roughness: 0.6, metalness: 0.4 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6f7681, roughness: 0.95, metalness: 0.05 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x9aa5b2, roughness: 0.4, metalness: 0.85 });\n\n  const mats = [plainMat, plainMat, plainMat, concreteMat, frontMat, backMat];\n  const body = new THREE.Mesh(new THREE.BoxGeometry(L, H, D), mats);\n  body.position.y = 1 + H / 2;\n  body.castShadow = true;\n  body.receiveShadow = true;\n  root.add(body);\n\n  addMesh(root, new THREE.BoxGeometry(L + 1.4, 0.55, D + 1.4), plainMat, [0, 1 + H + 0.27, 0]);\n  addMesh(root, new THREE.BoxGeometry(L + 0.6, 0.4, D + 0.6), darkMat, [0, 1 + H - 0.1, 0]);\n  addMesh(root, new THREE.BoxGeometry(L + 3, 1, D + 3), concreteMat, [0, 0.5, 0]);\n\n  addMesh(root, new THREE.BoxGeometry(L * 0.34, H * 0.9, 0.4), darkMat, [-L * 0.22, 1 + H * 0.45, D / 2 + 0.25]);\n\n  for (let i = 0; i < 4; i += 1) {\n    addMesh(root, new THREE.BoxGeometry(2.2, 1.6, 1.2), metalMat, [-L / 2 + 4 + i * (L / 5), 3.2, -D / 2 - 0.8]);\n  }\n  for (let i = 0; i < 3; i += 1) {\n    const step = addMesh(root, new THREE.BoxGeometry(3, 0.3, 1.2), concreteMat, [L * 0.22, 0.6 + i * 0.32, D / 2 + 1.4]);\n    step.position.z = D / 2 + 1.4 - i * 0.4;\n  }\n  addMesh(root, new THREE.BoxGeometry(2.6, H * 0.66, 0.25), metalMat, [L * 0.22, 1 + H * 0.33, D / 2 + 0.14]);\n\n  addMesh(root, new THREE.CylinderGeometry(0.16, 0.16, H + 1.6, 8), metalMat, [-L / 2 + 2, (H + 1.6) / 2, -D / 2 + 1.4]);\n  addMesh(root, new THREE.CylinderGeometry(0.16, 0.16, H + 1.6, 8), metalMat, [L / 2 - 2, (H + 1.6) / 2, -D / 2 + 1.4]);\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"二次设备舱\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    length: p.length,\n    height: p.height,\n    wallColor: p.wallColor,\n    lineColor: p.lineColor,\n  };\n}\n\nexport default {\n  id: \"secondaryCabin\",\n  name: \"二次设备舱\",\n  description: \"预制舱式二次设备室，带装饰波纹立面、门与设备平台\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "substationGround",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"场地宽度\", min: 80, max: 600, step: 10 },\n    { key: \"depth\", type: \"number\", label: \"场地深度\", min: 80, max: 600, step: 10 },\n  ],\n  props: [\n    { key: \"width\", type: \"number\", label: \"场地宽度\", min: 80, max: 600, step: 10 },\n    { key: \"depth\", type: \"number\", label: \"场地深度\", min: 80, max: 600, step: 10 },\n    { key: \"groundColor\", type: \"color\", label: \"地坪颜色\" },\n    { key: \"roadColor\", type: \"color\", label: \"道路颜色\" },\n    { key: \"arrowColor\", type: \"color\", label: \"流动箭头颜色\" },\n    { key: \"flowSpeed\", type: \"number\", label: \"箭头流动速度\", min: 0, max: 3, step: 0.05 },\n    { key: \"showFence\", type: \"boolean\", label: \"显示围栏\" },\n  ],\n};\n\nconst initParams = {\n  width: 280,\n  depth: 260,\n  groundColor: 0x171c24,\n  roadColor: 0x1f2731,\n  arrowColor: 0x4fc3f7,\n  flowSpeed: 0.75,\n  showFence: true,\n};\n\n// 一块纹理平铺覆盖的世界尺寸（沿流向 × 跨流向），保证箭头不被拉伸\nconst TILE_LEN = 22;\nconst BAND_W = 10;\nconst PX_PER_M = 32;\nconst TILE_PX_L = Math.round(TILE_LEN * PX_PER_M);\nconst TILE_PX_S = Math.round(BAND_W * PX_PER_M);\n\nfunction chevron(ctx, cx, cy, size, strokeColor, angle) {\n  ctx.save();\n  ctx.translate(cx, cy);\n  ctx.rotate(angle);\n  ctx.strokeStyle = strokeColor;\n  ctx.lineCap = \"round\";\n  ctx.lineJoin = \"round\";\n  for (let j = 0; j < 3; j += 1) {\n    ctx.globalAlpha = 0.3 + j * 0.22;\n    ctx.lineWidth = 13 - j * 3.4;\n    const off = j * 17;\n    ctx.beginPath();\n    ctx.moveTo(-size * 0.45 + off, -size * 0.55);\n    ctx.lineTo(-size * 0.45 + off + size * 0.6, 0);\n    ctx.lineTo(-size * 0.45 + off, size * 0.55);\n    ctx.stroke();\n  }\n  ctx.restore();\n}\n\n// horizontal: 纹理沿世界 X 铺开；forward: 箭头指向 +u（横向）/ +v（纵向）\nfunction arrowTexture(strokeColor, horizontal, forward) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = horizontal ? TILE_PX_L : TILE_PX_S;\n  canvas.height = horizontal ? TILE_PX_S : TILE_PX_L;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.clearRect(0, 0, canvas.width, canvas.height);\n\n  const size = TILE_PX_S * 0.62;\n  let angle;\n  if (horizontal) angle = forward ? 0 : Math.PI;\n  else angle = forward ? -Math.PI / 2 : Math.PI / 2;\n\n  const count = 4;\n  for (let i = 0; i < count; i += 1) {\n    const t = (i + 0.5) / count;\n    const cx = horizontal ? t * canvas.width : canvas.width / 2;\n    const cy = horizontal ? canvas.height / 2 : t * canvas.height;\n    chevron(ctx, cx, cy, size, strokeColor, angle);\n  }\n\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 16;\n  tex.minFilter = THREE.LinearMipmapLinearFilter;\n  tex.generateMipmaps = true;\n  return tex;\n}\n\nfunction gridTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 256;\n  canvas.height = 256;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fillRect(0, 0, 256, 256);\n  ctx.strokeStyle = \"rgba(120,140,165,0.20)\";\n  ctx.lineWidth = 2;\n  ctx.strokeRect(1, 1, 254, 254);\n  ctx.strokeStyle = \"rgba(120,140,165,0.09)\";\n  ctx.lineWidth = 1;\n  ctx.beginPath();\n  ctx.moveTo(128, 0);\n  ctx.lineTo(128, 256);\n  ctx.moveTo(0, 128);\n  ctx.lineTo(256, 128);\n  ctx.stroke();\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 16;\n  return tex;\n}\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => {\n        Object.keys(m).forEach((key) => {\n          const value = m[key];\n          if (value && value.isTexture) value.dispose();\n        });\n        m.dispose();\n      });\n    });\n  }\n}\n\n// horizontal=true: 条带沿 X 展开；flowX/flowZ 为世界流向（只取与条带同向的分量）\nfunction addBand(root, cx, cz, sizeX, sizeZ, options) {\n  const p = root.userData.p;\n  const { texSource, horizontal, flowX, flowZ } = options;\n\n  const baseMat = new THREE.MeshStandardMaterial({\n    color: new THREE.Color(p.roadColor),\n    roughness: 0.9,\n    metalness: 0.1,\n  });\n  const base = new THREE.Mesh(new THREE.PlaneGeometry(sizeX, sizeZ), baseMat);\n  base.rotation.x = -Math.PI / 2;\n  base.position.set(cx, 0.02, cz);\n  base.receiveShadow = true;\n  root.add(base);\n\n  const tex = texSource.clone();\n  tex.needsUpdate = true;\n  if (horizontal) tex.repeat.set(Math.max(1, Math.round(sizeX / TILE_LEN)), 1);\n  else tex.repeat.set(1, Math.max(1, Math.round(sizeZ / TILE_LEN)));\n\n  const mat = new THREE.MeshBasicMaterial({\n    map: tex,\n    transparent: true,\n    depthWrite: false,\n    opacity: 0.92,\n  });\n  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(sizeX, sizeZ), mat);\n  mesh.rotation.x = -Math.PI / 2;\n  mesh.position.set(cx, 0.04, cz);\n  root.add(mesh);\n\n  root.userData.bands.push({ tex, horizontal, flowX: flowX || 0, flowZ: flowZ || 0 });\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n  root.userData.bands = [];\n\n  const groundTex = gridTexture();\n  groundTex.repeat.set(Math.round(p.width / 20), Math.round(p.depth / 20));\n  const groundMat = new THREE.MeshStandardMaterial({\n    color: new THREE.Color(p.groundColor),\n    map: groundTex,\n    roughness: 0.95,\n    metalness: 0.08,\n  });\n  const ground = new THREE.Mesh(new THREE.PlaneGeometry(p.width, p.depth), groundMat);\n  ground.rotation.x = -Math.PI / 2;\n  ground.receiveShadow = true;\n  root.add(ground);\n\n  const hx = p.width / 2;\n  const hz = p.depth / 2;\n  const band = BAND_W;\n  const off = 21;\n  const hex = \"#\" + new THREE.Color(p.arrowColor).getHexString();\n\n  // 四个方向各自生成贴图：横向 ±X、纵向 ±Z，不再用 texture.rotation，避免拉伸变形\n  const texXP = arrowTexture(hex, true, true);\n  const texXN = arrowTexture(hex, true, false);\n  const texZNeg = arrowTexture(hex, false, true); // +v → 世界 -Z\n  const texZPos = arrowTexture(hex, false, false); // -v → 世界 +Z\n\n  // 顺时针环流：远端 +X、右侧 -Z、近端 -X、左侧 +Z\n  addBand(root, 0, -hz + off, p.width - 26, band, { texSource: texXP, horizontal: true, flowX: 1 });\n  addBand(root, hx - off, 0, band, p.depth - 26, { texSource: texZNeg, horizontal: false, flowZ: -1 });\n  addBand(root, 0, hz - off, p.width - 26, band, { texSource: texXN, horizontal: true, flowX: -1 });\n  addBand(root, -hx + off, 0, band, p.depth - 26, { texSource: texZPos, horizontal: false, flowZ: 1 });\n  addBand(root, 0, 12, p.width - 70, band * 0.8, { texSource: texXP, horizontal: true, flowX: 1 });\n\n  const glowMat = new THREE.MeshBasicMaterial({\n    color: new THREE.Color(p.arrowColor),\n    transparent: true,\n    opacity: 0.55,\n  });\n  const thinGeoX = new THREE.BoxGeometry(p.width - 44, 0.06, 0.22);\n  const thinGeoZ = new THREE.BoxGeometry(0.22, 0.06, p.depth - 44);\n  [\n    [0, -hz + off - band / 2],\n    [0, -hz + off + band / 2],\n    [0, hz - off - band / 2],\n    [0, hz - off + band / 2],\n  ].forEach(([x, z]) => {\n    const line = new THREE.Mesh(thinGeoX, glowMat);\n    line.position.set(x, 0.06, z);\n    root.add(line);\n  });\n  [-hx + off - band / 2, -hx + off + band / 2, hx - off - band / 2, hx - off + band / 2].forEach((x) => {\n    const line = new THREE.Mesh(thinGeoZ, glowMat);\n    line.position.set(x, 0.06, 0);\n    root.add(line);\n  });\n\n  if (p.showFence) {\n    const fhx = hx - 4;\n    const fhz = hz - 4;\n    const points = [];\n    for (let x = -fhx; x <= fhx; x += 12) {\n      points.push([x, -fhz], [x, fhz]);\n    }\n    for (let z = -fhz; z <= fhz; z += 12) {\n      points.push([-fhx, z], [fhx, z]);\n    }\n    const postGeo = new THREE.CylinderGeometry(0.18, 0.18, 2.4, 6);\n    const postMat = new THREE.MeshStandardMaterial({ color: 0x39424f, roughness: 0.7, metalness: 0.6 });\n    const inst = new THREE.InstancedMesh(postGeo, postMat, points.length);\n    const matrix = new THREE.Matrix4();\n    points.forEach((pt, index) => {\n      matrix.makeTranslation(pt[0], 1.2, pt[1]);\n      inst.setMatrixAt(index, matrix);\n    });\n    inst.instanceMatrix.needsUpdate = true;\n    root.add(inst);\n\n    const railPoints = [\n      new THREE.Vector3(-fhx, 2.3, -fhz),\n      new THREE.Vector3(fhx, 2.3, -fhz),\n      new THREE.Vector3(fhx, 2.3, fhz),\n      new THREE.Vector3(-fhx, 2.3, fhz),\n      new THREE.Vector3(-fhx, 2.3, -fhz),\n    ];\n    const rail = new THREE.Line(\n      new THREE.BufferGeometry().setFromPoints(railPoints),\n      new THREE.LineBasicMaterial({ color: new THREE.Color(p.arrowColor), transparent: true, opacity: 0.8 })\n    );\n    root.add(rail);\n  }\n}\n\nfunction update(root, delta) {\n  const bands = root.userData.bands;\n  if (!bands || !bands.length) return;\n  const speed = Number.isFinite(root.userData.p.flowSpeed) ? root.userData.p.flowSpeed : 0.75;\n  if (speed <= 0) return;\n  const step = delta * speed;\n  bands.forEach((entry) => {\n    if (entry.horizontal) {\n      // u 轴对应世界 +X：offset 递减 → 图案向 +X 移动\n      entry.tex.offset.x -= entry.flowX * step;\n    } else {\n      // v 轴对应世界 -Z：offset 递增 → 图案向 +Z 移动\n      entry.tex.offset.y += entry.flowZ * step;\n    }\n  });\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"变电站场地\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    width: p.width,\n    depth: p.depth,\n    groundColor: p.groundColor,\n    roadColor: p.roadColor,\n    arrowColor: p.arrowColor,\n    flowSpeed: p.flowSpeed,\n    showFence: p.showFence,\n  };\n}\n\nexport default {\n  id: \"substationGround\",\n  name: \"变电站场地\",\n  description: \"深色地坪、环形道路、顺时针流动的方向箭头与围栏光带，箭头贴图按方向独立生成不变形\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "reactorBank",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"bushingHeight\", type: \"number\", label: \"套管高度\", min: 3, max: 12, step: 0.1 },\n  ],\n  props: [\n    { key: \"bodyColor\", type: \"color\", label: \"本体颜色\" },\n    { key: \"bushingColor\", type: \"color\", label: \"套管颜色\" },\n    { key: \"bushingHeight\", type: \"number\", label: \"套管高度\", min: 3, max: 12, step: 0.1 },\n    { key: \"showCooling\", type: \"boolean\", label: \"显示冷却器\" },\n  ],\n};\n\nconst initParams = {\n  bodyColor: 0x99a3af,\n  bushingColor: 0xece2d6,\n  bushingHeight: 7.6,\n  showCooling: true,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction addMesh(parent, geometry, material, position, rotation) {\n  const mesh = new THREE.Mesh(geometry, material);\n  if (position) mesh.position.set(position[0], position[1], position[2]);\n  if (rotation) mesh.rotation.set(rotation[0], rotation[1], rotation[2]);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction makeBushing(porcelainMat, metalMat, height, radius) {\n  const group = new THREE.Group();\n  addMesh(group, new THREE.CylinderGeometry(radius, radius * 1.2, height * 0.9, 14), porcelainMat, [0, height * 0.45, 0]);\n  for (let i = 0; i < 10; i += 1) {\n    const r = radius * (1.95 - i * 0.07);\n    addMesh(group, new THREE.CylinderGeometry(r, r, height * 0.022, 14), porcelainMat, [0, height * (0.11 + i * 0.075), 0]);\n  }\n  addMesh(group, new THREE.CylinderGeometry(radius * 1.2, radius * 1.2, radius * 1.5, 12), metalMat, [0, height * 0.93, 0]);\n  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius * 3.4, radius * 0.22, 8, 26), metalMat);\n  ring.rotation.x = Math.PI / 2;\n  ring.position.y = height * 0.96;\n  ring.castShadow = true;\n  group.add(ring);\n  return group;\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const bodyMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.bodyColor), roughness: 0.55, metalness: 0.55 });\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.bushingColor), roughness: 0.3, metalness: 0.08 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x8a95a3, roughness: 0.36, metalness: 0.92 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6b7280, roughness: 0.95, metalness: 0.05 });\n\n  const BH = p.bushingHeight;\n  const tankH = 3.6;\n\n  addMesh(root, new THREE.BoxGeometry(13, 1, 8), concreteMat, [0, 0.5, 0]);\n  addMesh(root, new THREE.BoxGeometry(9, tankH, 5.6), bodyMat, [0, 1 + tankH / 2, 0]);\n  addMesh(root, new THREE.BoxGeometry(9.5, 0.4, 6), bodyMat, [0, 1 + tankH + 0.2, 0]);\n\n  const lidY = 1 + tankH + 0.4;\n\n  for (let i = 0; i < 3; i += 1) {\n    const x = (i - 1) * 2.8;\n    const bushing = makeBushing(porcelainMat, metalMat, BH, 0.3);\n    bushing.position.set(x, lidY, 0.4);\n    root.add(bushing);\n  }\n\n  if (p.showCooling) {\n    for (let side = -1; side <= 1; side += 2) {\n      for (let i = 0; i < 7; i += 1) {\n        addMesh(root, new THREE.BoxGeometry(0.22, tankH * 0.78, 1.9), bodyMat, [-3.3 + i * 1.05, 1 + tankH * 0.5, side * (2.8 + 1.1)]);\n      }\n      addMesh(root, new THREE.CylinderGeometry(0.14, 0.14, 7.6, 10), metalMat, [0, 1 + tankH * 0.12, side * (2.8 + 1.1)], [0, 0, Math.PI / 2]);\n      addMesh(root, new THREE.CylinderGeometry(0.14, 0.14, 7.6, 10), metalMat, [0, 1 + tankH * 0.88, side * (2.8 + 1.1)], [0, 0, Math.PI / 2]);\n    }\n  }\n\n  for (let i = 0; i < 3; i += 1) {\n    const x = (i - 1) * 2.8;\n    addMesh(root, new THREE.CylinderGeometry(0.26, 0.3, 4.2, 14), porcelainMat, [x, lidY + 2.1, -1.9]);\n    for (let k = 0; k < 6; k += 1) {\n      const r = 0.55 - k * 0.03;\n      addMesh(root, new THREE.CylinderGeometry(r, r, 0.12, 14), porcelainMat, [x, lidY + 0.5 + k * 0.62, -1.9]);\n    }\n  }\n\n  addMesh(root, new THREE.CylinderGeometry(0.16, 0.16, 7.2, 10), metalMat, [0, lidY + 4.1, 1.9], [0, 0, Math.PI / 2]);\n  addMesh(root, new THREE.CylinderGeometry(0.12, 0.12, 2.4, 10), metalMat, [-3.6, lidY + 1.2, 1.9], [0.5, 0, 0]);\n  addMesh(root, new THREE.CylinderGeometry(0.12, 0.12, 2.4, 10), metalMat, [3.6, lidY + 1.2, 1.9], [-0.5, 0, 0]);\n\n  addMesh(root, new THREE.BoxGeometry(1.8, 1.3, 1.4), bodyMat, [6.2, 0.65, -2.6]);\n  addMesh(root, new THREE.CylinderGeometry(0.1, 0.1, 4.6, 8), metalMat, [-6.4, 2.3, 0]);\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"高压并联电抗器\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    bodyColor: p.bodyColor,\n    bushingColor: p.bushingColor,\n    bushingHeight: p.bushingHeight,\n    showCooling: p.showCooling,\n  };\n}\n\nexport default {\n  id: \"reactorBank\",\n  name: \"高压并联电抗器\",\n  description: \"550kV 线路高压并联电抗器，带高套管、冷却器与均压环\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "disconnectSwitch",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"poleCount\", type: \"number\", label: \"相数\", min: 1, max: 3, step: 1 },\n  ],\n  props: [\n    { key: \"poleCount\", type: \"number\", label: \"相数\", min: 1, max: 3, step: 1 },\n    { key: \"insulatorColor\", type: \"color\", label: \"绝缘子颜色\" },\n    { key: \"metalColor\", type: \"color\", label: \"金属颜色\" },\n    { key: \"poleHeight\", type: \"number\", label: \"支柱高度\", min: 2, max: 10, step: 0.1 },\n    { key: \"openAngle\", type: \"number\", label: \"刀闸开合角(0-1)\", min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nconst initParams = {\n  poleCount: 3,\n  insulatorColor: 0xe9eef4,\n  metalColor: 0x9aa4b1,\n  poleHeight: 5.2,\n  openAngle: 0.35,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction addMesh(parent, geometry, material, position, rotation) {\n  const mesh = new THREE.Mesh(geometry, material);\n  if (position) mesh.position.set(position[0], position[1], position[2]);\n  if (rotation) mesh.rotation.set(rotation[0], rotation[1], rotation[2]);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction makePost(porcelainMat, metalMat, height, radius) {\n  const group = new THREE.Group();\n  addMesh(group, new THREE.CylinderGeometry(radius, radius * 1.1, height * 0.82, 14), porcelainMat, [0, height * 0.41, 0]);\n  for (let i = 0; i < 9; i += 1) {\n    const r = radius * (1.9 - i * 0.07);\n    addMesh(group, new THREE.CylinderGeometry(r, r, height * 0.024, 14), porcelainMat, [0, height * (0.1 + i * 0.075), 0]);\n  }\n  addMesh(group, new THREE.CylinderGeometry(radius * 1.3, radius * 1.3, 0.35, 12), metalMat, [0, height * 0.86, 0]);\n  return group;\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.insulatorColor), roughness: 0.32, metalness: 0.08 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.metalColor), roughness: 0.35, metalness: 0.92 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6b7280, roughness: 0.95, metalness: 0.05 });\n\n  const count = Math.max(1, Math.round(p.poleCount));\n  const stepX = 2.9;\n  const H = p.poleHeight;\n\n  addMesh(root, new THREE.BoxGeometry(count * stepX + 3, 0.9, 5.2), concreteMat, [0, 0.45, 0]);\n  addMesh(root, new THREE.BoxGeometry(count * stepX + 1.6, 0.3, 3.2), metalMat, [0, 1.0, 0]);\n\n  for (let i = 0; i < count; i += 1) {\n    const x = (i - (count - 1) / 2) * stepX;\n    for (let side = -1; side <= 1; side += 2) {\n      const post = makePost(porcelainMat, metalMat, H, 0.26);\n      post.position.set(x, 1.15, side * 1.35);\n      root.add(post);\n      addMesh(root, new THREE.CylinderGeometry(0.16, 0.16, 0.5, 10), metalMat, [x, 1.15 + H + 0.2, side * 1.35]);\n    }\n\n    const centerY = 1.15 + H + 0.52;\n    addMesh(root, new THREE.CylinderGeometry(0.11, 0.11, 2.7, 10), metalMat, [x, centerY, 0], [Math.PI / 2, 0, 0]);\n\n    const angle = p.openAngle * 0.55;\n    const arm = new THREE.Group();\n    arm.position.set(x, centerY + 0.12, 0);\n    arm.rotation.y = 0;\n    root.add(arm);\n    addMesh(arm, new THREE.BoxGeometry(0.13, 0.13, 1.35), metalMat, [0, 0, 0.68], [0, angle, 0]);\n    addMesh(arm, new THREE.BoxGeometry(0.13, 0.13, 1.35), metalMat, [0, 0, -0.68], [0, -angle, 0]);\n    addMesh(arm, new THREE.SphereGeometry(0.2, 12, 10), metalMat, [0, 0, 0]);\n\n    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.78, 0.06, 8, 24), metalMat);\n    ring.rotation.x = Math.PI / 2;\n    ring.position.set(x, centerY + 0.55, 0);\n    ring.castShadow = true;\n    root.add(ring);\n    addMesh(root, new THREE.CylinderGeometry(0.05, 0.05, 0.5, 8), metalMat, [x, centerY + 0.3, 0]);\n\n    addMesh(root, new THREE.CylinderGeometry(0.1, 0.1, H * 0.65, 8), metalMat, [x, 1.15 + H * 0.3, -2.1], [0.28, 0, 0]);\n    addMesh(root, new THREE.CylinderGeometry(0.07, 0.07, H * 0.6, 8), metalMat, [x, 1.15 + H * 0.32, 2.1], [-0.26, 0, 0]);\n  }\n\n  addMesh(root, new THREE.CylinderGeometry(0.09, 0.09, count * stepX + 1.2, 8), metalMat, [0, 1.0, -1.9], [0, 0, Math.PI / 2]);\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"隔离开关\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    poleCount: p.poleCount,\n    insulatorColor: p.insulatorColor,\n    metalColor: p.metalColor,\n    poleHeight: p.poleHeight,\n    openAngle: p.openAngle,\n  };\n}\n\nexport default {\n  id: \"disconnectSwitch\",\n  name: \"隔离开关\",\n  description: \"三柱式水平旋转隔离开关，含支柱绝缘子与导电臂\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "powerTransformer",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"bushingCount\", type: \"number\", label: \"高压套管数\", min: 1, max: 6, step: 1 },\n  ],\n  props: [\n    { key: \"bodyColor\", type: \"color\", label: \"油箱颜色\" },\n    { key: \"tankColor\", type: \"color\", label: \"散热器颜色\" },\n    { key: \"bushingColor\", type: \"color\", label: \"套管颜色\" },\n    { key: \"bushingCount\", type: \"number\", label: \"高压套管数\", min: 1, max: 6, step: 1 },\n    { key: \"bodyHeight\", type: \"number\", label: \"油箱高度\", min: 2, max: 10, step: 0.1 },\n    { key: \"showRadiator\", type: \"boolean\", label: \"显示散热器\" },\n  ],\n};\n\nconst initParams = {\n  bodyColor: 0x9ba5b1,\n  tankColor: 0x8c96a3,\n  bushingColor: 0xe9eef4,\n  bushingCount: 3,\n  bodyHeight: 5.2,\n  showRadiator: true,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction addMesh(parent, geometry, material, position, rotation) {\n  const mesh = new THREE.Mesh(geometry, material);\n  if (position) mesh.position.set(position[0], position[1], position[2]);\n  if (rotation) mesh.rotation.set(rotation[0], rotation[1], rotation[2]);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction makeBushing(porcelainMat, metalMat, height, radius) {\n  const group = new THREE.Group();\n  addMesh(group, new THREE.CylinderGeometry(radius, radius * 1.15, height * 0.9, 14), porcelainMat, [0, height * 0.45, 0]);\n  for (let i = 0; i < 8; i += 1) {\n    const r = radius * (1.85 - i * 0.06);\n    addMesh(group, new THREE.CylinderGeometry(r, r, height * 0.028, 14), porcelainMat, [0, height * (0.14 + i * 0.075), 0]);\n  }\n  addMesh(group, new THREE.CylinderGeometry(radius * 1.15, radius * 1.15, radius * 1.4, 12), metalMat, [0, height * 0.92, 0]);\n  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius * 2.9, radius * 0.2, 8, 26), metalMat);\n  ring.rotation.x = Math.PI / 2;\n  ring.position.y = height * 0.94;\n  ring.castShadow = true;\n  group.add(ring);\n  return group;\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const bodyMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.bodyColor), roughness: 0.55, metalness: 0.55 });\n  const tankMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.tankColor), roughness: 0.5, metalness: 0.65 });\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.bushingColor), roughness: 0.3, metalness: 0.08 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x8a95a3, roughness: 0.38, metalness: 0.9 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6b7280, roughness: 0.95, metalness: 0.05 });\n\n  const H = p.bodyHeight;\n  const tankW = 10;\n  const tankD = 7;\n\n  addMesh(root, new THREE.BoxGeometry(tankW + 3.2, 1.2, tankD + 2.2), concreteMat, [0, 0.6, 0]);\n  const body = addMesh(root, new THREE.BoxGeometry(tankW, H, tankD), bodyMat, [0, 1.2 + H / 2, 0]);\n  addMesh(root, new THREE.BoxGeometry(tankW + 0.7, 0.45, tankD + 0.7), tankMat, [0, 1.2 + H + 0.2, 0]);\n\n  const lidY = 1.2 + H + 0.42;\n\n  if (p.showRadiator) {\n    const finCount = 9;\n    for (let side = -1; side <= 1; side += 2) {\n      for (let i = 0; i < finCount; i += 1) {\n        const x = -4.2 + i * 1.05;\n        addMesh(root, new THREE.BoxGeometry(0.26, H * 0.82, 2.6), tankMat, [x, 1.2 + H * 0.5, side * (tankD / 2 + 1.4)]);\n      }\n      addMesh(root, new THREE.CylinderGeometry(0.18, 0.18, tankW * 0.92, 10), metalMat, [0, 1.2 + H * 0.09, side * (tankD / 2 + 1.4)], [0, 0, Math.PI / 2]);\n      addMesh(root, new THREE.CylinderGeometry(0.18, 0.18, tankW * 0.92, 10), metalMat, [0, 1.2 + H * 0.91, side * (tankD / 2 + 1.4)], [0, 0, Math.PI / 2]);\n    }\n  }\n\n  const conservator = addMesh(root, new THREE.CylinderGeometry(1.15, 1.15, tankW * 0.62, 18), bodyMat, [0, lidY + 1.6, -tankD / 2 + 0.9], [0, 0, Math.PI / 2]);\n  conservator.castShadow = true;\n  addMesh(root, new THREE.BoxGeometry(0.4, 1.7, 0.4), metalMat, [-2.2, lidY + 0.8, -tankD / 2 + 0.9]);\n  addMesh(root, new THREE.BoxGeometry(0.4, 1.7, 0.4), metalMat, [2.2, lidY + 0.8, -tankD / 2 + 0.9]);\n\n  const bushCount = Math.max(1, Math.round(p.bushingCount));\n  for (let i = 0; i < bushCount; i += 1) {\n    const x = (i - (bushCount - 1) / 2) * 2.9;\n    const bushing = makeBushing(porcelainMat, metalMat, 6.2, 0.34);\n    bushing.position.set(x, lidY, 1.5);\n    root.add(bushing);\n    const low = makeBushing(porcelainMat, metalMat, 2.6, 0.26);\n    low.position.set(x, lidY, -2.1);\n    root.add(low);\n  }\n\n  addMesh(root, new THREE.BoxGeometry(tankW * 0.35, 1.5, 0.12), metalMat, [-2.6, 3.0, tankD / 2 + 0.06]);\n  addMesh(root, new THREE.CylinderGeometry(0.12, 0.12, H + 2.4, 8), metalMat, [tankW / 2 + 1.2, (H + 2.4) / 2, -tankD / 2 + 0.5]);\n  addMesh(root, new THREE.BoxGeometry(1.5, 1.1, 1.5), tankMat, [tankW / 2 + 1.1, 0.55, -tankD / 2 + 0.5]);\n\n  root.userData.body = body;\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"主变压器\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    bodyColor: p.bodyColor,\n    tankColor: p.tankColor,\n    bushingColor: p.bushingColor,\n    bushingCount: p.bushingCount,\n    bodyHeight: p.bodyHeight,\n    showRadiator: p.showRadiator,\n  };\n}\n\nexport default {\n  id: \"powerTransformer\",\n  name: \"主变压器\",\n  description: \"带散热器、油枕、高压套管的油浸式主变压器\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "busSupportRow",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"count\", type: \"number\", label: \"支柱数量\", min: 1, max: 60, step: 1 },\n    { key: \"spacing\", type: \"number\", label: \"支柱间距\", min: 2, max: 30, step: 0.5 },\n  ],\n  props: [\n    { key: \"count\", type: \"number\", label: \"支柱数量\", min: 1, max: 60, step: 1 },\n    { key: \"spacing\", type: \"number\", label: \"支柱间距\", min: 2, max: 30, step: 0.5 },\n    { key: \"height\", type: \"number\", label: \"支柱高度\", min: 2, max: 20, step: 0.1 },\n    { key: \"insulatorColor\", type: \"color\", label: \"绝缘子颜色\" },\n    { key: \"showBus\", type: \"boolean\", label: \"显示管形母线\" },\n  ],\n};\n\nconst initParams = {\n  count: 22,\n  spacing: 10,\n  height: 7,\n  insulatorColor: 0xe8eef5,\n  showBus: true,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.insulatorColor), roughness: 0.32, metalness: 0.1 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6f7681, roughness: 0.95, metalness: 0.05 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x8a95a3, roughness: 0.38, metalness: 0.9 });\n\n  const count = Math.max(1, Math.round(p.count));\n  const H = p.height;\n  const spacing = p.spacing;\n  const total = (count - 1) * spacing;\n\n  const bases = new THREE.InstancedMesh(new THREE.BoxGeometry(1.4, 0.7, 1.4), concreteMat, count);\n  const posts = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.2, 0.26, H, 12), porcelainMat, count);\n  const skirts = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.42, 0.42, 0.09, 12), porcelainMat, count * 5);\n  const heads = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.3, 0.3, 0.25, 10), metalMat, count);\n\n  const matrix = new THREE.Matrix4();\n  for (let i = 0; i < count; i += 1) {\n    const x = -total / 2 + i * spacing;\n    matrix.makeTranslation(x, 0.35, 0);\n    bases.setMatrixAt(i, matrix);\n    matrix.makeTranslation(x, 0.7 + H / 2, 0);\n    posts.setMatrixAt(i, matrix);\n    matrix.makeTranslation(x, 0.7 + H + 0.1, 0);\n    heads.setMatrixAt(i, matrix);\n    for (let k = 0; k < 5; k += 1) {\n      matrix.makeTranslation(x, 0.7 + H * (0.22 + k * 0.16), 0);\n      skirts.setMatrixAt(i * 5 + k, matrix);\n    }\n  }\n  [bases, posts, skirts, heads].forEach((mesh) => {\n    mesh.instanceMatrix.needsUpdate = true;\n    mesh.castShadow = true;\n    mesh.receiveShadow = true;\n    root.add(mesh);\n  });\n\n  if (p.showBus) {\n    const busLen = total + 8;\n    const bus = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, busLen, 12), metalMat);\n    bus.rotation.z = Math.PI / 2;\n    bus.position.set(0, 0.7 + H + 0.45, 0);\n    bus.castShadow = true;\n    root.add(bus);\n\n    [-1, 1].forEach((side) => {\n      const cap = new THREE.Mesh(new THREE.SphereGeometry(0.3, 10, 8), metalMat);\n      cap.position.set((side * busLen) / 2, 0.7 + H + 0.45, 0);\n      cap.castShadow = true;\n      root.add(cap);\n    });\n  }\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"管母线支柱\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    count: p.count,\n    spacing: p.spacing,\n    height: p.height,\n    insulatorColor: p.insulatorColor,\n    showBus: p.showBus,\n  };\n}\n\nexport default {\n  id: \"busSupportRow\",\n  name: \"管母线支柱\",\n  description: \"成排支柱绝缘子与顶部管形母线，用于连接各电压等级设备区\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "steelTower",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: \"height\", type: \"number\", label: \"塔高\", min: 20, max: 120, step: 1 },\n  ],\n  props: [\n    { key: \"height\", type: \"number\", label: \"塔高\", min: 20, max: 120, step: 1 },\n    { key: \"steelColor\", type: \"color\", label: \"钢材颜色\" },\n    { key: \"showConductor\", type: \"boolean\", label: \"显示导线\" },\n  ],\n};\n\nconst initParams = {\n  height: 48,\n  steelColor: 0xb6c0cc,\n  showConductor: true,\n};\n\nfunction clearRoot(root) {\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction strut(parent, material, a, b, radius) {\n  const start = new THREE.Vector3(a[0], a[1], a[2]);\n  const end = new THREE.Vector3(b[0], b[1], b[2]);\n  const dir = new THREE.Vector3().subVectors(end, start);\n  const len = dir.length();\n  const mesh = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, len, 5), material);\n  mesh.position.copy(start).add(end).multiplyScalar(0.5);\n  mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());\n  mesh.castShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction towerBody(root, mat, height, baseHalf, topHalf, levels) {\n  const corners = [[1, 1], [1, -1], [-1, -1], [-1, 1]];\n  for (let l = 0; l < levels; l += 1) {\n    const y0 = (height / levels) * l;\n    const y1 = (height / levels) * (l + 1);\n    const h0 = baseHalf + (topHalf - baseHalf) * (l / levels);\n    const h1 = baseHalf + (topHalf - baseHalf) * ((l + 1) / levels);\n    corners.forEach(([cx, cz], index) => {\n      const next = corners[(index + 1) % corners.length];\n      strut(root, mat, [cx * h0, y0, cz * h0], [cx * h1, y1, cz * h1], 0.16);\n      strut(root, mat, [cx * h1, y1, cz * h1], [next[0] * h1, y1, next[1] * h1], 0.07);\n      strut(root, mat, [cx * h0, y0, cz * h0], [next[0] * h1, y1, next[1] * h1], 0.05);\n      strut(root, mat, [next[0] * h0, y0, next[1] * h0], [cx * h1, y1, cz * h1], 0.05);\n    });\n  }\n}\n\nfunction crossArm(root, mat, y, halfWidth, depth) {\n  strut(root, mat, [-halfWidth, y, -depth], [halfWidth, y, -depth], 0.12);\n  strut(root, mat, [-halfWidth, y, depth], [halfWidth, y, depth], 0.12);\n  strut(root, mat, [-halfWidth, y, -depth], [-halfWidth, y, depth], 0.09);\n  strut(root, mat, [halfWidth, y, -depth], [halfWidth, y, depth], 0.09);\n  for (let i = 0; i <= 4; i += 1) {\n    const x = -halfWidth + (halfWidth * 2 * i) / 4;\n    strut(root, mat, [x, y - 3.2, 0], [x, y, -depth], 0.06);\n    strut(root, mat, [x, y - 3.2, 0], [x, y, depth], 0.06);\n  }\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  clearRoot(root);\n\n  const steelMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(p.steelColor), roughness: 0.45, metalness: 0.85 });\n  const concreteMat = new THREE.MeshStandardMaterial({ color: 0x6f7681, roughness: 0.95, metalness: 0.05 });\n  const porcelainMat = new THREE.MeshStandardMaterial({ color: 0xe8eef5, roughness: 0.32, metalness: 0.1 });\n\n  const H = p.height;\n  const baseHalf = H * 0.13;\n  const topHalf = H * 0.028;\n\n  towerBody(root, steelMat, H, baseHalf, topHalf, Math.max(6, Math.round(H / 3.6)));\n\n  const arms = [\n    { y: H * 0.66, w: H * 0.24 },\n    { y: H * 0.82, w: H * 0.2 },\n    { y: H * 0.95, w: H * 0.14 },\n  ];\n  arms.forEach((arm) => crossArm(root, steelMat, arm.y, arm.w, 1.1));\n\n  arms.forEach((arm) => {\n    [-1, 1].forEach((side) => {\n      const x = side * arm.w;\n      for (let k = 0; k < 8; k += 1) {\n        const m = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.1, 8), porcelainMat);\n        m.position.set(x, arm.y - 0.6 - k * 0.32, -1.1);\n        m.castShadow = true;\n        root.add(m);\n      }\n      if (p.showConductor) {\n        const points = [];\n        for (let s = 0; s <= 8; s += 1) {\n          const t = s / 8;\n          points.push(new THREE.Vector3(x + side * t * H * 0.55, arm.y - 3.1 - Math.sin(t * Math.PI) * 2.4, -1.1));\n        }\n        root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: 0xb9c6d4, transparent: true, opacity: 0.6 })));\n      }\n    });\n  });\n\n  [-1, 1].forEach((sx) => {\n    [-1, 1].forEach((sz) => {\n      const foot = new THREE.Mesh(new THREE.BoxGeometry(baseHalf * 0.9, 1.6, baseHalf * 0.9), concreteMat);\n      foot.position.set(sx * baseHalf, 0.8, sz * baseHalf);\n      foot.castShadow = true;\n      foot.receiveShadow = true;\n      root.add(foot);\n    });\n  });\n\n  const tip = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.12, 2.4, 6), steelMat);\n  tip.position.set(0, H + 1.2, 0);\n  root.add(tip);\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"输电铁塔\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    height: p.height,\n    steelColor: p.steelColor,\n    showConductor: p.showConductor,\n  };\n}\n\nexport default {\n  id: \"steelTower\",\n  name: \"输电铁塔\",\n  description: \"格构式输电铁塔，含三层横担、绝缘子串与导线\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "deviceLabel",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { CSS3DObject } from \"three/addons/renderers/CSS3DRenderer.js\";\n\nconst meta = {\n  init: [\n    { key: \"text\", type: \"string\", label: \"标签文字\" },\n  ],\n  props: [\n    { key: \"text\", type: \"string\", label: \"标签文字\" },\n    { key: \"color\", type: \"color\", label: \"标签主色\" },\n    { key: \"textColor\", type: \"color\", label: \"文字颜色\" },\n    { key: \"width\", type: \"number\", label: \"标签宽度\", min: 2, max: 60, step: 0.5 },\n    { key: \"height\", type: \"number\", label: \"标签高度\", min: 1, max: 20, step: 0.5 },\n    { key: \"showLeader\", type: \"boolean\", label: \"显示引线\" },\n    { key: \"leaderLength\", type: \"number\", label: \"引线长度\", min: 0, max: 40, step: 0.5 },\n  ],\n};\n\nconst initParams = {\n  text: \"1# 变压器\",\n  color: 0x1f6fd0,\n  textColor: 0xffffff,\n  width: 22,\n  height: 5.5,\n  showLeader: true,\n  leaderLength: 5,\n};\n\nconst CARD_W = 400;\nconst STYLE_ID = \"dlb-device-label-style\";\n\nconst STYLE_TEXT = `\n.dlb-anchor{width:0;height:0;margin:0;padding:0;transform-style:preserve-3d;pointer-events:none}\n.dlb{position:absolute;left:0;top:0;transform:translate(-50%,-50%);box-sizing:border-box;display:flex;\nalign-items:center;overflow:hidden;border-radius:16px;pointer-events:none;user-select:none;\nbackground:linear-gradient(180deg,rgba(24,40,60,.97) 0%,rgba(12,22,36,.96) 55%,rgba(7,13,22,.96) 100%);\nbox-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22),inset 0 12px 24px -12px rgba(255,255,255,.22),0 0 26px var(--dlb-glow);\nfont-family:\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",\"Hiragino Sans GB\",sans-serif;\n-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}\n.dlb-bar{flex:0 0 auto;width:13px;align-self:stretch;margin:19% 0 19% 20px;border-radius:7px;\nbackground:linear-gradient(180deg,var(--dlb-accent-light),var(--dlb-accent));box-shadow:0 0 16px var(--dlb-glow)}\n.dlb-text{flex:1 1 auto;margin:0 26px 0 18px;font-weight:700;line-height:1;letter-spacing:.5px;white-space:nowrap;\ncolor:var(--dlb-ink);text-shadow:0 2px 8px rgba(0,0,0,.6)}\n`;\n\nfunction ensureStyle() {\n  if (typeof document === \"undefined\") return;\n  if (document.getElementById(STYLE_ID)) return;\n  const node = document.createElement(\"style\");\n  node.id = STYLE_ID;\n  node.textContent = STYLE_TEXT;\n  document.head.appendChild(node);\n}\n\nconst cssOf = (hex) => \"#\" + new THREE.Color(hex).getHexString();\nconst cssOfLerp = (hex, target, t) =>\n  \"#\" + new THREE.Color(hex).lerp(new THREE.Color(target), t).getHexString();\n\nfunction rgbaOf(hex, alpha) {\n  const c = new THREE.Color(hex);\n  const h = c.getHex();\n  return `rgba(${(h >> 16) & 255},${(h >> 8) & 255},${h & 255},${alpha})`;\n}\n\nfunction fitFontSize(text, maxWidth, maxHeight) {\n  const canvas = document.createElement(\"canvas\");\n  const ctx = canvas.getContext(\"2d\");\n  const base = 100;\n  ctx.font = `bold ${base}px \"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif`;\n  const raw = ctx.measureText(text).width;\n  const extra = Math.max(0, text.length - 1) * 0.5;\n  const byWidth = (maxWidth / Math.max(1, raw + extra)) * base;\n  return Math.max(10, Math.min(byWidth, maxHeight));\n}\n\nfunction clearRoot(root) {\n  const ud = root.userData;\n  if (ud.el && ud.el.parentNode) ud.el.parentNode.removeChild(ud.el);\n  ud.el = null;\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction build(root) {\n  const p = root.userData.p;\n  const ud = root.userData;\n  clearRoot(root);\n\n  const aspect = Math.max(0.1, Math.min(1, p.height / p.width));\n  const cardH = Math.max(24, Math.round(CARD_W * aspect));\n\n  ensureStyle();\n\n  // 零尺寸锚点：渲染器自带的 translate(-50%,-50%) 对 0 尺寸元素无效，\n  // 卡片在锚点内部自行居中，任何版本的 CSS3DRenderer 都不会偏移\n  const anchor = document.createElement(\"div\");\n  anchor.className = \"dlb-anchor\";\n  anchor.dataset.deviceLabel = \"1\";\n\n  const card = document.createElement(\"div\");\n  card.className = \"dlb\";\n  card.style.width = `${CARD_W}px`;\n  card.style.height = `${cardH}px`;\n  card.style.setProperty(\"--dlb-accent\", cssOf(p.color));\n  card.style.setProperty(\"--dlb-accent-light\", cssOfLerp(p.color, 0xffffff, 0.45));\n  card.style.setProperty(\"--dlb-glow\", rgbaOf(p.color, 0.55));\n  card.style.setProperty(\"--dlb-ink\", cssOf(p.textColor));\n\n  const bar = document.createElement(\"span\");\n  bar.className = \"dlb-bar\";\n  const textNode = document.createElement(\"span\");\n  textNode.className = \"dlb-text\";\n  textNode.textContent = String(p.text ?? \"\");\n\n  const innerW = CARD_W - 20 - 13 - 18 - 26;\n  textNode.style.fontSize = `${fitFontSize(textNode.textContent, innerW, cardH * 0.5)}px`;\n  card.append(bar, textNode);\n  anchor.appendChild(card);\n\n  const obj = new CSS3DObject(anchor);\n  obj.scale.setScalar(p.width / CARD_W);\n  root.add(obj);\n\n  ud.el = anchor;\n  ud.card = card;\n  ud.cssObj = obj;\n\n  // 隐藏钩子：每帧拿相机做 billboard\n  const hook = new THREE.Mesh(\n    new THREE.BoxGeometry(0.001, 0.001, 0.001),\n    new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false })\n  );\n  hook.frustumCulled = false;\n  const cameraQ = new THREE.Quaternion();\n  const parentQ = new THREE.Quaternion();\n  hook.onBeforeRender = (renderer, scene, camera) => {\n    if (!camera) return;\n    camera.getWorldQuaternion(cameraQ);\n    root.getWorldQuaternion(parentQ).invert();\n    obj.quaternion.copy(parentQ.multiply(cameraQ));\n  };\n  root.add(hook);\n\n  if (p.showLeader && p.leaderLength > 0) {\n    const top = -p.height / 2;\n    const line = new THREE.Line(\n      new THREE.BufferGeometry().setFromPoints([\n        new THREE.Vector3(0, top, 0),\n        new THREE.Vector3(0, top - p.leaderLength, 0),\n      ]),\n      new THREE.LineBasicMaterial({\n        color: new THREE.Color(p.color).lerp(new THREE.Color(0xffffff), 0.35),\n        transparent: true,\n        opacity: 0.55,\n        depthTest: false,\n      })\n    );\n    line.renderOrder = 997;\n    root.add(line);\n\n    const dot = new THREE.Mesh(\n      new THREE.SphereGeometry(Math.max(0.16, p.width * 0.008), 10, 8),\n      new THREE.MeshBasicMaterial({\n        color: new THREE.Color(p.color).lerp(new THREE.Color(0xffffff), 0.45),\n        transparent: true,\n        opacity: 0.85,\n        depthTest: false,\n      })\n    );\n    dot.position.set(0, top - p.leaderLength, 0);\n    dot.renderOrder = 997;\n    root.add(dot);\n  }\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"设备标签\";\n  root.userData.p = { ...initParams, ...(storage ?? {}) };\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!storage) return;\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) root.userData.p[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const p = root.userData.p;\n  return {\n    text: p.text,\n    color: p.color,\n    textColor: p.textColor,\n    width: p.width,\n    height: p.height,\n    showLeader: p.showLeader,\n    leaderLength: p.leaderLength,\n  };\n}\n\nexport default {\n  id: \"deviceLabel\",\n  name: \"设备标签\",\n  description: \"CSS3D 矢量设备标签：DOM 文字永不模糊，锚点精确居中对齐，自动正对相机\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "qrCard",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { CSS3DObject } from \"three/addons/renderers/CSS3DRenderer.js\";\n\nconst initParams = {\n  title: \"项目合作\",\n  subtitle: \"微信扫码 · z2586300277\",\n  imageUrl: \"https://z2586300277.github.io/3d-file-server/images/elegant.jpg\",\n  accentColor: 0x4fc3f7,\n  width: 16,\n  height: 22,\n  billboard: true,\n};\n\nconst meta = {\n  init: [\n    { key: \"title\", type: \"string\", label: \"标题\" },\n    { key: \"imageUrl\", type: \"string\", label: \"二维码图片地址\" },\n  ],\n  props: [\n    { key: \"userData.title\", type: \"string\", label: \"标题\" },\n    { key: \"userData.subtitle\", type: \"string\", label: \"副标题\" },\n    { key: \"userData.imageUrl\", type: \"string\", label: \"二维码图片地址\" },\n    { key: \"userData.accentColor\", type: \"color\", label: \"主色\" },\n    { key: \"userData.width\", type: \"number\", label: \"卡片宽度\", min: 2, max: 120, step: 0.5 },\n    { key: \"userData.height\", type: \"number\", label: \"卡片高度\", min: 2, max: 160, step: 0.5 },\n    { key: \"userData.billboard\", type: \"boolean\", label: \"始终朝向相机\" },\n  ],\n};\n\nconst CARD_W = 320;\nconst STYLE_ID = \"qrc-project-card-style\";\n\nconst STYLE_TEXT = `\n.qrc-anchor{width:0;height:0;margin:0;padding:0;transform-style:preserve-3d;pointer-events:none}\n.qrc{position:absolute;left:0;top:0;transform:translate(-50%,-50%);box-sizing:border-box;\ndisplay:flex;flex-direction:column;padding:16px;border-radius:22px;pointer-events:none;user-select:none;\nbackground:linear-gradient(165deg,rgba(26,42,62,.97) 0%,rgba(10,20,33,.97) 55%,rgba(6,12,20,.97) 100%);\nbox-shadow:inset 0 0 0 2px rgba(255,255,255,.16),inset 0 16px 30px -18px rgba(255,255,255,.28),0 0 42px var(--qrc-glow);\nfont-family:\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",\"Hiragino Sans GB\",sans-serif;\n-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}\n.qrc-head{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:10px;\nfont-weight:700;letter-spacing:3px;color:#fff;line-height:1.1}\n.qrc-head::before,.qrc-head::after{content:\"\";width:26px;height:2.5px;border-radius:2px;background:var(--qrc-accent)}\n.qrc-img{flex:1 1 auto;margin:12px 0;border-radius:16px;background:#fff;overflow:hidden;\ndisplay:flex;align-items:center;justify-content:center}\n.qrc-img img{width:100%;height:100%;object-fit:contain;display:block}\n.qrc-foot{flex:0 0 auto;text-align:center;color:var(--qrc-sub);letter-spacing:1.5px;line-height:1.3}\n`;\n\nfunction ensureStyle() {\n  if (typeof document === \"undefined\") return;\n  if (document.getElementById(STYLE_ID)) return;\n  const node = document.createElement(\"style\");\n  node.id = STYLE_ID;\n  node.textContent = STYLE_TEXT;\n  document.head.appendChild(node);\n}\n\nconst cssOf = (hex) => \"#\" + new THREE.Color(hex).getHexString();\nconst cssOfLerp = (hex, target, t) =>\n  \"#\" + new THREE.Color(hex).lerp(new THREE.Color(target), t).getHexString();\n\nfunction rgbaOf(hex, alpha) {\n  const h = new THREE.Color(hex).getHex();\n  return `rgba(${(h >> 16) & 255},${(h >> 8) & 255},${h & 255},${alpha})`;\n}\n\nfunction clearRoot(root) {\n  const ud = root.userData;\n  if (ud.el && ud.el.parentNode) ud.el.parentNode.removeChild(ud.el);\n  ud.el = null;\n  for (let i = root.children.length - 1; i >= 0; i -= 1) {\n    const child = root.children[i];\n    root.remove(child);\n    child.traverse((obj) => {\n      if (obj.geometry) obj.geometry.dispose();\n      const mats = obj.material ? (Array.isArray(obj.material) ? obj.material : [obj.material]) : [];\n      mats.forEach((m) => m.dispose());\n    });\n  }\n}\n\nfunction build(root) {\n  const ud = root.userData;\n  clearRoot(root);\n\n  const width = Math.max(1, ud.width);\n  const height = Math.max(1, ud.height);\n  const cardH = Math.round(CARD_W * (height / width));\n\n  ensureStyle();\n\n  const anchor = document.createElement(\"div\");\n  anchor.className = \"qrc-anchor\";\n  anchor.dataset.projectQr = \"1\";\n\n  const card = document.createElement(\"div\");\n  card.className = \"qrc\";\n  card.style.width = `${CARD_W}px`;\n  card.style.height = `${cardH}px`;\n  card.style.setProperty(\"--qrc-accent\", cssOf(ud.accentColor));\n  card.style.setProperty(\"--qrc-sub\", cssOfLerp(ud.accentColor, 0xffffff, 0.55));\n  card.style.setProperty(\"--qrc-glow\", rgbaOf(ud.accentColor, 0.5));\n\n  const head = document.createElement(\"div\");\n  head.className = \"qrc-head\";\n  head.textContent = String(ud.title ?? \"\");\n  head.style.fontSize = `${Math.max(16, Math.round(cardH * 0.085))}px`;\n\n  const imgBox = document.createElement(\"div\");\n  imgBox.className = \"qrc-img\";\n  const img = document.createElement(\"img\");\n  img.src = ud.imageUrl;\n  img.alt = String(ud.title ?? \"二维码\");\n  img.crossOrigin = \"anonymous\";\n  img.draggable = false;\n  imgBox.appendChild(img);\n\n  const foot = document.createElement(\"div\");\n  foot.className = \"qrc-foot\";\n  foot.textContent = String(ud.subtitle ?? \"\");\n  foot.style.fontSize = `${Math.max(10, Math.round(cardH * 0.045))}px`;\n\n  card.append(head, imgBox, foot);\n  anchor.appendChild(card);\n\n  const obj = new CSS3DObject(anchor);\n  obj.scale.setScalar(width / CARD_W);\n  root.add(obj);\n\n  ud.el = anchor;\n  ud.card = card;\n  ud.img = img;\n  ud.cssObj = obj;\n  ud.cameraQ = ud.cameraQ || new THREE.Quaternion();\n  ud.parentQ = ud.parentQ || new THREE.Quaternion();\n\n  // 不可见钩子：拿到每帧相机，做朝向相机\n  const hook = new THREE.Mesh(\n    new THREE.BoxGeometry(0.001, 0.001, 0.001),\n    new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false })\n  );\n  hook.frustumCulled = false;\n  const cq = ud.cameraQ;\n  const pq = ud.parentQ;\n  hook.onBeforeRender = (renderer, scene, camera) => {\n    if (!camera || !ud.billboard) return;\n    camera.getWorldQuaternion(cq);\n    root.getWorldQuaternion(pq).invert();\n    obj.quaternion.copy(pq.multiply(cq));\n  };\n  root.add(hook);\n}\n\nfunction create(storage) {\n  const data = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const root = new THREE.Group();\n  root.name = \"项目合作二维码\";\n  const ud = root.userData;\n  ud.title = data.title ?? initParams.title;\n  ud.subtitle = data.subtitle ?? initParams.subtitle;\n  ud.imageUrl = data.imageUrl ?? initParams.imageUrl;\n  ud.accentColor = data.accentColor ?? initParams.accentColor;\n  ud.width = data.width ?? initParams.width;\n  ud.height = data.height ?? initParams.height;\n  ud.billboard = data.billboard !== false;\n\n  [\"title\", \"subtitle\", \"imageUrl\", \"accentColor\", \"width\", \"height\", \"billboard\"].forEach((key) => {\n    let value = ud[key];\n    Object.defineProperty(ud, key, {\n      enumerable: true,\n      configurable: true,\n      get() {\n        return value;\n      },\n      set(next) {\n        if (next === undefined || next === value) return;\n        value = next;\n        ud[key] = next;\n        build(root);\n      },\n    });\n  });\n\n  build(root);\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const ud = root.userData;\n  storage ??= {};\n  Object.keys(initParams).forEach((key) => {\n    if (storage[key] !== undefined) ud[key] = storage[key];\n  });\n  build(root);\n}\n\nfunction getStorage(root) {\n  const ud = root.userData;\n  return {\n    title: ud.title,\n    subtitle: ud.subtitle,\n    imageUrl: ud.imageUrl,\n    accentColor: ud.accentColor,\n    width: ud.width,\n    height: ud.height,\n    billboard: ud.billboard,\n  };\n}\n\nexport default {\n  id: \"qrCard\",\n  name: \"项目合作二维码\",\n  description: \"CSS3D 项目合作卡片：标题 + 微信二维码原图 + 联系方式，始终正对相机，扫码清晰\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "type": "script",
+      "id": "a3fe3104-16ce-4bb4-86a7-5f26c431b849",
+      "code": "// 变电站路线漫游：相机沿站内环形道路自动巡游，视角始终朝向站内设备。\n// 快捷键：R 暂停/继续，] 加速，[ 减速，0 复位到起点。\n// 默认加载后自动开始，可直接叠加在编辑器的实时预览中运行。\n\nconst ROUTE = [\n  [-118, -108],\n  [118, -108],\n  [118, 108],\n  [-118, 108],\n];\n\nconst VIEW = {\n  back: 46, // 相机在漫游点后方距离\n  height: 62, // 相机高度\n  ahead: 30, // 注视点在漫游点前方距离\n  lookY: 4,\n};\n\nconst state = {\n  camera: null,\n  controls: null,\n  s: 0,\n  speed: 24,\n  running: true,\n  lastTime: 0,\n  look: null,\n  raf: 0,\n  keyHandler: null,\n};\n\nfunction routeLength() {\n  let total = 0;\n  for (let i = 0; i < ROUTE.length; i += 1) {\n    const a = ROUTE[i];\n    const b = ROUTE[(i + 1) % ROUTE.length];\n    total += Math.hypot(b[0] - a[0], b[1] - a[1]);\n  }\n  return total;\n}\n\nfunction sampleRoute(s) {\n  const total = routeLength();\n  let d = ((s % total) + total) % total;\n  for (let i = 0; i < ROUTE.length; i += 1) {\n    const a = ROUTE[i];\n    const b = ROUTE[(i + 1) % ROUTE.length];\n    const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n    if (d <= len) {\n      const k = d / len;\n      return {\n        x: a[0] + (b[0] - a[0]) * k,\n        z: a[1] + (b[1] - a[1]) * k,\n        dx: (b[0] - a[0]) / len,\n        dz: (b[1] - a[1]) / len,\n      };\n    }\n    d -= len;\n  }\n  return { x: ROUTE[0][0], z: ROUTE[0][1], dx: 1, dz: 0 };\n}\n\nfunction resolveTargets(context) {\n  const candidates = [context, context && context.editor, context && context.host, context && context.viewer];\n  let camera = null;\n  let controls = null;\n  candidates.forEach((item) => {\n    if (!item) return;\n    if (!camera) {\n      camera =\n        item.camera ||\n        item.activeCamera ||\n        (typeof item.getCamera === \"function\" ? item.getCamera() : null) ||\n        (item.viewer && item.viewer.camera) ||\n        null;\n    }\n    if (!controls) {\n      controls =\n        item.controls ||\n        item.orbitControls ||\n        (typeof item.getControls === \"function\" ? item.getControls() : null) ||\n        (item.viewer && item.viewer.controls) ||\n        null;\n    }\n  });\n  return { camera, controls };\n}\n\nfunction applyView(dt, force) {\n  if (!state.camera) return;\n  const p = sampleRoute(state.s);\n  const camX = p.x - p.dx * VIEW.back;\n  const camZ = p.z - p.dz * VIEW.back;\n  state.camera.position.set(camX, VIEW.height, camZ);\n\n  const tx = p.x + p.dx * VIEW.ahead;\n  const tz = p.z + p.dz * VIEW.ahead;\n  if (!state.look) state.look = { x: tx, y: VIEW.lookY, z: tz };\n  const k = force ? 1 : Math.min(1, dt * 3.2);\n  state.look.x += (tx - state.look.x) * k;\n  state.look.y += (VIEW.lookY - state.look.y) * k;\n  state.look.z += (tz - state.look.z) * k;\n\n  const controls = state.controls;\n  if (controls && controls.target && typeof controls.target.set === \"function\") {\n    controls.target.set(state.look.x, state.look.y, state.look.z);\n    if (typeof controls.update === \"function\" && !state.running) controls.update();\n  } else if (typeof state.camera.lookAt === \"function\") {\n    state.camera.lookAt(state.look.x, state.look.y, state.look.z);\n  }\n}\n\nfunction tick() {\n  const now = performance.now();\n  if (!state.lastTime) {\n    state.lastTime = now;\n    return;\n  }\n  let dt = (now - state.lastTime) / 1000;\n  state.lastTime = now;\n  if (!(dt > 0)) return;\n  if (dt > 0.25) dt = 0.25;\n  if (!state.running || !state.camera) return;\n  state.s += state.speed * dt;\n  applyView(dt, false);\n}\n\nfunction loop() {\n  tick();\n  state.raf = requestAnimationFrame(loop);\n}\n\nfunction bindKeys() {\n  if (typeof document === \"undefined\" || state.keyHandler) return;\n  state.keyHandler = (event) => {\n    const key = (event.key || \"\").toLowerCase();\n    if (key === \"r\") {\n      state.running = !state.running;\n      state.lastTime = 0;\n      if (state.running) applyView(0.016, true);\n    } else if (key === \"]\") {\n      state.speed = Math.min(120, state.speed + 6);\n    } else if (key === \"[\") {\n      state.speed = Math.max(4, state.speed - 6);\n    } else if (key === \"0\") {\n      state.s = 0;\n      state.look = null;\n      applyView(0.016, true);\n    }\n  };\n  document.addEventListener(\"keydown\", state.keyHandler);\n}\n\nfunction start(context) {\n  const targets = resolveTargets(context);\n  state.camera = targets.camera;\n  state.controls = targets.controls;\n  state.s = 0;\n  state.look = null;\n  state.lastTime = 0;\n  bindKeys();\n  applyView(0.016, true);\n  if (!state.raf) state.raf = requestAnimationFrame(loop);\n  if (!state.camera) console.warn(\"[变电站路线漫游] 未找到相机对象，请在预览中检查宿主注入对象\");\n}\n\nfunction stop() {\n  if (state.raf) cancelAnimationFrame(state.raf);\n  state.raf = 0;\n  if (state.keyHandler && typeof document !== \"undefined\") {\n    document.removeEventListener(\"keydown\", state.keyHandler);\n  }\n  state.keyHandler = null;\n  state.lastTime = 0;\n}\n\nexport function onLoad(context) {\n  start(context);\n}\n\nexport function update() {\n  tick();\n}\n\nexport const onUpdate = update;\n\nexport function onUnload() {\n  stop();\n}\n\nexport const destroy = onUnload;\n\nexport const roam = {\n  start,\n  stop,\n  play() {\n    state.running = true;\n    state.lastTime = 0;\n    applyView(0.016, true);\n  },\n  pause() {\n    state.running = false;\n  },\n  toggle() {\n    state.running = !state.running;\n    state.lastTime = 0;\n    if (state.running) applyView(0.016, true);\n  },\n  setSpeed(value) {\n    state.speed = Math.min(120, Math.max(4, Number(value) || 24));\n  },\n  reset() {\n    state.s = 0;\n    state.look = null;\n    applyView(0.016, true);\n  },\n};\n\nexport default {\n  name: \"变电站路线漫游\",\n  description: \"沿站内环形道路自动巡游，R 暂停/继续，[ 与 ] 调整速度\",\n  onLoad,\n  onUpdate,\n  onUnload,\n  roam,\n};\n"
+    }
+  ]
+}

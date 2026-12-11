@@ -1,5 +1,23 @@
 [
   {
+    "id": "gangkou",
+    "name": "港口",
+    "description": "",
+    "cover": "/scenes/cover/gangkou.webp",
+    "url": "/scenes/json/gangkou.json",
+    "created_at": "2026-12-11 20:02:18",
+    "updated_at": "2026-12-11 20:02:18"
+  },
+  {
+    "id": "dianchang",
+    "name": "电厂",
+    "description": "",
+    "cover": "/scenes/cover/dianchang.webp",
+    "url": "/scenes/json/dianchang.json",
+    "created_at": "2026-12-11 19:36:04",
+    "updated_at": "2026-12-11 19:36:04"
+  },
+  {
     "id": "keting",
     "name": "客厅",
     "description": "",
