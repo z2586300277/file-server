@@ -4,6 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>编辑器管理</title>
+    <script src="https://z2586300277.github.io/js/three_editor_improt_v1.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8697430839896878" crossorigin="anonymous"></script> 
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LKJQBJNGVF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LKJQBJNGVF');
+  </script>
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?85aef82369b0fe002f0e62a775344e89";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 16px; max-width: 1100px; margin: 0 auto; }
@@ -29,6 +48,9 @@
         .drop:hover, .drop.over, .drop.paste { border-color: #2563eb; background: #182033; }
         .drop b, .drop .paste-btn { position: relative; z-index: 1; flex: none; cursor: pointer; }
         .drop .paste-btn { padding: 6px 10px; font-size: 13px; }
+        .checkline { display: flex; align-items: center; gap: 6px; margin: -2px 0 8px; font-size: 13px; color: #ccc; cursor: pointer; }
+        .checkline input { width: auto; }
+        #furls.single { min-height: 42px; height: 42px; }
         .compress { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
         .compress label { display: flex; align-items: center; gap: 6px; margin: 0; cursor: pointer; color: #ccc; }
         .compress input[type="checkbox"] { width: auto; }
@@ -114,12 +136,13 @@
                     <input id="fassetcoverfile" type="file" accept="image/*">
                     <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
                 </div>
-                <label>文件 <span class="muted">可多选。也可以在下面直接填已有地址，一行一个</span></label>
+                <label>文件 <span class="muted">截图请用上面的封面。这里只放文件本身，也可以直接填地址</span></label>
+                <label class="checkline"><input id="multi-url" type="checkbox"> 多个文件</label>
                 <div class="drop">
                     <b>选择文件</b>
                     <button type="button" class="paste-btn">Ctrl+V</button>
-                    <span id="ffile-name">可多选，或拖到这里</span>
-                    <input id="ffile" type="file" multiple>
+                    <span id="ffile-name">或拖到这里</span>
+                    <input id="ffile" type="file">
                     <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
                 </div>
                 <textarea id="furls" placeholder="https://... 或 /assets/model/skybox0.glb"></textarea>
@@ -174,7 +197,7 @@ const MASTER_KEY = 'file_server_key_z2586300277';
 const ENC_PASS = 'aFreRsqn0xRLXiiHGI86gVHeavMaCSONrPJGO/+AXXmwovzL6vv7bX3D1x+D';
 const GITHUB_REPO = 'z2586300277/file-server';
 const BRANCH = 'main';
-// 文件 editor-assets.json → 上传到 assets/{类型}/ ，url 一个是字符串、多个是数组，也可直接填地址
+// 文件 editor-assets.json → 上传到 assets/{类型}/ ，url 平常是一个字符串。勾选多个文件才是数组，也可直接填地址
 // 列表 editor-scenes.json → 场景 JSON 在 scenes/json/ ，封面在 scenes/cover/ ，也可直接填地址
 
 const enc = new TextEncoder(), dec = new TextDecoder();
@@ -273,7 +296,7 @@ const NOTES = {
 // name       名称，如 skybox0
 // type       类型：component / effect / script / model / texture / video / json / sky，也可自定义
 // cover      封面，如 /assets/cover/skybox0.webp ，也可填 https://... ，没有则空字符串
-// url        一个文件是字符串，如 /assets/model/skybox0.glb ；多个是数组，如 /assets/sky/skybox0-1.jpg 。也可填 https://...
+// url        文件地址，平常一个字符串，如 /assets/model/fox.glb 。勾选多个文件才是数组，如天空盒六面。也可填 https://...
 // created_at 创建时间，如 2026-10-08 09:28:19
 `,
     scenes: `// id          标识，如 room
@@ -332,6 +355,18 @@ const dropFileId = list => list.map(row => {
     const { file_id, ...rest } = row;
     return rest;
 });
+function normalizeAsset(row) {
+    const urls = urlsOf(row);
+    const files = urls.filter(url => !isImg(url));
+    const pics = urls.filter(isImg);
+    if (files.length !== 1 || !pics.length) return row;
+    return { ...row, cover: row.cover || pics[0], url: files[0] };
+}
+function tidyAssets(list) {
+    const raw = dropFileId(list);
+    const rows = raw.map(normalizeAsset);
+    return { rows, changed: JSON.stringify(raw) !== JSON.stringify(rows) };
+}
 const rows = () => tab === 'assets' ? assets : scenes;
 
 const formOpen = () => !$('view-form').classList.contains('hidden');
@@ -344,7 +379,7 @@ function paintSync() {
 function render() {
     paintSync();
     $('rule').textContent = (tab === 'assets'
-        ? 'editor-assets.json ：文件在 assets/{类型}/ ，一个 url 是字符串，多个是数组'
+        ? 'editor-assets.json ：文件在 assets/{类型}/ ，url 平常是一个字符串，勾选多个文件才是数组'
         : 'editor-scenes.json ：场景 JSON 在 scenes/json/ ，封面在 scenes/cover/')
         + '。先改本地，再点同步一次提交';
     $('notes').textContent = NOTES[tab].trim();
@@ -505,7 +540,7 @@ async function remember() {
 }
 const FILE_HINTS = {
     fassetcoverfile: '或拖到这里，可空',
-    ffile: '可多选，或拖到这里',
+    ffile: '或拖到这里',
     fcover: '或拖到这里，可空',
     fscene: '或拖到这里',
 };
@@ -664,6 +699,14 @@ function paintFile(id) {
 function paintFiles() {
     for (const id of Object.keys(FILE_HINTS)) paintFile(id);
 }
+function applyMulti() {
+    const on = $('multi-url').checked;
+    $('ffile').multiple = on;
+    FILE_HINTS.ffile = on ? '可多选，或拖到这里' : '或拖到这里';
+    $('furls').placeholder = on ? '一行一个地址，例如天空盒的六张图' : 'https://... 或 /assets/model/fox.glb';
+    $('furls').classList.toggle('single', !on);
+    paintFile('ffile');
+}
 function markPaste(input) {
     document.querySelectorAll('.drop.paste').forEach(item => item.classList.remove('paste'));
     input.closest('.drop').classList.add('paste');
@@ -711,6 +754,8 @@ function showForm(id) {
     $('ffile').value = '';
     $('furls').value = tab === 'assets' && row ? urlsOf(row).join('\n') : '';
     if (tab === 'assets') {
+        $('multi-url').checked = !!(row && Array.isArray(row.url) && urlsOf(row).length > 1);
+        applyMulti();
         fillTypes(row ? row.type : '');
         $('fassetcover').value = row ? (row.cover || '') : '';
         $('fassetcoverfile').value = '';
@@ -749,24 +794,31 @@ async function save(opts = {}) {
         if (tab === 'assets') {
             const type = chosenType();
             if (!type) return msg('请选择或填写类型'), false;
+            const multi = $('multi-url').checked;
             const picked = [...$('ffile').files];
-            const urls = [];
+            const typed = [];
             for (const item of $('furls').value.split(/\n/).map((line) => line.trim()).filter(Boolean)) {
-                if (!urls.includes(item)) urls.push(item);
+                if (!typed.includes(item)) typed.push(item);
             }
-            if (!picked.length && !urls.length) return msg('请上传文件或填写 url'), false;
+            let urls = multi ? typed.slice() : (typed[0] ? [typed[0]] : []);
+            const files = multi ? picked : picked.slice(0, 1);
+            let coverShot = null;
+            if (!multi && files[0] && isImg(files[0].name) && urls[0] && !isImg(urls[0])) {
+                coverShot = files.shift();
+            } else if (files.length && !multi) urls = [];
+            if (!files.length && !urls.length) return msg('请上传文件或填写 url'), false;
             const assetDir = `assets/${typeDir(type)}`;
             let index = nextIndex(urls, id, assetDir);
             const bareTaken = urls.some(item => new RegExp(`^/${reEsc(assetDir)}/${reEsc(id)}\\.[a-z0-9]+$`, 'i').test(item));
-            for (const raw of picked) {
+            for (const raw of files) {
                 const file = await readyFile(raw);
                 if (!file) return false;
-                const saved = uploadUrl(id, file.name, assetDir, bareTaken || picked.length > 1 ? index++ : 0);
+                const saved = uploadUrl(id, file.name, assetDir, bareTaken || files.length > 1 ? index++ : 0);
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
                 if (!urls.includes(saved.url)) urls.push(saved.url);
             }
-            const coverFile = $('fassetcoverfile').files[0];
             let cover = $('fassetcover').value.trim();
+            const coverFile = $('fassetcoverfile').files[0] || (!cover ? coverShot : null);
             if (coverFile) {
                 const file = await readyFile(coverFile);
                 if (!file) return false;
@@ -876,22 +928,26 @@ async function load(fromRemote) {
         if (!fromRemote) {
             const draft = await draftGet().catch(() => null);
             if (draft?.dirty && Array.isArray(draft.assets) && Array.isArray(draft.scenes)) {
-                assets = dropFileId(draft.assets);
+                const tidied = tidyAssets(draft.assets);
+                assets = tidied.rows;
                 scenes = draft.scenes;
                 pending = Array.isArray(draft.pending) ? draft.pending : [];
                 dirty = true;
+                if (tidied.changed) await remember();
                 render();
-                msg('已恢复未同步的本地修改', true);
+                msg(tidied.changed ? '截图已从文件地址拆到封面，同步后才会写到 GitHub' : '已恢复未同步的本地修改', true);
                 return;
             }
         }
-        assets = dropFileId(await readDoc('editor-assets.json'));
+        const tidied = tidyAssets(await readDoc('editor-assets.json'));
+        assets = tidied.rows;
         scenes = await readDoc('editor-scenes.json');
         pending = [];
         dirty = false;
         await draftClear();
+        if (tidied.changed) await remember();
         render();
-        msg('');
+        msg(tidied.changed ? '截图已从文件地址拆到封面，同步后才会写到 GitHub' : '');
     } catch (e) { msg(e.message); }
 }
 
@@ -925,6 +981,7 @@ $('ftype').onchange = () => {
     if (custom) $('ftype-new').focus();
 };
 $('ftype-new').oninput = () => { typeTouched = true; };
+$('multi-url').onchange = applyMulti;
 $('compress-on').onchange = () => {
     const on = $('compress-on').checked;
     $('compress-kb').disabled = !on;

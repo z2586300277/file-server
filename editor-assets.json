@@ -3,99 +3,72 @@
     "id": "sushe",
     "name": "宿舍",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/sushe.glb",
-      "/assets/model/sushe.webp"
-    ],
+    "cover": "/assets/model/sushe.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/sushe.glb",
     "created_at": "2026-12-12 12:16:51"
   },
   {
     "id": "mirror",
     "name": "镜面",
     "type": "component",
-    "cover": "",
-    "url": [
-      "/assets/component/mirror.js",
-      "/assets/component/mirror-1.webp"
-    ],
+    "cover": "/assets/component/mirror-1.webp",
+    "url": "/assets/component/mirror.js",
     "created_at": "2026-12-07 14:18:43"
   },
   {
     "id": "shibing",
     "name": "士兵",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/files/model/Soldier.glb",
-      "/assets/model/shibing.webp"
-    ],
+    "cover": "/assets/model/shibing.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/files/model/Soldier.glb",
     "created_at": "2026-12-09 10:14:35"
   },
   {
     "id": "shangqu",
     "name": "商区",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/shop.glb",
-      "/assets/model/shangqu.webp"
-    ],
+    "cover": "/assets/model/shangqu.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/shop.glb",
     "created_at": "2026-12-09 10:15:34"
   },
   {
     "id": "zhiwu",
     "name": "植物",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/glb/plant.glb",
-      "/assets/model/zhiwu.webp"
-    ],
+    "cover": "/assets/model/zhiwu.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/glb/plant.glb",
     "created_at": "2026-12-09 10:15:17"
   },
   {
     "id": "xiandaichengshi",
     "name": "现代城市",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/modern_city.glb",
-      "/assets/model/xiandaichengshi.webp"
-    ],
+    "cover": "/assets/model/xiandaichengshi.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/modern_city.glb",
     "created_at": "2026-12-09 10:15:57"
   },
   {
     "id": "wajueji",
     "name": "挖掘机",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/glb/wajueji.glb",
-      "/assets/model/wajueji.webp"
-    ],
+    "cover": "/assets/model/wajueji.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/glb/wajueji.glb",
     "created_at": "2026-12-09 10:16:19"
   },
   {
     "id": "plane",
     "name": "飞机",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/glb/plane.glb",
-      "/assets/model/plane.webp"
-    ],
+    "cover": "/assets/model/plane.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/glb/plane.glb",
     "created_at": "2026-12-09 10:14:54"
   },
   {
     "id": "xiaomuwu",
     "name": "小木屋",
     "type": "model",
-    "cover": "",
-    "url": [
-      "https://z2586300277.github.io/3d-file-server/models/room/small_wood_house.glb",
-      "/assets/model/xiaomuwu.webp"
-    ],
+    "cover": "/assets/model/xiaomuwu.webp",
+    "url": "https://z2586300277.github.io/3d-file-server/models/room/small_wood_house.glb",
     "created_at": "2026-12-09 10:13:39"
   },
   {
