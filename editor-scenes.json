@@ -1,5 +1,14 @@
 [
   {
+    "id": "city",
+    "name": "城市",
+    "description": "",
+    "cover": "/scenes/cover/city.webp",
+    "url": "/scenes/json/city.json",
+    "created_at": "2026-12-12 22:30:45",
+    "updated_at": "2026-12-12 22:30:45"
+  },
+  {
     "id": "nongchang",
     "name": "农场",
     "description": "",
