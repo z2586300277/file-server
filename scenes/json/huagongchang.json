@@ -1,0 +1,716 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "fog": {
+      "name": "",
+      "type": "exp2",
+      "density": 0.0026,
+      "color": 2768210
+    },
+    "environmentEnabled": true
+  },
+  "camera": {
+    "fov": 45,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": 104.24802275182127,
+      "y": 109.67522329695979,
+      "z": 170.66261267157603
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 2768210,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 0.25,
+    "enableDamping": true,
+    "dampingFactor": 0.06,
+    "minDistance": 30,
+    "maxDistance": 700,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 1.48,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 12.22753935003512,
+      "y": 1.7459965350421354,
+      "z": -3.3362620349345034
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "cyberBloom",
+        "enabled": true,
+        "strength": 0,
+        "radius": 0.29000000000000004,
+        "threshold": 1
+      },
+      {
+        "id": "cyberGrade",
+        "enabled": true,
+        "vignette": 0.5,
+        "aberration": 0.06,
+        "scanline": 0.02,
+        "grain": 0.03,
+        "tintColor": 14739439
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": false,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "环境光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 9414856,
+        "intensity": 0.3
+      },
+      {
+        "name": "主光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": true,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 150,
+          "y": 130,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 16767400,
+        "intensity": 3.2,
+        "shadow": {
+          "bias": -0.0006,
+          "radius": 2.5,
+          "mapSize": {
+            "x": 2048,
+            "y": 2048
+          },
+          "normalBias": 0.08,
+          "camera": {
+            "near": 1,
+            "far": 620,
+            "left": -140,
+            "right": 140,
+            "top": 140,
+            "bottom": -140
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "skyDome": [
+      {
+        "name": "天空环境",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "zenith": 330010,
+        "horizon": 4020342,
+        "sunColor": 16761994,
+        "sunHeight": 0.3,
+        "starStrength": 0.55
+      }
+    ],
+    "hudLabel": [
+      {
+        "name": "设备标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "tagScale": 1,
+        "tagOpacity": 1
+      }
+    ],
+    "agvFleet": [
+      {
+        "name": "AGV 车队",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "speed": 1,
+        "color": 7327999
+      }
+    ],
+    "holoPanel": [
+      {
+        "name": "面板·设备负载",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -72,
+          "y": 30,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "title": "设备负载",
+        "unit": "%",
+        "size": 5.5,
+        "color": 3666175
+      },
+      {
+        "name": "面板·能耗监测",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 24,
+          "y": 34,
+          "z": -6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "title": "能耗监测",
+        "unit": "kW",
+        "size": 5.5,
+        "color": 16723349
+      }
+    ],
+    "cyberGridFloor": [
+      {
+        "name": "工程地坪",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "timeScale": 1,
+        "gridStrength": 0.45,
+        "colorA": 8378111
+      }
+    ],
+    "brandGate": [
+      {
+        "name": "厂区标识",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "brandText": "CIYUAN 3D",
+        "glow": 3
+      }
+    ],
+    "robotArm": [
+      {
+        "name": "机械臂 A",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -16,
+          "y": 0,
+          "z": 16
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "speed": 1,
+        "phase": 0,
+        "colorA": 16754219,
+        "colorB": 3535103
+      },
+      {
+        "name": "机械臂 B",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 20,
+          "y": 0,
+          "z": 12
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2.6,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "speed": 1,
+        "phase": 0,
+        "colorA": 16754219,
+        "colorB": 3535103
+      }
+    ],
+    "siteGreenery": [
+      {
+        "name": "厂区绿化",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "fence": true
+      }
+    ],
+    "cyberFactory": [
+      {
+        "name": "工业厂区",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "animSpeed": 1,
+        "windowLight": 0.6
+      }
+    ],
+    "controlCenter": [
+      {
+        "name": "数据控制中心",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 30,
+          "y": 0,
+          "z": 72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "spin": 1,
+        "color": 7327999
+      }
+    ],
+    "brandShowcase": [
+      {
+        "name": "品牌展示墙",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 85,
+          "y": 0,
+          "z": -70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.314,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1.6,
+          "y": 1.6,
+          "z": 1.6
+        },
+        "layers": 1,
+        "interval": 5,
+        "brightness": 1.15,
+        "brandText": "CIYUAN 3D"
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "skyDome",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.zenith\", type: \"color\", label: \"天顶色\" },\n    { key: \"userData.horizon\", type: \"color\", label: \"地平线色\" },\n    { key: \"userData.sunColor\", type: \"color\", label: \"太阳色\" },\n    { key: \"userData.sunHeight\", type: \"number\", label: \"太阳高度\", min: 0, max: 1, step: 0.01 },\n    { key: \"userData.starStrength\", type: \"number\", label: \"星空强度\", min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction create() {\n  const root = new THREE.Group();\n  root.name = \"天空环境\";\n\n  const mat = new THREE.ShaderMaterial({\n    side: THREE.BackSide,\n    depthWrite: false,\n    uniforms: {\n      uZenith: { value: new THREE.Color(0x05091a) },\n      uHorizon: { value: new THREE.Color(0x3d5876) },\n      uSunColor: { value: new THREE.Color(0xffc48a) },\n      uSunDir: { value: new THREE.Vector3(0.62, 0.30, 0.56).normalize() },\n      uStars: { value: 0.55 },\n      uTime: { value: 0 },\n    },\n    vertexShader: `\n      varying vec3 vDir;\n      void main() {\n        vDir = normalize(position);\n        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);\n      }\n    `,\n    fragmentShader: `\n      uniform vec3 uZenith;\n      uniform vec3 uHorizon;\n      uniform vec3 uSunColor;\n      uniform vec3 uSunDir;\n      uniform float uStars;\n      uniform float uTime;\n      varying vec3 vDir;\n\n      float hash(vec3 p) {\n        p = fract(p * 0.3183099 + vec3(0.71, 0.113, 0.419));\n        p *= 17.0;\n        return fract(p.x * p.y * p.z * (p.x + p.y + p.z));\n      }\n\n      void main() {\n        vec3 dir = normalize(vDir);\n        float h = dir.y;\n\n        float t = pow(clamp(h, 0.0, 1.0), 0.42);\n        vec3 col = mix(uHorizon, uZenith, t);\n\n        // 地平线以下压暗\n        col = mix(col, uHorizon * 0.22, clamp(-h * 4.0, 0.0, 1.0));\n\n        // 地平线附近的暖色带\n        float band = exp(-abs(h) * 14.0) * 0.55;\n        col += uSunColor * band * 0.5;\n\n        // 太阳光晕\n        float d = max(dot(dir, normalize(uSunDir)), 0.0);\n        col += uSunColor * (pow(d, 90.0) * 2.4 + pow(d, 8.0) * 0.35);\n\n        // 星空\n        vec3 gp = floor(dir * 260.0);\n        float s = hash(gp);\n        float star = smoothstep(0.9975, 1.0, s) * clamp(h * 2.6, 0.0, 1.0);\n        star *= 0.55 + 0.45 * sin(uTime * 2.0 + s * 90.0);\n        col += vec3(0.85, 0.92, 1.0) * star * uStars * 1.6;\n\n        gl_FragColor = vec4(col, 1.0);\n      }\n    `,\n  });\n\n  const sky = new THREE.Mesh(new THREE.SphereGeometry(1500, 48, 32), mat);\n  sky.renderOrder = -1000;\n  sky.frustumCulled = false;\n  root.add(sky);\n\n  root.__fx = { mat, sky };\n  root.userData.zenith = 0x05091a;\n  root.userData.horizon = 0x3d5876;\n  root.userData.sunColor = 0xffc48a;\n  root.userData.sunHeight = 0.3;\n  root.userData.starStrength = 0.55;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const u = root.__fx.mat.uniforms;\n  if (storage.zenith !== undefined) {\n    root.userData.zenith = storage.zenith;\n    u.uZenith.value.set(storage.zenith);\n  }\n  if (storage.horizon !== undefined) {\n    root.userData.horizon = storage.horizon;\n    u.uHorizon.value.set(storage.horizon);\n  }\n  if (storage.sunColor !== undefined) {\n    root.userData.sunColor = storage.sunColor;\n    u.uSunColor.value.set(storage.sunColor);\n  }\n  if (storage.sunHeight !== undefined) {\n    root.userData.sunHeight = storage.sunHeight;\n    const y = Math.max(0.02, storage.sunHeight);\n    u.uSunDir.value.set(0.62, y, 0.56).normalize();\n  }\n  if (storage.starStrength !== undefined) {\n    root.userData.starStrength = storage.starStrength;\n    u.uStars.value = storage.starStrength;\n  }\n}\n\nfunction getStorage(root) {\n  return {\n    zenith: root.userData.zenith,\n    horizon: root.userData.horizon,\n    sunColor: root.userData.sunColor,\n    sunHeight: root.userData.sunHeight,\n    starStrength: root.userData.starStrength,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  root.__fx.mat.uniforms.uTime.value = elapsed;\n}\n\nexport default {\n  id: \"skyDome\",\n  name: \"天空环境\",\n  description: \"渐变天空、太阳光晕与星空\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "hudLabel",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.tagScale\", type: \"number\", label: \"标签缩放\", min: 0.5, max: 2.5, step: 0.05 },\n    { key: \"userData.tagOpacity\", type: \"number\", label: \"透明度\", min: 0.2, max: 1, step: 0.01 },\n  ],\n};\n\nconst LABELS = [\n  { title: \"1# 主厂房\", sub: \"运行中 · 产能 92%\", pos: [-42, 20, -26], status: \"ok\" },\n  { title: \"2# 装配车间\", sub: \"运行中 · 负载 78%\", pos: [-44, 16, 8], status: \"ok\" },\n  { title: \"冷却塔 A\", sub: \"水温 32℃ · 正常\", pos: [58, 42, -30], status: \"ok\" },\n  { title: \"烟囱 1#\", sub: \"排放达标\", pos: [34, 50, -64], status: \"ok\" },\n  { title: \"储罐区\", sub: \"液位 68% · 3 台\", pos: [78, 20, 2], status: \"warn\" },\n  { title: \"物流堆场\", sub: \"在库 128 箱\", pos: [-54, 24, 78], status: \"ok\" },\n  { title: \"数据中心\", sub: \"实时同步\", pos: [30, 46, 72], status: \"ok\" },\n  { title: \"变电站\", sub: \"110kV · 41%\", pos: [74, 14, -60], status: \"ok\" },\n];\n\nfunction findCamera(obj) {\n  let node = obj;\n  while (node.parent) node = node.parent;\n  let cam = null;\n  node.traverse((o) => {\n    if (!cam && o.isPerspectiveCamera) cam = o;\n  });\n  return cam;\n}\n\nconst STYLE_ID = \"ciyuan-device-tag-style\";\n\nfunction injectStyle() {\n  if (document.getElementById(STYLE_ID)) return;\n  const s = document.createElement(\"style\");\n  s.id = STYLE_ID;\n  /* 关键：不使用 will-change: transform，避免 Chrome 提前栅格化合成层后缩放导致文字发虚 */\n  s.textContent = `\n    .cy-tag {\n      position: fixed;\n      left: 0; top: 0;\n      pointer-events: none;\n      z-index: 15;\n      transform-origin: 50% 100%;\n      font-family: \"PingFang SC\", \"Microsoft YaHei\", Arial, sans-serif;\n      text-rendering: geometricPrecision;\n      -webkit-font-smoothing: antialiased;\n      backface-visibility: hidden;\n    }\n    .cy-tag-box {\n      background: rgba(4, 18, 30, 0.9);\n      border: 1px solid rgba(79, 216, 255, 0.7);\n      border-left: 3px solid #4fd8ff;\n      border-radius: 4px;\n      padding: 5px 11px 6px 10px;\n      box-shadow: 0 0 14px rgba(79, 216, 255, 0.28);\n      white-space: nowrap;\n    }\n    .cy-tag-box.warn {\n      border-color: rgba(255, 198, 92, 0.75);\n      border-left-color: #ffc65c;\n      box-shadow: 0 0 14px rgba(255, 198, 92, 0.3);\n    }\n    .cy-tag-title {\n      display: flex;\n      align-items: center;\n      gap: 6px;\n      font-size: 13px;\n      font-weight: 700;\n      color: #ffffff;\n      letter-spacing: 0.3px;\n      line-height: 1.2;\n    }\n    .cy-tag-dot {\n      width: 6px; height: 6px;\n      border-radius: 50%;\n      background: #4ff0a0;\n      box-shadow: 0 0 8px #4ff0a0;\n      flex: 0 0 auto;\n    }\n    .cy-tag-box.warn .cy-tag-dot {\n      background: #ffc65c;\n      box-shadow: 0 0 8px #ffc65c;\n    }\n    .cy-tag-sub {\n      font-size: 11px;\n      color: #7fd6ff;\n      margin-top: 2px;\n      line-height: 1.2;\n    }\n    .cy-tag-box.warn .cy-tag-sub {\n      color: #ffd08a;\n    }\n    .cy-tag-stem {\n      width: 1px;\n      height: 14px;\n      margin: 0 auto;\n      background: linear-gradient(180deg, rgba(79,216,255,0.8), rgba(79,216,255,0));\n    }\n  `;\n  document.head.appendChild(s);\n}\n\nfunction buildTag(item) {\n  const el = document.createElement(\"div\");\n  el.className = \"cy-tag\";\n\n  const box = document.createElement(\"div\");\n  box.className = \"cy-tag-box\" + (item.status === \"warn\" ? \" warn\" : \"\");\n\n  const title = document.createElement(\"div\");\n  title.className = \"cy-tag-title\";\n  const dot = document.createElement(\"span\");\n  dot.className = \"cy-tag-dot\";\n  const txt = document.createElement(\"span\");\n  txt.textContent = item.title;\n  title.appendChild(dot);\n  title.appendChild(txt);\n  box.appendChild(title);\n\n  const sub = document.createElement(\"div\");\n  sub.className = \"cy-tag-sub\";\n  sub.textContent = item.sub;\n  box.appendChild(sub);\n\n  el.appendChild(box);\n\n  const stem = document.createElement(\"div\");\n  stem.className = \"cy-tag-stem\";\n  el.appendChild(stem);\n\n  return el;\n}\n\nfunction create() {\n  const root = new THREE.Group();\n  root.name = \"设备标签(DOM)\";\n\n  const anchors = LABELS.map((item) => {\n    const o = new THREE.Object3D();\n    o.position.set(item.pos[0], item.pos[1], item.pos[2]);\n    root.add(o);\n    return o;\n  });\n\n  root.__fx = { anchors, els: null, mounted: false };\n  root.userData.tagScale = 1;\n  root.userData.tagOpacity = 1;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.tagScale !== undefined) root.userData.tagScale = storage.tagScale;\n  if (storage.tagOpacity !== undefined) {\n    root.userData.tagOpacity = storage.tagOpacity;\n    if (root.__fx.els) {\n      root.__fx.els.forEach((el) => { el.style.opacity = String(storage.tagOpacity); });\n    }\n  }\n}\n\nfunction getStorage(root) {\n  return { tagScale: root.userData.tagScale, tagOpacity: root.userData.tagOpacity };\n}\n\nconst _v = new THREE.Vector3();\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n\n  if (!root.parent) {\n    if (fx.mounted && fx.els) {\n      fx.els.forEach((el) => {\n        if (el.parentElement) el.parentElement.removeChild(el);\n      });\n      fx.mounted = false;\n      fx.els = null;\n    }\n    return;\n  }\n\n  const cam = findCamera(root);\n  if (!cam) return;\n\n  if (!fx.mounted) {\n    const canvas = document.querySelector(\"canvas\");\n    if (!canvas) return;\n    injectStyle();\n    fx.els = fx.anchors.map((_, i) => {\n      const el = buildTag(LABELS[i]);\n      el.style.opacity = String(root.userData.tagOpacity ?? 1);\n      document.body.appendChild(el);\n      return el;\n    });\n    fx.mounted = true;\n  }\n\n  const canvas = document.querySelector(\"canvas\");\n  if (!canvas) return;\n  const rect = canvas.getBoundingClientRect();\n\n  const userScale = root.userData.tagScale ?? 1;\n  const baseOpacity = root.userData.tagOpacity ?? 1;\n\n  fx.anchors.forEach((anchor, i) => {\n    const el = fx.els[i];\n    anchor.getWorldPosition(_v);\n    const dist = cam.position.distanceTo(_v);\n    _v.project(cam);\n\n    if (_v.z > 1) {\n      el.style.display = \"none\";\n      return;\n    }\n    el.style.display = \"block\";\n\n    const x = rect.left + (_v.x * 0.5 + 0.5) * rect.width;\n    const y = rect.top + (-_v.y * 0.5 + 0.5) * rect.height;\n\n    const s = Math.min(1.15, Math.max(0.72, 240 / dist)) * userScale;\n\n    el.style.transform =\n      `translate(-50%, -100%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)})`;\n\n    el.style.opacity = String(baseOpacity * (0.92 + Math.sin(elapsed * 1.4 + i) * 0.08));\n  });\n}\n\nexport default {\n  id: \"hudLabel\",\n  name: \"设备标签(DOM)\",\n  description: \"DOM 渲染的设备 POI 标签，矢量文字永远清晰，锚定在设备实际位置\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "agvFleet",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { count: 3 };\n\nconst meta = {\n  init: [{ key: \"count\", type: \"number\", label: \"车辆数量\", min: 1, max: 8, step: 1 }],\n  props: [\n    { key: \"userData.speed\", type: \"number\", label: \"行驶速度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.color\", type: \"color\", label: \"指示灯色\" },\n  ],\n};\n\nconst PATH = [\n  new THREE.Vector3(-88, 0, 30),\n  new THREE.Vector3(-4, 0, 30),\n  new THREE.Vector3(-4, 0, -60),\n  new THREE.Vector3(-88, 0, -60),\n  new THREE.Vector3(-88, 0, -10),\n  new THREE.Vector3(-10, 0, -10),\n  new THREE.Vector3(-10, 0, 26),\n  new THREE.Vector3(-88, 0, 26),\n];\n\nfunction buildAgv(mats, index) {\n  const g = new THREE.Group();\n\n  const chassis = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.7, 4.6), mats.body);\n  chassis.position.y = 0.85;\n  chassis.castShadow = true;\n  chassis.receiveShadow = true;\n  g.add(chassis);\n\n  const cargo = new THREE.Mesh(new THREE.BoxGeometry(2.5, 1.6, 3.4), mats.cargo);\n  cargo.position.y = 2.0;\n  cargo.castShadow = true;\n  g.add(cargo);\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.3, 16), mats.wheel);\n      wheel.rotation.z = Math.PI / 2;\n      wheel.position.set(sx * 1.5, 0.45, sz * 1.6);\n      g.add(wheel);\n    }\n  }\n\n  const lightFront = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.16, 0.12), mats.light);\n  lightFront.position.set(0, 1.05, 2.34);\n  g.add(lightFront);\n  const lightBack = lightFront.clone();\n  lightBack.position.z = -2.34;\n  g.add(lightBack);\n\n  const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.2, 12, 10), mats.light);\n  beacon.position.set(0, 2.95, -1.2);\n  g.add(beacon);\n\n  const spot = new THREE.Mesh(\n    new THREE.PlaneGeometry(4.2, 6.0),\n    new THREE.MeshBasicMaterial({\n      color: new THREE.Color(0x6fd0ff).multiplyScalar(0.5),\n      transparent: true, opacity: 0.12,\n      blending: THREE.AdditiveBlending, depthWrite: false,\n    })\n  );\n  spot.rotation.x = -Math.PI / 2;\n  spot.position.y = 0.12;\n  g.add(spot);\n\n  g.userData.beacon = beacon;\n  g.userData.phase = index * 1.7;\n  return g;\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const count = conf.count ?? 3;\n\n  const root = new THREE.Group();\n  root.name = \"AGV 物流车队\";\n\n  const mats = {\n    body: new THREE.MeshStandardMaterial({ color: 0xe0e4e8, metalness: 0.55, roughness: 0.4 }),\n    cargo: new THREE.MeshStandardMaterial({ color: 0xd9772b, metalness: 0.4, roughness: 0.55 }),\n    wheel: new THREE.MeshStandardMaterial({ color: 0x22262b, metalness: 0.4, roughness: 0.8 }),\n    light: new THREE.MeshBasicMaterial({ color: new THREE.Color(0x6fd0ff).multiplyScalar(1.6) }),\n  };\n\n  const curve = new THREE.CatmullRomCurve3(PATH, true, \"catmullrom\", 0.12);\n\n  const guidePoints = curve.getPoints(300).map((p) => new THREE.Vector3(p.x, 0.08, p.z));\n  const guideGeo = new THREE.BufferGeometry().setFromPoints(guidePoints);\n  const guide = new THREE.Line(\n    guideGeo,\n    new THREE.LineBasicMaterial({\n      color: new THREE.Color(0x6fd0ff).multiplyScalar(1.1),\n      transparent: true, opacity: 0.3,\n    })\n  );\n  root.add(guide);\n\n  const vehicles = [];\n  for (let i = 0; i < count; i += 1) {\n    const agv = buildAgv(mats, i);\n    root.add(agv);\n    vehicles.push(agv);\n  }\n\n  root.__fx = { curve, vehicles, mats, guide };\n  root.userData.speed = 1;\n  root.userData.color = 0x6fd0ff;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const fx = root.__fx;\n  if (storage.speed !== undefined) root.userData.speed = storage.speed;\n  if (storage.color !== undefined) {\n    root.userData.color = storage.color;\n    fx.mats.light.color.set(storage.color).multiplyScalar(1.6);\n    fx.guide.material.color.set(storage.color).multiplyScalar(1.1);\n  }\n}\n\nfunction getStorage(root) {\n  return { speed: root.userData.speed, color: root.userData.color };\n}\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n  const sp = root.userData.speed ?? 1;\n  const total = Math.max(1, fx.vehicles.length);\n\n  fx.vehicles.forEach((agv, i) => {\n    const u = ((elapsed * 0.008 * sp + i / total) % 1 + 1) % 1;\n    const pos = fx.curve.getPointAt(u);\n    const tan = fx.curve.getTangentAt(u);\n    agv.position.set(pos.x, 0, pos.z);\n    agv.rotation.y = Math.atan2(tan.x, tan.z);\n\n    const beacon = agv.userData.beacon;\n    beacon.visible = Math.sin(elapsed * 5 + agv.userData.phase) > 0.2;\n  });\n\n  fx.guide.material.opacity = 0.2 + Math.abs(Math.sin(elapsed * 0.8)) * 0.12;\n}\n\nexport default {\n  id: \"agvFleet\",\n  name: \"AGV 物流车队\",\n  description: \"沿引导路径行驶的 AGV 小车，含货箱、轮组与地面光斑\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "holoPanel",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { title: \"设备负载\", unit: \"%\" };\n\nconst meta = {\n  init: [\n    { key: \"title\", type: \"string\", label: \"面板标题\" },\n    { key: \"unit\", type: \"string\", label: \"数值单位\" },\n  ],\n  props: [\n    { key: \"title\", type: \"string\", label: \"面板标题\" },\n    { key: \"unit\", type: \"string\", label: \"数值单位\" },\n    { key: \"size\", type: \"number\", label: \"面板大小\", min: 1, max: 14, step: 0.1 },\n    { key: \"color\", type: \"color\", label: \"主题色\" },\n  ],\n};\n\nconst W = 460;\nconst H = 300;\nconst DPR = 2;\n\nfunction roundRect(ctx, x, y, w, h, r) {\n  ctx.beginPath();\n  ctx.moveTo(x + r, y);\n  ctx.lineTo(x + w - r, y);\n  ctx.quadraticCurveTo(x + w, y, x + w, y + r);\n  ctx.lineTo(x + w, y + h - r);\n  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);\n  ctx.lineTo(x + r, y + h);\n  ctx.quadraticCurveTo(x, y + h, x, y + h - r);\n  ctx.lineTo(x, y + r);\n  ctx.quadraticCurveTo(x, y, x + r, y);\n  ctx.closePath();\n}\n\nfunction draw(root, elapsed) {\n  const s = root.__fx.state;\n  const ctx = s.ctx;\n  const color = \"#\" + s.accent.getHexString();\n  const rgb = `${Math.round(s.accent.r * 255)}, ${Math.round(s.accent.g * 255)}, ${Math.round(s.accent.b * 255)}`;\n\n  ctx.clearRect(0, 0, W, H);\n\n  const grad = ctx.createLinearGradient(0, 0, W, H);\n  grad.addColorStop(0, \"rgba(5, 20, 32, 0.92)\");\n  grad.addColorStop(1, \"rgba(5, 12, 22, 0.68)\");\n  ctx.fillStyle = grad;\n  roundRect(ctx, 4, 4, W - 8, H - 8, 14);\n  ctx.fill();\n\n  ctx.strokeStyle = color;\n  ctx.globalAlpha = 0.8;\n  ctx.lineWidth = 2;\n  roundRect(ctx, 4, 4, W - 8, H - 8, 14);\n  ctx.stroke();\n  ctx.globalAlpha = 1;\n\n  ctx.strokeStyle = color;\n  ctx.lineWidth = 3;\n  const corners = [[16, 16, 1, 1], [W - 16, 16, -1, 1], [16, H - 16, 1, -1], [W - 16, H - 16, -1, -1]];\n  corners.forEach(([x, y, sx, sy]) => {\n    ctx.beginPath();\n    ctx.moveTo(x + sx * 22, y);\n    ctx.lineTo(x, y);\n    ctx.lineTo(x, y + sy * 22);\n    ctx.stroke();\n  });\n\n  ctx.fillStyle = color;\n  ctx.fillRect(26, 30, 6, 26);\n  ctx.font = \"bold 26px 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.textBaseline = \"middle\";\n  ctx.fillText(s.title, 42, 44);\n\n  const blink = 0.5 + 0.5 * Math.sin(elapsed * 3);\n  ctx.beginPath();\n  ctx.arc(W - 34, 42, 6, 0, Math.PI * 2);\n  ctx.fillStyle = `rgba(80, 255, 190, ${0.35 + blink * 0.65})`;\n  ctx.fill();\n\n  ctx.font = \"bold 54px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = color;\n  ctx.shadowColor = color;\n  ctx.shadowBlur = 18;\n  const valueText = s.value.toFixed(1);\n  ctx.fillText(valueText, 30, 106);\n  const vw = ctx.measureText(valueText).width;\n  ctx.shadowBlur = 0;\n  ctx.font = \"22px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"rgba(200, 240, 255, 0.75)\";\n  ctx.fillText(s.unit, 34 + vw + 8, 118);\n\n  const gx = 30;\n  const gy = 148;\n  const gw = W - 60;\n  const gh = 100;\n\n  ctx.strokeStyle = \"rgba(120, 220, 255, 0.14)\";\n  ctx.lineWidth = 1;\n  for (let i = 0; i <= 4; i += 1) {\n    const y = gy + (gh / 4) * i;\n    ctx.beginPath();\n    ctx.moveTo(gx, y);\n    ctx.lineTo(gx + gw, y);\n    ctx.stroke();\n  }\n\n  const pts = s.data;\n  const stepX = gw / (pts.length - 1);\n\n  ctx.beginPath();\n  ctx.moveTo(gx, gy + gh);\n  pts.forEach((v, i) => {\n    ctx.lineTo(gx + i * stepX, gy + gh - v * gh);\n  });\n  ctx.lineTo(gx + gw, gy + gh);\n  ctx.closePath();\n  const areaGrad = ctx.createLinearGradient(0, gy, 0, gy + gh);\n  areaGrad.addColorStop(0, `rgba(${rgb}, 0.42)`);\n  areaGrad.addColorStop(1, \"rgba(0, 0, 0, 0)\");\n  ctx.fillStyle = areaGrad;\n  ctx.fill();\n\n  ctx.beginPath();\n  pts.forEach((v, i) => {\n    const x = gx + i * stepX;\n    const y = gy + gh - v * gh;\n    if (i === 0) ctx.moveTo(x, y);\n    else ctx.lineTo(x, y);\n  });\n  ctx.strokeStyle = color;\n  ctx.lineWidth = 2.5;\n  ctx.shadowColor = color;\n  ctx.shadowBlur = 12;\n  ctx.stroke();\n  ctx.shadowBlur = 0;\n\n  ctx.beginPath();\n  ctx.arc(gx + gw, gy + gh - pts[pts.length - 1] * gh, 4.5, 0, Math.PI * 2);\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fill();\n\n  const bars = [0.72, 0.46, 0.88];\n  const labels = [\"能效\", \"负载\", \"产能\"];\n  bars.forEach((b, i) => {\n    const bx = 30 + i * ((W - 60) / 3);\n    const by = H - 34;\n    const bw = (W - 60) / 3 - 22;\n    ctx.fillStyle = \"rgba(120, 220, 255, 0.16)\";\n    roundRect(ctx, bx, by, bw, 6, 3);\n    ctx.fill();\n    ctx.fillStyle = color;\n    roundRect(ctx, bx, by, bw * Math.max(0.05, Math.min(1, b + Math.sin(elapsed * 1.5 + i) * 0.08)), 6, 3);\n    ctx.fill();\n    ctx.font = \"18px 'PingFang SC', Arial, sans-serif\";\n    ctx.fillStyle = \"rgba(190, 235, 255, 0.8)\";\n    ctx.fillText(labels[i], bx, by - 16);\n  });\n\n  s.tex.needsUpdate = true;\n}\n\nfunction applySize(root, size) {\n  root.__fx.sprite.scale.set(size * (W / H), size, 1);\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const title = conf.title ?? \"设备负载\";\n  const unit = conf.unit ?? \"%\";\n\n  const root = new THREE.Group();\n  root.name = `数据面板 · ${title}`;\n\n  /* 2 倍像素密度绘制，避免贴图被放大后发虚 */\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = W * DPR;\n  canvas.height = H * DPR;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.scale(DPR, DPR);\n\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.generateMipmaps = true;\n  tex.minFilter = THREE.LinearMipmapLinearFilter;\n  tex.magFilter = THREE.LinearFilter;\n  tex.anisotropy = 16;\n\n  const mat = new THREE.SpriteMaterial({\n    map: tex, transparent: true, depthWrite: false, depthTest: false, sizeAttenuation: true,\n  });\n  const sprite = new THREE.Sprite(mat);\n  sprite.renderOrder = 18;\n  root.add(sprite);\n\n  const data = [];\n  for (let i = 0; i < 46; i += 1) data.push(0.4 + Math.random() * 0.25);\n\n  root.__fx = {\n    sprite, mat,\n    state: { canvas, ctx, tex, title, unit, accent: new THREE.Color(0x37f0ff), data, value: 62, lastDraw: -1 },\n  };\n\n  root.userData.title = title;\n  root.userData.unit = unit;\n  root.userData.size = 6.4;\n  root.userData.color = 0x37f0ff;\n  applySize(root, 6.4);\n  draw(root, 0);\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const s = root.__fx.state;\n  if (typeof storage.title === \"string\" && storage.title.length) {\n    root.userData.title = storage.title;\n    s.title = storage.title;\n  }\n  if (typeof storage.unit === \"string\") {\n    root.userData.unit = storage.unit;\n    s.unit = storage.unit;\n  }\n  if (typeof storage.size === \"number\") {\n    root.userData.size = storage.size;\n    applySize(root, storage.size);\n  }\n  if (storage.color !== undefined) {\n    root.userData.color = storage.color;\n    s.accent.set(storage.color);\n  }\n  s.lastDraw = -1;\n}\n\nfunction getStorage(root) {\n  return {\n    title: root.userData.title,\n    unit: root.userData.unit,\n    size: root.userData.size,\n    color: root.userData.color,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const s = root.__fx.state;\n  const tick = Math.floor(elapsed * 6);\n  if (tick === s.lastDraw) return;\n  s.lastDraw = tick;\n\n  const next = 0.35 + Math.abs(Math.sin(elapsed * 0.9)) * 0.5 + Math.random() * 0.12;\n  s.data.push(Math.min(1, next));\n  if (s.data.length > 46) s.data.shift();\n  s.value = s.data[s.data.length - 1] * 100;\n\n  draw(root, elapsed);\n}\n\nexport default {\n  id: \"holoPanel\",\n  name: \"全息数据面板\",\n  description: \"Canvas 实时绘制的全息仪表盘，含折线图与指标\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "cyberGridFloor",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { size: 900, cell: 10 };\n\nconst meta = {\n  init: [\n    { key: \"size\", type: \"number\", label: \"草地尺寸\", min: 300, max: 3000, step: 50 },\n    { key: \"cell\", type: \"number\", label: \"网格间距\", min: 2, max: 40, step: 1 },\n  ],\n  props: [\n    { key: \"userData.timeScale\", type: \"number\", label: \"扫描速度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.gridStrength\", type: \"number\", label: \"网格强度\", min: 0, max: 1, step: 0.01 },\n    { key: \"userData.colorA\", type: \"color\", label: \"网格色\" },\n  ],\n};\n\nconst YARD_R = 150;\n\nfunction makeConcreteCanvas() {\n  const S = 1024;\n  const c = document.createElement(\"canvas\");\n  c.width = S;\n  c.height = S;\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#9ba1a7\";\n  ctx.fillRect(0, 0, S, S);\n  for (let i = 0; i < 90000; i += 1) {\n    const v = Math.random();\n    ctx.fillStyle = `rgba(${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${Math.random() * 0.085})`;\n    ctx.fillRect(Math.random() * S, Math.random() * S, 2, 2);\n  }\n  for (let i = 0; i < 44; i += 1) {\n    const x = Math.random() * S;\n    const y = Math.random() * S;\n    const r = 40 + Math.random() * 240;\n    const g = ctx.createRadialGradient(x, y, 0, x, y, r);\n    g.addColorStop(0, `rgba(48,52,58,${Math.random() * 0.2})`);\n    g.addColorStop(1, \"rgba(48,52,58,0)\");\n    ctx.fillStyle = g;\n    ctx.fillRect(x - r, y - r, r * 2, r * 2);\n  }\n  ctx.strokeStyle = \"rgba(58,62,68,0.4)\";\n  ctx.lineWidth = 3;\n  for (let i = 0; i <= S; i += 256) {\n    ctx.beginPath();\n    ctx.moveTo(i, 0);\n    ctx.lineTo(i, S);\n    ctx.stroke();\n    ctx.beginPath();\n    ctx.moveTo(0, i);\n    ctx.lineTo(S, i);\n    ctx.stroke();\n  }\n  return c;\n}\n\nfunction makeGrassCanvas() {\n  const S = 512;\n  const c = document.createElement(\"canvas\");\n  c.width = S;\n  c.height = S;\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#5c6f4a\";\n  ctx.fillRect(0, 0, S, S);\n  for (let i = 0; i < 55000; i += 1) {\n    const v = Math.random();\n    const r = v > 0.6 ? 120 : 52;\n    const g = v > 0.6 ? 145 : 82;\n    const b = v > 0.6 ? 78 : 46;\n    ctx.fillStyle = `rgba(${r + Math.random() * 35},${g + Math.random() * 35},${b},${Math.random() * 0.55})`;\n    ctx.fillRect(Math.random() * S, Math.random() * S, 2.6, 2.6);\n  }\n  return c;\n}\n\nfunction toTexture(canvas, rx, ry) {\n  const t = new THREE.CanvasTexture(canvas);\n  t.wrapS = THREE.RepeatWrapping;\n  t.wrapT = THREE.RepeatWrapping;\n  t.repeat.set(rx, ry);\n  t.anisotropy = 8;\n  t.colorSpace = THREE.SRGBColorSpace;\n  return t;\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const size = conf.size ?? 900;\n  const cell = conf.cell ?? 10;\n\n  const root = new THREE.Group();\n  root.name = \"工程地坪\";\n\n  const concreteCanvas = makeConcreteCanvas();\n  const grassCanvas = makeGrassCanvas();\n\n  const grass = new THREE.Mesh(\n    new THREE.RingGeometry(YARD_R - 0.5, size * 0.5, 96, 1),\n    new THREE.MeshStandardMaterial({\n      color: 0xa8b598, map: toTexture(grassCanvas, 120, 120),\n      metalness: 0.02, roughness: 0.96,\n    })\n  );\n  grass.rotation.x = -Math.PI / 2;\n  grass.position.y = -0.06;\n  grass.receiveShadow = true;\n  root.add(grass);\n\n  const concrete = new THREE.Mesh(\n    new THREE.CircleGeometry(YARD_R, 128),\n    new THREE.MeshStandardMaterial({\n      color: 0xb3b9bf, map: toTexture(concreteCanvas, 12, 12),\n      metalness: 0.05, roughness: 0.86,\n    })\n  );\n  concrete.rotation.x = -Math.PI / 2;\n  concrete.receiveShadow = true;\n  root.add(concrete);\n\n  // 白色路缘石\n  const curb = new THREE.Mesh(\n    new THREE.TorusGeometry(YARD_R, 0.9, 6, 160),\n    new THREE.MeshStandardMaterial({ color: 0xd6dce1, metalness: 0.1, roughness: 0.78 })\n  );\n  curb.rotation.x = -Math.PI / 2;\n  curb.position.y = 0.45;\n  curb.castShadow = true;\n  curb.receiveShadow = true;\n  root.add(curb);\n\n  const mat = new THREE.ShaderMaterial({\n    uniforms: {\n      uTime: { value: 0 },\n      uCell: { value: cell },\n      uGrid: { value: 0.4 },\n      uColor: { value: new THREE.Color(0x7fd6ff) },\n    },\n    vertexShader: `\n      varying vec3 vWorld;\n      void main() {\n        vec4 wp = modelMatrix * vec4(position, 1.0);\n        vWorld = wp.xyz;\n        gl_Position = projectionMatrix * viewMatrix * wp;\n      }\n    `,\n    fragmentShader: `\n      uniform float uTime;\n      uniform float uCell;\n      uniform float uGrid;\n      uniform vec3 uColor;\n      varying vec3 vWorld;\n\n      float lineAt(vec2 p, float w) {\n        vec2 f = abs(fract(p + 0.5) - 0.5);\n        float d = min(f.x, f.y);\n        return 1.0 - smoothstep(0.0, w, d);\n      }\n\n      void main() {\n        vec2 p = vWorld.xz / uCell;\n        float r = length(vWorld.xz);\n\n        float fine = lineAt(p, 0.016);\n        float bold = lineAt(p / 6.0, 0.007);\n\n        float sweeper = fract(-r * 0.004 - uTime * 0.05);\n        float sweep = smoothstep(0.94, 1.0, sweeper) * 0.45;\n\n        float fade = 1.0 - smoothstep(110.0, 150.0, r);\n\n        vec3 col = uColor * (fine * 0.05 + bold * 0.12) * uGrid;\n        col += uColor * sweep * 0.2;\n\n        gl_FragColor = vec4(col * fade, 1.0);\n      }\n    `,\n    transparent: true,\n    depthWrite: false,\n    blending: THREE.AdditiveBlending,\n    side: THREE.DoubleSide,\n  });\n\n  const grid = new THREE.Mesh(new THREE.CircleGeometry(YARD_R, 128), mat);\n  grid.rotation.x = -Math.PI / 2;\n  grid.position.y = 0.03;\n  root.add(grid);\n\n  root.__fx = { mat };\n  root.userData.material = mat;\n  root.userData.timeScale = 1;\n  root.userData.gridStrength = 0.4;\n  root.userData.colorA = 0x7fd6ff;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const fx = root.__fx;\n  if (storage.timeScale !== undefined) root.userData.timeScale = storage.timeScale;\n  if (storage.gridStrength !== undefined) {\n    root.userData.gridStrength = storage.gridStrength;\n    fx.mat.uniforms.uGrid.value = storage.gridStrength;\n  }\n  if (storage.colorA !== undefined) {\n    root.userData.colorA = storage.colorA;\n    fx.mat.uniforms.uColor.value.set(storage.colorA);\n  }\n}\n\nfunction getStorage(root) {\n  return {\n    timeScale: root.userData.timeScale,\n    gridStrength: root.userData.gridStrength,\n    colorA: root.userData.colorA,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  root.__fx.mat.uniforms.uTime.value = elapsed * (root.userData.timeScale ?? 1);\n}\n\nexport default {\n  id: \"cyberGridFloor\",\n  name: \"工程地坪\",\n  description: \"混凝土场地与外围草地，带路缘石与测绘网格\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "brandGate",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.brandText\", type: \"string\", label: \"品牌标题\" },\n    { key: \"userData.glow\", type: \"number\", label: \"发光强度\", min: 1, max: 6, step: 0.1 },\n  ],\n};\n\n/* 统一纹理设置：sRGB + mipmap + 各向异性，远处不闪烁、斜看不糊 */\nfunction texOf(canvas) {\n  const t = new THREE.CanvasTexture(canvas);\n  t.colorSpace = THREE.SRGBColorSpace;\n  t.generateMipmaps = true;\n  t.minFilter = THREE.LinearMipmapLinearFilter;\n  t.magFilter = THREE.LinearFilter;\n  t.anisotropy = 16;\n  return t;\n}\n\n/* 贴片材质：加深度偏移，避免与底板共面产生条纹闪烁 */\nfunction signMat(map) {\n  return new THREE.MeshBasicMaterial({\n    map,\n    transparent: true,\n    polygonOffset: true,\n    polygonOffsetFactor: -4,\n    polygonOffsetUnits: -4,\n  });\n}\n\n/* 门头横梁文字 */\nfunction makeGateSign(brandText) {\n  const dpr = 2;\n  const W = 1800;\n  const H = 160;\n  const c = document.createElement(\"canvas\");\n  c.width = W * dpr;\n  c.height = H * dpr;\n  const ctx = c.getContext(\"2d\");\n  ctx.scale(dpr, dpr);\n\n  const g = ctx.createLinearGradient(0, 0, W, 0);\n  g.addColorStop(0, \"rgba(6, 22, 36, 0.96)\");\n  g.addColorStop(0.5, \"rgba(10, 40, 62, 0.98)\");\n  g.addColorStop(1, \"rgba(6, 22, 36, 0.96)\");\n  ctx.fillStyle = g;\n  ctx.fillRect(0, 0, W, H);\n\n  ctx.strokeStyle = \"#4fd8ff\";\n  ctx.lineWidth = 4;\n  ctx.strokeRect(2, 2, W - 4, H - 4);\n\n  ctx.textBaseline = \"middle\";\n\n  ctx.font = \"bold 92px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.shadowColor = \"#4fd8ff\";\n  ctx.shadowBlur = 40;\n  ctx.fillText(brandText || \"CIYUAN 3D\", 70, H / 2);\n  ctx.shadowBlur = 0;\n\n  const bw = ctx.measureText(brandText || \"CIYUAN 3D\").width;\n\n  ctx.font = \"600 52px 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif\";\n  ctx.fillStyle = \"#9fe2ff\";\n  ctx.fillText(\"AI 数字孪生 · 3D 可视化平台\", 70 + bw + 46, H / 2);\n\n  ctx.textAlign = \"right\";\n  ctx.font = \"bold 46px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fillText(\"ciyuan3d.com\", W - 60, 56);\n\n  ctx.font = \"34px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#7fd6ff\";\n  ctx.fillText(\"three.hub.cn\", W - 60, 112);\n\n  ctx.textAlign = \"left\";\n\n  return texOf(c);\n}\n\n/* 厂房立面标识 */\nfunction makeWallSign(brandText) {\n  const dpr = 2;\n  const W = 900;\n  const H = 260;\n  const c = document.createElement(\"canvas\");\n  c.width = W * dpr;\n  c.height = H * dpr;\n  const ctx = c.getContext(\"2d\");\n  ctx.scale(dpr, dpr);\n\n  ctx.fillStyle = \"rgba(8, 26, 42, 0.92)\";\n  ctx.fillRect(0, 0, W, H);\n  ctx.strokeStyle = \"#4fd8ff\";\n  ctx.lineWidth = 5;\n  ctx.strokeRect(3, 3, W - 6, H - 6);\n\n  ctx.fillStyle = \"#4fd8ff\";\n  ctx.fillRect(0, 30, 10, H - 60);\n\n  ctx.textBaseline = \"middle\";\n  ctx.font = \"bold 96px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.shadowColor = \"#4fd8ff\";\n  ctx.shadowBlur = 32;\n  ctx.fillText(brandText || \"CIYUAN 3D\", 46, 92);\n  ctx.shadowBlur = 0;\n\n  ctx.font = \"38px 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif\";\n  ctx.fillStyle = \"#9fe2ff\";\n  ctx.fillText(\"数字孪生 · 智能制造\", 48, 172);\n\n  ctx.font = \"34px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#7fd6ff\";\n  ctx.fillText(\"ciyuan3d.com\", 48, 224);\n\n  return texOf(c);\n}\n\n/* 竖式标识牌 */\nfunction makePylonSign(brandText) {\n  const dpr = 2;\n  const W = 360;\n  const H = 900;\n  const c = document.createElement(\"canvas\");\n  c.width = W * dpr;\n  c.height = H * dpr;\n  const ctx = c.getContext(\"2d\");\n  ctx.scale(dpr, dpr);\n\n  const g = ctx.createLinearGradient(0, 0, 0, H);\n  g.addColorStop(0, \"rgba(8, 30, 48, 0.96)\");\n  g.addColorStop(1, \"rgba(5, 18, 30, 0.96)\");\n  ctx.fillStyle = g;\n  ctx.fillRect(0, 0, W, H);\n\n  ctx.strokeStyle = \"#4fd8ff\";\n  ctx.lineWidth = 5;\n  ctx.strokeRect(3, 3, W - 6, H - 6);\n\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n\n  ctx.font = \"bold 74px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.shadowColor = \"#4fd8ff\";\n  ctx.shadowBlur = 30;\n  ctx.fillText(\"CIYUAN\", W / 2, 190);\n  ctx.fillText(\"3D\", W / 2, 274);\n  ctx.shadowBlur = 0;\n\n  ctx.fillStyle = \"#4fd8ff\";\n  ctx.fillRect(60, 336, W - 120, 3);\n\n  ctx.font = \"34px 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif\";\n  ctx.fillStyle = \"#9fe2ff\";\n  ctx.fillText(\"数字孪生\", W / 2, 400);\n  ctx.fillText(\"3D 可视化\", W / 2, 448);\n\n  ctx.fillStyle = \"#4fd8ff\";\n  ctx.fillRect(60, 506, W - 120, 3);\n\n  ctx.font = \"bold 38px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fillText(\"ciyuan3d.com\", W / 2, 580);\n  ctx.font = \"32px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#7fd6ff\";\n  ctx.fillText(\"three.hub.cn\", W / 2, 632);\n\n  ctx.fillStyle = \"#ffc65c\";\n  ctx.fillRect(60, 692, W - 120, 3);\n\n  ctx.font = \"30px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffd08a\";\n  ctx.fillText(\"合作联系\", W / 2, 748);\n  ctx.font = \"bold 38px 'PingFang SC', Arial, sans-serif\";\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fillText(\"z2586300277\", W / 2, 804);\n\n  return texOf(c);\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}) };\n  const brandText = conf.brandText || \"CIYUAN 3D\";\n  const glow = conf.glow || 3;\n\n  const root = new THREE.Group();\n  root.name = \"厂区标识\";\n\n  const matSteel = new THREE.MeshStandardMaterial({ color: 0x9aa5af, metalness: 0.92, roughness: 0.32 });\n  const matDark = new THREE.MeshStandardMaterial({ color: 0x2f3941, metalness: 0.85, roughness: 0.42 });\n  const matConcrete = new THREE.MeshStandardMaterial({ color: 0x7d848a, metalness: 0.05, roughness: 0.94 });\n\n  const neon = (hex, k) =>\n    new THREE.MeshBasicMaterial({ color: new THREE.Color(hex).multiplyScalar(k) });\n\n  /* ================= 厂区大门（横跨主路） ================= */\n  const gate = new THREE.Group();\n  gate.position.set(-10, 0, 58);\n  root.add(gate);\n\n  const GW = 42;   // 总宽\n  const GH = 15;   // 柱高\n\n  for (const s of [-1, 1]) {\n    // 基座\n    const base = new THREE.Mesh(new THREE.BoxGeometry(3.2, 1.4, 3.2), matConcrete);\n    base.position.set((s * GW) / 2, 0.7, 0);\n    base.castShadow = true;\n    base.receiveShadow = true;\n    gate.add(base);\n\n    // 立柱\n    const col = new THREE.Mesh(new THREE.BoxGeometry(1.6, GH, 1.6), matSteel);\n    col.position.set((s * GW) / 2, GH / 2 + 1.4, 0);\n    col.castShadow = true;\n    gate.add(col);\n\n    // 立柱灯带\n    const strip = new THREE.Mesh(new THREE.BoxGeometry(1.72, GH * 0.8, 0.12), neon(0x4fd8ff, glow));\n    strip.position.set((s * GW) / 2, GH / 2 + 1.4, 0.86);\n    gate.add(strip);\n  }\n\n  // 横梁\n  const beam = new THREE.Mesh(new THREE.BoxGeometry(GW + 4, 4.2, 2.2), matDark);\n  beam.position.set(0, GH + 3.2, 0);\n  beam.castShadow = true;\n  gate.add(beam);\n\n  // 横梁发光边框\n  for (const y of [GH + 1.1, GH + 5.3]) {\n    const edge = new THREE.Mesh(new THREE.BoxGeometry(GW + 4.2, 0.16, 2.3), neon(0x4fd8ff, glow * 1.2));\n    edge.position.set(0, y, 0);\n    gate.add(edge);\n  }\n\n  // 横梁文字面板（离横梁前表面 0.3，避免深度冲突条纹）\n  const gateTex = makeGateSign(brandText);\n  const gateSign = new THREE.Mesh(new THREE.PlaneGeometry(GW - 1, (GW - 1) / 11.25), signMat(gateTex));\n  gateSign.position.set(0, GH + 3.2, 1.4);\n  gate.add(gateSign);\n\n  // 背面也贴一份\n  const gateSignBack = new THREE.Mesh(new THREE.PlaneGeometry(GW - 1, (GW - 1) / 11.25), signMat(gateTex));\n  gateSignBack.position.set(0, GH + 3.2, -1.4);\n  gateSignBack.rotation.y = Math.PI;\n  gate.add(gateSignBack);\n\n  // 门头补光\n  const gateLight = new THREE.PointLight(0x6fd0ff, 900, 90, 2);\n  gateLight.position.set(0, GH + 3, 8);\n  root.add(gateLight);\n\n  /* ================= 厂房立面标识 ================= */\n  const wallTex = makeWallSign(brandText);\n  const wallSigns = [\n    { x: -42, y: 9.5, z: -14.6, rot: 0, w: 16 },\n    { x: -44, y: 7.5, z: 19.1, rot: 0, w: 13 },\n    { x: 46, y: 6.5, z: 31.1, rot: 0, w: 11 },\n  ];\n  wallSigns.forEach((s) => {\n    const m = new THREE.Mesh(\n      new THREE.PlaneGeometry(s.w, s.w / 3.46),\n      signMat(wallTex)\n    );\n    m.position.set(s.x, s.y, s.z);\n    m.rotation.y = s.rot;\n    root.add(m);\n  });\n\n  /* ================= 立式标识牌 ================= */\n  const pylonTex = makePylonSign(brandText);\n  const pylons = [\n    { x: 16, z: 62, r: 0.25 },\n    { x: -78, z: 30, r: -0.9 },\n  ];\n\n  pylons.forEach((p) => {\n    const g = new THREE.Group();\n    g.position.set(p.x, 0, p.z);\n    g.rotation.y = p.r;\n    root.add(g);\n\n    // 底座\n    const base = new THREE.Mesh(new THREE.BoxGeometry(3.6, 1.2, 2.4), matConcrete);\n    base.position.y = 0.6;\n    base.castShadow = true;\n    base.receiveShadow = true;\n    g.add(base);\n\n    // 牌体\n    const panelH = 12;\n    const panelW = ringWidth(panelH);\n    const panel = new THREE.Mesh(\n      new THREE.BoxGeometry(panelW, panelH, 0.5),\n      matDark\n    );\n    panel.position.y = 1.2 + panelH / 2;\n    panel.castShadow = true;\n    g.add(panel);\n\n    // 双面贴图（离牌体表面 0.1，避免深度冲突）\n    for (const s of [1, -1]) {\n      const face = new THREE.Mesh(\n        new THREE.PlaneGeometry(panelW - 0.2, panelH - 0.2),\n        signMat(pylonTex)\n      );\n      face.position.set(0, 1.2 + panelH / 2, s * 0.35);\n      if (s < 0) face.rotation.y = Math.PI;\n      g.add(face);\n    }\n\n    // 边框灯\n    const frame = new THREE.Mesh(\n      new THREE.BoxGeometry(panelW + 0.2, panelH + 0.2, 0.35),\n      neon(0x4fd8ff, glow * 0.7)\n    );\n    frame.position.y = 1.2 + panelH / 2;\n    frame.scale.z = 0.6;\n    g.add(frame);\n\n    const light = new THREE.PointLight(0x6fd0ff, 420, 55, 2);\n    light.position.set(0, 8, 2);\n    g.add(light);\n  });\n\n  function ringWidth(h) {\n    return (h * 360) / 900;\n  }\n\n  root.__fx = { gateSign, gateSignBack };\n  root.userData.brandText = brandText;\n  root.userData.glow = glow;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.brandText !== undefined) root.userData.brandText = storage.brandText;\n  if (storage.glow !== undefined) root.userData.glow = storage.glow;\n}\n\nfunction getStorage(root) {\n  return { brandText: root.userData.brandText, glow: root.userData.glow };\n}\n\nfunction update() {}\n\nexport default {\n  id: \"brandGate\",\n  name: \"厂区标识\",\n  description: \"厂区大门（横跨主路）+ 厂房立面标识 + 立式标识牌，全部为 3D 实体\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "robotArm",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { size: 1 };\n\nconst meta = {\n  init: [{ key: \"size\", type: \"number\", label: \"尺寸比例\", min: 0.4, max: 2.5, step: 0.05 }],\n  props: [\n    { key: \"userData.speed\", type: \"number\", label: \"作业速度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.phase\", type: \"number\", label: \"相位\", min: 0, max: 6.28, step: 0.01 },\n    { key: \"userData.colorA\", type: \"color\", label: \"机身色\" },\n    { key: \"userData.colorB\", type: \"color\", label: \"发光色\" },\n  ],\n};\n\nfunction buildArm(matMain, matJoint, matGlow, scale) {\n  const arm = new THREE.Group();\n\n  const base = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.85, 0.55, 28), matJoint);\n  base.position.y = 0.28;\n  base.castShadow = true;\n  base.receiveShadow = true;\n  arm.add(base);\n  const baseRing = new THREE.Mesh(new THREE.TorusGeometry(1.6, 0.06, 8, 36), matGlow);\n  baseRing.rotation.x = Math.PI / 2;\n  baseRing.position.y = 0.58;\n  arm.add(baseRing);\n\n  const j0 = new THREE.Group();\n  j0.position.y = 0.55;\n  arm.add(j0);\n\n  const column = new THREE.Mesh(new THREE.CylinderGeometry(0.82, 1.02, 1.4, 24), matMain);\n  column.position.y = 0.7;\n  column.castShadow = true;\n  j0.add(column);\n  const ring0 = new THREE.Mesh(new THREE.TorusGeometry(0.88, 0.05, 8, 28), matGlow);\n  ring0.rotation.x = Math.PI / 2;\n  ring0.position.y = 1.32;\n  j0.add(ring0);\n\n  const j1 = new THREE.Group();\n  j1.position.y = 1.4;\n  j0.add(j1);\n  const shoulder = new THREE.Mesh(new THREE.SphereGeometry(0.6, 20, 16), matJoint);\n  shoulder.castShadow = true;\n  j1.add(shoulder);\n\n  const upper = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.6, 0.68), matMain);\n  upper.position.x = 2.0;\n  upper.castShadow = true;\n  j1.add(upper);\n  const upperGlow = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.08, 0.08), matGlow);\n  upperGlow.position.set(2.0, 0.34, 0.36);\n  j1.add(upperGlow);\n\n  const j2 = new THREE.Group();\n  j2.position.x = 4.0;\n  j1.add(j2);\n  const elbow = new THREE.Mesh(new THREE.SphereGeometry(0.48, 18, 14), matJoint);\n  elbow.castShadow = true;\n  j2.add(elbow);\n  const fore = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.48, 0.54), matMain);\n  fore.position.x = 1.6;\n  fore.castShadow = true;\n  j2.add(fore);\n  const foreGlow = new THREE.Mesh(new THREE.BoxGeometry(2.7, 0.07, 0.07), matGlow);\n  foreGlow.position.set(1.6, 0.28, 0.28);\n  j2.add(foreGlow);\n\n  const j3 = new THREE.Group();\n  j3.position.x = 3.2;\n  j2.add(j3);\n  const wrist = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.6, 16), matJoint);\n  wrist.rotation.z = Math.PI / 2;\n  wrist.position.x = 0.3;\n  j3.add(wrist);\n\n  const claws = [];\n  for (const s of [1, -1]) {\n    const claw = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.11, 0.2), matGlow);\n    claw.position.set(0.95, 0, s * 0.3);\n    j3.add(claw);\n    claws.push({ mesh: claw, side: s });\n  }\n\n  arm.scale.setScalar(scale);\n  return { arm, j0, j1, j2, j3, claws };\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const scale = conf.size ?? 1;\n\n  const root = new THREE.Group();\n  root.name = \"工业机械臂\";\n\n  const matMain = new THREE.MeshStandardMaterial({ color: 0xffa62b, metalness: 0.86, roughness: 0.28 });\n  const matJoint = new THREE.MeshStandardMaterial({ color: 0x263241, metalness: 0.95, roughness: 0.3 });\n  const matGlow = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x35f0ff).multiplyScalar(2.4) });\n\n  const built = buildArm(matMain, matJoint, matGlow, scale);\n  root.add(built.arm);\n\n  // 底座警示光圈\n  const haloTex = new THREE.Mesh(\n    new THREE.RingGeometry(2.1, 2.9, 48),\n    new THREE.MeshBasicMaterial({\n      color: new THREE.Color(0x35f0ff).multiplyScalar(1.1),\n      transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending,\n      depthWrite: false, side: THREE.DoubleSide,\n    })\n  );\n  haloTex.rotation.x = -Math.PI / 2;\n  haloTex.position.y = 0.03;\n  haloTex.scale.setScalar(scale);\n  root.add(haloTex);\n\n  root.__fx = { ...built, matGlow, haloTex, matMain, baseGlow: new THREE.Color(0x35f0ff) };\n  root.userData.speed = 1;\n  root.userData.phase = 0;\n  root.userData.colorA = 0xffa62b;\n  root.userData.colorB = 0x35f0ff;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const fx = root.__fx;\n  if (storage.speed !== undefined) root.userData.speed = storage.speed;\n  if (storage.phase !== undefined) root.userData.phase = storage.phase;\n  if (storage.colorA !== undefined) {\n    root.userData.colorA = storage.colorA;\n    fx.matMain.color.set(storage.colorA);\n  }\n  if (storage.colorB !== undefined) {\n    root.userData.colorB = storage.colorB;\n    fx.baseGlow.set(storage.colorB);\n  }\n}\n\nfunction getStorage(root) {\n  return {\n    speed: root.userData.speed,\n    phase: root.userData.phase,\n    colorA: root.userData.colorA,\n    colorB: root.userData.colorB,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n  const t = elapsed * (root.userData.speed ?? 1) + (root.userData.phase ?? 0);\n\n  fx.j0.rotation.y = Math.sin(t * 0.55) * 1.1;\n  fx.j1.rotation.z = -0.75 + Math.sin(t * 0.85) * 0.45;\n  fx.j2.rotation.z = 1.15 + Math.sin(t * 1.15 + 0.9) * 0.55;\n  fx.j3.rotation.z = -0.55 + Math.sin(t * 1.6 + 1.7) * 0.35;\n\n  const open = 0.3 + (Math.sin(t * 2.2) * 0.5 + 0.5) * 0.28;\n  fx.claws.forEach(({ mesh, side }) => { mesh.position.z = side * open; });\n\n  fx.matGlow.color.copy(fx.baseGlow).multiplyScalar(2.0 + Math.sin(t * 2.6) * 0.8);\n  fx.haloTex.material.opacity = 0.22 + Math.sin(t * 2.0) * 0.12;\n  fx.haloTex.rotation.z = t * 0.6;\n}\n\nexport default {\n  id: \"robotArm\",\n  name: \"工业机械臂\",\n  description: \"多关节工业机械臂，带呼吸发光与抓取动画\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "siteGreenery",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.fence\", type: \"boolean\", label: \"周界围栏\" },\n  ],\n};\n\nconst FENCE_R = 90;\n\nfunction seeded(i) {\n  const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;\n  return x - Math.floor(x);\n}\n\nfunction buildTree(trunkMat, leafMat, scale, seed) {\n  const g = new THREE.Group();\n\n  const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.34, 3.4, 7), trunkMat);\n  trunk.position.y = 1.7;\n  trunk.castShadow = true;\n  g.add(trunk);\n\n  // 主冠：不规则多面体，比圆锥自然\n  const crownA = new THREE.Mesh(new THREE.IcosahedronGeometry(2.1, 1), leafMat);\n  crownA.position.y = 4.6;\n  crownA.scale.set(1.05, 0.92, 1.02);\n  crownA.rotation.y = seed * 3.1;\n  crownA.castShadow = true;\n  crownA.receiveShadow = true;\n  g.add(crownA);\n\n  const crownB = new THREE.Mesh(new THREE.IcosahedronGeometry(1.5, 1), leafMat);\n  crownB.position.set(0.9 * (seed - 0.5), 6.1, 0.7 * (seed - 0.4));\n  crownB.scale.set(1.0, 0.86, 0.95);\n  crownB.castShadow = true;\n  g.add(crownB);\n\n  const crownC = new THREE.Mesh(new THREE.IcosahedronGeometry(1.15, 1), leafMat);\n  crownC.position.set(-1.0 * (seed - 0.5), 5.3, -0.8 * (seed - 0.6));\n  crownC.scale.set(0.95, 0.9, 1.05);\n  crownC.castShadow = true;\n  g.add(crownC);\n\n  g.scale.setScalar(scale);\n  return g;\n}\n\nfunction create() {\n  const root = new THREE.Group();\n  root.name = \"厂区绿化\";\n\n  const trunkMat = new THREE.MeshStandardMaterial({ color: 0x574334, metalness: 0.02, roughness: 0.95 });\n  const leafMat = new THREE.MeshStandardMaterial({ color: 0x4e7040, metalness: 0.02, roughness: 0.88 });\n  const leafMat2 = new THREE.MeshStandardMaterial({ color: 0x5d7f4a, metalness: 0.02, roughness: 0.9 });\n  const fenceMat = new THREE.MeshStandardMaterial({ color: 0x8a9299, metalness: 0.75, roughness: 0.5 });\n\n  const treeGroup = new THREE.Group();\n  root.add(treeGroup);\n\n  // 厂区外圈绿化带：径向随机，避免排成整齐一圈\n  for (let i = 0; i < 150; i += 1) {\n    const a = seeded(i * 3.1) * Math.PI * 2;\n    const r = 98 + seeded(i * 7.7) * 34;\n    const x = Math.cos(a) * r;\n    const z = Math.sin(a) * r;\n    const scale = 0.62 + seeded(i * 5.3) * 0.7;\n    const tree = buildTree(trunkMat, i % 3 === 0 ? leafMat2 : leafMat, scale, seeded(i * 11.1));\n    tree.position.set(x, 0, z);\n    tree.rotation.y = seeded(i * 13.7) * Math.PI * 2;\n    treeGroup.add(tree);\n  }\n\n  // 厂区内零星绿化\n  const inner = [\n    [-70, 30], [-66, -46], [20, 74], [-16, -78], [72, 48], [30, 40], [-84, 4], [84, -46],\n  ];\n  inner.forEach(([x, z], i) => {\n    const tree = buildTree(trunkMat, i % 2 ? leafMat2 : leafMat, 0.8 + seeded(i * 3.7) * 0.5, seeded(i * 9.1));\n    tree.position.set(x, 0, z);\n    tree.rotation.y = seeded(i * 17.3) * Math.PI * 2;\n    treeGroup.add(tree);\n  });\n\n  // 周界围栏\n  const fenceGroup = new THREE.Group();\n  root.add(fenceGroup);\n  const seg = 30;\n  for (let i = 0; i < seg; i += 1) {\n    const a = (i / seg) * Math.PI * 2;\n    const post = new THREE.Mesh(new THREE.BoxGeometry(0.26, 2.6, 0.26), fenceMat);\n    post.position.set(Math.cos(a) * FENCE_R, 1.3, Math.sin(a) * FENCE_R);\n    post.rotation.y = -a;\n    post.castShadow = true;\n    fenceGroup.add(post);\n  }\n  for (const y of [2.1, 1.1]) {\n    const rail = new THREE.Mesh(\n      new THREE.TorusGeometry(FENCE_R, 0.06, 5, 128),\n      fenceMat\n    );\n    rail.rotation.x = Math.PI / 2;\n    rail.position.y = y;\n    fenceGroup.add(rail);\n  }\n\n  root.__fx = { treeGroup, fenceGroup };\n  root.userData.fence = true;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.fence !== undefined) {\n    root.userData.fence = storage.fence;\n    root.__fx.fenceGroup.visible = storage.fence;\n  }\n}\n\nfunction getStorage(root) {\n  return { fence: root.userData.fence };\n}\n\nfunction update(root, delta, elapsed) {\n  const amp = 0.01;\n  const kids = root.__fx.treeGroup.children;\n  for (let i = 0; i < kids.length; i += 1) {\n    kids[i].rotation.z = Math.sin(elapsed * 0.7 + i * 0.9) * amp;\n  }\n}\n\nexport default {\n  id: \"siteGreenery\",\n  name: \"厂区绿化\",\n  description: \"厂区外圈绿化带与周界围栏\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "cyberFactory",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.animSpeed\", type: \"number\", label: \"动画速度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.windowLight\", type: \"number\", label: \"室内灯光\", min: 0, max: 2.5, step: 0.01 },\n  ],\n};\n\nfunction canvasOf(size = 512) {\n  const c = document.createElement(\"canvas\");\n  c.width = size;\n  c.height = size;\n  return c;\n}\n\nfunction toTexture(canvas, rx, ry) {\n  const t = new THREE.CanvasTexture(canvas);\n  t.wrapS = THREE.RepeatWrapping;\n  t.wrapT = THREE.RepeatWrapping;\n  t.repeat.set(rx, ry);\n  t.anisotropy = 8;\n  t.colorSpace = THREE.SRGBColorSpace;\n  return t;\n}\n\n/* 彩钢板：竖向压型肋 */\nfunction makePanelCanvas() {\n  const S = 512;\n  const c = canvasOf(S);\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#c3cad1\";\n  ctx.fillRect(0, 0, S, S);\n  const rib = 16;\n  for (let x = 0; x < S; x += rib) {\n    const g = ctx.createLinearGradient(x, 0, x + rib, 0);\n    g.addColorStop(0, \"rgba(255,255,255,0.22)\");\n    g.addColorStop(0.32, \"rgba(255,255,255,0.05)\");\n    g.addColorStop(0.55, \"rgba(0,0,0,0.22)\");\n    g.addColorStop(1, \"rgba(255,255,255,0.07)\");\n    ctx.fillStyle = g;\n    ctx.fillRect(x, 0, rib, S);\n  }\n  for (let y = 0; y < S; y += 170) {\n    ctx.fillStyle = \"rgba(0,0,0,0.16)\";\n    ctx.fillRect(0, y, S, 3);\n  }\n  for (let i = 0; i < 1200; i += 1) {\n    ctx.fillStyle = `rgba(70,58,44,${Math.random() * 0.06})`;\n    ctx.fillRect(Math.random() * S, Math.random() * S, 2 + Math.random() * 4, 5 + Math.random() * 50);\n  }\n  return c;\n}\n\n/* 混凝土 */\nfunction makeConcreteCanvas() {\n  const S = 512;\n  const c = canvasOf(S);\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#9aa0a6\";\n  ctx.fillRect(0, 0, S, S);\n  for (let i = 0; i < 20000; i += 1) {\n    const v = Math.random();\n    ctx.fillStyle = `rgba(${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${Math.random() * 0.09})`;\n    ctx.fillRect(Math.random() * S, Math.random() * S, 1.8, 1.8);\n  }\n  for (let i = 0; i < 22; i += 1) {\n    const x = Math.random() * S;\n    const y = Math.random() * S;\n    const r = 20 + Math.random() * 90;\n    const g = ctx.createRadialGradient(x, y, 0, x, y, r);\n    g.addColorStop(0, `rgba(60,64,70,${Math.random() * 0.16})`);\n    g.addColorStop(1, \"rgba(60,64,70,0)\");\n    ctx.fillStyle = g;\n    ctx.fillRect(x - r, y - r, r * 2, r * 2);\n  }\n  return c;\n}\n\n/* 屋顶瓦楞 */\nfunction makeRoofCanvas() {\n  const S = 512;\n  const c = canvasOf(S);\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#8d959c\";\n  ctx.fillRect(0, 0, S, S);\n  const step = 26;\n  for (let y = 0; y < S; y += step) {\n    const g = ctx.createLinearGradient(0, y, 0, y + step);\n    g.addColorStop(0, \"rgba(255,255,255,0.2)\");\n    g.addColorStop(0.45, \"rgba(0,0,0,0.02)\");\n    g.addColorStop(0.72, \"rgba(0,0,0,0.24)\");\n    g.addColorStop(1, \"rgba(255,255,255,0.06)\");\n    ctx.fillStyle = g;\n    ctx.fillRect(0, y, S, step);\n  }\n  return c;\n}\n\n/* 沥青 */\nfunction makeAsphaltCanvas() {\n  const S = 512;\n  const c = canvasOf(S);\n  const ctx = c.getContext(\"2d\");\n  ctx.fillStyle = \"#45494e\";\n  ctx.fillRect(0, 0, S, S);\n  for (let i = 0; i < 26000; i += 1) {\n    const v = Math.random();\n    ctx.fillStyle = `rgba(${v > 0.55 ? 190 : 18},${v > 0.55 ? 190 : 18},${v > 0.55 ? 195 : 22},${Math.random() * 0.3})`;\n    ctx.fillRect(Math.random() * S, Math.random() * S, 1.5, 1.5);\n  }\n  return c;\n}\n\nlet CACHE = null;\nfunction getCanvases() {\n  if (!CACHE) {\n    CACHE = {\n      panel: makePanelCanvas(),\n      concrete: makeConcreteCanvas(),\n      roof: makeRoofCanvas(),\n      asphalt: makeAsphaltCanvas(),\n    };\n  }\n  return CACHE;\n}\n\nfunction makeMats() {\n  const cv = getCanvases();\n  return {\n    concrete: new THREE.MeshStandardMaterial({\n      color: 0xa8aeb4, map: toTexture(cv.concrete, 3, 3), metalness: 0.03, roughness: 0.95,\n    }),\n    wall: new THREE.MeshStandardMaterial({\n      color: 0xd6dde3, map: toTexture(cv.panel, 5, 2), metalness: 0.55, roughness: 0.42,\n    }),\n    wallWarm: new THREE.MeshStandardMaterial({\n      color: 0xd8d2c6, map: toTexture(cv.panel, 4, 2), metalness: 0.45, roughness: 0.5,\n    }),\n    roof: new THREE.MeshStandardMaterial({\n      color: 0xa9b2ba, map: toTexture(cv.roof, 6, 4), metalness: 0.72, roughness: 0.4,\n    }),\n    dark: new THREE.MeshStandardMaterial({ color: 0x40484f, metalness: 0.82, roughness: 0.45 }),\n    steel: new THREE.MeshStandardMaterial({ color: 0xc4cdd5, metalness: 0.96, roughness: 0.24 }),\n    orange: new THREE.MeshStandardMaterial({ color: 0xd9772b, metalness: 0.45, roughness: 0.46 }),\n    white: new THREE.MeshStandardMaterial({ color: 0xdfe5ea, metalness: 0.3, roughness: 0.52 }),\n    window: new THREE.MeshStandardMaterial({\n      color: 0x2f3d49, metalness: 0.66, roughness: 0.16,\n      emissive: 0x9ed4ff, emissiveIntensity: 0.6,\n    }),\n    pipe: new THREE.MeshStandardMaterial({ color: 0xb0b9c1, metalness: 0.9, roughness: 0.3 }),\n    road: new THREE.MeshStandardMaterial({\n      color: 0x8f959b, map: toTexture(cv.asphalt, 26, 26), metalness: 0.06, roughness: 0.82,\n    }),\n    line: new THREE.MeshStandardMaterial({\n      color: 0xeef3f6, metalness: 0.06, roughness: 0.65,\n      emissive: 0x5a656c, emissiveIntensity: 0.28,\n    }),\n    red: new THREE.MeshStandardMaterial({ color: 0xc0392b, metalness: 0.3, roughness: 0.55 }),\n  };\n}\n\nfunction box(w, h, d, mat) {\n  return new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);\n}\n\nfunction put(parent, mesh, x, y, z, shadow = true) {\n  mesh.position.set(x, y, z);\n  mesh.castShadow = shadow;\n  mesh.receiveShadow = shadow;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction buildHall(parent, cfg, mats) {\n  const { w, h, d, x, z, wallMat } = cfg;\n  const g = new THREE.Group();\n  g.position.set(x, 0, z);\n  parent.add(g);\n\n  put(g, box(w, h, d, wallMat || mats.wall), 0, h / 2, 0);\n  put(g, box(w + 1.2, 1.1, d + 1.2, mats.concrete), 0, 0.55, 0);\n  put(g, box(w + 0.35, 1.5, d + 0.35, mats.dark), 0, 1.75, 0);\n\n  const shape = new THREE.Shape();\n  shape.moveTo(-d / 2 - 1.4, 0);\n  shape.lineTo(d / 2 + 1.4, 0);\n  shape.lineTo(0, Math.min(4.4, h * 0.3));\n  shape.closePath();\n  const roofGeo = new THREE.ExtrudeGeometry(shape, { depth: w + 2.4, bevelEnabled: false });\n  const roof = new THREE.Mesh(roofGeo, mats.roof);\n  roof.rotation.y = Math.PI / 2;\n  roof.position.set(-(w + 2.4) / 2, h, 0);\n  roof.castShadow = true;\n  roof.receiveShadow = true;\n  g.add(roof);\n\n  for (const s of [1, -1]) {\n    put(g, box(w + 2.8, 0.42, 0.5, mats.steel), 0, h + 0.05, s * (d / 2 + 1.5));\n  }\n\n  put(g, box(w * 0.96, 0.3, 1.0, mats.window), 0, h + Math.min(4.4, h * 0.3) + 0.1, 0, false);\n\n  const cols = Math.max(2, Math.floor(w / 6));\n  const rows = h > 12 ? 2 : 1;\n  for (let i = 0; i < cols; i += 1) {\n    const wx = -w / 2 + (w / cols) * (i + 0.5);\n    for (let r = 0; r < rows; r += 1) {\n      const wy = rows === 1 ? h * 0.55 : h * 0.36 + r * h * 0.32;\n      const cw = (w / cols) * 0.6;\n      for (const s of [1, -1]) {\n        put(g, box(cw, 1.8, 0.18, mats.window), wx, wy, s * (d / 2 + 0.04), false);\n        put(g, box(cw + 0.3, 0.16, 0.36, mats.steel), wx, wy - 1.0, s * (d / 2 + 0.1), false);\n      }\n    }\n  }\n\n  for (const s of [1, -1]) {\n    const gate = new THREE.Mesh(new THREE.PlaneGeometry(8, 7.6), mats.dark);\n    gate.position.set(s * (w / 2 + 0.06), 3.8, 0);\n    gate.rotation.y = s * Math.PI / 2;\n    g.add(gate);\n    put(g, box(0.4, 8.0, 9.2, mats.steel), s * (w / 2 + 0.1), 4.0, 0);\n  }\n\n  for (const sx of [1, -1]) {\n    for (const sz of [1, -1]) {\n      const down = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, h, 8), mats.steel);\n      put(g, down, sx * (w / 2 - 0.4), h / 2, sz * (d / 2 + 0.22), false);\n    }\n  }\n\n  const fans = Math.max(1, Math.floor(w / 16));\n  for (let i = 0; i < fans; i += 1) {\n    const fx = -w / 2 + (w / fans) * (i + 0.5);\n    const fan = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, 1.6, 16), mats.steel);\n    put(g, fan, fx, h + 1.7, d * 0.22);\n    const cap = new THREE.Mesh(new THREE.ConeGeometry(1.45, 0.75, 16), mats.dark);\n    put(g, cap, fx, h + 2.75, d * 0.22);\n  }\n\n  return g;\n}\n\nfunction buildCoolingTower(parent, x, z, mats) {\n  const g = new THREE.Group();\n  g.position.set(x, 0, z);\n  parent.add(g);\n\n  const profile = [[15, 0], [14.2, 4], [12, 9], [10.2, 15], [9.2, 22], [9.4, 30], [9.9, 36]];\n  const pts = profile.map(([r, y]) => new THREE.Vector2(r, y));\n  const shell = new THREE.Mesh(new THREE.LatheGeometry(pts, 64), mats.concrete);\n  shell.castShadow = true;\n  shell.receiveShadow = true;\n  shell.material.side = THREE.DoubleSide;\n  g.add(shell);\n\n  const rail = new THREE.Mesh(new THREE.TorusGeometry(9.9, 0.22, 8, 64), mats.steel);\n  rail.rotation.x = Math.PI / 2;\n  rail.position.y = 36.2;\n  g.add(rail);\n\n  for (let i = 0; i < 28; i += 1) {\n    const a = (i / 28) * Math.PI * 2;\n    const leg = box(0.55, 3.4, 0.55, mats.concrete);\n    put(g, leg, Math.cos(a) * 13.5, 1.7, Math.sin(a) * 13.5);\n  }\n\n  const steamMat = new THREE.MeshBasicMaterial({\n    color: 0xdbeaf4, transparent: true, opacity: 0.09,\n    depthWrite: false, side: THREE.DoubleSide,\n  });\n  const steam = new THREE.Mesh(new THREE.CylinderGeometry(8.4, 9.8, 18, 32, 1, true), steamMat);\n  steam.position.y = 45;\n  g.add(steam);\n\n  return { group: g, steamMat };\n}\n\nfunction buildChimney(parent, x, z, mats, beacons) {\n  const g = new THREE.Group();\n  g.position.set(x, 0, z);\n  parent.add(g);\n\n  const profile = [[4.4, 0], [4.0, 8], [3.2, 26], [2.9, 46]];\n  const pts = profile.map(([r, y]) => new THREE.Vector2(r, y));\n  const stack = new THREE.Mesh(new THREE.LatheGeometry(pts, 44), mats.concrete);\n  stack.castShadow = true;\n  stack.receiveShadow = true;\n  g.add(stack);\n\n  for (let i = 0; i < 3; i += 1) {\n    const y = 46 - i * 3.4;\n    const r = 2.95 + i * 0.06;\n    const band = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1.4, 44, 1, true), mats.red);\n    band.position.y = y;\n    g.add(band);\n  }\n\n  const beaconMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff3b30).multiplyScalar(2.2) });\n  const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.5, 12, 10), beaconMat);\n  beacon.position.y = 47.2;\n  g.add(beacon);\n  beacons.push(beaconMat);\n\n  return g;\n}\n\nfunction buildTank(parent, x, z, mats, r = 7, h = 14) {\n  const g = new THREE.Group();\n  g.position.set(x, 0, z);\n  parent.add(g);\n\n  const body = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 44), mats.white);\n  put(g, body, 0, h / 2, 0);\n\n  const base = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.5, r + 0.8, 0.9, 44), mats.concrete);\n  put(g, base, 0, 0.45, 0);\n\n  const cap = new THREE.Mesh(\n    new THREE.SphereGeometry(r, 36, 14, 0, Math.PI * 2, 0, Math.PI * 0.42),\n    mats.steel\n  );\n  cap.position.y = h;\n  cap.castShadow = true;\n  g.add(cap);\n\n  for (let i = 1; i <= 3; i += 1) {\n    const band = new THREE.Mesh(new THREE.TorusGeometry(r + 0.09, 0.14, 8, 48), mats.steel);\n    band.rotation.x = Math.PI / 2;\n    band.position.y = (h / 4) * i;\n    g.add(band);\n  }\n\n  for (let i = 0; i < 13; i += 1) {\n    put(g, box(0.9, 0.09, 0.09, mats.orange), r * 0.99, 1 + i * 1.05, 0, false);\n  }\n\n  const rail = new THREE.Mesh(new THREE.TorusGeometry(r * 0.74, 0.09, 6, 40), mats.orange);\n  rail.rotation.x = Math.PI / 2;\n  rail.position.y = h + r * 0.28;\n  g.add(rail);\n\n  return g;\n}\n\nfunction buildPipeRack(parent, from, to, mats, height = 8) {\n  const g = new THREE.Group();\n  parent.add(g);\n\n  const dx = to.x - from.x;\n  const dz = to.z - from.z;\n  const len = Math.hypot(dx, dz);\n  const dir = new THREE.Vector3(dx, 0, dz).normalize();\n  const mid = new THREE.Vector3((from.x + to.x) / 2, 0, (from.z + to.z) / 2);\n  const angle = Math.atan2(dx, dz);\n\n  for (let i = 0; i < 4; i += 1) {\n    const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, len, 16), mats.pipe);\n    pipe.rotation.x = Math.PI / 2;\n    const holder = new THREE.Group();\n    holder.add(pipe);\n    holder.rotation.y = angle;\n    holder.position.set(\n      mid.x + dir.z * (i - 1.5) * 1.5,\n      height + i * 1.15,\n      mid.z - dir.x * (i - 1.5) * 1.5\n    );\n    g.add(holder);\n  }\n\n  const count = Math.max(2, Math.floor(len / 14));\n  for (let i = 0; i <= count; i += 1) {\n    const t = i / count;\n    const px = from.x + dx * t;\n    const pz = from.z + dz * t;\n    put(g, box(0.5, height + 3, 0.5, mats.dark), px, (height + 3) / 2, pz);\n  }\n\n  return g;\n}\n\nfunction buildYard(parent, cx, cz, mats) {\n  const g = new THREE.Group();\n  g.position.set(cx, 0, cz);\n  parent.add(g);\n\n  const colors = [0xb04b3a, 0x2f6f8f, 0x4a7a4a, 0xb08a2e, 0x5a5f68];\n  const rand = (i, j) => Math.abs(Math.sin(i * 12.9898 + j * 78.233)) % 1;\n\n  for (let i = 0; i < 4; i += 1) {\n    for (let j = 0; j < 3; j += 1) {\n      const stackH = 1 + Math.floor(rand(i, j) * 3);\n      for (let k = 0; k < stackH; k += 1) {\n        const mat = new THREE.MeshStandardMaterial({\n          color: colors[Math.floor(rand(i + 3, j + 7) * colors.length)],\n          metalness: 0.5, roughness: 0.62,\n        });\n        put(g, box(12.2, 2.6, 5.1, mat), -18 + i * 13.5, 1.35 + k * 2.65, -8 + j * 6.2);\n      }\n    }\n  }\n\n  const crane = new THREE.Group();\n  g.add(crane);\n  const spanW = 34;\n  for (const s of [-1, 1]) {\n    for (const t of [-1, 1]) {\n      put(crane, box(1.0, 18, 1.0, mats.orange), (s * spanW) / 2, 9, t * 12);\n    }\n    put(crane, box(spanW + 2, 1.1, 1.0, mats.orange), 0, 18, s * 12);\n  }\n  for (const s of [-1, 1]) {\n    put(crane, box(1.0, 1.2, 26, mats.orange), (s * spanW) / 2, 18.8, 0);\n  }\n\n  const trolley = new THREE.Group();\n  trolley.position.set(0, 18.8, 0);\n  crane.add(trolley);\n  put(trolley, box(3.4, 1.6, 3.4, mats.dark), 0, 0.6, 0);\n  put(trolley, box(0.12, 7, 0.12, mats.dark), 0, -3.5, 0, false);\n  put(trolley, box(1.6, 0.9, 1.6, mats.steel), 0, -7.2, 0);\n\n  return { group: g, trolley };\n}\n\nfunction buildConveyor(parent, x1, z1, x2, z2, y1, y2, mats) {\n  const g = new THREE.Group();\n  parent.add(g);\n\n  const len = Math.hypot(x2 - x1, z2 - z1);\n  const angle = Math.atan2(x2 - x1, z2 - z1);\n  const pitch = Math.atan2(y2 - y1, len);\n\n  const holder = new THREE.Group();\n  holder.position.set((x1 + x2) / 2, (y1 + y2) / 2, (z1 + z2) / 2);\n  holder.rotation.y = angle;\n  g.add(holder);\n\n  const tilt = new THREE.Group();\n  tilt.rotation.x = -pitch;\n  holder.add(tilt);\n\n  put(tilt, box(2.6, 0.35, len, mats.dark), 0, 0, 0);\n  for (const s of [-1, 1]) {\n    put(tilt, box(0.16, 0.95, len, mats.steel), s * 1.35, 0.42, 0);\n  }\n\n  const items = [];\n  const itemMat = new THREE.MeshStandardMaterial({ color: 0x8a6134, metalness: 0.18, roughness: 0.82 });\n  for (let i = 0; i < 8; i += 1) {\n    const it = box(1.4, 0.7, 1.4, itemMat);\n    put(tilt, it, 0, 0.55, 0, false);\n    items.push({ mesh: it, offset: i / 8, len });\n  }\n\n  const legs = Math.max(2, Math.floor(len / 12));\n  for (let i = 0; i <= legs; i += 1) {\n    const t = i / legs;\n    const px = x1 + (x2 - x1) * t;\n    const pz = z1 + (z2 - z1) * t;\n    const py = y1 + (y2 - y1) * t;\n    put(g, box(0.42, py, 0.42, mats.steel), px, py / 2, pz);\n  }\n\n  return { group: g, items };\n}\n\nfunction buildSubstation(parent, x, z, mats) {\n  const g = new THREE.Group();\n  g.position.set(x, 0, z);\n  parent.add(g);\n\n  put(g, box(16, 1, 22, mats.concrete), 0, 0.5, 0);\n  for (let i = 0; i < 3; i += 1) {\n    put(g, box(4.2, 4.4, 3.2, mats.dark), -5 + i * 6, 2.7, -5);\n    for (let k = 0; k < 3; k += 1) {\n      const ins = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.3, 2.2, 10), mats.white);\n      put(g, ins, -6.4 + i * 6, 6, -6.2 + k * 1.4, false);\n    }\n  }\n  for (let i = 0; i < 4; i += 1) {\n    put(g, box(0.35, 9, 0.35, mats.steel), -7 + i * 4.6, 4.5, 6.5);\n  }\n  put(g, box(15, 0.3, 0.3, mats.steel), 0, 9, 6.5);\n\n  return g;\n}\n\nfunction buildLamps(parent, mats, spots) {\n  const glowMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0xfff0cf).multiplyScalar(1.6) });\n  spots.forEach(([x, z], i) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n    parent.add(g);\n\n    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.22, 11, 10), mats.steel);\n    put(g, pole, 0, 5.5, 0);\n    put(g, box(2.4, 0.16, 0.16, mats.steel), 1.1, 10.9, 0);\n    put(g, box(1.6, 0.22, 0.7, glowMat), 2.1, 10.75, 0, false);\n\n    if (i % 3 === 0) {\n      const light = new THREE.PointLight(0xffe6b8, 240, 48, 2);\n      light.position.set(x + 2.1, 10.4, z);\n      parent.add(light);\n    }\n  });\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"工业厂区\";\n  const mats = makeMats();\n\n  const roadEW = new THREE.Mesh(new THREE.PlaneGeometry(240, 13), mats.road);\n  roadEW.rotation.x = -Math.PI / 2;\n  roadEW.position.set(0, 0.05, 42);\n  roadEW.receiveShadow = true;\n  root.add(roadEW);\n\n  const roadNS = new THREE.Mesh(new THREE.PlaneGeometry(13, 240), mats.road);\n  roadNS.rotation.x = -Math.PI / 2;\n  roadNS.position.set(1, 0.05, 0);\n  roadNS.receiveShadow = true;\n  root.add(roadNS);\n\n  for (let i = -110; i <= 110; i += 9) {\n    if (Math.abs(i - 1) < 8) continue;\n    const l1 = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 0.42), mats.line);\n    l1.rotation.x = -Math.PI / 2;\n    l1.position.set(i, 0.075, 42);\n    root.add(l1);\n  }\n  for (let i = -110; i <= 110; i += 9) {\n    if (Math.abs(i - 42) < 8) continue;\n    const l2 = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 4.2), mats.line);\n    l2.rotation.x = -Math.PI / 2;\n    l2.position.set(1, 0.075, i);\n    root.add(l2);\n  }\n\n  buildHall(root, { w: 56, h: 15, d: 30, x: -42, z: -30 }, mats);\n  buildHall(root, { w: 40, h: 11, d: 22, x: -44, z: 8, wallMat: mats.wallWarm }, mats);\n  buildHall(root, { w: 30, h: 9, d: 18, x: 46, z: 22 }, mats);\n\n  const tower = buildCoolingTower(root, 58, -30, mats);\n\n  const beacons = [];\n  buildChimney(root, 34, -64, mats, beacons);\n\n  buildTank(root, 78, 2, mats, 7, 14);\n  buildTank(root, 78, 22, mats, 6, 12);\n  buildTank(root, 60, 12, mats, 5, 10);\n\n  buildPipeRack(root, { x: 70, z: 4 }, { x: 10, z: -12 }, mats, 8);\n  buildPipeRack(root, { x: 58, z: -22 }, { x: 16, z: -30 }, mats, 6.5);\n\n  const yard = buildYard(root, -54, 78, mats);\n  const conveyor = buildConveyor(root, -46, 22, -46, 60, 5.5, 10.5, mats);\n  buildSubstation(root, 74, -60, mats);\n\n  buildLamps(root, mats, [\n    [-100, 36], [-62, 36], [-24, 36], [14, 36], [52, 36], [90, 36],\n    [-8, -20], [-8, 20], [-8, -60], [14, -20], [14, 20],\n  ]);\n\n  root.__fx = { mats, trolley: yard.trolley, conveyor: conveyor.items, steamMat: tower.steamMat, beacons };\n  root.userData.animSpeed = 1;\n  root.userData.windowLight = 0.6;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.animSpeed !== undefined) root.userData.animSpeed = storage.animSpeed;\n  if (storage.windowLight !== undefined) {\n    root.userData.windowLight = storage.windowLight;\n    root.__fx.mats.window.emissiveIntensity = storage.windowLight;\n  }\n}\n\nfunction getStorage(root) {\n  return { animSpeed: root.userData.animSpeed, windowLight: root.userData.windowLight };\n}\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n  const t = elapsed * (root.userData.animSpeed ?? 1);\n\n  if (fx.trolley) {\n    fx.trolley.position.z = Math.sin(t * 0.25) * 10;\n    fx.trolley.position.y = 18.8 + Math.sin(t * 0.5) * 0.15;\n  }\n\n  fx.conveyor.forEach((it) => {\n    const u = (t * 0.09 + it.offset) % 1;\n    it.mesh.position.z = -it.len / 2 + u * it.len;\n    it.mesh.visible = u > 0.02 && u < 0.98;\n  });\n\n  fx.steamMat.opacity = 0.07 + Math.abs(Math.sin(t * 0.6)) * 0.06;\n\n  const blink = Math.sin(t * 2.4) > 0.55;\n  fx.beacons.forEach((m) => m.color.setHex(blink ? 0xff3b30 : 0x3a1410));\n}\n\nexport default {\n  id: \"cyberFactory\",\n  name: \"工业厂区\",\n  description: \"钢结构厂房、冷却塔、烟囱、储罐、管廊、堆场龙门吊与传送带\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "controlCenter",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.spin\", type: \"number\", label: \"雷达转速\", min: 0, max: 4, step: 0.01 },\n    { key: \"userData.color\", type: \"color\", label: \"标识色\" },\n  ],\n};\n\nfunction create() {\n  const root = new THREE.Group();\n  root.name = \"数据控制中心\";\n\n  const matGlass = new THREE.MeshStandardMaterial({\n    color: 0x8fc6e6, metalness: 0.35, roughness: 0.05,\n    transparent: true, opacity: 0.5,\n  });\n  const matFrame = new THREE.MeshStandardMaterial({ color: 0xb9c3cc, metalness: 0.95, roughness: 0.25 });\n  const matDark = new THREE.MeshStandardMaterial({ color: 0x3a434c, metalness: 0.85, roughness: 0.42 });\n  const matConcrete = new THREE.MeshStandardMaterial({ color: 0x6f757c, metalness: 0.05, roughness: 0.92 });\n\n  // 裙房\n  const podium = new THREE.Mesh(new THREE.CylinderGeometry(17, 18, 4.5, 48), matConcrete);\n  podium.position.y = 2.25;\n  podium.castShadow = true;\n  podium.receiveShadow = true;\n  root.add(podium);\n\n  // 玻璃塔身\n  const tower = new THREE.Mesh(new THREE.CylinderGeometry(9, 10.5, 24, 40, 1, true), matGlass);\n  tower.position.y = 16.5;\n  root.add(tower);\n\n  // 结构竖梃\n  for (let i = 0; i < 16; i += 1) {\n    const a = (i / 16) * Math.PI * 2;\n    const rib = new THREE.Mesh(new THREE.BoxGeometry(0.42, 24, 0.42), matFrame);\n    rib.position.set(Math.cos(a) * 9.5, 16.5, Math.sin(a) * 9.5);\n    rib.rotation.y = -a;\n    rib.castShadow = true;\n    root.add(rib);\n  }\n\n  // 楼板圈\n  for (let i = 0; i < 7; i += 1) {\n    const slab = new THREE.Mesh(new THREE.TorusGeometry(9.6, 0.16, 6, 48), matFrame);\n    slab.rotation.x = Math.PI / 2;\n    slab.position.y = 5.5 + i * 3.4;\n    root.add(slab);\n  }\n\n  // 顶部数据处理平台\n  const deck = new THREE.Mesh(new THREE.CylinderGeometry(11.5, 9.5, 1.6, 40), matDark);\n  deck.position.y = 29.2;\n  deck.castShadow = true;\n  root.add(deck);\n\n  const rail = new THREE.Mesh(new THREE.TorusGeometry(11.2, 0.16, 6, 48), matFrame);\n  rail.rotation.x = Math.PI / 2;\n  rail.position.y = 30.6;\n  root.add(rail);\n\n  // 雷达罩\n  const dome = new THREE.Mesh(\n    new THREE.SphereGeometry(4.2, 28, 16, 0, Math.PI * 2, 0, Math.PI * 0.5),\n    new THREE.MeshStandardMaterial({ color: 0xe6edf2, metalness: 0.2, roughness: 0.5 })\n  );\n  dome.position.y = 31;\n  dome.castShadow = true;\n  root.add(dome);\n\n  // 旋转雷达天线\n  const dishGroup = new THREE.Group();\n  dishGroup.position.y = 30.8;\n  const dish = new THREE.Mesh(\n    new THREE.SphereGeometry(2.6, 20, 12, 0, Math.PI * 2, 0, Math.PI * 0.42),\n    matFrame\n  );\n  dish.rotation.x = Math.PI * 0.6;\n  dish.position.set(5.5, 1.6, 0);\n  dishGroup.add(dish);\n  const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.28, 3.4, 10), matFrame);\n  mast.position.set(5.5, 0, 0);\n  dishGroup.add(mast);\n  root.add(dishGroup);\n\n  // 顶部天线杆\n  const antenna = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.2, 9, 8), matFrame);\n  antenna.position.set(-3.5, 35.5, 0);\n  root.add(antenna);\n\n  // 标识光环\n  const baseColor = new THREE.Color(0x6fd0ff);\n  const ringMat = new THREE.MeshBasicMaterial({\n    color: baseColor.clone().multiplyScalar(1.4), transparent: true, opacity: 0.85,\n    blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide,\n  });\n  const glowRing = new THREE.Mesh(new THREE.TorusGeometry(9.9, 0.14, 6, 64), ringMat);\n  glowRing.rotation.x = Math.PI / 2;\n  glowRing.position.y = 28.2;\n  root.add(glowRing);\n\n  const beaconMat = new THREE.MeshBasicMaterial({ color: baseColor.clone().multiplyScalar(2) });\n  const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.32, 12, 10), beaconMat);\n  beacon.position.set(-3.5, 40.2, 0);\n  root.add(beacon);\n\n  // 入口雨棚\n  const canopy = new THREE.Mesh(new THREE.BoxGeometry(9, 0.4, 6), matFrame);\n  canopy.position.set(0, 5.2, 13);\n  canopy.castShadow = true;\n  root.add(canopy);\n\n  root.__fx = { dishGroup, ringMat, beaconMat, baseColor, beacon };\n  root.userData.spin = 1;\n  root.userData.color = 0x6fd0ff;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.spin !== undefined) root.userData.spin = storage.spin;\n  if (storage.color !== undefined) {\n    root.userData.color = storage.color;\n    root.__fx.baseColor.set(storage.color);\n    root.__fx.ringMat.color.set(storage.color).multiplyScalar(1.4);\n    root.__fx.beaconMat.color.set(storage.color).multiplyScalar(2);\n  }\n}\n\nfunction getStorage(root) {\n  return { spin: root.userData.spin, color: root.userData.color };\n}\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n  const t = elapsed * (root.userData.spin ?? 1);\n  fx.dishGroup.rotation.y = t * 0.8;\n  fx.ringMat.opacity = 0.55 + Math.abs(Math.sin(t * 1.6)) * 0.4;\n  fx.beaconMat.color.copy(fx.baseColor).multiplyScalar(Math.sin(t * 3) > 0.4 ? 2.2 : 0.35);\n}\n\nexport default {\n  id: \"controlCenter\",\n  name: \"数据控制中心\",\n  description: \"玻璃塔式数据中枢，含雷达、天线与标识光环\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "brandShowcase",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { CSS3DObject } from \"three/addons/renderers/CSS3DRenderer.js\";\n\nconst initParams = {};\n\nconst meta = {\n  props: [\n    { key: \"userData.interval\", type: \"number\", label: \"切换秒数\", min: 2, max: 15, step: 0.5 },\n    { key: \"userData.brightness\", type: \"number\", label: \"屏幕亮度\", min: 0.4, max: 2, step: 0.05 },\n    { key: \"userData.brandText\", type: \"string\", label: \"品牌主标题\" },\n  ],\n};\n\nconst IMAGES = [\n  \"https://z2586300277.github.io/file-server/images/company-logo.png\",\n  \"https://z2586300277.github.io/file-server/images/business.png\",\n  \"https://z2586300277.github.io/3d-file-server/images/elegant.jpg\",\n  \"https://z2586300277.github.io/files/sph.jpg\",\n  \"https://z2586300277.github.io/files/gfdy.jpg\",\n  \"https://z2586300277.github.io/files/qq.png\",\n];\n\nconst CAPTIONS = [\n  \"CIYUAN 3D · 品牌与产品\",\n  \"AI 数字孪生 · 智能决策\",\n  \"3D 可视化 · 实时渲染\",\n  \"数字空间 · 沉浸体验\",\n  \"工业仿真 · 数据驱动\",\n  \"联系合作 · z2586300277\",\n];\n\nconst SW = 38;\nconst SH = 21.5;\nconst CY = 26;\n\n/* CSS3D 设计稿以 1400x792 px 绘制，再整体缩放到 38 世界单位宽 */\nconst CW = 1400;\nconst CH = 792;\nconst CS = SW / CW;\n\nconst STYLE_ID = \"ciyuan-brand-wall-style\";\n\nfunction injectStyle() {\n  if (document.getElementById(STYLE_ID)) return;\n  const s = document.createElement(\"style\");\n  s.id = STYLE_ID;\n  s.textContent = `\n    .bw-root {\n      width: ${CW}px;\n      height: ${CH}px;\n      position: relative;\n      overflow: hidden;\n      box-sizing: border-box;\n      pointer-events: none;\n      backface-visibility: hidden;\n      -webkit-backface-visibility: hidden;\n      border-radius: 6px;\n      background: linear-gradient(135deg, #020a14 0%, #04121f 50%, #01060d 100%);\n      font-family: \"PingFang SC\", \"Microsoft YaHei\", Arial, sans-serif;\n      text-rendering: geometricPrecision;\n      -webkit-font-smoothing: antialiased;\n    }\n    .bw-top {\n      position: absolute; left: 0; top: 0; right: 0; height: 76px;\n      display: flex; align-items: center; gap: 18px; padding: 0 40px;\n      box-sizing: border-box;\n      background: rgba(8, 32, 54, 0.96);\n      border-bottom: 4px solid #6fd0ff;\n    }\n    .bw-brand {\n      font-size: 44px; font-weight: 700; color: #ffffff;\n      letter-spacing: 0.5px; line-height: 1;\n      text-shadow: 0 0 24px #3fc4ff;\n    }\n    .bw-sub { font-size: 26px; color: #8fd8ff; line-height: 1; }\n    .bw-dots { margin-left: auto; display: flex; align-items: center; gap: 14px; }\n    .bw-dots i {\n      display: block; width: 10px; height: 10px; border-radius: 50%;\n      background: rgba(120, 190, 230, 0.3);\n      transition: all 0.4s ease;\n    }\n    .bw-dots i.on {\n      width: 18px; height: 18px; background: #6fd0ff;\n      box-shadow: 0 0 12px #6fd0ff;\n    }\n    .bw-stage {\n      position: absolute; left: 40px; top: 96px; right: 40px; height: 548px;\n      overflow: hidden; border-radius: 12px;\n      background: #010810;\n      border: 2px solid rgba(110, 200, 245, 0.5);\n      box-sizing: border-box;\n    }\n    .bw-stage img {\n      position: absolute; inset: 0;\n      width: 100%; height: 100%;\n      object-fit: contain;\n      opacity: 0;\n      transition: opacity 0.6s ease;\n    }\n    .bw-stage img.on { opacity: 1; }\n    .bw-cap {\n      position: absolute; left: 24px; bottom: 20px;\n      font-size: 30px; line-height: 1; color: rgba(190, 235, 255, 0.95);\n      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);\n    }\n    .bw-bottom {\n      position: absolute; left: 0; right: 0; bottom: 0; height: 118px;\n      display: flex; align-items: center; gap: 64px; padding: 0 40px;\n      box-sizing: border-box;\n      background: rgba(8, 32, 54, 0.96);\n      border-top: 3px solid #6fd0ff;\n    }\n    .bw-bottom .u1 {\n      font-size: 50px; font-weight: 700; color: #ffffff; line-height: 1;\n      text-shadow: 0 0 20px #3fc4ff;\n    }\n    .bw-bottom .u2 { font-size: 40px; font-weight: 700; color: #8fe0ff; line-height: 1; }\n    .bw-bottom .u3 { font-size: 38px; color: #ffd08a; line-height: 1; }\n  `;\n  document.head.appendChild(s);\n}\n\nfunction buildWallElement(brandText) {\n  injectStyle();\n\n  const el = document.createElement(\"div\");\n  el.className = \"bw-root\";\n  el.innerHTML =\n    '<div class=\"bw-top\">' +\n    '<span class=\"bw-brand\"></span>' +\n    '<span class=\"bw-sub\">|&nbsp; AI 数字孪生 · 3D 可视化</span>' +\n    '<div class=\"bw-dots\"></div>' +\n    \"</div>\" +\n    '<div class=\"bw-stage\"><div class=\"bw-cap\"></div></div>' +\n    '<div class=\"bw-bottom\">' +\n    '<span class=\"u1\">ciyuan3d.com</span>' +\n    '<span class=\"u2\">three.hub.cn</span>' +\n    '<span class=\"u3\">合作联系 z2586300277</span>' +\n    \"</div>\";\n\n  const brand = el.querySelector(\".bw-brand\");\n  brand.textContent = brandText;\n\n  const stage = el.querySelector(\".bw-stage\");\n  const cap = el.querySelector(\".bw-cap\");\n\n  const imgs = IMAGES.map((url, i) => {\n    const img = document.createElement(\"img\");\n    img.crossOrigin = \"anonymous\";\n    img.decoding = \"async\";\n    img.alt = CAPTIONS[i] || \"\";\n    img.src = url;\n    stage.insertBefore(img, stage.firstChild);\n    return img;\n  });\n\n  const dotWrap = el.querySelector(\".bw-dots\");\n  const dots = IMAGES.map(() => {\n    const dot = document.createElement(\"i\");\n    dotWrap.appendChild(dot);\n    return dot;\n  });\n\n  if (imgs[0]) imgs[0].classList.add(\"on\");\n  if (dots[0]) dots[0].classList.add(\"on\");\n  cap.textContent = CAPTIONS[0];\n\n  el.style.pointerEvents = \"none\";\n\n  return { el, brand, imgs, dots, cap };\n}\n\nfunction create(storage) {\n  const conf = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const brandText = conf.brandText ?? \"CIYUAN 3D\";\n  const brightness = conf.brightness ?? 0.9;\n\n  const root = new THREE.Group();\n  root.name = \"品牌展示墙\";\n\n  const steel = new THREE.MeshStandardMaterial({ color: 0x6f7a84, metalness: 0.95, roughness: 0.32 });\n  const darkSteel = new THREE.MeshStandardMaterial({ color: 0x22282f, metalness: 0.9, roughness: 0.45 });\n  const concrete = new THREE.MeshStandardMaterial({ color: 0x555c62, metalness: 0.05, roughness: 0.92 });\n\n  /* ===== 屏幕兜底底板（CSS3D 未就绪时的黑色板面） ===== */\n  const screen = new THREE.Mesh(\n    new THREE.PlaneGeometry(SW, SH),\n    new THREE.MeshBasicMaterial({ color: 0x01070d })\n  );\n  screen.position.set(0, CY, 0);\n  root.add(screen);\n\n  /* ===== CSS3D 屏幕内容 ===== */\n  document.querySelectorAll(\".bw-root\").forEach((node) => node.remove());\n  const dom = buildWallElement(brandText);\n  dom.el.style.filter = `brightness(${brightness})`;\n\n  const css3d = new CSS3DObject(dom.el);\n  css3d.scale.setScalar(CS);\n  css3d.position.set(0, CY, 0.06);\n  root.add(css3d);\n\n  /* ===== 3D 外框结构 ===== */\n  const frameMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x4fc4f0).multiplyScalar(0.9) });\n  const frames = [\n    [SW + 1.2, 0.42, 0.5, 0, SH / 2 + 0.4, 0],\n    [SW + 1.2, 0.42, 0.5, 0, -SH / 2 - 0.4, 0],\n    [0.42, SH + 1.2, 0.5, SW / 2 + 0.4, 0, 0],\n    [0.42, SH + 1.2, 0.5, -SW / 2 - 0.4, 0, 0],\n  ];\n  frames.forEach(([w, h, d, x, y, z]) => {\n    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), frameMat);\n    m.position.set(x, y + CY, z);\n    root.add(m);\n  });\n\n  const back = new THREE.Mesh(new THREE.BoxGeometry(SW + 2.4, SH + 2.4, 0.7), darkSteel);\n  back.position.set(0, CY, -0.5);\n  back.castShadow = true;\n  root.add(back);\n\n  for (const s of [-1, 1]) {\n    const colHeight = CY + SH / 2 + 2;\n    const col = new THREE.Mesh(new THREE.BoxGeometry(1.1, colHeight, 1.1), steel);\n    col.position.set(s * (SW / 2 + 2.6), colHeight / 2, -0.7);\n    col.castShadow = true;\n    root.add(col);\n  }\n\n  const base = new THREE.Mesh(new THREE.BoxGeometry(SW + 7.5, 1.8, 4.5), concrete);\n  base.position.set(0, 0.9, -0.5);\n  base.receiveShadow = true;\n  base.castShadow = true;\n  root.add(base);\n\n  const baseGlow = new THREE.Mesh(\n    new THREE.BoxGeometry(SW + 7.5, 0.14, 4.6),\n    new THREE.MeshBasicMaterial({ color: new THREE.Color(0x4fc4f0).multiplyScalar(0.8) })\n  );\n  baseGlow.position.set(0, 1.82, -0.5);\n  root.add(baseGlow);\n\n  const topBar = new THREE.Mesh(\n    new THREE.BoxGeometry(SW + 3, 0.5, 0.5),\n    new THREE.MeshBasicMaterial({ color: new THREE.Color(0xffd08a).multiplyScalar(0.7) })\n  );\n  topBar.position.set(0, CY + SH / 2 + 1.6, -0.2);\n  root.add(topBar);\n\n  const glowLight = new THREE.PointLight(0x6fd0ff, 1800 * brightness, 80, 2);\n  glowLight.position.set(0, CY, 7);\n  root.add(glowLight);\n\n  root.__fx = { dom, css3d, screen, glowLight, frameMat, index: 0 };\n  root.userData.interval = 5;\n  root.userData.brightness = brightness;\n  root.userData.brandText = brandText;\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  const fx = root.__fx;\n  if (!fx) return;\n\n  if (storage.interval !== undefined) root.userData.interval = storage.interval;\n\n  if (storage.brightness !== undefined) {\n    root.userData.brightness = storage.brightness;\n    if (fx.dom) fx.dom.el.style.filter = `brightness(${storage.brightness})`;\n    if (fx.glowLight) fx.glowLight.intensity = 1800 * storage.brightness;\n  }\n\n  if (storage.brandText !== undefined) {\n    root.userData.brandText = storage.brandText;\n    if (fx.dom) fx.dom.brand.textContent = storage.brandText;\n  }\n}\n\nfunction getStorage(root) {\n  return {\n    interval: root.userData.interval,\n    brightness: root.userData.brightness,\n    brandText: root.userData.brandText,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const fx = root.__fx;\n  if (!fx || !fx.dom) return;\n\n  const interval = root.userData.interval ?? 5;\n  const idx = Math.floor(elapsed / interval) % IMAGES.length;\n  if (idx === fx.index) return;\n\n  fx.index = idx;\n  fx.dom.imgs.forEach((img, i) => img.classList.toggle(\"on\", i === idx));\n  fx.dom.dots.forEach((dot, i) => dot.classList.toggle(\"on\", i === idx));\n  fx.dom.cap.textContent = CAPTIONS[idx];\n}\n\nexport default {\n  id: \"brandShowcase\",\n  name: \"品牌展示墙\",\n  description: \"CSS3D 矢量屏幕 + 3D 钢结构外框的大型品牌宣传墙，任意距离文字清晰\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "cyberBloom",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { UnrealBloomPass } from \"three/addons/postprocessing/UnrealBloomPass.js\";\n\nconst meta = {\n  props: [\n    { key: \"strength\", type: \"number\", label: \"泛光强度\", min: 0, max: 3, step: 0.01 },\n    { key: \"radius\", type: \"number\", label: \"泛光半径\", min: 0, max: 2, step: 0.01 },\n    { key: \"threshold\", type: \"number\", label: \"发光阈值\", min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction install({ DOM }) {\n  const w = (DOM && DOM.clientWidth) || window.innerWidth;\n  const h = (DOM && DOM.clientHeight) || window.innerHeight;\n  const pass = new UnrealBloomPass(new THREE.Vector2(w, h), 0.9, 0.55, 0.18);\n  return pass;\n}\n\nconst getStorage = (pass) => ({\n  strength: pass.strength,\n  radius: pass.radius,\n  threshold: pass.threshold,\n});\n\nconst setStorage = (pass, storage = {}) => {\n  if (storage.strength !== undefined) pass.strength = storage.strength;\n  if (storage.radius !== undefined) pass.radius = storage.radius;\n  if (storage.threshold !== undefined) pass.threshold = storage.threshold;\n};\n\nexport default { id: \"cyberBloom\", name: \"科技泛光\", meta, install, getStorage, setStorage };\n"
+    },
+    {
+      "id": "cyberGrade",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { ShaderPass } from \"three/addons/postprocessing/ShaderPass.js\";\n\nconst meta = {\n  props: [\n    { key: \"vignette\", type: \"number\", label: \"暗角\", min: 0, max: 1.5, step: 0.01 },\n    { key: \"aberration\", type: \"number\", label: \"色差\", min: 0, max: 3, step: 0.01 },\n    { key: \"scanline\", type: \"number\", label: \"扫描线\", min: 0, max: 1, step: 0.01 },\n    { key: \"grain\", type: \"number\", label: \"胶片颗粒\", min: 0, max: 1, step: 0.01 },\n    { key: \"tintColor\", type: \"color\", label: \"色调\" },\n  ],\n};\n\nfunction install() {\n  return new ShaderPass({\n    name: \"CyberGradeShader\",\n    uniforms: {\n      tDiffuse: { value: null },\n      uTime: { value: 0 },\n      vignette: { value: 0.75 },\n      aberration: { value: 0.8 },\n      scanline: { value: 0.25 },\n      grain: { value: 0.18 },\n      tintColor: { value: new THREE.Color(0x8fe4ff) },\n    },\n    vertexShader: `\n      varying vec2 vUv;\n      void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }\n    `,\n    fragmentShader: `\n      uniform sampler2D tDiffuse;\n      uniform float uTime;\n      uniform float vignette;\n      uniform float aberration;\n      uniform float scanline;\n      uniform float grain;\n      uniform vec3 tintColor;\n      varying vec2 vUv;\n\n      float rand(vec2 co) { return fract(sin(dot(co, vec2(12.9898, 78.233))) * 43758.5453); }\n\n      void main() {\n        vec2 center = vUv - 0.5;\n        float dist = length(center);\n\n        // 先取基准色，用亮度判断是否为文字/屏幕等高亮细节区域\n        vec3 base = texture2D(tDiffuse, vUv).rgb;\n        float lum = dot(base, vec3(0.2126, 0.7152, 0.0722));\n        // guard: 越亮的区域越受保护（1 = 完全保护文字，0 = 暗部保留赛博效果）\n        float guard = smoothstep(0.34, 0.78, lum);\n        float keep = mix(1.0, 0.1, guard);\n\n        // 色差仅作用于暗部，高亮文字不再泛彩边\n        vec2 offset = center * aberration * 0.012 * (0.3 + dist) * keep;\n        vec3 col;\n        col.r = texture2D(tDiffuse, vUv + offset).r;\n        col.g = base.g;\n        col.b = texture2D(tDiffuse, vUv - offset).b;\n\n        // 扫描线同样在高亮区域淡出，避免白字上出现横纹\n        float s = 1.0 - scanline * 0.3 * (0.5 + 0.5 * sin(vUv.y * 1200.0 + uTime * 3.0)) * keep;\n        col *= s;\n\n        float vig = smoothstep(0.95, 0.22, dist);\n        col *= mix(1.0, vig, clamp(vignette, 0.0, 1.5));\n\n        col += (rand(vUv * 512.0 + fract(uTime)) - 0.5) * grain * 0.12 * mix(1.0, 0.25, guard);\n        col = mix(col, col * tintColor * 1.06, 0.3);\n\n        gl_FragColor = vec4(col, 1.0);\n      }\n    `,\n  });\n}\n\nconst getStorage = (pass) => ({\n  vignette: pass.uniforms.vignette.value,\n  aberration: pass.uniforms.aberration.value,\n  scanline: pass.uniforms.scanline.value,\n  grain: pass.uniforms.grain.value,\n  tintColor: pass.uniforms.tintColor.value.getHex(),\n});\n\nconst setStorage = (pass, storage = {}) => {\n  for (const key of [\"vignette\", \"aberration\", \"scanline\", \"grain\"]) {\n    if (storage[key] !== undefined) pass.uniforms[key].value = storage[key];\n  }\n  if (storage.tintColor !== undefined) pass.uniforms.tintColor.value.set(storage.tintColor);\n};\n\nexport default { id: \"cyberGrade\", name: \"赛博调色\", meta, install, getStorage, setStorage };\n"
+    },
+    {
+      "type": "script",
+      "id": "b23538b3-d69a-48f3-8947-08db879aaafe",
+      "code": "import gsap from \"gsap\";\n\nexport default {\n  name: \"开场镜头飞行\",\n  execute(editor) {\n    const { camera, controls } = editor;\n    if (!camera || !controls) return;\n\n    const end = { x: 150, y: 128, z: 172 };\n    const start = { x: 420, y: 330, z: 470 };\n\n    controls.autoRotate = false;\n    controls.enabled = false;\n    controls.target.set(0, 12, 0);\n    camera.position.set(start.x, start.y, start.z);\n    camera.lookAt(controls.target);\n\n    const proxy = { ...start };\n\n    gsap.to(proxy, {\n      x: end.x,\n      y: end.y,\n      z: end.z,\n      duration: 3.8,\n      ease: \"power3.inOut\",\n      onUpdate() {\n        camera.position.set(proxy.x, proxy.y, proxy.z);\n        camera.lookAt(controls.target);\n      },\n      onComplete() {\n        controls.enabled = true;\n        controls.autoRotate = true;\n        controls.autoRotateSpeed = 0.25;\n      },\n    });\n  },\n};\n"
+    },
+    {
+      "type": "script",
+      "id": "4202dbd3-91ec-4346-a5ca-d703fd9a25e7",
+      "code": "import * as THREE from \"three\";\nimport { RoomEnvironment } from \"three/addons/environments/RoomEnvironment.js\";\n\nexport default {\n  name: \"环境光照与材质\",\n  execute(editor) {\n    const { scene, renderer } = editor;\n    if (!scene || !renderer) return;\n\n    // 生成中性室内环境贴图，为金属/玻璃材质提供 IBL 反射\n    const pmrem = new THREE.PMREMGenerator(renderer);\n    pmrem.compileEquirectangularShader();\n    const roomScene = new RoomEnvironment();\n    const envRT = pmrem.fromScene(roomScene, 0.04);\n\n    scene.environment = envRT.texture;\n    if (\"environmentIntensity\" in scene) scene.environmentIntensity = 0.62;\n\n    if (renderer.toneMappingExposure !== undefined) {\n      renderer.toneMappingExposure = 1.0;\n    }\n\n    // 遍历场景，统一提升金属材质的反射表现\n    scene.traverse((obj) => {\n      if (!obj.isMesh || !obj.material) return;\n      const mats = Array.isArray(obj.material) ? obj.material : [obj.material];\n      mats.forEach((m) => {\n        if (m.isMeshStandardMaterial) {\n          m.envMapIntensity = m.metalness > 0.7 ? 1.15 : 0.85;\n          m.needsUpdate = true;\n        }\n      });\n    });\n\n    roomScene.dispose?.();\n    pmrem.dispose();\n  },\n};\n"
+    }
+  ]
+}

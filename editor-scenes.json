@@ -1,5 +1,14 @@
 [
   {
+    "id": "huagongchang",
+    "name": "化工厂",
+    "description": "",
+    "cover": "/scenes/cover/huagongchang.webp",
+    "url": "/scenes/json/huagongchang.json",
+    "created_at": "2026-12-12 20:25:05",
+    "updated_at": "2026-12-12 20:25:05"
+  },
+  {
     "id": "huiyi",
     "name": "会议中心",
     "description": "",
