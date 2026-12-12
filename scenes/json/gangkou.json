@@ -1,0 +1,773 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "fog": {
+      "name": "",
+      "type": "exp2",
+      "density": 0.0013,
+      "color": 11059432
+    },
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 50,
+    "near": 1,
+    "far": 20000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -26.789552934797953,
+      "y": 67.73924168217073,
+      "z": 171.039907009324
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.15,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 11190760,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 900,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 1.5,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 20.664978338326343,
+      "y": -14.84596729717736,
+      "z": -0.49061868515437757
+    }
+  },
+  "transformControls": {
+    "mode": "scale",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "screenMaskPass",
+        "enabled": false,
+        "intensity": 1,
+        "maskColor": 16777215,
+        "R": 0.2,
+        "sr": 1.2
+      },
+      {
+        "id": "unrealBloomPass",
+        "enabled": true,
+        "strength": 0,
+        "radius": 0.07000000000000002,
+        "threshold": 1
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": true,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "inner": [
+      {
+        "name": "码头平台",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": true,
+        "position": {
+          "x": 0,
+          "y": -1.06,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "geometry": {
+          "type": "BoxGeometry",
+          "parameters": {
+            "width": 240,
+            "height": 2,
+            "depth": 112,
+            "widthSegments": 1,
+            "heightSegments": 1,
+            "depthSegments": 1
+          }
+        },
+        "material": {
+          "visible": true,
+          "type": "MeshStandardMaterial",
+          "side": 0,
+          "wireframe": false,
+          "color": 8355711,
+          "transparent": false,
+          "opacity": 1,
+          "metalness": 0.05,
+          "roughness": 0.9,
+          "envMapIntensity": 1,
+          "emissive": 0,
+          "emissiveIntensity": 1,
+          "alphaTest": 0,
+          "depthTest": true,
+          "depthWrite": true,
+          "alphaHash": false,
+          "alphaToCoverage": false,
+          "blending": 1,
+          "flatShading": false,
+          "vertexColors": false,
+          "toneMapped": true,
+          "envMap": false,
+          "textures": {}
+        }
+      }
+    ],
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 0.22
+      },
+      {
+        "name": "太阳光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": true,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 95,
+          "y": 125,
+          "z": 85
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 16771268,
+        "intensity": 3.1,
+        "shadow": {
+          "bias": -0.0004,
+          "radius": 2,
+          "mapSize": {
+            "x": 2048,
+            "y": 2048
+          },
+          "normalBias": 0.12,
+          "camera": {
+            "near": 1,
+            "far": 420,
+            "left": -130,
+            "right": 130,
+            "top": 130,
+            "bottom": -130
+          }
+        },
+        "target": {
+          "x": -5,
+          "y": 0,
+          "z": 15
+        }
+      },
+      {
+        "name": "天光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 120,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "HemisphereLight",
+        "color": 10662376,
+        "intensity": 0.45,
+        "groundColor": 4868950
+      }
+    ],
+    "waterSurface": [
+      {
+        "name": "动态海面",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": -1.6,
+          "z": -60
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "waveSpeed": 1,
+          "waveScale": 0.08
+        }
+      }
+    ],
+    "highMastLight": [
+      {
+        "name": "高杆灯-西1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -48,
+          "y": 0,
+          "z": 12
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "lampMaterial": {
+            "emissiveIntensity": 4
+          },
+          "poleMaterial": {
+            "color": 10134443,
+            "metalness": 1,
+            "roughness": 0.26
+          }
+        }
+      },
+      {
+        "name": "高杆灯-东1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 48,
+          "y": 0,
+          "z": 12
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "lampMaterial": {
+            "emissiveIntensity": 4
+          },
+          "poleMaterial": {
+            "color": 10134443,
+            "metalness": 1,
+            "roughness": 0.26
+          }
+        }
+      },
+      {
+        "name": "高杆灯-西2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -48,
+          "y": 0,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "lampMaterial": {
+            "emissiveIntensity": 4
+          },
+          "poleMaterial": {
+            "color": 10134443,
+            "metalness": 1,
+            "roughness": 0.26
+          }
+        }
+      },
+      {
+        "name": "高杆灯-东2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 48,
+          "y": 0,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "lampMaterial": {
+            "emissiveIntensity": 4
+          },
+          "poleMaterial": {
+            "color": 10134443,
+            "metalness": 1,
+            "roughness": 0.26
+          }
+        }
+      }
+    ],
+    "portContainerYard": [
+      {
+        "name": "集装箱堆场",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "containerCount": 169,
+        "userData": {
+          "containerMaterial": {
+            "roughness": 0.54,
+            "metalness": 0.32,
+            "envMapIntensity": 1.15
+          },
+          "groundMaterial": {
+            "color": 3488063
+          }
+        }
+      }
+    ],
+    "containerTruck": [
+      {
+        "name": "集卡-前沿",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 16
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "speed": 0.9,
+          "range": 50,
+          "cabMaterial": {
+            "color": 3108789
+          },
+          "boxMaterial": {
+            "color": 2845872
+          }
+        }
+      },
+      {
+        "name": "集卡-堆场后",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -20,
+          "y": 0,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "speed": 0.7,
+          "range": 55,
+          "cabMaterial": {
+            "color": 3108789
+          },
+          "boxMaterial": {
+            "color": 2845872
+          }
+        }
+      }
+    ],
+    "quayCrane": [
+      {
+        "name": "岸桥",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "speed": 1,
+          "moving": true,
+          "mainMaterial": {
+            "color": 13573647,
+            "metalness": 0.72,
+            "roughness": 0.36
+          }
+        }
+      }
+    ],
+    "promoBillboard": [
+      {
+        "name": "品牌指示牌",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 62,
+          "y": 0,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.8,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "userData": {
+          "title": "北京优悦幻光科技",
+          "subtitle": "专注 AI 时代数字孪生三维可视化",
+          "english": "AI · DIGITAL TWIN · 3D",
+          "accentColor": 3596543,
+          "brightness": 1.8
+        }
+      },
+      {
+        "name": "品牌宣传大屏",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.05,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.554325865270281,
+          "y": 0.554325865270281,
+          "z": 0.554325865270281
+        },
+        "layers": 1,
+        "userData": {
+          "title": "北京优悦幻光科技",
+          "subtitle": "专注于 AI 时代数字孪生三维可视化研发",
+          "english": "AI · DIGITAL TWIN · 3D VISUALIZATION",
+          "accentColor": 3596543,
+          "brightness": 3.05
+        }
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "waterSurface",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = { size: 1400, waveSpeed: 1, waveScale: 0.08 };\n\nconst meta = {\n  init: [\n    { key: 'size', type: 'number', label: '水面尺寸', min: 200, max: 6000, step: 100 },\n    { key: 'waveSpeed', type: 'number', label: '波浪速度', min: 0, max: 3, step: 0.05 },\n    { key: 'waveScale', type: 'number', label: '波纹尺度', min: 0.01, max: 0.4, step: 0.005 },\n  ],\n  props: [\n    { key: 'userData.waveSpeed', type: 'number', label: '波浪速度', min: 0, max: 3, step: 0.05 },\n    { key: 'userData.waveScale', type: 'number', label: '波纹尺度', min: 0.01, max: 0.4, step: 0.005 },\n  ],\n};\n\nconst vertexShader = `\nvarying vec3 vWorld;\nvoid main() {\n  vec4 world = modelMatrix * vec4(position, 1.0);\n  vWorld = world.xyz;\n  gl_Position = projectionMatrix * viewMatrix * world;\n}\n`;\n\nconst fragmentShader = `\nuniform float uTime;\nuniform float uScale;\nuniform vec3 uDeep;\nuniform vec3 uShallow;\nuniform vec3 uSky;\nuniform vec3 uSunDir;\nuniform vec3 uFogColor;\nuniform float uFogDensity;\nuniform float uExposure;\nvarying vec3 vWorld;\n\nfloat hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123); }\n\nfloat noise(vec2 p) {\n  vec2 i = floor(p);\n  vec2 f = fract(p);\n  vec2 u = f * f * (3.0 - 2.0 * f);\n  return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x),\n             mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);\n}\n\nfloat fbm(vec2 p) {\n  float v = 0.0;\n  float a = 0.5;\n  for (int i = 0; i < 4; i++) {\n    v += a * noise(p);\n    p *= 2.03;\n    a *= 0.5;\n  }\n  return v;\n}\n\nfloat waveHeight(vec2 p, float t) {\n  float h = 0.0;\n  h += sin(p.x * 0.11 + t * 0.8) * 0.42;\n  h += sin(p.y * 0.15 - t * 0.6) * 0.34;\n  h += sin((p.x + p.y) * 0.07 + t * 0.42) * 0.5;\n  h += fbm(p * 0.07 + vec2(t * 0.1, -t * 0.08)) * 1.15;\n  h += fbm(p * 0.25 - vec2(t * 0.18)) * 0.3;\n  return h;\n}\n\nvec3 aces(vec3 x) {\n  return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0);\n}\n\nvec3 toSRGB(vec3 c) {\n  vec3 v = max(c, vec3(0.0));\n  return mix(v * 12.92, 1.055 * pow(v, vec3(1.0 / 2.4)) - 0.055, step(vec3(0.0031308), v));\n}\n\nvoid main() {\n  vec2 p = vWorld.xz * uScale;\n  float e = 0.7;\n  float h0 = waveHeight(p, uTime);\n  float hx = waveHeight(p + vec2(e, 0.0), uTime);\n  float hz = waveHeight(p + vec2(0.0, e), uTime);\n  vec3 n = normalize(vec3(-(hx - h0) / e * 1.5, 1.0, -(hz - h0) / e * 1.5));\n\n  vec3 viewDir = normalize(cameraPosition - vWorld);\n  float fres = pow(1.0 - clamp(dot(n, viewDir), 0.0, 1.0), 3.0);\n\n  vec3 color = mix(uDeep, uShallow, clamp(fres * 1.2, 0.0, 1.0));\n  color = mix(color, uSky, clamp(fres * 0.9, 0.0, 1.0) * 0.8);\n\n  vec3 halfway = normalize(viewDir + normalize(uSunDir));\n  float spec = pow(max(dot(n, halfway), 0.0), 180.0);\n  color += vec3(1.0, 0.9, 0.72) * spec * 1.6;\n\n  float dist = length(cameraPosition - vWorld);\n  float fogF = 1.0 - exp(-pow(dist * uFogDensity, 2.0));\n  color = mix(color, uFogColor, clamp(fogF, 0.0, 1.0));\n\n  color = aces(color * uExposure);\n  gl_FragColor = vec4(toSRGB(color), 1.0);\n}\n`;\n\nconst srgb = (hex) => new THREE.Color(hex).convertSRGBToLinear();\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const size = clampNum(src.size, initParams.size, 200, 6000);\n\n  const root = new THREE.Group();\n\n  const uniforms = {\n    uTime: { value: 0 },\n    uScale: { value: clampNum(src.waveScale, initParams.waveScale, 0.01, 0.4) },\n    uDeep: { value: srgb(0x0a2436) },\n    uShallow: { value: srgb(0x1d5f7d) },\n    uSky: { value: srgb(0xa9cbe6) },\n    uSunDir: { value: new THREE.Vector3(0.55, 0.62, 0.5).normalize() },\n    uFogColor: { value: srgb(0xaac1e8) },\n    uFogDensity: { value: 0.0022 },\n    uExposure: { value: 1.05 },\n  };\n\n  const material = new THREE.ShaderMaterial({ uniforms, vertexShader, fragmentShader });\n  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(size, size, 1, 1), material);\n  mesh.rotation.x = -Math.PI / 2;\n  root.add(mesh);\n\n  root.userData.uniforms = uniforms;\n  root.userData.waveSpeed = clampNum(src.waveSpeed, initParams.waveSpeed, 0, 3);\n  root.userData.waveScale = uniforms.uScale.value;\n\n  return root;\n}\n\nfunction getStorage(root) {\n  return {\n    userData: {\n      waveSpeed: root.userData.waveSpeed,\n      waveScale: root.userData.waveScale,\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  if (Number.isFinite(data.waveSpeed)) root.userData.waveSpeed = data.waveSpeed;\n  if (Number.isFinite(data.waveScale)) {\n    root.userData.waveScale = data.waveScale;\n    root.userData.uniforms.uScale.value = data.waveScale;\n  }\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (!data.uniforms) return;\n  data.uniforms.uTime.value = elapsed * (Number.isFinite(data.waveSpeed) ? data.waveSpeed : 1);\n}\n\nexport default {\n  id: 'waterSurface',\n  name: '动态海面',\n  description: '带多层波纹、菲涅尔天空反射与太阳高光的程序化海面着色器',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n  update,\n};"
+    },
+    {
+      "id": "highMastLight",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = { height: 32, lamps: 6 };\n\nconst meta = {\n  init: [\n    { key: 'height', type: 'number', label: '灯杆高度', min: 8, max: 60, step: 0.5 },\n    { key: 'lamps', type: 'number', label: '灯具数量', min: 3, max: 10, step: 1 },\n  ],\n  props: [\n    { key: 'userData.lampMaterial.emissiveIntensity', type: 'number', label: '灯光亮度', min: 0, max: 10, step: 0.1 },\n    { key: 'userData.poleMaterial.color', type: 'color', label: '灯杆颜色' },\n    { key: 'userData.poleMaterial.metalness', type: 'number', label: '灯杆金属度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.poleMaterial.roughness', type: 'number', label: '灯杆粗糙度', min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 512;\n  canvas.height = 256;\n  const ctx = canvas.getContext('2d');\n\n  const sky = ctx.createLinearGradient(0, 0, 0, 256);\n  sky.addColorStop(0, '#16375c');\n  sky.addColorStop(0.34, '#5b93c4');\n  sky.addColorStop(0.46, '#bcd2e2');\n  sky.addColorStop(0.5, '#d6dee4');\n  sky.addColorStop(0.56, '#6d747c');\n  sky.addColorStop(1, '#2a2e34');\n  ctx.fillStyle = sky;\n  ctx.fillRect(0, 0, 512, 256);\n\n  const sun = ctx.createRadialGradient(320, 74, 2, 320, 74, 90);\n  sun.addColorStop(0, 'rgba(255,250,235,1)');\n  sun.addColorStop(0.16, 'rgba(255,235,190,0.85)');\n  sun.addColorStop(0.5, 'rgba(255,215,150,0.22)');\n  sun.addColorStop(1, 'rgba(255,210,140,0)');\n  ctx.fillStyle = sun;\n  ctx.fillRect(230, -16, 180, 180);\n\n  ctx.fillStyle = 'rgba(255,255,255,0.16)';\n  for (let i = 0; i < 26; i += 1) {\n    const cx = Math.random() * 512;\n    const cy = 30 + Math.random() * 80;\n    ctx.beginPath();\n    ctx.ellipse(cx, cy, 26 + Math.random() * 46, 6 + Math.random() * 9, 0, 0, Math.PI * 2);\n    ctx.fill();\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.mapping = THREE.EquirectangularReflectionMapping;\n  texture.colorSpace = THREE.SRGBColorSpace;\n  return texture;\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const height = clampNum(src.height, initParams.height, 8, 60);\n  const lamps = Math.round(clampNum(src.lamps, initParams.lamps, 3, 10));\n\n  const root = new THREE.Group();\n  const envTexture = makeEnvironmentTexture();\n\n  const poleMaterial = new THREE.MeshStandardMaterial({\n    color: 0x9aa3ab,\n    metalness: 1,\n    roughness: 0.26,\n    envMap: envTexture,\n    envMapIntensity: 1.3,\n  });\n  const darkMaterial = new THREE.MeshStandardMaterial({\n    color: 0x343a41,\n    metalness: 0.95,\n    roughness: 0.45,\n    envMap: envTexture,\n    envMapIntensity: 1.1,\n  });\n  const lampMaterial = new THREE.MeshStandardMaterial({\n    color: 0xfff5e0,\n    emissive: 0xffeec4,\n    emissiveIntensity: 4,\n    metalness: 0,\n    roughness: 0.4,\n  });\n  const beaconMaterial = new THREE.MeshStandardMaterial({\n    color: 0xff2d1f,\n    emissive: 0xff2200,\n    emissiveIntensity: 2.4,\n    metalness: 0,\n    roughness: 0.5,\n  });\n\n  const base = new THREE.Mesh(new THREE.CylinderGeometry(1.7, 2.1, 1.3, 20), darkMaterial);\n  base.position.y = 0.65;\n  base.castShadow = true;\n  base.receiveShadow = true;\n  root.add(base);\n\n  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.8, height, 16), poleMaterial);\n  pole.position.y = height / 2;\n  pole.castShadow = true;\n  root.add(pole);\n\n  const plate = new THREE.Mesh(new THREE.CylinderGeometry(2.8, 2.1, 0.5, 20), poleMaterial);\n  plate.position.y = height;\n  plate.castShadow = true;\n  root.add(plate);\n\n  const lampGroup = new THREE.Group();\n  lampGroup.position.y = height + 0.55;\n  const radius = 1.8;\n  for (let i = 0; i < lamps; i += 1) {\n    const angle = (i / lamps) * Math.PI * 2;\n    const housing = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.75, 1.15), darkMaterial);\n    housing.position.set(Math.cos(angle) * radius, 0.25, Math.sin(angle) * radius);\n    housing.rotation.y = -angle;\n    housing.castShadow = true;\n    lampGroup.add(housing);\n\n    const bulb = new THREE.Mesh(new THREE.BoxGeometry(1.45, 0.3, 0.95), lampMaterial);\n    bulb.position.set(Math.cos(angle) * radius, -0.2, Math.sin(angle) * radius);\n    bulb.rotation.y = -angle;\n    lampGroup.add(bulb);\n  }\n  root.add(lampGroup);\n\n  const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.42, 12, 12), beaconMaterial);\n  beacon.position.y = height + 1.6;\n  root.add(beacon);\n\n  root.userData.poleMaterial = poleMaterial;\n  root.userData.lampMaterial = lampMaterial;\n  root.userData.beaconMaterial = beaconMaterial;\n\n  setStorage(root, storage);\n  return root;\n}\n\nfunction getStorage(root) {\n  return {\n    userData: {\n      lampMaterial: { emissiveIntensity: root.userData.lampMaterial.emissiveIntensity },\n      poleMaterial: {\n        color: root.userData.poleMaterial.color.getHex(),\n        metalness: root.userData.poleMaterial.metalness,\n        roughness: root.userData.poleMaterial.roughness,\n      },\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  if (Number.isFinite(data.lampMaterial?.emissiveIntensity)) {\n    root.userData.lampMaterial.emissiveIntensity = data.lampMaterial.emissiveIntensity;\n  }\n  const pole = data.poleMaterial;\n  if (pole) {\n    if (pole.color !== undefined) root.userData.poleMaterial.color.set(pole.color);\n    if (Number.isFinite(pole.metalness)) root.userData.poleMaterial.metalness = pole.metalness;\n    if (Number.isFinite(pole.roughness)) root.userData.poleMaterial.roughness = pole.roughness;\n  }\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (!data.beaconMaterial) return;\n  const blink = (Math.sin(elapsed * 2.4) + 1) * 0.5;\n  data.beaconMaterial.emissiveIntensity = 0.6 + blink * 3.2;\n}\n\nexport default {\n  id: 'highMastLight',\n  name: '高杆灯',\n  description: '堆场高杆照明灯：不锈钢立柱与灯盘、多组灯具与闪烁航空障碍灯，带环境反射',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n  update,\n};"
+    },
+    {
+      "id": "portContainerYard",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = { blocks: 3, bays: 5, rows: 5, maxTiers: 4, blockGap: 14 };\n\nconst meta = {\n  init: [\n    { key: 'blocks', type: 'number', label: '堆场块数', min: 1, max: 8, step: 1 },\n    { key: 'bays', type: 'number', label: '贝位数', min: 2, max: 14, step: 1 },\n    { key: 'rows', type: 'number', label: '排数', min: 1, max: 10, step: 1 },\n    { key: 'maxTiers', type: 'number', label: '最大层数', min: 1, max: 6, step: 1 },\n    { key: 'blockGap', type: 'number', label: '块间距', min: 4, max: 40, step: 0.5 },\n  ],\n  props: [\n    { key: 'userData.containerMaterial.roughness', type: 'number', label: '箱体粗糙度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.containerMaterial.metalness', type: 'number', label: '箱体金属度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.containerMaterial.envMapIntensity', type: 'number', label: '箱体反射强度', min: 0, max: 3, step: 0.05 },\n    { key: 'userData.groundMaterial.color', type: 'color', label: '铺面颜色' },\n  ],\n};\n\nconst PALETTE = [\n  0x2b6cb0, 0x2f9e44, 0xe8590c, 0xf59f00, 0x868e96,\n  0x7048e8, 0x0c8599, 0xc2255c, 0x495057, 0x12b886,\n  0x1864ab, 0xd6392a, 0x5f3dc4, 0x0b7285,\n];\n\nfunction mulberry32(seed) {\n  let a = seed >>> 0;\n  return function random() {\n    a = (a + 0x6d2b79f5) >>> 0;\n    let t = Math.imul(a ^ (a >>> 15), 1 | a);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n}\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 1024;\n  canvas.height = 512;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(20240119);\n\n  const sky = ctx.createLinearGradient(0, 0, 0, 512);\n  sky.addColorStop(0, '#0e2a49');\n  sky.addColorStop(0.28, '#3d76a8');\n  sky.addColorStop(0.44, '#9dc4dd');\n  sky.addColorStop(0.485, '#dbe6ec');\n  sky.addColorStop(0.5, '#c8cfd4');\n  sky.addColorStop(0.52, '#5a6068');\n  sky.addColorStop(0.62, '#3a4048');\n  sky.addColorStop(1, '#1e2228');\n  ctx.fillStyle = sky;\n  ctx.fillRect(0, 0, 1024, 512);\n\n  const sun = ctx.createRadialGradient(640, 150, 4, 640, 150, 210);\n  sun.addColorStop(0, 'rgba(255,252,240,1)');\n  sun.addColorStop(0.08, 'rgba(255,244,214,0.95)');\n  sun.addColorStop(0.3, 'rgba(255,226,170,0.35)');\n  sun.addColorStop(1, 'rgba(255,214,150,0)');\n  ctx.fillStyle = sun;\n  ctx.fillRect(410, -80, 460, 460);\n\n  for (let i = 0; i < 60; i += 1) {\n    const cx = rand() * 1024;\n    const cy = 20 + rand() * 190;\n    const rx = 40 + rand() * 120;\n    const ry = 8 + rand() * 22;\n    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);\n    g.addColorStop(0, `rgba(255,255,255,${0.09 + rand() * 0.13})`);\n    g.addColorStop(1, 'rgba(255,255,255,0)');\n    ctx.save();\n    ctx.translate(cx, cy);\n    ctx.scale(1, ry / rx);\n    ctx.fillStyle = g;\n    ctx.beginPath();\n    ctx.arc(0, 0, rx, 0, Math.PI * 2);\n    ctx.fill();\n    ctx.restore();\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.mapping = THREE.EquirectangularReflectionMapping;\n  texture.colorSpace = THREE.SRGBColorSpace;\n  return texture;\n}\n\nfunction makeContainerTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 512;\n  canvas.height = 256;\n  const ctx = canvas.getContext('2d');\n\n  ctx.fillStyle = '#ededed';\n  ctx.fillRect(0, 0, 512, 256);\n\n  for (let x = 0; x < 512; x += 13) {\n    const grad = ctx.createLinearGradient(x, 0, x + 13, 0);\n    grad.addColorStop(0, 'rgba(0,0,0,0.17)');\n    grad.addColorStop(0.35, 'rgba(255,255,255,0.40)');\n    grad.addColorStop(0.7, 'rgba(0,0,0,0.06)');\n    grad.addColorStop(1, 'rgba(0,0,0,0.19)');\n    ctx.fillStyle = grad;\n    ctx.fillRect(x, 0, 13, 256);\n  }\n\n  ctx.fillStyle = 'rgba(0,0,0,0.26)';\n  ctx.fillRect(0, 0, 512, 16);\n  ctx.fillRect(0, 240, 512, 16);\n  ctx.fillStyle = 'rgba(0,0,0,0.13)';\n  ctx.fillRect(0, 16, 512, 6);\n  ctx.fillRect(0, 234, 512, 6);\n\n  const shade = ctx.createLinearGradient(0, 196, 0, 256);\n  shade.addColorStop(0, 'rgba(0,0,0,0)');\n  shade.addColorStop(1, 'rgba(0,0,0,0.26)');\n  ctx.fillStyle = shade;\n  ctx.fillRect(0, 196, 512, 60);\n\n  const rand = mulberry32(4471);\n  for (let i = 0; i < 420; i += 1) {\n    ctx.fillStyle = `rgba(0,0,0,${0.02 + rand() * 0.05})`;\n    ctx.fillRect(rand() * 512, 20 + rand() * 215, 1 + rand() * 3, 1 + rand() * 9);\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.colorSpace = THREE.SRGBColorSpace;\n  texture.wrapS = THREE.RepeatWrapping;\n  texture.wrapT = THREE.RepeatWrapping;\n  texture.anisotropy = 4;\n  return texture;\n}\n\nfunction makeContainerNormalMap() {\n  const width = 512;\n  const height = 256;\n  const period = 13;\n  const canvas = document.createElement('canvas');\n  canvas.width = width;\n  canvas.height = height;\n  const ctx = canvas.getContext('2d');\n  const image = ctx.createImageData(width, height);\n\n  for (let y = 0; y < height; y += 1) {\n    for (let x = 0; x < width; x += 1) {\n      const phase = (x % period) / period;\n      let nx = -Math.cos(phase * Math.PI * 2) * 0.85;\n      let ny = 0;\n      let nz = 1;\n      if (y < 18 || y > height - 18) {\n        nx = 0;\n        ny = y < 18 ? 0.75 : -0.75;\n        nz = 0.8;\n      }\n      const len = Math.sqrt(nx * nx + ny * ny + nz * nz) || 1;\n      const idx = (y * width + x) * 4;\n      image.data[idx] = Math.round((nx / len * 0.5 + 0.5) * 255);\n      image.data[idx + 1] = Math.round((ny / len * 0.5 + 0.5) * 255);\n      image.data[idx + 2] = Math.round((nz / len * 0.5 + 0.5) * 255);\n      image.data[idx + 3] = 255;\n    }\n  }\n  ctx.putImageData(image, 0, 0);\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.wrapS = THREE.RepeatWrapping;\n  texture.wrapT = THREE.RepeatWrapping;\n  texture.anisotropy = 4;\n  return texture;\n}\n\n// 粗糙度贴图：焊缝更粗糙、漆面随机风化，打破塑料般的均匀高光\nfunction makeContainerRoughnessMap() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 512;\n  canvas.height = 256;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(7788);\n\n  ctx.fillStyle = '#8f8f8f';\n  ctx.fillRect(0, 0, 512, 256);\n\n  for (let x = 0; x < 512; x += 13) {\n    ctx.fillStyle = 'rgba(255,255,255,0.30)';\n    ctx.fillRect(x, 0, 3, 256);\n    ctx.fillStyle = 'rgba(0,0,0,0.12)';\n    ctx.fillRect(x + 8, 0, 3, 256);\n  }\n\n  ctx.fillStyle = 'rgba(255,255,255,0.35)';\n  ctx.fillRect(0, 0, 512, 16);\n  ctx.fillRect(0, 240, 512, 16);\n\n  for (let i = 0; i < 900; i += 1) {\n    ctx.fillStyle = `rgba(255,255,255,${0.02 + rand() * 0.08})`;\n    ctx.fillRect(rand() * 512, rand() * 256, 1 + rand() * 4, 1 + rand() * 20);\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.wrapS = THREE.RepeatWrapping;\n  texture.wrapT = THREE.RepeatWrapping;\n  texture.anisotropy = 4;\n  return texture;\n}\n\nfunction makeGroundTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 512;\n  canvas.height = 512;\n  const ctx = canvas.getContext('2d');\n\n  ctx.fillStyle = '#8d939b';\n  ctx.fillRect(0, 0, 512, 512);\n\n  const rand = mulberry32(9931);\n  for (let i = 0; i < 9000; i += 1) {\n    const light = rand() > 0.5;\n    ctx.fillStyle = light\n      ? `rgba(255,255,255,${0.02 + rand() * 0.06})`\n      : `rgba(0,0,0,${0.03 + rand() * 0.09})`;\n    const s = 1 + rand() * 3;\n    ctx.fillRect(rand() * 512, rand() * 512, s, s);\n  }\n\n  ctx.strokeStyle = 'rgba(0,0,0,0.18)';\n  ctx.lineWidth = 4;\n  ctx.strokeRect(2, 2, 508, 508);\n  ctx.strokeStyle = 'rgba(0,0,0,0.10)';\n  ctx.lineWidth = 2;\n  ctx.beginPath();\n  ctx.moveTo(256, 0);\n  ctx.lineTo(256, 512);\n  ctx.stroke();\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.colorSpace = THREE.SRGBColorSpace;\n  texture.wrapS = THREE.RepeatWrapping;\n  texture.wrapT = THREE.RepeatWrapping;\n  texture.anisotropy = 8;\n  return texture;\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const blocks = Math.round(clampNum(src.blocks, initParams.blocks, 1, 8));\n  const bays = Math.round(clampNum(src.bays, initParams.bays, 2, 14));\n  const rows = Math.round(clampNum(src.rows, initParams.rows, 1, 10));\n  const maxTiers = Math.round(clampNum(src.maxTiers, initParams.maxTiers, 1, 6));\n  const blockGap = clampNum(src.blockGap, initParams.blockGap, 4, 40);\n\n  const root = new THREE.Group();\n  const rand = mulberry32(20240711);\n  const envTexture = makeEnvironmentTexture();\n\n  const BOX_L = 6.06;\n  const BOX_W = 2.44;\n  const BOX_H = 2.59;\n  const bayPitch = BOX_L + 0.42;\n  const rowPitch = BOX_W + 0.36;\n\n  const blockW = bays * bayPitch;\n  const blockD = rows * rowPitch;\n  const totalW = blocks * blockW + (blocks - 1) * blockGap;\n\n  const placements = [];\n  for (let b = 0; b < blocks; b += 1) {\n    const originX = -totalW / 2 + b * (blockW + blockGap) + bayPitch / 2;\n    for (let bay = 0; bay < bays; bay += 1) {\n      for (let row = 0; row < rows; row += 1) {\n        if (rand() < 0.07) continue;\n        const tiers = 1 + Math.floor(rand() * maxTiers);\n        const color = PALETTE[Math.floor(rand() * PALETTE.length)];\n        const x = originX + bay * bayPitch;\n        const z = -blockD / 2 + rowPitch / 2 + row * rowPitch;\n        for (let tier = 0; tier < tiers; tier += 1) {\n          placements.push({ x, y: BOX_H / 2 + tier * BOX_H, z, color });\n        }\n      }\n    }\n  }\n\n  const containerMaterial = new THREE.MeshPhysicalMaterial({\n    map: makeContainerTexture(),\n    normalMap: makeContainerNormalMap(),\n    normalScale: new THREE.Vector2(1.15, 1.15),\n    roughnessMap: makeContainerRoughnessMap(),\n    metalness: 0.34,\n    roughness: 0.62,\n    clearcoat: 0.22,\n    clearcoatRoughness: 0.42,\n    envMap: envTexture,\n    envMapIntensity: 1.1,\n  });\n\n  if (placements.length > 0) {\n    const geometry = new THREE.BoxGeometry(BOX_L - 0.08, BOX_H - 0.08, BOX_W - 0.08);\n    const mesh = new THREE.InstancedMesh(geometry, containerMaterial, placements.length);\n    mesh.castShadow = true;\n    mesh.receiveShadow = true;\n    const matrix = new THREE.Matrix4();\n    const color = new THREE.Color();\n    placements.forEach((item, index) => {\n      matrix.makeTranslation(item.x, item.y, item.z);\n      mesh.setMatrixAt(index, matrix);\n      mesh.setColorAt(index, color.setHex(item.color));\n    });\n    mesh.instanceMatrix.needsUpdate = true;\n    if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;\n    root.add(mesh);\n  }\n\n  // 铺面：与码头平台顶面拉开 0.09，避免共面闪烁\n  const groundW = totalW + 34;\n  const groundD = blockD + 30;\n  const groundTexture = makeGroundTexture();\n  groundTexture.repeat.set(Math.max(1, Math.round(groundW / 26)), Math.max(1, Math.round(groundD / 26)));\n\n  const groundMaterial = new THREE.MeshStandardMaterial({\n    map: groundTexture,\n    color: 0x9aa0a6,\n    metalness: 0.03,\n    roughness: 0.94,\n  });\n  const ground = new THREE.Mesh(new THREE.PlaneGeometry(groundW, groundD), groundMaterial);\n  ground.rotation.x = -Math.PI / 2;\n  ground.position.y = 0.09;\n  ground.receiveShadow = true;\n  root.add(ground);\n\n  // 箱区接触阴影（半透明贴片，关闭深度写入避免与铺面争用）\n  const aoMaterial = new THREE.MeshBasicMaterial({\n    color: 0x00000,\n    transparent: true,\n    opacity: 0.26,\n    depthWrite: false,\n    toneMapped: false,\n  });\n  aoMaterial.polygonOffset = true;\n  aoMaterial.polygonOffsetFactor = -1;\n  aoMaterial.polygonOffsetUnits = -1;\n\n  for (let b = 0; b < blocks; b += 1) {\n    const centerX = -totalW / 2 + b * (blockW + blockGap) + blockW / 2;\n    const ao = new THREE.Mesh(new THREE.PlaneGeometry(blockW + 4, blockD + 4), aoMaterial);\n    ao.rotation.x = -Math.PI / 2;\n    ao.position.set(centerX, 0.12, 0);\n    ao.renderOrder = 1;\n    root.add(ao);\n  }\n\n  const lineMaterial = new THREE.LineBasicMaterial({ color: 0xffd43b, transparent: true, opacity: 0.34 });\n  lineMaterial.depthWrite = false;\n  for (let b = 0; b < blocks; b += 1) {\n    const centerX = -totalW / 2 + b * (blockW + blockGap) + blockW / 2;\n    const halfW = blockW / 2 + 2;\n    const halfD = blockD / 2 + 2;\n    const points = [\n      new THREE.Vector3(centerX - halfW, 0.18, -halfD),\n      new THREE.Vector3(centerX + halfW, 0.18, -halfD),\n      new THREE.Vector3(centerX + halfW, 0.18, halfD),\n      new THREE.Vector3(centerX - halfW, 0.18, halfD),\n    ];\n    root.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(points), lineMaterial));\n  }\n\n  root.userData.containerMaterial = containerMaterial;\n  root.userData.groundMaterial = groundMaterial;\n  root.userData.containerCount = placements.length;\n\n  setStorage(root, storage);\n  return root;\n}\n\nfunction getStorage(root) {\n  return {\n    containerCount: root.userData.containerCount,\n    userData: {\n      containerMaterial: {\n        roughness: root.userData.containerMaterial.roughness,\n        metalness: root.userData.containerMaterial.metalness,\n        envMapIntensity: root.userData.containerMaterial.envMapIntensity,\n      },\n      groundMaterial: { color: root.userData.groundMaterial.color.getHex() },\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  const container = data.containerMaterial;\n  if (container) {\n    if (Number.isFinite(container.roughness)) root.userData.containerMaterial.roughness = container.roughness;\n    if (Number.isFinite(container.metalness)) root.userData.containerMaterial.metalness = container.metalness;\n    if (Number.isFinite(container.envMapIntensity)) {\n      root.userData.containerMaterial.envMapIntensity = container.envMapIntensity;\n    }\n  }\n  const ground = data.groundMaterial;\n  if (ground && ground.color !== undefined) root.userData.groundMaterial.color.set(ground.color);\n}\n\nexport default {\n  id: 'portContainerYard',\n  name: '港口集装箱堆场',\n  description: '容器堆场：波纹颜色/法线/粗糙度三贴图 + 清漆漆面 + 环境反射，接触阴影与箱区标线分层布置避免闪烁',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n};"
+    },
+    {
+      "id": "containerTruck",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = { loaded: true, speed: 1, range: 45 };\n\nconst meta = {\n  init: [\n    { key: 'loaded', type: 'boolean', label: '是否载箱' },\n    { key: 'speed', type: 'number', label: '行驶速度', min: 0, max: 3, step: 0.05 },\n    { key: 'range', type: 'number', label: '行驶范围', min: 0, max: 200, step: 1 },\n  ],\n  props: [\n    { key: 'userData.speed', type: 'number', label: '行驶速度', min: 0, max: 3, step: 0.05 },\n    { key: 'userData.range', type: 'number', label: '行驶范围', min: 0, max: 200, step: 1 },\n    { key: 'userData.cabMaterial.color', type: 'color', label: '车头颜色' },\n    { key: 'userData.boxMaterial.color', type: 'color', label: '箱体颜色' },\n  ],\n};\n\nfunction mulberry32(seed) {\n  let a = seed >>> 0;\n  return function random() {\n    a = (a + 0x6d2b79f5) >>> 0;\n    let t = Math.imul(a ^ (a >>> 15), 1 | a);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n}\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 1024;\n  canvas.height = 512;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(20240119);\n\n  const sky = ctx.createLinearGradient(0, 0, 0, 512);\n  sky.addColorStop(0, '#0e2a49');\n  sky.addColorStop(0.28, '#3d76a8');\n  sky.addColorStop(0.44, '#9dc4dd');\n  sky.addColorStop(0.485, '#dbe6ec');\n  sky.addColorStop(0.5, '#c8cfd4');\n  sky.addColorStop(0.52, '#5a6068');\n  sky.addColorStop(0.62, '#3a4048');\n  sky.addColorStop(1, '#1e2228');\n  ctx.fillStyle = sky;\n  ctx.fillRect(0, 0, 1024, 512);\n\n  const sun = ctx.createRadialGradient(640, 150, 4, 640, 150, 210);\n  sun.addColorStop(0, 'rgba(255,252,240,1)');\n  sun.addColorStop(0.08, 'rgba(255,244,214,0.95)');\n  sun.addColorStop(0.3, 'rgba(255,226,170,0.35)');\n  sun.addColorStop(1, 'rgba(255,214,150,0)');\n  ctx.fillStyle = sun;\n  ctx.fillRect(410, -80, 460, 460);\n\n  for (let i = 0; i < 60; i += 1) {\n    const cx = rand() * 1024;\n    const cy = 20 + rand() * 190;\n    const rx = 40 + rand() * 120;\n    const ry = 8 + rand() * 22;\n    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);\n    g.addColorStop(0, `rgba(255,255,255,${0.09 + rand() * 0.13})`);\n    g.addColorStop(1, 'rgba(255,255,255,0)');\n    ctx.save();\n    ctx.translate(cx, cy);\n    ctx.scale(1, ry / rx);\n    ctx.fillStyle = g;\n    ctx.beginPath();\n    ctx.arc(0, 0, rx, 0, Math.PI * 2);\n    ctx.fill();\n    ctx.restore();\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.mapping = THREE.EquirectangularReflectionMapping;\n  texture.colorSpace = THREE.SRGBColorSpace;\n  return texture;\n}\n\nfunction addBox(parent, sx, sy, sz, x, y, z, material) {\n  const mesh = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), material);\n  mesh.position.set(x, y, z);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const loaded = src.loaded !== false;\n  const speed = clampNum(src.speed, initParams.speed, 0, 3);\n  const range = clampNum(src.range, initParams.range, 0, 200);\n\n  const root = new THREE.Group();\n  const envTexture = makeEnvironmentTexture();\n\n  const cabMaterial = new THREE.MeshPhysicalMaterial({\n    color: 0x2f6fb5,\n    metalness: 0.6,\n    roughness: 0.34,\n    clearcoat: 0.7,\n    clearcoatRoughness: 0.22,\n    envMap: envTexture,\n    envMapIntensity: 1.15,\n  });\n  const chassisMaterial = new THREE.MeshStandardMaterial({\n    color: 0x3a4048,\n    metalness: 1,\n    roughness: 0.45,\n    envMap: envTexture,\n    envMapIntensity: 1.25,\n  });\n  const tireMaterial = new THREE.MeshStandardMaterial({ color: 0x14161a, metalness: 0.05, roughness: 0.92 });\n  const glassMaterial = new THREE.MeshPhysicalMaterial({\n    color: 0x8fb8d4,\n    metalness: 0.3,\n    roughness: 0.06,\n    clearcoat: 1,\n    clearcoatRoughness: 0.04,\n    envMap: envTexture,\n    envMapIntensity: 1.5,\n  });\n  const boxMaterial = new THREE.MeshStandardMaterial({\n    color: 0x2b6cb0,\n    metalness: 0.32,\n    roughness: 0.58,\n    envMap: envTexture,\n    envMapIntensity: 0.95,\n  });\n\n  const truck = new THREE.Group();\n  root.add(truck);\n\n  // 大梁顶面 1.175，拖板底面 1.27，预留 0.095 间隙避免共面\n  addBox(truck, 10.4, 0.45, 1.9, 0, 0.95, 0, chassisMaterial);\n  addBox(truck, 7.2, 0.22, 2.35, -1.4, 1.38, 0, chassisMaterial);\n\n  addBox(truck, 3.1, 2.5, 2.4, 4.5, 2.0, 0, cabMaterial);\n  addBox(truck, 1.5, 0.95, 2.2, 5.85, 2.05, 0, glassMaterial);\n  addBox(truck, 0.9, 0.5, 2.5, 5.6, 0.75, 0, chassisMaterial);\n  addBox(truck, 0.8, 0.35, 2.6, 6.2, 1.1, 0, cabMaterial);\n\n  // 车轮半径 0.6（顶 1.2），低于拖板底面 1.27\n  const wheels = [];\n  const wheelGeo = new THREE.CylinderGeometry(0.6, 0.6, 0.42, 18);\n  for (const wx of [4.5, 1.7, -3.4, -4.9]) {\n    for (const wz of [-1.1, 1.1]) {\n      const holder = new THREE.Group();\n      holder.position.set(wx, 0.6, wz);\n      holder.rotation.x = Math.PI / 2;\n      const wheel = new THREE.Mesh(wheelGeo, tireMaterial);\n      wheel.castShadow = true;\n      holder.add(wheel);\n      truck.add(holder);\n      wheels.push(wheel);\n\n      const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.46, 12), chassisMaterial);\n      holder.add(hub);\n    }\n  }\n\n  const cargo = new THREE.Mesh(new THREE.BoxGeometry(6.06, 2.59, 2.44), boxMaterial);\n  cargo.position.set(-1.2, 1.49 + 1.295, 0);\n  cargo.castShadow = true;\n  cargo.receiveShadow = true;\n  cargo.visible = loaded;\n  truck.add(cargo);\n\n  const beacon = new THREE.Mesh(\n    new THREE.SphereGeometry(0.16, 8, 8),\n    new THREE.MeshStandardMaterial({ color: 0xffb020, emissive: 0xff9500, emissiveIntensity: 3 }),\n  );\n  beacon.position.set(4.6, 3.35, 0);\n  truck.add(beacon);\n\n  root.userData.truck = truck;\n  root.userData.wheels = wheels;\n  root.userData.cargo = cargo;\n  root.userData.cabMaterial = cabMaterial;\n  root.userData.boxMaterial = boxMaterial;\n  root.userData.speed = speed;\n  root.userData.range = range;\n  root.userData.offset = 0;\n\n  setStorage(root, storage);\n  return root;\n}\n\nfunction getStorage(root) {\n  return {\n    userData: {\n      speed: root.userData.speed,\n      range: root.userData.range,\n      cabMaterial: { color: root.userData.cabMaterial.color.getHex() },\n      boxMaterial: { color: root.userData.boxMaterial.color.getHex() },\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  if (Number.isFinite(data.speed)) root.userData.speed = data.speed;\n  if (Number.isFinite(data.range)) root.userData.range = data.range;\n  if (data.cabMaterial?.color !== undefined) root.userData.cabMaterial.color.set(data.cabMaterial.color);\n  if (data.boxMaterial?.color !== undefined) root.userData.boxMaterial.color.set(data.boxMaterial.color);\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (!data.truck) return;\n  const speed = Number.isFinite(data.speed) ? data.speed : 1;\n  const range = Number.isFinite(data.range) ? data.range : 0;\n\n  const phase = elapsed * speed * 0.22 + (data.offset || 0);\n  data.truck.position.x = Math.sin(phase) * range;\n  data.truck.rotation.y = Math.cos(phase) >= 0 ? 0 : Math.PI;\n\n  const wheelSpin = Math.cos(phase) * delta * speed * range * 0.12;\n  (data.wheels || []).forEach((wheel) => {\n    wheel.rotation.y -= wheelSpin;\n  });\n}\n\nexport default {\n  id: 'containerTruck',\n  name: '集装箱集卡',\n  description: '港口集卡：金属车架与清漆车头、可载箱、沿码头公路往返行驶，部件间隙已校正避免共面',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n  update,\n};"
+    },
+    {
+      "id": "quayCrane",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = {\n  portalHeight: 26,\n  boomLength: 26,\n  backLength: 8,\n  gauge: 20,\n  legSpanZ: 16,\n  color: 0xd9480f,\n};\n\nconst meta = {\n  init: [\n    { key: 'portalHeight', type: 'number', label: '门架高度', min: 6, max: 40, step: 0.5 },\n    { key: 'boomLength', type: 'number', label: '前伸距', min: 8, max: 60, step: 0.5 },\n    { key: 'backLength', type: 'number', label: '后伸距', min: 2, max: 20, step: 0.5 },\n    { key: 'gauge', type: 'number', label: '轨距(X)', min: 8, max: 40, step: 0.5 },\n    { key: 'legSpanZ', type: 'number', label: '腿距(Z)', min: 6, max: 30, step: 0.5 },\n    { key: 'color', type: 'color', label: '主色' },\n  ],\n  props: [\n    { key: 'userData.mainMaterial.color', type: 'color', label: '主色' },\n    { key: 'userData.mainMaterial.metalness', type: 'number', label: '金属度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.mainMaterial.roughness', type: 'number', label: '粗糙度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.speed', type: 'number', label: '作业速度', min: 0, max: 3, step: 0.05 },\n    { key: 'userData.moving', type: 'boolean', label: '自动作业' },\n  ],\n};\n\nfunction mulberry32(seed) {\n  let a = seed >>> 0;\n  return function random() {\n    a = (a + 0x6d2b79f5) >>> 0;\n    let t = Math.imul(a ^ (a >>> 15), 1 | a);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n}\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 1024;\n  canvas.height = 512;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(20240119);\n\n  const sky = ctx.createLinearGradient(0, 0, 0, 512);\n  sky.addColorStop(0, '#0e2a49');\n  sky.addColorStop(0.28, '#3d76a8');\n  sky.addColorStop(0.44, '#9dc4dd');\n  sky.addColorStop(0.485, '#dbe6ec');\n  sky.addColorStop(0.5, '#c8cfd4');\n  sky.addColorStop(0.52, '#5a6068');\n  sky.addColorStop(0.62, '#3a4048');\n  sky.addColorStop(1, '#1e2228');\n  ctx.fillStyle = sky;\n  ctx.fillRect(0, 0, 1024, 512);\n\n  const sun = ctx.createRadialGradient(640, 150, 4, 640, 150, 210);\n  sun.addColorStop(0, 'rgba(255,252,240,1)');\n  sun.addColorStop(0.08, 'rgba(255,244,214,0.95)');\n  sun.addColorStop(0.3, 'rgba(255,226,170,0.35)');\n  sun.addColorStop(1, 'rgba(255,214,150,0)');\n  ctx.fillStyle = sun;\n  ctx.fillRect(410, -80, 460, 460);\n\n  for (let i = 0; i < 60; i += 1) {\n    const cx = rand() * 1024;\n    const cy = 20 + rand() * 190;\n    const rx = 40 + rand() * 120;\n    const ry = 8 + rand() * 22;\n    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);\n    g.addColorStop(0, `rgba(255,255,255,${0.09 + rand() * 0.13})`);\n    g.addColorStop(1, 'rgba(255,255,255,0)');\n    ctx.save();\n    ctx.translate(cx, cy);\n    ctx.scale(1, ry / rx);\n    ctx.fillStyle = g;\n    ctx.beginPath();\n    ctx.arc(0, 0, rx, 0, Math.PI * 2);\n    ctx.fill();\n    ctx.restore();\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.mapping = THREE.EquirectangularReflectionMapping;\n  texture.colorSpace = THREE.SRGBColorSpace;\n  return texture;\n}\n\n// 表面粗糙度噪声：打破镜面般均匀的高光，呈现工业喷漆/钢结构质感\nfunction makeRoughnessNoise(repeat) {\n  const size = 256;\n  const canvas = document.createElement('canvas');\n  canvas.width = size;\n  canvas.height = size;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(13579);\n\n  ctx.fillStyle = '#a0a0a0';\n  ctx.fillRect(0, 0, size, size);\n\n  for (let i = 0; i < 5000; i += 1) {\n    ctx.fillStyle = `rgba(255,255,255,${0.02 + rand() * 0.07})`;\n    ctx.fillRect(rand() * size, rand() * size, 1 + rand() * 4, 1 + rand() * 4);\n  }\n  for (let i = 0; i < 3000; i += 1) {\n    ctx.fillStyle = `rgba(0,0,0,${0.02 + rand() * 0.07})`;\n    ctx.fillRect(rand() * size, rand() * size, 1 + rand() * 5, 1 + rand() * 5);\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.wrapS = THREE.RepeatWrapping;\n  texture.wrapT = THREE.RepeatWrapping;\n  texture.repeat.set(repeat, repeat);\n  return texture;\n}\n\nfunction addBox(parent, sx, sy, sz, x, y, z, material) {\n  const mesh = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), material);\n  mesh.position.set(x, y, z);\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction addBeam(parent, from, to, thickness, material) {\n  const dir = new THREE.Vector3().subVectors(to, from);\n  const length = dir.length();\n  if (length < 1e-4) return null;\n  const mesh = new THREE.Mesh(new THREE.BoxGeometry(thickness, length, thickness), material);\n  mesh.position.copy(from).addScaledVector(dir, 0.5);\n  mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());\n  mesh.castShadow = true;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction seg(p, a, b, from, to) {\n  const k = THREE.MathUtils.clamp((p - a) / (b - a), 0, 1);\n  const e = k * k * (3 - 2 * k);\n  return THREE.MathUtils.lerp(from, to, e);\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const portalH = clampNum(src.portalHeight, initParams.portalHeight, 6, 40);\n  const boomLen = clampNum(src.boomLength, initParams.boomLength, 8, 60);\n  const backLen = clampNum(src.backLength, initParams.backLength, 2, 20);\n  const gauge = clampNum(src.gauge, initParams.gauge, 8, 40);\n  const legSpanZ = clampNum(src.legSpanZ, initParams.legSpanZ, 6, 30);\n  const mainColor = src.color !== undefined ? src.color : initParams.color;\n\n  const root = new THREE.Group();\n  const envTexture = makeEnvironmentTexture();\n  const roughA = makeRoughnessNoise(7);\n  const roughB = makeRoughnessNoise(4);\n\n  const mainMaterial = new THREE.MeshPhysicalMaterial({\n    color: mainColor,\n    metalness: 0.68,\n    roughness: 0.42,\n    roughnessMap: roughA,\n    clearcoat: 0.5,\n    clearcoatRoughness: 0.32,\n    envMap: envTexture,\n    envMapIntensity: 1.1,\n  });\n  const steelMaterial = new THREE.MeshStandardMaterial({\n    color: 0x30363d,\n    metalness: 0.95,\n    roughness: 0.42,\n    roughnessMap: roughB,\n    envMap: envTexture,\n    envMapIntensity: 1.35,\n  });\n  const glassMaterial = new THREE.MeshPhysicalMaterial({\n    color: 0x9ecbe8,\n    metalness: 0.25,\n    roughness: 0.07,\n    clearcoat: 1,\n    clearcoatRoughness: 0.04,\n    envMap: envTexture,\n    envMapIntensity: 1.6,\n    emissive: 0x143546,\n    emissiveIntensity: 0.45,\n  });\n  const boxMaterial = new THREE.MeshStandardMaterial({\n    color: 0x1f6fb2,\n    metalness: 0.34,\n    roughness: 0.58,\n    envMap: envTexture,\n    envMapIntensity: 0.95,\n  });\n  const cabMaterial = new THREE.MeshPhysicalMaterial({\n    color: 0xe8edf1,\n    metalness: 0.55,\n    roughness: 0.3,\n    roughnessMap: roughB,\n    clearcoat: 0.7,\n    clearcoatRoughness: 0.18,\n    envMap: envTexture,\n    envMapIntensity: 1.1,\n  });\n  const tireMaterial = new THREE.MeshStandardMaterial({ color: 0x14161a, metalness: 0.05, roughness: 0.92 });\n  const lampMaterial = new THREE.MeshStandardMaterial({\n    color: 0xffe6b0,\n    emissive: 0xffcc55,\n    emissiveIntensity: 2.4,\n    metalness: 0,\n    roughness: 0.5,\n  });\n\n  const halfX = gauge / 2;\n  const zLand = legSpanZ / 2;\n  const zSea = -legSpanZ / 2;\n  const boomY = portalH + 1.4;\n  const apexY = portalH + 10.5;\n  const apexZ = zLand + 1.5;\n  const girderX = Math.min(3.4, halfX * 0.42);\n  const zBoomStart = zLand + backLen;\n  const zBoomEnd = zSea - boomLen;\n  const boomSpan = zBoomStart - zBoomEnd;\n  const boomCenterZ = (zBoomStart + zBoomEnd) / 2;\n\n  for (const sx of [-1, 1]) {\n    addBox(root, 1.9, 1.2, legSpanZ + 3.6, sx * halfX, 0.7, 0, steelMaterial);\n    for (const z of [zLand, zSea]) {\n      addBeam(root, new THREE.Vector3(sx * halfX, 1.2, z), new THREE.Vector3(sx * halfX, portalH, z), 1.35, mainMaterial);\n    }\n  }\n\n  for (const z of [zLand, zSea]) {\n    addBox(root, gauge + 1.8, 1.5, 1.5, 0, portalH, z, mainMaterial);\n  }\n  for (const sx of [-1, 1]) {\n    addBox(root, 1.5, 1.5, legSpanZ + 1.5, sx * halfX, portalH, 0, mainMaterial);\n    addBeam(\n      root,\n      new THREE.Vector3(sx * halfX, portalH - 0.7, zLand - 0.7),\n      new THREE.Vector3(sx * halfX, 3.4, 0),\n      0.6,\n      mainMaterial,\n    );\n    addBeam(\n      root,\n      new THREE.Vector3(sx * halfX, portalH - 0.7, zSea + 0.7),\n      new THREE.Vector3(sx * halfX, 3.4, 0),\n      0.6,\n      mainMaterial,\n    );\n  }\n\n  for (const sx of [-1, 1]) {\n    addBox(root, 1.5, 2.3, boomSpan, sx * girderX, boomY, boomCenterZ, mainMaterial);\n  }\n  const segCount = Math.max(4, Math.round(boomSpan / 5));\n  for (let i = 0; i <= segCount; i += 1) {\n    const z = zBoomEnd + (boomSpan * i) / segCount;\n    addBox(root, girderX * 2 + 1.2, 0.7, 0.7, 0, boomY + 1.45, z, mainMaterial);\n  }\n\n  for (const sx of [-1, 1]) {\n    addBeam(\n      root,\n      new THREE.Vector3(sx * girderX, boomY + 0.8, zLand - 2),\n      new THREE.Vector3(sx * 1.1, apexY, apexZ),\n      1.0,\n      mainMaterial,\n    );\n    addBeam(\n      root,\n      new THREE.Vector3(sx * 1.1, apexY, apexZ),\n      new THREE.Vector3(sx * girderX, boomY + 1.2, zBoomEnd + 3),\n      0.36,\n      steelMaterial,\n    );\n    addBeam(\n      root,\n      new THREE.Vector3(sx * 1.1, apexY, apexZ),\n      new THREE.Vector3(sx * girderX, boomY + 1.2, zBoomStart - 0.5),\n      0.36,\n      steelMaterial,\n    );\n  }\n  addBox(root, 2.8, 0.9, 1.0, 0, apexY, apexZ, mainMaterial);\n\n  addBox(root, 2.8, 2.6, 3.2, -halfX * 0.72, portalH - 2.9, zLand - 2.2, glassMaterial);\n  addBox(root, 3.2, 0.6, 3.6, -halfX * 0.72, portalH - 1.4, zLand - 2.2, steelMaterial);\n  addBox(root, 5, 2.6, 5, 0, boomY - 2.4, zBoomStart - 3.2, steelMaterial);\n\n  // 小车与吊具\n  const rig = new THREE.Group();\n  rig.position.set(0, boomY - 1.15, boomCenterZ);\n  root.add(rig);\n\n  addBox(rig, girderX * 2 + 3.4, 1.6, 3.8, 0, 3.0, 0, mainMaterial);\n  addBox(rig, girderX * 2 + 4.2, 0.5, 4.2, 0, 2.1, 0, steelMaterial);\n\n  const ropeGroup = new THREE.Group();\n  rig.add(ropeGroup);\n  const ropeGeometry = new THREE.CylinderGeometry(0.075, 0.075, 1, 6);\n  ropeGeometry.translate(0, -0.5, 0);\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      const rope = new THREE.Mesh(ropeGeometry, steelMaterial);\n      rope.position.set(sx * 2.1, 0, sz * 1.15);\n      ropeGroup.add(rope);\n    }\n  }\n\n  const spreader = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.7, 2.9), mainMaterial);\n  spreader.castShadow = true;\n  spreader.receiveShadow = true;\n  spreader.position.y = -1.0 - 0.35;\n  rig.add(spreader);\n\n  // 吊具警示灯（作业时可见）\n  const warningLamp = new THREE.Mesh(new THREE.SphereGeometry(0.22, 10, 10), lampMaterial);\n  warningLamp.position.set(0, -1.0 - 0.35 + 0.6, 1.5);\n  rig.add(warningLamp);\n\n  const hangingContainer = new THREE.Mesh(new THREE.BoxGeometry(6.0, 2.5, 2.42), boxMaterial);\n  hangingContainer.castShadow = true;\n  hangingContainer.receiveShadow = true;\n  hangingContainer.position.y = -1.0 - 0.35 - 1.65;\n  rig.add(hangingContainer);\n\n  // 陆侧接箱集卡\n  const zTruck = Math.max(zBoomStart - 4, zLand + 2);\n  const truck = new THREE.Group();\n  truck.position.set(0, 0, zTruck);\n  root.add(truck);\n\n  addBox(truck, 10.4, 0.45, 1.9, 0, 0.95, 0, steelMaterial);\n  addBox(truck, 7.2, 0.22, 2.35, -1.4, 1.35, 0, steelMaterial);\n  addBox(truck, 3.1, 2.5, 2.4, 4.5, 2.0, 0, cabMaterial);\n  addBox(truck, 1.5, 0.95, 2.2, 5.85, 2.05, 0, glassMaterial);\n  addBox(truck, 0.9, 0.5, 2.5, 5.6, 0.7, 0, steelMaterial);\n\n  const wheelGeo = new THREE.CylinderGeometry(0.62, 0.62, 0.42, 18);\n  for (const wx of [4.5, 1.7, -3.4, -4.9]) {\n    for (const wz of [-1.1, 1.1]) {\n      const wheel = new THREE.Mesh(wheelGeo, tireMaterial);\n      wheel.rotation.x = Math.PI / 2;\n      wheel.position.set(wx, 0.62, wz);\n      wheel.castShadow = true;\n      truck.add(wheel);\n    }\n  }\n\n  const truckBox = new THREE.Mesh(new THREE.BoxGeometry(6.0, 2.5, 2.42), boxMaterial);\n  truckBox.castShadow = true;\n  truckBox.receiveShadow = true;\n  truckBox.position.set(-1.4, 1.46 + 1.25, zTruck);\n  truckBox.visible = false;\n  root.add(truckBox);\n\n  root.userData.mainMaterial = mainMaterial;\n  root.userData.boxMaterial = boxMaterial;\n  root.userData.rig = rig;\n  root.userData.ropeGroup = ropeGroup;\n  root.userData.spreader = spreader;\n  root.userData.warningLamp = warningLamp;\n  root.userData.hangingContainer = hangingContainer;\n  root.userData.truckBox = truckBox;\n  root.userData.truck = truck;\n  root.userData.zLand = zBoomStart - 4;\n  root.userData.zSea = zBoomEnd + 4;\n  root.userData.highRope = 1.0;\n  root.userData.seaLow = Math.max(4, boomY - 1.15 - 16.8);\n  root.userData.landLow = Math.max(6, boomY - 1.15 - 4.4);\n  root.userData.speed = 1;\n  root.userData.moving = true;\n\n  setStorage(root, storage);\n  return root;\n}\n\nfunction getStorage(root) {\n  return {\n    userData: {\n      speed: root.userData.speed,\n      moving: root.userData.moving,\n      mainMaterial: {\n        color: root.userData.mainMaterial.color.getHex(),\n        metalness: root.userData.mainMaterial.metalness,\n        roughness: root.userData.mainMaterial.roughness,\n      },\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  if (Number.isFinite(data.speed)) root.userData.speed = data.speed;\n  if (typeof data.moving === 'boolean') root.userData.moving = data.moving;\n  const material = data.mainMaterial;\n  if (material) {\n    if (material.color !== undefined) root.userData.mainMaterial.color.set(material.color);\n    if (Number.isFinite(material.metalness)) root.userData.mainMaterial.metalness = material.metalness;\n    if (Number.isFinite(material.roughness)) root.userData.mainMaterial.roughness = material.roughness;\n  }\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (!data.moving || !data.rig || !data.ropeGroup || !data.spreader) return;\n\n  const speed = Number.isFinite(data.speed) ? data.speed : 1;\n  const cycle = 16;\n  const p = ((elapsed * speed) % cycle) / cycle;\n\n  let travel;\n  if (p < 0.18) travel = seg(p, 0, 0.18, 1, 0);\n  else if (p < 0.52) travel = 0;\n  else if (p < 0.7) travel = seg(p, 0.52, 0.7, 0, 1);\n  else travel = 1;\n  data.rig.position.z = THREE.MathUtils.lerp(data.zSea, data.zLand, travel);\n\n  let rope;\n  if (p < 0.18) rope = data.highRope;\n  else if (p < 0.3) rope = seg(p, 0.18, 0.3, data.highRope, data.seaLow);\n  else if (p < 0.36) rope = data.seaLow;\n  else if (p < 0.5) rope = seg(p, 0.36, 0.5, data.seaLow, data.highRope);\n  else if (p < 0.7) rope = data.highRope;\n  else if (p < 0.82) rope = seg(p, 0.7, 0.82, data.highRope, data.landLow);\n  else if (p < 0.88) rope = data.landLow;\n  else if (p < 0.98) rope = seg(p, 0.88, 0.98, data.landLow, data.highRope);\n  else rope = data.highRope;\n\n  data.ropeGroup.scale.y = rope;\n  data.spreader.position.y = -rope - 0.35;\n  data.spreader.rotation.z = Math.sin(elapsed * 0.8) * 0.012;\n\n  const carrying = p >= 0.32 && p < 0.84;\n  if (data.hangingContainer) {\n    data.hangingContainer.visible = carrying;\n    data.hangingContainer.position.y = data.spreader.position.y - 1.65;\n    data.hangingContainer.rotation.z = data.spreader.rotation.z;\n  }\n  if (data.truckBox) {\n    data.truckBox.visible = p >= 0.84 && p < 0.99;\n  }\n  if (data.warningLamp) {\n    const active = p >= 0.18 && p < 0.98;\n    const blink = 0.35 + 0.65 * (Math.sin(elapsed * 9) * 0.5 + 0.5);\n    data.warningLamp.visible = active;\n    data.warningLamp.material.emissiveIntensity = 2.6 * blink;\n  }\n}\n\nexport default {\n  id: 'quayCrane',\n  name: '岸桥起重机',\n  description: '岸桥完整作业循环（航行-下放-抓箱-提升-放箱），物理金属材质含粗糙度噪声与环境反射，共面间隙已校正',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n  update,\n};"
+    },
+    {
+      "id": "promoBillboard",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = {\n  title: '北京优悦幻光科技',\n  subtitle: '专注于 AI 时代数字孪生三维可视化研发',\n  english: 'AI · DIGITAL TWIN · 3D VISUALIZATION',\n  width: 26,\n  poleHeight: 11,\n};\n\nconst meta = {\n  init: [\n    { key: 'title', type: 'string', label: '主标题' },\n    { key: 'subtitle', type: 'string', label: '副标题' },\n    { key: 'english', type: 'string', label: '底部英文' },\n    { key: 'width', type: 'number', label: '画面宽度', min: 8, max: 120, step: 0.5 },\n    { key: 'poleHeight', type: 'number', label: '立柱高度', min: 0, max: 50, step: 0.5 },\n  ],\n  props: [\n    { key: 'userData.brightness', type: 'number', label: '屏体亮度', min: 0.2, max: 6, step: 0.05 },\n    { key: 'userData.accentColor', type: 'color', label: '主色' },\n    { key: 'userData.title', type: 'string', label: '主标题' },\n    { key: 'userData.subtitle', type: 'string', label: '副标题' },\n  ],\n};\n\nconst CANVAS_W = 2048;\nconst CANVAS_H = 640;\nconst PANEL_DEPTH = 0.7;\n\nfunction mulberry32(seed) {\n  let a = seed >>> 0;\n  return function random() {\n    a = (a + 0x6d2b79f5) >>> 0;\n    let t = Math.imul(a ^ (a >>> 15), 1 | a);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n}\n\nfunction clampNum(value, fallback, min, max) {\n  const v = Number(value);\n  if (!Number.isFinite(v)) return fallback;\n  return Math.min(max, Math.max(min, v));\n}\n\nfunction cssOf(hex, alpha = 1) {\n  const r = (hex >> 16) & 255;\n  const g = (hex >> 8) & 255;\n  const b = hex & 255;\n  return `rgba(${r}, ${g}, ${b}, ${alpha})`;\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement('canvas');\n  canvas.width = 1024;\n  canvas.height = 512;\n  const ctx = canvas.getContext('2d');\n  const rand = mulberry32(20240119);\n\n  const sky = ctx.createLinearGradient(0, 0, 0, 512);\n  sky.addColorStop(0, '#0e2a49');\n  sky.addColorStop(0.28, '#3d76a8');\n  sky.addColorStop(0.44, '#9dc4dd');\n  sky.addColorStop(0.485, '#dbe6ec');\n  sky.addColorStop(0.5, '#c8cfd4');\n  sky.addColorStop(0.52, '#5a6068');\n  sky.addColorStop(0.62, '#3a4048');\n  sky.addColorStop(1, '#1e2228');\n  ctx.fillStyle = sky;\n  ctx.fillRect(0, 0, 1024, 512);\n\n  const sun = ctx.createRadialGradient(640, 150, 4, 640, 150, 210);\n  sun.addColorStop(0, 'rgba(255,252,240,1)');\n  sun.addColorStop(0.08, 'rgba(255,244,214,0.95)');\n  sun.addColorStop(0.3, 'rgba(255,226,170,0.35)');\n  sun.addColorStop(1, 'rgba(255,214,150,0)');\n  ctx.fillStyle = sun;\n  ctx.fillRect(410, -80, 460, 460);\n\n  for (let i = 0; i < 50; i += 1) {\n    const cx = rand() * 1024;\n    const cy = 20 + rand() * 190;\n    const rx = 40 + rand() * 120;\n    const ry = 8 + rand() * 22;\n    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);\n    g.addColorStop(0, `rgba(255,255,255,${0.09 + rand() * 0.13})`);\n    g.addColorStop(1, 'rgba(255,255,255,0)');\n    ctx.save();\n    ctx.translate(cx, cy);\n    ctx.scale(1, ry / rx);\n    ctx.fillStyle = g;\n    ctx.beginPath();\n    ctx.arc(0, 0, rx, 0, Math.PI * 2);\n    ctx.fill();\n    ctx.restore();\n  }\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.mapping = THREE.EquirectangularReflectionMapping;\n  texture.colorSpace = THREE.SRGBColorSpace;\n  return texture;\n}\n\n// 干净的大字版面：底色、LOGO、主标题、副标题、一行英文\nfunction drawBoard(canvas, data) {\n  const ctx = canvas.getContext('2d');\n  const W = CANVAS_W;\n  const H = CANVAS_H;\n  const accent = data.accentColor;\n  const gold = 0xffcf7a;\n\n  ctx.clearRect(0, 0, W, H);\n\n  const bg = ctx.createLinearGradient(0, 0, W, 0);\n  bg.addColorStop(0, '#03070f');\n  bg.addColorStop(0.45, '#08182a');\n  bg.addColorStop(1, '#03070f');\n  ctx.fillStyle = bg;\n  ctx.fillRect(0, 0, W, H);\n\n  ctx.fillStyle = cssOf(accent, 0.85);\n  ctx.fillRect(0, 0, W, 8);\n  ctx.fillRect(0, H - 8, W, 8);\n\n  // LOGO\n  ctx.save();\n  ctx.translate(182, 292);\n  ctx.strokeStyle = cssOf(accent, 1);\n  ctx.lineWidth = 14;\n  ctx.beginPath();\n  ctx.arc(0, 0, 112, 0, Math.PI * 2);\n  ctx.stroke();\n  ctx.strokeStyle = cssOf(gold, 0.95);\n  ctx.lineWidth = 8;\n  ctx.beginPath();\n  ctx.arc(0, 0, 76, 0, Math.PI * 2);\n  ctx.stroke();\n  ctx.fillStyle = cssOf(accent, 1);\n  ctx.beginPath();\n  ctx.moveTo(0, -54);\n  ctx.lineTo(48, 0);\n  ctx.lineTo(0, 54);\n  ctx.lineTo(-48, 0);\n  ctx.closePath();\n  ctx.fill();\n  ctx.restore();\n\n  // 主标题\n  ctx.fillStyle = '#ffffff';\n  ctx.font = '800 176px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif';\n  ctx.fillText(data.title, 380, 286);\n\n  // 金色分隔线\n  const line = ctx.createLinearGradient(384, 0, 1520, 0);\n  line.addColorStop(0, cssOf(gold, 1));\n  line.addColorStop(1, cssOf(gold, 0.15));\n  ctx.fillStyle = line;\n  ctx.fillRect(384, 336, 1140, 7);\n\n  // 副标题\n  ctx.fillStyle = '#d8f7ff';\n  ctx.font = '700 80px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif';\n  ctx.fillText(data.subtitle, 384, 452);\n\n  // 底部英文\n  ctx.fillStyle = cssOf(accent, 0.9);\n  ctx.font = '600 34px \"SF Mono\", \"Consolas\", \"Menlo\", monospace';\n  ctx.fillText(data.english, 384, 556);\n}\n\nfunction create(storage) {\n  const src = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = clampNum(src.width, initParams.width, 8, 120);\n  const poleHeight = clampNum(src.poleHeight, initParams.poleHeight, 0, 50);\n  const height = width * (CANVAS_H / CANVAS_W);\n\n  const root = new THREE.Group();\n  const envTexture = makeEnvironmentTexture();\n\n  const canvas = document.createElement('canvas');\n  canvas.width = CANVAS_W;\n  canvas.height = CANVAS_H;\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.colorSpace = THREE.SRGBColorSpace;\n  texture.anisotropy = 8;\n\n  const data = {\n    title: src.title ?? initParams.title,\n    subtitle: src.subtitle ?? initParams.subtitle,\n    english: src.english ?? initParams.english,\n    accentColor: src.accentColor ?? 0x36e0ff,\n  };\n  drawBoard(canvas, data);\n  texture.needsUpdate = true;\n\n  const screenMaterial = new THREE.MeshBasicMaterial({ map: texture, toneMapped: false });\n  const bodyMaterial = new THREE.MeshPhysicalMaterial({\n    color: 0x141b24,\n    metalness: 0.9,\n    roughness: 0.4,\n    clearcoat: 0.35,\n    clearcoatRoughness: 0.35,\n    envMap: envTexture,\n    envMapIntensity: 1.2,\n  });\n  const frameMaterial = new THREE.MeshStandardMaterial({\n    color: 0x9aa5b1,\n    metalness: 1,\n    roughness: 0.3,\n    envMap: envTexture,\n    envMapIntensity: 1.3,\n  });\n  const poleMaterial = new THREE.MeshStandardMaterial({\n    color: 0x7c8792,\n    metalness: 1,\n    roughness: 0.34,\n    envMap: envTexture,\n    envMapIntensity: 1.25,\n  });\n\n  // 屏面即 Box 的 +Z 面，零重叠\n  const panelMaterials = [bodyMaterial, bodyMaterial, bodyMaterial, bodyMaterial, screenMaterial, bodyMaterial];\n  const panel = new THREE.Mesh(new THREE.BoxGeometry(width, height, PANEL_DEPTH), panelMaterials);\n  panel.position.y = poleHeight + height / 2;\n  panel.castShadow = true;\n  panel.receiveShadow = true;\n  root.add(panel);\n\n  const frameThick = 0.34;\n  const frameDepth = PANEL_DEPTH + 0.26;\n  const frameY = poleHeight + height / 2;\n  const frameTop = new THREE.Mesh(new THREE.BoxGeometry(width + frameThick * 2, frameThick, frameDepth), frameMaterial);\n  frameTop.position.set(0, frameY + height / 2 + frameThick / 2, 0);\n  frameTop.castShadow = true;\n  root.add(frameTop);\n\n  const frameBottom = frameTop.clone();\n  frameBottom.position.y = frameY - height / 2 - frameThick / 2;\n  root.add(frameBottom);\n\n  for (const sx of [-1, 1]) {\n    const side = new THREE.Mesh(new THREE.BoxGeometry(frameThick, height + frameThick * 2, frameDepth), frameMaterial);\n    side.position.set(sx * (width / 2 + frameThick / 2), frameY, 0);\n    side.castShadow = true;\n    root.add(side);\n  }\n\n  if (poleHeight > 0.5) {\n    for (const sx of [-1, 1]) {\n      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.52, 0.85, poleHeight, 16), poleMaterial);\n      pole.position.set(sx * width * 0.3, poleHeight / 2, 0);\n      pole.castShadow = true;\n      pole.receiveShadow = true;\n      root.add(pole);\n\n      const foot = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.7, 0.9, 16), poleMaterial);\n      foot.position.set(sx * width * 0.3, 0.45, 0);\n      foot.castShadow = true;\n      root.add(foot);\n    }\n    const crossBar = new THREE.Mesh(new THREE.BoxGeometry(width * 0.64, 0.4, 0.4), poleMaterial);\n    crossBar.position.set(0, poleHeight - 1.4, 0);\n    crossBar.castShadow = true;\n    root.add(crossBar);\n  }\n\n  root.userData.canvas = canvas;\n  root.userData.texture = texture;\n  root.userData.screenMaterial = screenMaterial;\n  root.userData.boardData = data;\n  root.userData.brightness = src.brightness ?? 3;\n  root.userData.accentColor = data.accentColor;\n\n  setStorage(root, storage);\n  return root;\n}\n\nfunction apply(root) {\n  const data = root.userData.boardData;\n  drawBoard(root.userData.canvas, data);\n  root.userData.texture.needsUpdate = true;\n  const b = clampNum(root.userData.brightness, 3, 0.2, 6);\n  root.userData.screenMaterial.color.setRGB(b, b, b);\n}\n\nfunction getStorage(root) {\n  const data = root.userData.boardData;\n  return {\n    userData: {\n      title: data.title,\n      subtitle: data.subtitle,\n      english: data.english,\n      accentColor: data.accentColor,\n      brightness: root.userData.brightness,\n    },\n  };\n}\n\nfunction setStorage(root, storage) {\n  const data = storage?.userData ?? {};\n  const board = root.userData.boardData;\n  if (typeof data.title === 'string') board.title = data.title;\n  if (typeof data.subtitle === 'string') board.subtitle = data.subtitle;\n  if (typeof data.english === 'string') board.english = data.english;\n  if (data.accentColor !== undefined) {\n    board.accentColor = data.accentColor;\n    root.userData.accentColor = data.accentColor;\n  }\n  if (Number.isFinite(data.brightness)) root.userData.brightness = data.brightness;\n  apply(root);\n}\n\nexport default {\n  id: 'promoBillboard',\n  name: '品牌宣传大屏',\n  description: '港口品牌 LED 大屏：干净的深色版面 + 超大字号，金属清漆机箱与框架，无多余特效',\n  meta,\n  initParams,\n  create,\n  getStorage,\n  setStorage,\n};"
+    },
+    {
+      "id": "screenMaskPass",
+      "type": "effect",
+      "code": "import * as THREE from 'three'\nimport { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js'\n\nclass ScreenMaskPass extends ShaderPass {\n\n    constructor() {\n\n        super({\n\n            name: 'ScreenMaskShader',\n\n            uniforms: {\n\n                tDiffuse: { value: null },\n\n                opacity: { value: 1.0 },\n\n                intensity: { value: 1.0 },\n\n                maskColor: { value: new THREE.Color(1, 1, 1) },\n\n                R: { value: 0.2 },\n\n                sr: { value: 1.2 }\n\n            },\n\n            vertexShader: `\n                varying vec2 vUv;\n                void main() {\n                    vUv = uv;\n                    gl_Position = projectionMatrix * modelViewMatrix * vec4( position, 1.0 );\n                }\n            `,\n\n            fragmentShader: `\n                uniform float opacity;\n                uniform float intensity;\n                uniform sampler2D tDiffuse;\n                uniform vec3 maskColor;\n                uniform float R;\n                uniform float sr;\n                varying vec2 vUv;\n                void main() {\n                    // 阴影颜色\n                    vec4 texel = texture2D( tDiffuse, vUv );\n                    // 距离中心的距离\n                    float dist = sqrt((vUv.x-0.5)*(vUv.x-0.5)+(vUv.y-0.5)*(vUv.y-0.5));\n                    // 渐变, sr 是开始黑色参数\n                    float rr = (sr - smoothstep(R, R + 0.5, dist));\n                    // 叠加黑色\n                    texel *= vec4(maskColor * rr * vec3(intensity,intensity,intensity), 1.0);\n                    gl_FragColor = opacity * texel;\n                }\n            `\n        })\n\n    }\n\n}\n\nfunction install() {\n\n    const screenMaskPass = new ScreenMaskPass()\n\n    screenMaskPass.enabled = false\n\n    return screenMaskPass\n\n}\n\n/* 屏幕遮罩存储 */\nfunction getStorage(screenMaskPass) {\n\n    if (!screenMaskPass) return\n\n    const { uniforms } = screenMaskPass\n\n    return {\n\n        intensity: uniforms.intensity.value,\n\n        maskColor: uniforms.maskColor.value.getHex(),\n\n        R: uniforms.R.value,\n\n        sr: uniforms.sr.value\n\n    }\n\n}\n\n/* 设置屏幕遮罩存储 */\nfunction setStorage(screenMaskPass, storage) {\n\n    if (!screenMaskPass) return\n\n    const { uniforms } = screenMaskPass\n\n    if (!storage) return\n\n    uniforms.intensity.value = storage.intensity\n\n    uniforms.maskColor.value.set(storage.maskColor)\n\n    uniforms.R.value = storage.R\n\n    uniforms.sr.value = storage.sr\n\n}\n\n/* 屏幕遮罩控制面板 */\nfunction setPanel(screenMaskPass, folder) {\n\n    const { uniforms } = screenMaskPass\n\n    folder.addHexColor(uniforms.maskColor.value).name('颜色')\n\n    folder.add(uniforms.intensity, 'value').name('强度')\n\n    folder.add(uniforms.R, 'value').name('半径')\n\n    folder.add(uniforms.sr, 'value').name('sr参数')\n\n}\n\nconst meta = {\n\n    init: [],\n\n    props: [\n\n        { key: 'uniforms.maskColor.value', type: 'color', label: '颜色' },\n\n        { key: 'uniforms.intensity.value', type: 'number', label: '强度', min: 0, max: 3, step: 0.01 },\n\n        { key: 'uniforms.R.value', type: 'number', label: '半径', min: 0, max: 1, step: 0.01 },\n\n        { key: 'uniforms.sr.value', type: 'number', label: 'sr参数', min: 0, max: 3, step: 0.01 }\n\n    ]\n\n}\n\nexport default { id: 'screenMaskPass', name: '屏幕遮罩', install, getStorage, setStorage, setPanel, meta }"
+    },
+    {
+      "id": "unrealBloomPass",
+      "type": "effect",
+      "code": "import * as THREE from 'three'\nimport { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js'\n\nconst install = ({ DOM }) => {\n\n    const unrealBloomPass = new UnrealBloomPass(new THREE.Vector2(DOM.clientWidth, DOM.clientHeight), 1.5, 0.4, 0.85)\n\n    unrealBloomPass.enabled = false\n\n    return unrealBloomPass\n\n}\n\nconst getStorage = (unrealBloomPass) => ({\n\n    strength: unrealBloomPass.strength,\n\n    radius: unrealBloomPass.radius,\n\n    threshold: unrealBloomPass.threshold\n\n})\n\nconst setStorage = (unrealBloomPass, storage) => {\n\n    if (!storage) return\n\n    if (storage.strength != null) unrealBloomPass.strength = storage.strength\n\n    if (storage.radius != null) unrealBloomPass.radius = storage.radius\n\n    if (storage.threshold != null) unrealBloomPass.threshold = storage.threshold\n\n}\n\nconst setPanel = (unrealBloomPass, folder) => {\n\n    folder.add(unrealBloomPass, 'strength').min(0).max(3).name('泛光强度')\n\n    folder.add(unrealBloomPass, 'radius').min(0).max(1).name('泛光半径')\n\n    folder.add(unrealBloomPass, 'threshold').min(0).max(1).name('泛光阈值')\n\n}\n\nconst meta = {\n\n    init: [],\n\n    props: [\n\n        { key: 'strength', type: 'number', label: '泛光强度', min: 0, max: 3, step: 0.01 },\n\n        { key: 'radius', type: 'number', label: '泛光半径', min: 0, max: 1, step: 0.01 },\n\n        { key: 'threshold', type: 'number', label: '泛光阈值', min: 0, max: 1, step: 0.01 }\n\n    ]\n\n}\n\nexport default { id: 'unrealBloomPass', name: '泛光', install, getStorage, setStorage, setPanel, meta }\n"
+    },
+    {
+      "type": "script",
+      "id": "0b558d3b-27e5-4b85-95ae-96ae7c23825f",
+      "code": "export default {\n  name: '港口环绕展示',\n  execute(editor) {\n    const { controls, camera } = editor;\n    if (!controls || !camera) return;\n\n    controls.target.set(0, 12, 24);\n    camera.position.set(152, 104, 206);\n    controls.autoRotate = true;\n    controls.autoRotateSpeed = 0.35;\n    controls.enableDamping = true;\n    controls.dampingFactor = 0.06;\n    controls.maxPolarAngle = 1.48;\n    controls.update();\n  },\n};\n"
+    }
+  ]
+}

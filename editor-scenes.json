@@ -1,11 +1,56 @@
 [
   {
-    "id": "caodi",
-    "name": "草地场景",
+    "id": "fengdianchang",
+    "name": "风电",
     "description": "",
-    "cover": "/scenes/cover/caodi.jpg",
-    "url": "/scenes/json/caodi.json",
-    "created_at": "2026-12-07 14:13:27",
-    "updated_at": "2026-12-07 14:13:27"
+    "cover": "/scenes/cover/fengdianchang.webp",
+    "url": "/scenes/json/fengdianchang.json",
+    "created_at": "2026-12-11 20:31:40",
+    "updated_at": "2026-12-11 20:31:40"
+  },
+  {
+    "id": "yuanqu",
+    "name": "园区",
+    "description": "",
+    "cover": "/scenes/cover/yuanqu.webp",
+    "url": "/scenes/json/yuanqu.json",
+    "created_at": "2026-12-11 20:20:28",
+    "updated_at": "2026-12-11 20:20:28"
+  },
+  {
+    "id": "gangkou",
+    "name": "港口",
+    "description": "",
+    "cover": "/scenes/cover/gangkou.webp",
+    "url": "/scenes/json/gangkou.json",
+    "created_at": "2026-12-11 20:02:18",
+    "updated_at": "2026-12-11 20:02:18"
+  },
+  {
+    "id": "dianchang",
+    "name": "电厂",
+    "description": "",
+    "cover": "/scenes/cover/dianchang.webp",
+    "url": "/scenes/json/dianchang.json",
+    "created_at": "2026-12-11 19:36:04",
+    "updated_at": "2026-12-11 19:36:04"
+  },
+  {
+    "id": "keting",
+    "name": "客厅",
+    "description": "",
+    "cover": "/scenes/cover/keting.webp",
+    "url": "/scenes/json/keting.json",
+    "created_at": "2026-12-11 19:23:49",
+    "updated_at": "2026-12-11 19:23:49"
+  },
+  {
+    "id": "biandianzhan",
+    "name": "变电站",
+    "description": "",
+    "cover": "/scenes/cover/biandianzhan.webp",
+    "url": "/scenes/json/biandianzhan.json",
+    "created_at": "2026-12-11 19:13:59",
+    "updated_at": "2026-12-11 19:13:59"
   }
 ]

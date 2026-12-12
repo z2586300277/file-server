@@ -1,0 +1,336 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "fog": {
+      "name": "",
+      "type": "exp2",
+      "density": 0.0012,
+      "color": 13162210
+    },
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 50,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": 4.619373274493955,
+      "y": 47.86958420660975,
+      "z": 131.30173318253185
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 0,
+    "opacity": 0,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 11.257147796281577,
+      "y": -11.072141535634328,
+      "z": 8.144881445575006
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "campusGrade",
+        "enabled": true,
+        "vignette": 0.35,
+        "saturation": 1.08,
+        "contrast": 1.04,
+        "warmth": 0.35
+      },
+      {
+        "id": "smaaUltra",
+        "enabled": true
+      },
+      {
+        "id": "aaSharpen",
+        "enabled": true,
+        "strength": 0.3
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 15924470,
+        "intensity": 0.45
+      },
+      {
+        "name": "太阳光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": true,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 150,
+          "y": 220,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 16772578,
+        "intensity": 2.6,
+        "shadow": {
+          "bias": -0.0002,
+          "radius": 3,
+          "mapSize": {
+            "x": 4096,
+            "y": 4096
+          },
+          "normalBias": 0.35,
+          "camera": {
+            "near": 10,
+            "far": 900,
+            "left": -170,
+            "right": 170,
+            "top": 170,
+            "bottom": -170
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "name": "天空环境光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "HemisphereLight",
+        "color": 13624317,
+        "intensity": 0.75,
+        "groundColor": 5987163
+      }
+    ],
+    "factoryCampus": [
+      {
+        "name": "厂区总览",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "showTrees": true,
+        "showVehicles": true,
+        "showSky": true
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "factoryCampus",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { showTrees: true, showVehicles: true, showSky: true };\n\nconst meta = {\n  init: [\n    { key: \"showTrees\", type: \"boolean\", label: \"绿化树木\" },\n    { key: \"showVehicles\", type: \"boolean\", label: \"车辆\" },\n    { key: \"showSky\", type: \"boolean\", label: \"天空穹顶\" },\n  ],\n  props: [\n    { key: \"userData.showTrees\", type: \"boolean\", label: \"绿化树木\" },\n    { key: \"userData.showVehicles\", type: \"boolean\", label: \"车辆\" },\n    { key: \"userData.showSky\", type: \"boolean\", label: \"天空穹顶\" },\n  ],\n};\n\n/* ============ 基础几何（共享复用） ============ */\nconst BOX = new THREE.BoxGeometry(1, 1, 1);\nconst CYL = new THREE.CylinderGeometry(0.5, 0.5, 1, 24, 1);\nconst CYL_LOW = new THREE.CylinderGeometry(0.5, 0.5, 1, 10, 1);\nconst BLOB = new THREE.IcosahedronGeometry(0.5, 1);\nconst PLANE = new THREE.PlaneGeometry(1, 1);\n\nlet MAT = null;\n\n/* ============ 通用工具 ============ */\nfunction rng(seed) {\n  let a = seed >>> 0;\n  return function () {\n    a = (a + 0x6d2b79f5) >>> 0;\n    let t = Math.imul(a ^ (a >>> 15), 1 | a);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n}\n\nfunction putBox(parent, material, x, y, z, w, h, d, opts) {\n  opts = opts || {};\n  const mesh = new THREE.Mesh(BOX, material);\n  mesh.position.set(x, y, z);\n  mesh.scale.set(w, h, d);\n  if (opts.rx) mesh.rotation.x = opts.rx;\n  if (opts.ry) mesh.rotation.y = opts.ry;\n  if (opts.rz) mesh.rotation.z = opts.rz;\n  mesh.castShadow = opts.cast !== false;\n  mesh.receiveShadow = opts.receive !== false;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction putCyl(parent, material, x, y, z, radius, height, opts) {\n  opts = opts || {};\n  const mesh = new THREE.Mesh(opts.geo || CYL, material);\n  mesh.position.set(x, y, z);\n  mesh.scale.set(radius * 2, height, radius * 2);\n  if (opts.rx) mesh.rotation.x = opts.rx;\n  if (opts.ry) mesh.rotation.y = opts.ry;\n  if (opts.rz) mesh.rotation.z = opts.rz;\n  mesh.castShadow = opts.cast !== false;\n  mesh.receiveShadow = opts.receive !== false;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction putInstanced(parent, geometry, material, items, cast) {\n  if (!items.length) return null;\n  const mesh = new THREE.InstancedMesh(geometry, material, items.length);\n  const dummy = new THREE.Object3D();\n  items.forEach(function (it, i) {\n    dummy.position.set(it.x, it.y, it.z);\n    dummy.rotation.set(it.rx || 0, it.ry || 0, it.rz || 0);\n    dummy.scale.set(it.w || 1, it.h || 1, it.d || 1);\n    dummy.updateMatrix();\n    mesh.setMatrixAt(i, dummy.matrix);\n  });\n  mesh.instanceMatrix.needsUpdate = true;\n  mesh.castShadow = cast !== false;\n  mesh.receiveShadow = true;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction makeCanvasTexture(w, h, draw) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = w;\n  canvas.height = h;\n  const ctx = canvas.getContext(\"2d\");\n  draw(ctx, w, h);\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  return tex;\n}\n\nfunction tex2d(canvas) {\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  return tex;\n}\n\nfunction rep(tex, rx, ry) {\n  const t = tex.clone();\n  t.needsUpdate = true;\n  t.wrapS = THREE.RepeatWrapping;\n  t.wrapT = THREE.RepeatWrapping;\n  t.repeat.set(rx, ry);\n  return t;\n}\n\nfunction makeTextTexture(text, opt) {\n  opt = opt || {};\n  const W = 1024;\n  const H = 256;\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = W;\n  canvas.height = H;\n  const ctx = canvas.getContext(\"2d\");\n  const grad = ctx.createLinearGradient(0, 0, W, H);\n  grad.addColorStop(0, opt.bg || \"#12324e\");\n  grad.addColorStop(1, opt.bg2 || opt.bg || \"#0d2338\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, W, H);\n  ctx.strokeStyle = opt.accent || \"#d9b64a\";\n  ctx.lineWidth = 10;\n  ctx.strokeRect(14, 14, W - 28, H - 28);\n  ctx.fillStyle = opt.color || \"#f3f7fa\";\n  ctx.font = \"bold \" + (opt.fontSize || 130) + \"px \\\"Microsoft YaHei\\\", \\\"PingFang SC\\\", \\\"Noto Sans SC\\\", sans-serif\";\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n  ctx.fillText(text, W / 2, H / 2 + 6);\n  return tex2d(canvas);\n}\n\n/* 门头 LED 横幅（超宽单行） */\nfunction makeStripTexture(text) {\n  const W = 2048;\n  const H = 160;\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = W;\n  canvas.height = H;\n  const ctx = canvas.getContext(\"2d\");\n  const grad = ctx.createLinearGradient(0, 0, W, 0);\n  grad.addColorStop(0, \"#0a1826\");\n  grad.addColorStop(0.5, \"#14304b\");\n  grad.addColorStop(1, \"#0a1826\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, W, H);\n  ctx.strokeStyle = \"#e0c259\";\n  ctx.lineWidth = 6;\n  ctx.strokeRect(8, 8, W - 16, H - 16);\n  ctx.fillStyle = \"#ffe9b0\";\n  ctx.font = \"bold 82px \\\"Microsoft YaHei\\\", \\\"PingFang SC\\\", \\\"Noto Sans SC\\\", sans-serif\";\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n  ctx.fillText(text, W / 2, H / 2 + 4);\n  return tex2d(canvas);\n}\n\n/* 立柱广告牌（多行，高对比，文字留足边距） */\nfunction makeBannerTexture() {\n  const W = 1024;\n  const H = 512;\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = W;\n  canvas.height = H;\n  const ctx = canvas.getContext(\"2d\");\n  const grad = ctx.createLinearGradient(0, 0, W, H);\n  grad.addColorStop(0, \"#123a5e\");\n  grad.addColorStop(0.55, \"#1d5c8c\");\n  grad.addColorStop(1, \"#0d2a44\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, W, H);\n  ctx.strokeStyle = \"#f0cf63\";\n  ctx.lineWidth = 10;\n  ctx.strokeRect(14, 14, W - 28, H - 28);\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n  ctx.fillStyle = \"#ffe07a\";\n  ctx.font = \"bold 146px \\\"Microsoft YaHei\\\", \\\"PingFang SC\\\", \\\"Noto Sans SC\\\", sans-serif\";\n  ctx.fillText(\"欢迎合作\", W / 2, 150);\n  ctx.strokeStyle = \"rgba(240,207,99,0.9)\";\n  ctx.lineWidth = 5;\n  ctx.beginPath();\n  ctx.moveTo(230, 236);\n  ctx.lineTo(W - 230, 236);\n  ctx.stroke();\n  ctx.fillStyle = \"#ffffff\";\n  ctx.font = \"bold 76px \\\"Microsoft YaHei\\\", \\\"PingFang SC\\\", sans-serif\";\n  ctx.fillText(\"微信  z2586300277\", W / 2, 318);\n  ctx.fillStyle = \"#b6e3ff\";\n  ctx.font = \"bold 66px \\\"Microsoft YaHei\\\", \\\"PingFang SC\\\", \\\"Segoe UI\\\", sans-serif\";\n  ctx.fillText(\"企业官网  ciyuan3d.com\", W / 2, 412);\n  return tex2d(canvas);\n}\n\nfunction putSign(parent, texture, x, y, z, w, h, opts) {\n  opts = opts || {};\n  const mat = new THREE.MeshStandardMaterial({\n    map: texture,\n    roughness: 0.4,\n    metalness: 0.1,\n    side: THREE.DoubleSide,\n    emissive: 0xffffff,\n    emissiveMap: texture,\n    emissiveIntensity: opts.emissive !== undefined ? opts.emissive : 0.22,\n    depthWrite: true,\n    polygonOffset: true,\n    polygonOffsetFactor: -2,\n    polygonOffsetUnits: -2,\n  });\n  const mesh = new THREE.Mesh(PLANE, mat);\n  mesh.position.set(x, y, z);\n  mesh.scale.set(w, h, 1);\n  if (opts.ry) mesh.rotation.y = opts.ry;\n  mesh.castShadow = false;\n  mesh.receiveShadow = false;\n  mesh.renderOrder = 2;\n  parent.add(mesh);\n  return mesh;\n}\n\n/* ============ 程序化纹理 ============ */\nfunction buildTextures() {\n  const grain = rng(7331);\n\n  const panel = makeCanvasTexture(128, 128, function (ctx, w, h) {\n    ctx.fillStyle = \"#eef1f3\";\n    ctx.fillRect(0, 0, w, h);\n    for (let x = 0; x < w; x += 16) {\n      ctx.fillStyle = \"rgba(108,122,134,0.4)\";\n      ctx.fillRect(x, 0, 2, h);\n      ctx.fillStyle = \"rgba(255,255,255,0.9)\";\n      ctx.fillRect(x + 3, 0, 1.5, h);\n    }\n    const g = ctx.createLinearGradient(0, 0, 0, h);\n    g.addColorStop(0, \"rgba(255,255,255,0.12)\");\n    g.addColorStop(1, \"rgba(20,28,36,0.14)\");\n    ctx.fillStyle = g;\n    ctx.fillRect(0, 0, w, h);\n  });\n\n  const concrete = makeCanvasTexture(256, 256, function (ctx, w, h) {\n    ctx.fillStyle = \"#bcbdb8\";\n    ctx.fillRect(0, 0, w, h);\n    for (let i = 0; i < 7000; i++) {\n      const x = grain() * w;\n      const y = grain() * h;\n      const v = 150 + Math.floor(grain() * 80);\n      ctx.fillStyle = \"rgba(\" + v + \",\" + v + \",\" + (v - 6) + \",\" + (0.15 + grain() * 0.35) + \")\";\n      ctx.fillRect(x, y, 1 + grain() * 2, 1 + grain() * 2);\n    }\n  });\n\n  const asphalt = makeCanvasTexture(256, 256, function (ctx, w, h) {\n    ctx.fillStyle = \"#4d5156\";\n    ctx.fillRect(0, 0, w, h);\n    for (let i = 0; i < 9000; i++) {\n      const x = grain() * w;\n      const y = grain() * h;\n      const v = 40 + Math.floor(grain() * 90);\n      ctx.fillStyle = \"rgba(\" + v + \",\" + (v + 3) + \",\" + (v + 6) + \",\" + (0.3 + grain() * 0.4) + \")\";\n      ctx.fillRect(x, y, 1.5, 1.5);\n    }\n  });\n\n  const roof = makeCanvasTexture(128, 128, function (ctx, w, h) {\n    ctx.fillStyle = \"#a8afb5\";\n    ctx.fillRect(0, 0, w, h);\n    for (let y = 0; y < h; y += 8) {\n      ctx.fillStyle = \"rgba(56,64,72,0.35)\";\n      ctx.fillRect(0, y, w, 2);\n      ctx.fillStyle = \"rgba(255,255,255,0.35)\";\n      ctx.fillRect(0, y + 3, w, 1.5);\n    }\n  });\n\n  const plaster = makeCanvasTexture(256, 256, function (ctx, w, h) {\n    ctx.fillStyle = \"#ece7dc\";\n    ctx.fillRect(0, 0, w, h);\n    for (let i = 0; i < 4000; i++) {\n      const x = grain() * w;\n      const y = grain() * h;\n      const v = 200 + Math.floor(grain() * 55);\n      ctx.fillStyle = \"rgba(\" + v + \",\" + (v - 3) + \",\" + (v - 10) + \",\" + (0.2 + grain() * 0.3) + \")\";\n      ctx.fillRect(x, y, 2, 2);\n    }\n  });\n\n  const grass = makeCanvasTexture(256, 256, function (ctx, w, h) {\n    ctx.fillStyle = \"#7d9a5b\";\n    ctx.fillRect(0, 0, w, h);\n    for (let i = 0; i < 9000; i++) {\n      const x = grain() * w;\n      const y = grain() * h;\n      const v = 90 + Math.floor(grain() * 80);\n      ctx.fillStyle = \"rgba(\" + Math.floor(v * 0.72) + \",\" + (v + 28) + \",\" + Math.floor(v * 0.52) + \",\" + (0.25 + grain() * 0.4) + \")\";\n      ctx.fillRect(x, y, 2, 2);\n    }\n  });\n\n  return { panel: panel, concrete: concrete, asphalt: asphalt, roof: roof, plaster: plaster, grass: grass };\n}\n\n/* ============ 材质库 ============ */\nfunction buildMaterials() {\n  const T = buildTextures();\n  const M = {\n    grass: new THREE.MeshStandardMaterial({ map: rep(T.grass, 40, 40), roughness: 1, metalness: 0 }),\n    ground: new THREE.MeshStandardMaterial({ map: rep(T.concrete, 60, 60), color: 0xadaea9, roughness: 0.94, metalness: 0.02 }),\n    pavement: new THREE.MeshStandardMaterial({ map: rep(T.concrete, 12, 12), color: 0xc3c4bf, roughness: 0.92, metalness: 0.03 }),\n    asphalt: new THREE.MeshStandardMaterial({ map: rep(T.asphalt, 36, 8), color: 0x9aa0a6, roughness: 0.95, metalness: 0.05 }),\n    sidewalk: new THREE.MeshStandardMaterial({ color: 0xc6c7c2, roughness: 0.9, metalness: 0.03 }),\n    curb: new THREE.MeshStandardMaterial({ color: 0xdcddd8, roughness: 0.85, metalness: 0.03 }),\n    lineWhite: new THREE.MeshStandardMaterial({ color: 0xf4f2e6, roughness: 0.6, metalness: 0.02 }),\n    concrete: new THREE.MeshStandardMaterial({ map: rep(T.concrete, 4, 4), color: 0xcacbc6, roughness: 0.88, metalness: 0.03 }),\n    concreteDark: new THREE.MeshStandardMaterial({ map: rep(T.concrete, 6, 2), color: 0x93968f, roughness: 0.9, metalness: 0.04 }),\n    wallLight: new THREE.MeshStandardMaterial({ map: rep(T.panel, 3, 2), color: 0xe4e8ea, roughness: 0.48, metalness: 0.3 }),\n    wallCream: new THREE.MeshStandardMaterial({ map: rep(T.plaster, 6, 4), color: 0xefe9dd, roughness: 0.7, metalness: 0.06 }),\n    wallGrey: new THREE.MeshStandardMaterial({ map: rep(T.plaster, 6, 4), color: 0xd3d5d2, roughness: 0.65, metalness: 0.12 }),\n    wallOrange: new THREE.MeshStandardMaterial({ color: 0xc26a3a, roughness: 0.5, metalness: 0.16 }),\n    wallBlue: new THREE.MeshStandardMaterial({ color: 0x2f6390, roughness: 0.45, metalness: 0.3 }),\n    roofMetal: new THREE.MeshStandardMaterial({ map: rep(T.roof, 8, 3), color: 0xb5bcc2, roughness: 0.42, metalness: 0.55 }),\n    metal: new THREE.MeshStandardMaterial({ color: 0xb0b6bb, roughness: 0.35, metalness: 0.85 }),\n    metalDark: new THREE.MeshStandardMaterial({ color: 0x565c62, roughness: 0.45, metalness: 0.7 }),\n    goldTrim: new THREE.MeshStandardMaterial({ color: 0xd8b344, roughness: 0.26, metalness: 0.92, emissive: 0x6b4f0d, emissiveIntensity: 0.45 }),\n    doorMetal: new THREE.MeshStandardMaterial({ color: 0x6f7b84, roughness: 0.5, metalness: 0.6 }),\n    glass: new THREE.MeshPhysicalMaterial({ color: 0x9ec6dd, roughness: 0.08, metalness: 0.16, transparent: true, opacity: 0.55, side: THREE.DoubleSide, envMapIntensity: 1.6 }),\n    glassDark: new THREE.MeshPhysicalMaterial({ color: 0x33505f, roughness: 0.06, metalness: 0.3, transparent: true, opacity: 0.78, side: THREE.DoubleSide }),\n    glassTower: new THREE.MeshPhysicalMaterial({ color: 0x8fb8d4, roughness: 0.05, metalness: 0.35, transparent: true, opacity: 0.72, envMapIntensity: 2, side: THREE.DoubleSide }),\n    lampGlow: new THREE.MeshStandardMaterial({ color: 0xfff0cd, emissive: 0xffcf87, emissiveIntensity: 1.4, roughness: 0.4, metalness: 0.1 }),\n    trunk: new THREE.MeshStandardMaterial({ color: 0x6e5540, roughness: 0.95, metalness: 0 }),\n    foliage: new THREE.MeshStandardMaterial({ color: 0x527a3c, roughness: 0.86, metalness: 0 }),\n    bush: new THREE.MeshStandardMaterial({ color: 0x456b35, roughness: 0.9, metalness: 0 }),\n    tire: new THREE.MeshStandardMaterial({ color: 0x1e1f21, roughness: 0.95, metalness: 0.05 }),\n    white: new THREE.MeshStandardMaterial({ color: 0xeff0eb, roughness: 0.55, metalness: 0.2 }),\n    railing: new THREE.MeshStandardMaterial({ color: 0x8d949a, roughness: 0.45, metalness: 0.75 }),\n    tankWhite: new THREE.MeshStandardMaterial({ color: 0xe7e9e6, roughness: 0.42, metalness: 0.5 }),\n  };\n  M.archRoof = M.roofMetal.clone();\n  M.archRoof.side = THREE.DoubleSide;\n  return M;\n}\n\n/* ============ 场地 ============ */\nfunction buildGround(parent) {\n  const M = MAT;\n  putBox(parent, M.ground, 0, -0.02, 0, 200, 0.14, 200, { cast: false });\n  const lawns = [\n    [-24, 58, 24, 26],\n    [-46, 44, 52, 8],\n    [-52, -52, 56, 8],\n    [46, 44, 34, 10],\n    [78, 0, 16, 60],\n    [-88, -30, 10, 100],\n    [0, -90, 30, 8],\n  ];\n  lawns.forEach(function (l) {\n    putBox(parent, M.grass, l[0], 0.06, l[1], l[2], 0.04, l[3], { cast: false });\n  });\n}\n\n/* ============ 道路 ============ */\nfunction buildRoads(parent) {\n  const M = MAT;\n  putBox(parent, M.asphalt, 0, 0.08, -1, 14, 0.06, 174, { cast: false });\n  putBox(parent, M.asphalt, 0, 0.08, -10, 190, 0.06, 12, { cast: false });\n  putBox(parent, M.asphalt, 0, 0.08, -61, 190, 0.06, 10, { cast: false });\n  putBox(parent, M.asphalt, 23, 0.08, 55, 20, 0.06, 24, { cast: false });\n  putBox(parent, M.pavement, 0, 0.03, 68, 72, 0.06, 40, { cast: false });\n\n  const segs = [[-88, -68], [-54, -18], [-2, 86]];\n  segs.forEach(function (s) {\n    const a = s[0];\n    const b = s[1];\n    const cz = (a + b) / 2;\n    const len = b - a;\n    putBox(parent, M.sidewalk, -9.5, 0.16, cz, 4, 0.2, len, { cast: false });\n    putBox(parent, M.sidewalk, 9.5, 0.16, cz, 4, 0.2, len, { cast: false });\n    putBox(parent, M.curb, -7.3, 0.13, cz, 0.6, 0.26, len, { cast: false });\n    putBox(parent, M.curb, 7.3, 0.13, cz, 0.6, 0.26, len, { cast: false });\n    putBox(parent, M.lineWhite, -6.6, 0.13, cz, 0.25, 0.02, len, { cast: false });\n    putBox(parent, M.lineWhite, 6.6, 0.13, cz, 0.25, 0.02, len, { cast: false });\n  });\n\n  for (let z = 82; z > -86; z -= 9) {\n    if (z > -19 && z < -1) continue;\n    if (z > -69 && z < -53) continue;\n    putBox(parent, M.lineWhite, 0, 0.13, z, 0.35, 0.02, 4, { cast: false });\n  }\n  for (let x = -88; x < 88; x += 9) {\n    if (x > -10 && x < 10) continue;\n    putBox(parent, M.lineWhite, x, 0.13, -10, 4, 0.02, 0.3, { cast: false });\n    putBox(parent, M.lineWhite, x, 0.13, -61, 4, 0.02, 0.3, { cast: false });\n  }\n  for (let i = 0; i < 6; i++) {\n    putBox(parent, M.lineWhite, 15 + i * 3.1, 0.13, 55, 0.16, 0.02, 22, { cast: false });\n  }\n}\n\n/* ============ 厂房 ============ */\nfunction buildWorkshop(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n  const H = cfg.H;\n  const plinth = 1.6;\n  const bodyTop = plinth + H;\n  const eaveTop = bodyTop + 0.5;\n  const rise = 2.1;\n  const halfD = D / 2;\n  const slope = Math.atan2(rise, halfD);\n  const slabLen = Math.hypot(halfD, rise) + 0.8;\n\n  putBox(parent, M.concreteDark, cx, plinth / 2, cz, W + 0.8, plinth, D + 0.8);\n  putBox(parent, M.wallLight, cx, plinth + H / 2, cz, W, H, D);\n  putBox(parent, cfg.accent, cx, plinth + 0.75, cz, W + 0.3, 1.3, D + 0.3);\n  putBox(parent, M.metalDark, cx, bodyTop + 0.25, cz, W + 1, 0.5, D + 1);\n  putBox(parent, M.roofMetal, cx, eaveTop + rise / 2, cz - halfD / 2, W + 1.4, 0.4, slabLen, { rx: -slope });\n  putBox(parent, M.roofMetal, cx, eaveTop + rise / 2, cz + halfD / 2, W + 1.4, 0.4, slabLen, { rx: slope });\n  putBox(parent, M.metalDark, cx, eaveTop + rise + 0.12, cz, W + 1.6, 0.3, 1.8);\n\n  const gableShape = new THREE.Shape();\n  gableShape.moveTo(-halfD, 0);\n  gableShape.lineTo(halfD, 0);\n  gableShape.lineTo(0, rise);\n  gableShape.closePath();\n  const gableGeo = new THREE.ShapeGeometry(gableShape);\n  const gableMat = M.wallLight.clone();\n  gableMat.side = THREE.DoubleSide;\n  [1, -1].forEach(function (s) {\n    const g = new THREE.Mesh(gableGeo, gableMat);\n    g.position.set(cx + s * (W / 2 - 0.06), eaveTop, cz);\n    g.rotation.y = (s * Math.PI) / 2;\n    g.castShadow = true;\n    g.receiveShadow = true;\n    parent.add(g);\n  });\n\n  [-1, 0, 1].forEach(function (i) {\n    putCyl(parent, M.metal, cx + i * 15, eaveTop + rise * 0.5 + 0.9, cz - halfD * 0.55, 0.75, 1.8);\n  });\n\n  const doorZ = cz + halfD;\n  [-17, 0, 17].forEach(function (dx) {\n    const x = cx + dx;\n    putBox(parent, M.metalDark, x, 3.9, doorZ + 0.02, 6.8, 7.8, 0.28);\n    putBox(parent, M.doorMetal, x, 3.6, doorZ + 0.22, 6, 7.2, 0.22);\n    putBox(parent, M.metal, x, 8.05, doorZ + 1.9, 8.4, 0.3, 3.8);\n    putBox(parent, M.lampGlow, x, 7.5, doorZ + 0.55, 1, 0.2, 0.4, { cast: false });\n  });\n\n  putBox(parent, M.glass, cx, bodyTop - 1.9, doorZ + 0.09, W - 12, 2, 0.14, { cast: false });\n  putBox(parent, M.glass, cx, bodyTop - 1.9, cz - halfD - 0.09, W - 12, 2, 0.14, { cast: false });\n  putBox(parent, M.glass, cx + W / 2 + 0.09, bodyTop - 1.9, cz, 0.14, 2, D - 10, { cast: false });\n  putBox(parent, M.glass, cx - W / 2 - 0.09, bodyTop - 1.9, cz, 0.14, 2, D - 10, { cast: false });\n\n  if (cfg.sign) {\n    putSign(parent, makeTextTexture(cfg.sign, { bg: \"#15324b\", color: \"#eef4f8\", accent: \"#e0b23c\", fontSize: 116 }), cx - 8.5, 9.35, doorZ + 0.34, 8, 1.7);\n  }\n}\n\n/* ============ 成品仓（拱形屋顶） ============ */\nfunction buildWarehouse(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n  const H = cfg.H;\n\n  putBox(parent, M.concreteDark, cx, 0.5, cz, W + 0.6, 1, D + 0.6);\n  putBox(parent, M.wallLight, cx, H / 2 + 0.5, cz, W, H, D);\n  putBox(parent, M.wallBlue, cx, H * 0.62, cz, W + 0.25, 0.9, D + 0.25);\n\n  const archGeo = new THREE.CylinderGeometry(0.5, 0.5, 1, 30, 1, true, 0, Math.PI);\n  archGeo.rotateZ(Math.PI / 2);\n  const arch = new THREE.Mesh(archGeo, M.archRoof);\n  arch.position.set(cx, H + 0.5, cz);\n  arch.scale.set(W, D, D);\n  arch.castShadow = true;\n  arch.receiveShadow = true;\n  parent.add(arch);\n\n  const capGeo = new THREE.CircleGeometry(0.5, 30, 0, Math.PI);\n  const capMat = M.wallLight.clone();\n  capMat.side = THREE.DoubleSide;\n  [1, -1].forEach(function (s) {\n    const cap = new THREE.Mesh(capGeo, capMat);\n    cap.position.set(cx + s * (W / 2 - 0.05), H + 0.5, cz);\n    cap.rotation.y = (s * Math.PI) / 2;\n    cap.scale.set(D, D, 1);\n    cap.castShadow = true;\n    parent.add(cap);\n  });\n\n  const dockZ = cz + D / 2;\n  putBox(parent, M.concrete, cx, 0.6, dockZ + 1.3, W - 4, 1.2, 2.6);\n  for (let i = -1; i <= 2; i++) {\n    const x = cx + i * (W / 4.4);\n    putBox(parent, M.doorMetal, x, 3, dockZ + 0.14, 5, 5, 0.2);\n    putBox(parent, M.metalDark, x, 5.65, dockZ + 0.16, 5.6, 0.5, 0.5);\n  }\n  putSign(parent, makeTextTexture(\"成品仓库\", { bg: \"#22384a\", color: \"#eaf1f6\", accent: \"#8fb6d4\", fontSize: 120 }), cx, 6.75, dockZ + 0.36, 7.4, 1.5);\n}\n\n/* ============ 办公楼 ============ */\nfunction buildOffice(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n  const podiumH = 6.5;\n\n  putBox(parent, M.wallCream, cx, podiumH / 2, cz, W + 5, podiumH, D + 5);\n  putBox(parent, M.metal, cx, podiumH + 0.25, cz, W + 5.8, 0.5, D + 5.8);\n  putBox(parent, M.glass, cx, 4.2, cz + (D + 5) / 2 + 0.07, W + 1, 2.6, 0.14, { cast: false });\n  putBox(parent, M.glass, cx, 4.2, cz - (D + 5) / 2 - 0.07, W + 1, 2.6, 0.14, { cast: false });\n  putBox(parent, M.glass, cx + (W + 5) / 2 + 0.07, 4.2, cz, 0.14, 2.6, D + 1, { cast: false });\n  putBox(parent, M.glass, cx - (W + 5) / 2 - 0.07, 4.2, cz, 0.14, 2.6, D + 1, { cast: false });\n\n  const base = podiumH + 0.5;\n  const floors = 7;\n  const fh = 3.6;\n  const towerH = floors * fh;\n  putBox(parent, M.glassTower, cx, base + towerH / 2, cz, W, towerH, D);\n  for (let i = 0; i <= floors; i++) {\n    putBox(parent, M.metal, cx, base + i * fh, cz, W + 0.6, 0.3, D + 0.6, { cast: false });\n  }\n  for (let i = -3; i <= 3; i++) {\n    putBox(parent, M.metal, cx + i * (W / 7), base + towerH / 2, cz + D / 2 + 0.3, 0.35, towerH, 0.5, { cast: false });\n  }\n\n  const roofY = base + towerH;\n  putBox(parent, M.metalDark, cx, roofY + 0.2, cz, W + 1.2, 0.4, D + 1.2);\n  putBox(parent, M.metal, cx - 6, roofY + 1.4, cz - 2, 6, 2, 4);\n  putBox(parent, M.metal, cx + 7, roofY + 1.2, cz + 3, 5, 1.6, 3);\n  putBox(parent, M.goldTrim, cx, roofY + 3.0, cz + D / 2 + 0.55, 20.6, 4.9, 0.3, { cast: false });\n  putSign(parent, makeTextTexture(\"优悦幻光\", { bg: \"#0e2a44\", color: \"#eaf2f8\", accent: \"#d9b64a\", fontSize: 150 }), cx, roofY + 3.0, cz + D / 2 + 0.75, 19.8, 4.6, { emissive: 0.5 });\n\n  putBox(parent, M.glass, cx, podiumH - 1.2, cz + (D + 5) / 2 + 4, 14, 0.3, 8, { cast: false });\n  [-6, 6].forEach(function (dx) {\n    putCyl(parent, M.metal, cx + dx, (podiumH - 1.2) / 2, cz + (D + 5) / 2 + 7.6, 0.2, podiumH - 1.2);\n  });\n  putBox(parent, M.curb, cx, 0.3, cz + (D + 5) / 2 + 8.6, 18, 0.6, 3);\n  putBox(parent, M.doorMetal, cx, 2, cz + (D + 5) / 2 + 0.15, 7, 4, 0.3);\n}\n\n/* ============ 研发楼 ============ */\nfunction buildRnd(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n  const H = 18;\n\n  putBox(parent, M.wallGrey, cx, H / 2, cz, W, H, D);\n  putBox(parent, M.metalDark, cx, H + 0.2, cz, W + 1, 0.4, D + 1);\n  putBox(parent, M.concreteDark, cx, 0.6, cz, W + 0.6, 1.2, D + 0.6);\n\n  for (let i = 0; i < 5; i++) {\n    const y = 2.7 + i * 3.4;\n    putBox(parent, M.glass, cx, y, cz + D / 2 + 0.08, W - 4, 1.7, 0.14, { cast: false });\n    putBox(parent, M.glass, cx, y, cz - D / 2 - 0.08, W - 4, 1.7, 0.14, { cast: false });\n    putBox(parent, M.glass, cx + W / 2 + 0.08, y, cz, 0.14, 1.7, D - 4, { cast: false });\n    putBox(parent, M.glass, cx - W / 2 - 0.08, y, cz, 0.14, 1.7, D - 4, { cast: false });\n  }\n  putBox(parent, M.glassDark, cx, 1.6, cz + D / 2 + 0.14, 6, 3.2, 0.2);\n  putBox(parent, M.metal, cx, 3.5, cz + D / 2 + 1.6, 9, 0.3, 3.4);\n  putBox(parent, M.metal, cx - 4, H + 1.2, cz, 5, 1.8, 4);\n}\n\n/* ============ 宿舍楼 ============ */\nfunction buildDorm(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n  const floors = 6;\n  const fh = 3.2;\n  const H = floors * fh + 1.2;\n\n  putBox(parent, M.wallCream, cx, H / 2, cz, W, H, D);\n  putBox(parent, M.metalDark, cx, H + 0.2, cz, W + 0.8, 0.4, D + 0.8);\n  putBox(parent, M.concreteDark, cx, 0.5, cz, W + 0.6, 1, D + 0.6);\n  putBox(parent, M.wallBlue, cx, H - 1.2, cz, W + 0.3, 0.7, D + 0.3);\n\n  for (let i = 0; i < floors; i++) {\n    const y = 1.6 + i * fh;\n    putBox(parent, M.concrete, cx, y + 0.2, cz + D / 2 + 0.95, W - 2, 0.28, 2, { cast: false });\n    putBox(parent, M.railing, cx, y + 1.05, cz + D / 2 + 1.85, W - 2, 1.2, 0.12, { cast: false });\n    putBox(parent, M.glass, cx, y + 1.9, cz + D / 2 + 0.06, W - 6, 1.6, 0.14, { cast: false });\n    putBox(parent, M.glass, cx, y + 1.9, cz - D / 2 - 0.06, W - 8, 1.4, 0.14, { cast: false });\n  }\n}\n\n/* ============ 食堂 / 活动中心 ============ */\nfunction buildCanteen(parent, cfg) {\n  const M = MAT;\n  const cx = cfg.cx;\n  const cz = cfg.cz;\n  const W = cfg.W;\n  const D = cfg.D;\n\n  putBox(parent, M.concreteDark, cx, 0.4, cz, W + 1, 0.8, D + 1);\n  putBox(parent, M.wallCream, cx, 4.4, cz, W, 8, D);\n  putBox(parent, M.glass, cx, 3, cz + D / 2 + 0.08, W - 5, 4.6, 0.14, { cast: false });\n  putBox(parent, M.glass, cx + W / 2 + 0.08, 3, cz, 0.14, 4.6, D - 5, { cast: false });\n  putBox(parent, M.glass, cx - W / 2 - 0.08, 3, cz, 0.14, 4.6, D - 5, { cast: false });\n  putBox(parent, M.metal, cx, 8.7, cz, W + 3.2, 0.5, D + 3.2);\n  putBox(parent, M.metalDark, cx, 9.2, cz, W + 2, 0.35, D + 2);\n  putBox(parent, M.metal, cx + 6, 9.9, cz, 4, 1.2, 3);\n  putBox(parent, M.metal, cx - 2, 10.1, cz + 3, 0.35, 1.6, 6);\n  putBox(parent, M.curb, cx, 0.4, cz + D / 2 + 3.4, 12, 0.8, 4);\n  putSign(parent, makeTextTexture(\"员工餐厅\", { bg: \"#2a3f31\", color: \"#eef4ef\", accent: \"#a7c48f\", fontSize: 118 }), cx, 6.75, cz + D / 2 + 0.34, 7, 1.75);\n}\n\n/* ============ 门岗 ============ */\nfunction buildGate(parent) {\n  const M = MAT;\n  const gz = 88;\n\n  [-13, 13].forEach(function (x) {\n    putBox(parent, M.concrete, x, 3.4, gz, 2.6, 6.8, 2.6);\n    putBox(parent, M.goldTrim, x, 5.4, gz, 2.8, 0.5, 2.8);\n    putBox(parent, M.metalDark, x, 6.95, gz, 3.1, 0.35, 3.1);\n    putBox(parent, M.lampGlow, x, 7.25, gz, 1.6, 0.28, 1.6, { cast: false });\n  });\n\n  putBox(parent, M.metalDark, 0, 8.15, gz, 29, 1, 1.4);\n  putBox(parent, M.goldTrim, 0, 7.4, gz, 29.4, 0.22, 1.7);\n  putBox(parent, M.metal, 0, 7.15, gz, 29, 0.25, 1.6);\n  putBox(parent, M.metalDark, -7.25, 7.85, gz, 0.5, 1.4, 1.2, { cast: false });\n  putBox(parent, M.metalDark, 7.25, 7.85, gz, 0.5, 1.4, 1.2, { cast: false });\n\n  putBox(parent, M.goldTrim, 0, 11.25, gz - 0.05, 26.2, 5.7, 0.32, { cast: false });\n  putSign(parent, makeTextTexture(\"北京优悦幻光科技园区\", { bg: \"#0d2b48\", color: \"#ffffff\", accent: \"#ffd766\", fontSize: 92 }), 0, 11.25, gz + 0.16, 24.6, 4.85, { emissive: 0.55 });\n  [-9.5, 9.5].forEach(function (x) {\n    putBox(parent, M.metalDark, x, 8.8, gz, 0.4, 0.6, 0.7, { cast: false });\n  });\n\n  putBox(parent, M.metalDark, 0, 5.05, gz - 0.35, 22.4, 1.9, 0.18, { cast: false });\n  putSign(parent, makeStripTexture(\"欢迎合作 ｜ 微信 z2586300277 ｜ 企业官网 ciyuan3d.com\"), 0, 5.05, gz - 0.23, 21.9, 1.55, { emissive: 0.6 });\n\n  const gx = -22;\n  const gz2 = 80;\n  putBox(parent, M.concrete, gx, 0.15, gz2, 12, 0.35, 9);\n  putBox(parent, M.wallCream, gx, 2.2, gz2, 10, 3.6, 7);\n  putBox(parent, M.glass, gx, 2.5, gz2 + 3.55, 8.4, 2, 0.14, { cast: false });\n  putBox(parent, M.glass, gx + 5.05, 2.5, gz2, 0.14, 2, 5.4, { cast: false });\n  putBox(parent, M.glass, gx - 5.05, 2.5, gz2, 0.14, 2, 5.4, { cast: false });\n  putBox(parent, M.metal, gx, 4.2, gz2, 11.4, 0.4, 8.4);\n  putBox(parent, M.metalDark, gx, 4.55, gz2, 10.4, 0.3, 7.4);\n  putBox(parent, M.doorMetal, gx + 2.4, 1.4, gz2 + 3.6, 1.6, 2.8, 0.16);\n  putBox(parent, M.white, gx - 1.5, 0.9, gz2 - 0.5, 3, 0.15, 1.2, { cast: false });\n  putBox(parent, M.metalDark, gx, 4.85, gz2 + 2.5, 1.6, 0.35, 1, { cast: false });\n\n  const hx = 18;\n  putBox(parent, M.concrete, hx, 0.18, gz2, 6, 0.4, 6);\n  putBox(parent, M.glassDark, hx, 1.9, gz2, 4.2, 3.2, 4.2);\n  [[-2, -2], [2, -2], [-2, 2], [2, 2]].forEach(function (o) {\n    putBox(parent, M.metal, hx + o[0], 1.9, gz2 + o[1], 0.3, 3.4, 0.3);\n  });\n  putBox(parent, M.metal, hx, 3.75, gz2, 5.4, 0.35, 5.4);\n  putBox(parent, M.metalDark, hx, 4.05, gz2, 4.6, 0.3, 4.6);\n  putBox(parent, M.lampGlow, hx, 4.35, gz2 + 2, 1.2, 0.2, 0.5, { cast: false });\n\n  [[8.8, -1], [-8.8, 1]].forEach(function (item) {\n    const bx = item[0];\n    const dir = item[1];\n    putBox(parent, M.metalDark, bx, 0.85, 84, 0.7, 1.7, 0.7);\n    putBox(parent, M.wallBlue, bx, 1.75, 84, 0.82, 0.3, 0.82);\n    for (let i = 0; i < 8; i++) {\n      putBox(parent, i % 2 ? M.white : M.wallBlue, bx + dir * (0.5 + i * 0.75), 1.5, 84, 0.75, 0.22, 0.22, { cast: false });\n    }\n  });\n\n  for (let i = 0; i < 10; i++) {\n    putBox(parent, i % 2 ? M.wallBlue : M.white, -6.3 + i * 1.4, 0.16, 74, 0.7, 0.1, 2.2, { cast: false });\n  }\n  [-11, -9.5, 9.5, 11].forEach(function (x) {\n    putCyl(parent, M.concrete, x, 0.5, 79, 0.5, 0.9, { geo: BLOB });\n  });\n}\n\n/* ============ 围墙 ============ */\nfunction buildFence(parent) {\n  const M = MAT;\n  const bars = [];\n  const posts = [];\n\n  function segment(x1, z1, x2, z2) {\n    const dx = x2 - x1;\n    const dz = z2 - z1;\n    const len = Math.hypot(dx, dz);\n    if (len < 1) return;\n    const ang = Math.atan2(dx, dz);\n    const mx = (x1 + x2) / 2;\n    const mz = (z1 + z2) / 2;\n    const dirX = dx / len;\n    const dirZ = dz / len;\n\n    putBox(parent, M.concreteDark, mx, 0.55, mz, 0.5, 1.1, len, { ry: ang, cast: false });\n    putBox(parent, M.curb, mx, 1.16, mz, 0.64, 0.14, len, { ry: ang, cast: false });\n    putBox(parent, M.metalDark, mx, 2.25, mz, 0.1, 0.12, len, { ry: ang, cast: false });\n\n    for (let d = 0.35; d <= len; d += 0.9) {\n      bars.push({ x: x1 + dirX * d, y: 1.75, z: z1 + dirZ * d, w: 0.08, h: 1.05, d: 0.08 });\n    }\n    for (let d = 0; d <= len; d += 6) {\n      posts.push({ x: x1 + dirX * d, y: 1.35, z: z1 + dirZ * d, w: 0.45, h: 2.7, d: 0.45 });\n    }\n  }\n\n  segment(-95, 88, -13, 88);\n  segment(13, 88, 95, 88);\n  segment(-95, -95, 95, -95);\n  segment(-95, -95, -95, 88);\n  segment(95, -95, 95, 88);\n\n  putInstanced(parent, BOX, M.metalDark, bars, false);\n  putInstanced(parent, BOX, M.concrete, posts, true);\n}\n\n/* ============ 绿化 ============ */\nfunction buildGreenery(parent) {\n  const M = MAT;\n  const r = rng(4242);\n  const trunks = [];\n  const leaves = [];\n  const bushes = [];\n\n  function addTree(x, z, s) {\n    const h = 2.6 * s;\n    trunks.push({ x: x, y: h / 2, z: z, w: 0.5 * s, h: h, d: 0.5 * s });\n    leaves.push({ x: x, y: h + 1.05 * s, z: z, w: 3.3 * s, h: 3.1 * s, d: 3.3 * s, ry: r() * 3.14 });\n    leaves.push({ x: x + 0.55 * s, y: h + 0.2 * s, z: z + 0.45 * s, w: 2.3 * s, h: 2.1 * s, d: 2.3 * s, ry: r() * 3.14 });\n  }\n\n  for (let z = 74; z > -76; z -= 12) {\n    if (z > -19 && z < -1) continue;\n    if (z > -69 && z < -53) continue;\n    addTree(-13.5, z, 0.85 + r() * 0.3);\n    if (z < 64) addTree(13.5, z, 0.85 + r() * 0.3);\n  }\n\n  const spots = [\n    [-30, 62], [-18, 52], [-34, 50], [-24, 68], [-33, 44],\n    [-40, 44], [-58, 42], [-70, 45],\n    [40, 44], [52, 46], [60, 42],\n    [74, -18], [80, -6], [76, 8], [84, 22],\n    [-86, -60], [-86, -20], [-84, 12],\n    [20, 40], [26, 40], [-12, -88], [6, -88],\n  ];\n  spots.forEach(function (p) {\n    addTree(p[0], p[1], 0.8 + r() * 0.45);\n  });\n\n  for (let z = 70; z > -76; z -= 6) {\n    if (z > -19 && z < -1) continue;\n    if (z > -69 && z < -53) continue;\n    bushes.push({ x: -12.6, y: 0.45, z: z, w: 2.4, h: 0.9, d: 1.4, ry: (r() - 0.5) * 0.3 });\n    bushes.push({ x: 12.6, y: 0.45, z: z, w: 2.4, h: 0.9, d: 1.4, ry: (r() - 0.5) * 0.3 });\n  }\n\n  putInstanced(parent, CYL, M.trunk, trunks, true);\n  putInstanced(parent, BLOB, M.foliage, leaves, true);\n  putInstanced(parent, BLOB, M.bush, bushes, true);\n}\n\n/* ============ 设施 ============ */\nfunction buildFacilities(parent) {\n  const M = MAT;\n\n  for (let z = 72; z > -78; z -= 24) {\n    [-10.8, 10.8].forEach(function (x) {\n      const dir = x > 0 ? -1 : 1;\n      putCyl(parent, M.metalDark, x, 4.4, z, 0.13, 8.8);\n      putBox(parent, M.metalDark, x + dir * 1.3, 8.65, z, 2.6, 0.16, 0.16, { cast: false });\n      putBox(parent, M.lampGlow, x + dir * 2.5, 8.5, z, 1.1, 0.22, 0.55, { cast: false });\n    });\n  }\n\n  [-3, 0, 3].forEach(function (dx) {\n    const x = -24 + dx;\n    putCyl(parent, M.white, x, 7, 58, 0.09, 14);\n    putBox(parent, M.wallBlue, x + 0.04, 13.5, 58.9, 0.06, 1.6, 1.8, { cast: false });\n  });\n\n  for (let i = 0; i < 4; i++) {\n    const x = 68 + i * 6.4;\n    putCyl(parent, M.concrete, x, 0.2, -82, 3.4, 0.4, { cast: false });\n    putCyl(parent, M.tankWhite, x, 7, -82, 3, 14);\n    putCyl(parent, M.metal, x, 14.1, -82, 3.1, 0.35);\n    putCyl(parent, M.metal, x, 14.6, -82, 1.6, 0.7);\n  }\n\n  const containers = [\n    [-14, -84, 1.3, M.wallBlue],\n    [-14, -80, 1.3, M.wallBlue],\n    [-14, -84, 3.9, M.white],\n    [-7, -82, 1.3, M.wallBlue],\n  ];\n  containers.forEach(function (c) {\n    putBox(parent, c[3], c[0], c[2], c[1], 6.2, 2.6, 2.6);\n  });\n\n  putBox(parent, M.concreteDark, -30, 0.5, 70, 10, 1, 3.4, { cast: false });\n  putBox(parent, M.goldTrim, -30, 2.35, 70, 7.9, 3.9, 1.3, { cast: false });\n  putBox(parent, M.concrete, -30, 2.35, 70, 7.4, 3.6, 1.6);\n  putSign(parent, makeTextTexture(\"优悦幻光科技园\", { bg: \"#16324c\", color: \"#ffffff\", accent: \"#ffd766\", fontSize: 104 }), -30, 2.5, 68.8, 6.9, 1.72, { emissive: 0.4 });\n}\n\n/* ============ 立柱广告牌（欢迎合作） ============ */\nfunction buildBillboard(parent) {\n  const M = MAT;\n  const group = new THREE.Group();\n  group.position.set(24, 0, 70);\n  group.rotation.y = 0.32;\n  parent.add(group);\n\n  const w = 15;\n  const h = 7.5;\n  const cy = 5.6;\n  const bottom = cy - h / 2;\n\n  // 柱脚：只到画面底边之上 0，绝不侵入画面\n  [-6.2, 6.2].forEach(function (dx) {\n    putBox(group, M.concreteDark, dx, 0.32, -0.4, 1.9, 0.65, 1.9, { cast: false });\n    putBox(group, M.goldTrim, dx, 0.7, -0.4, 1.2, 0.3, 1.2, { cast: false });\n    putCyl(group, M.metalDark, dx, bottom / 2, -0.4, 0.34, bottom, { cast: true });\n    // 主立柱完全退到牌面之后，被实心外框遮住\n    putCyl(group, M.metalDark, dx, 4.9, -0.75, 0.3, 9.8, { cast: false });\n  });\n\n  // 金色发光外框（实心，遮住背后立柱）\n  putBox(group, M.goldTrim, 0, cy, -0.3, w + 1.3, h + 1.3, 0.44);\n  putBox(group, M.metalDark, 0, cy, -0.1, w, h, 0.2, { cast: false });\n  // 画面（前移到外框前方，避免共面）\n  putSign(group, makeBannerTexture(), 0, cy, 0.16, w, h, { emissive: 0.62 });\n\n  // 顶部灯架与射灯\n  putBox(group, M.metal, 0, cy + h / 2 + 0.95, 0.05, w + 1.5, 0.4, 1.0, { cast: false });\n  [-w / 2 + 2.6, 0, w / 2 - 2.6].forEach(function (dx) {\n    putBox(group, M.lampGlow, dx, cy + h / 2 + 0.68, 0.4, 1.3, 0.3, 0.8, { cast: false });\n  });\n  // 底部灯带\n  putBox(group, M.lampGlow, 0, bottom - 0.6, 0.28, w - 1.4, 0.24, 0.42, { cast: false });\n  putBox(group, M.metalDark, 0, bottom - 0.92, 0.05, w + 0.5, 0.32, 0.72, { cast: false });\n}\n\n/* ============ 车辆 ============ */\nfunction buildVehicles(parent) {\n  const M = MAT;\n  const carColors = [0xcfd6db, 0x36414d, 0x8c2f2a, 0x2d5c86, 0xe6e7e2];\n\n  function makeCar(x, z, ry, color) {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n    g.rotation.y = ry;\n    const bodyMat = new THREE.MeshStandardMaterial({ color: color, roughness: 0.28, metalness: 0.65 });\n    putBox(g, bodyMat, 0, 0.72, 0, 1.9, 0.75, 4.3);\n    putBox(g, bodyMat, 0, 1.32, -0.2, 1.7, 0.62, 2.3);\n    putBox(g, M.glassDark, 0, 1.34, -0.2, 1.74, 0.5, 2.1, { cast: false });\n    [[-0.9, 1.35], [0.9, 1.35], [-0.9, -1.35], [0.9, -1.35]].forEach(function (p) {\n      putCyl(g, M.tire, p[0], 0.34, p[1], 0.34, 0.24, { geo: CYL_LOW, rz: Math.PI / 2 });\n    });\n    parent.add(g);\n  }\n\n  function makeTruck(x, z, ry, cabMat, boxMat) {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n    g.rotation.y = ry;\n    putBox(g, M.metalDark, 0, 0.9, 0.6, 2.4, 0.35, 9);\n    putBox(g, boxMat, 0, 2.05, 1.9, 2.5, 2.6, 6.8);\n    putBox(g, cabMat, 0, 1.85, -3.6, 2.4, 2.3, 2.4);\n    putBox(g, M.glassDark, 0, 2.25, -4.75, 2.2, 1.1, 0.16, { cast: false });\n    [[-1.1, -3.2], [1.1, -3.2], [-1.1, 1.2], [1.1, 1.2], [-1.1, 3.4], [1.1, 3.4]].forEach(function (p) {\n      putCyl(g, M.tire, p[0], 0.46, p[1], 0.46, 0.3, { geo: CYL_LOW, rz: Math.PI / 2 });\n    });\n    parent.add(g);\n  }\n\n  for (let i = 0; i < 5; i++) {\n    makeCar(16.6 + i * 3.1, 56, Math.PI, carColors[i % 5]);\n  }\n  makeCar(-4, 30, 0, carColors[1]);\n  makeTruck(3.4, 44, Math.PI, M.wallBlue, M.white);\n  makeTruck(-3.4, -28, 0, M.wallBlue, M.wallBlue);\n  makeTruck(12, -60, Math.PI / 2, M.white, M.wallBlue);\n}\n\n/* ============ 天空 ============ */\nfunction buildSky(parent) {\n  const geo = new THREE.SphereGeometry(700, 32, 16);\n  const mat = new THREE.ShaderMaterial({\n    uniforms: {\n      topColor: { value: new THREE.Color(0x58a8d0) },\n      horizonColor: { value: new THREE.Color(0xe6eef4) },\n      bottomColor: { value: new THREE.Color(0x9aa79a) },\n    },\n    vertexShader:\n      \"varying vec3 vPos; void main() { vec4 wp = modelMatrix * vec4(position, 1.0); vPos = wp.xyz; gl_Position = projectionMatrix * viewMatrix * wp; }\",\n    fragmentShader:\n      \"uniform vec3 topColor; uniform vec3 horizonColor; uniform vec3 bottomColor; varying vec3 vPos;\" +\n      \"void main() { float h = normalize(vPos).y; vec3 col = mix(horizonColor, topColor, smoothstep(0.0, 0.62, h));\" +\n      \" col = mix(bottomColor, col, smoothstep(-0.2, 0.02, h)); gl_FragColor = vec4(col, 1.0); }\",\n    side: THREE.BackSide,\n    depthWrite: false,\n    fog: false,\n  });\n  const mesh = new THREE.Mesh(geo, mat);\n  mesh.frustumCulled = false;\n  mesh.castShadow = false;\n  mesh.receiveShadow = false;\n  parent.add(mesh);\n  return mesh;\n}\n\nfunction makeEnvironmentTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 512;\n  canvas.height = 256;\n  const ctx = canvas.getContext(\"2d\");\n  const g = ctx.createLinearGradient(0, 0, 0, 256);\n  g.addColorStop(0, \"#5aa2d4\");\n  g.addColorStop(0.42, \"#bcd4e4\");\n  g.addColorStop(0.52, \"#dfe6ea\");\n  g.addColorStop(0.62, \"#7b8471\");\n  g.addColorStop(1, \"#3f453a\");\n  ctx.fillStyle = g;\n  ctx.fillRect(0, 0, 512, 256);\n  const sun = ctx.createRadialGradient(160, 68, 4, 160, 68, 60);\n  sun.addColorStop(0, \"rgba(255,250,235,1)\");\n  sun.addColorStop(1, \"rgba(255,250,235,0)\");\n  ctx.fillStyle = sun;\n  ctx.beginPath();\n  ctx.arc(160, 68, 60, 0, Math.PI * 2);\n  ctx.fill();\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.mapping = THREE.EquirectangularReflectionMapping;\n  tex.colorSpace = THREE.SRGBColorSpace;\n  return tex;\n}\n\n/* ============ 创建 ============ */\nfunction create(storage) {\n  const cfg = Object.assign({}, initParams, (storage && storage.initParams) || {}, {\n    showTrees: storage && storage.showTrees !== undefined ? storage.showTrees : initParams.showTrees,\n    showVehicles: storage && storage.showVehicles !== undefined ? storage.showVehicles : initParams.showVehicles,\n    showSky: storage && storage.showSky !== undefined ? storage.showSky : initParams.showSky,\n  });\n\n  if (!MAT) MAT = buildMaterials();\n\n  const root = new THREE.Group();\n  root.name = \"北京优悦幻光科技园区\";\n\n  const gGround = new THREE.Group();\n  gGround.name = \"场地\";\n  const gRoad = new THREE.Group();\n  gRoad.name = \"道路\";\n  const gBuild = new THREE.Group();\n  gBuild.name = \"建筑\";\n  const gGate = new THREE.Group();\n  gGate.name = \"门岗\";\n  const gFence = new THREE.Group();\n  gFence.name = \"围墙\";\n  const gGreen = new THREE.Group();\n  gGreen.name = \"绿化\";\n  const gProp = new THREE.Group();\n  gProp.name = \"设施\";\n  const gCar = new THREE.Group();\n  gCar.name = \"车辆\";\n  const gSky = new THREE.Group();\n  gSky.name = \"天空\";\n\n  root.add(gGround, gRoad, gBuild, gGate, gFence, gGreen, gProp, gCar, gSky);\n\n  buildGround(gGround);\n  buildRoads(gRoad);\n  buildWorkshop(gBuild, { cx: -53, cz: 23, W: 54, D: 26, H: 11.5, accent: MAT.wallBlue, sign: \"一号车间 A\" });\n  buildWorkshop(gBuild, { cx: -53, cz: -33, W: 54, D: 26, H: 11.5, accent: MAT.wallBlue, sign: \"二号车间 B\" });\n  buildWarehouse(gBuild, { cx: -54, cz: -78, W: 48, D: 18, H: 7 });\n  buildOffice(gBuild, { cx: 46, cz: 23, W: 30, D: 22 });\n  buildRnd(gBuild, { cx: 42, cz: -34, W: 26, D: 16 });\n  buildDorm(gBuild, { cx: 76, cz: -33, W: 26, D: 14 });\n  buildCanteen(gBuild, { cx: 42, cz: -82, W: 24, D: 16 });\n  buildGate(gGate);\n  buildFence(gFence);\n  buildGreenery(gGreen);\n  buildFacilities(gProp);\n  buildBillboard(gProp);\n  buildVehicles(gCar);\n  buildSky(gSky);\n\n  Object.defineProperty(root.userData, \"showTrees\", {\n    enumerable: true,\n    configurable: true,\n    get: function () {\n      return gGreen.visible;\n    },\n    set: function (v) {\n      gGreen.visible = !!v;\n    },\n  });\n  Object.defineProperty(root.userData, \"showVehicles\", {\n    enumerable: true,\n    configurable: true,\n    get: function () {\n      return gCar.visible;\n    },\n    set: function (v) {\n      gCar.visible = !!v;\n    },\n  });\n  Object.defineProperty(root.userData, \"showSky\", {\n    enumerable: true,\n    configurable: true,\n    get: function () {\n      return gSky.visible;\n    },\n    set: function (v) {\n      gSky.visible = !!v;\n    },\n  });\n\n  root.userData.showTrees = cfg.showTrees !== false;\n  root.userData.showVehicles = cfg.showVehicles !== false;\n  root.userData.showSky = cfg.showSky !== false;\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  storage = storage || {};\n  if (storage.showTrees !== undefined) root.userData.showTrees = !!storage.showTrees;\n  if (storage.showVehicles !== undefined) root.userData.showVehicles = !!storage.showVehicles;\n  if (storage.showSky !== undefined) root.userData.showSky = !!storage.showSky;\n}\n\nfunction getStorage(root) {\n  const u = root.userData;\n  return {\n    showTrees: u.showTrees !== false,\n    showVehicles: u.showVehicles !== false,\n    showSky: u.showSky !== false,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  if (!root.userData.__envReady) {\n    root.userData.__envReady = true;\n    let scene = root.parent;\n    while (scene && !scene.isScene) scene = scene.parent;\n    if (scene && !scene.environment) {\n      scene.environment = makeEnvironmentTexture();\n      if (scene.environmentIntensity === undefined) scene.environmentIntensity = 0.85;\n    }\n  }\n}\n\nexport default {\n  id: \"factoryCampus\",\n  name: \"厂区总览\",\n  description: \"北京优悦幻光科技园区程序化总览：厂房、主干道、门岗、办公楼、仓库、宿舍、围墙、绿化与醒目的招商广告牌\",\n  meta: meta,\n  initParams: initParams,\n  create: create,\n  setStorage: setStorage,\n  getStorage: getStorage,\n  update: update,\n};\n"
+    },
+    {
+      "id": "campusGrade",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { ShaderPass } from \"three/addons/postprocessing/ShaderPass.js\";\n\nconst meta = {\n  props: [\n    { key: \"uniforms.vignette.value\", type: \"number\", label: \"暗角强度\", min: 0, max: 1.5, step: 0.01 },\n    { key: \"uniforms.saturation.value\", type: \"number\", label: \"饱和度\", min: 0.5, max: 1.6, step: 0.01 },\n    { key: \"uniforms.contrast.value\", type: \"number\", label: \"对比度\", min: 0.7, max: 1.3, step: 0.01 },\n    { key: \"uniforms.warmth.value\", type: \"number\", label: \"暖度\", min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction install() {\n  return new ShaderPass({\n    name: \"CampusGradeShader\",\n    uniforms: {\n      tDiffuse: { value: null },\n      vignette: { value: 0.35 },\n      saturation: { value: 1.08 },\n      contrast: { value: 1.04 },\n      warmth: { value: 0.35 },\n    },\n    vertexShader:\n      \"varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }\",\n    fragmentShader: [\n      \"uniform sampler2D tDiffuse;\",\n      \"uniform float vignette;\",\n      \"uniform float saturation;\",\n      \"uniform float contrast;\",\n      \"uniform float warmth;\",\n      \"varying vec2 vUv;\",\n      \"void main() {\",\n      \"  vec4 texel = texture2D(tDiffuse, vUv);\",\n      \"  vec3 col = texel.rgb;\",\n      \"  col = (col - 0.5) * contrast + 0.5;\",\n      \"  float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));\",\n      \"  col = mix(vec3(luma), col, saturation);\",\n      \"  col *= mix(vec3(1.0), vec3(1.025, 1.0, 0.968), warmth);\",\n      \"  float d = distance(vUv, vec2(0.5));\",\n      \"  float vig = smoothstep(0.88, 0.22, d);\",\n      \"  col *= mix(1.0, vig, clamp(vignette, 0.0, 1.0));\",\n      \"  gl_FragColor = vec4(max(col, vec3(0.0)), texel.a);\",\n      \"}\",\n    ].join(\"\\n\"),\n  });\n}\n\nconst getStorage = (pass) => ({\n  vignette: pass.uniforms.vignette.value,\n  saturation: pass.uniforms.saturation.value,\n  contrast: pass.uniforms.contrast.value,\n  warmth: pass.uniforms.warmth.value,\n});\n\nconst setStorage = (pass, storage = {}) => {\n  if (storage.vignette !== undefined) pass.uniforms.vignette.value = storage.vignette;\n  if (storage.saturation !== undefined) pass.uniforms.saturation.value = storage.saturation;\n  if (storage.contrast !== undefined) pass.uniforms.contrast.value = storage.contrast;\n  if (storage.warmth !== undefined) pass.uniforms.warmth.value = storage.warmth;\n};\n\nexport default { id: \"campusGrade\", name: \"厂区调色\", meta, install, getStorage, setStorage };\n"
+    },
+    {
+      "id": "smaaUltra",
+      "type": "effect",
+      "code": "import { SMAAPass } from \"three/addons/postprocessing/SMAAPass.js\";\n\nconst meta = { props: [] };\n\nfunction install(args) {\n  const dom = (args && args.DOM) || null;\n  const width = Math.max(2, (dom && dom.clientWidth) || (typeof window !== \"undefined\" ? window.innerWidth : 1280));\n  const height = Math.max(2, (dom && dom.clientHeight) || (typeof window !== \"undefined\" ? window.innerHeight : 720));\n  const pass = new SMAAPass(width, height);\n  pass.enabled = true;\n  return pass;\n}\n\nconst getStorage = function () {\n  return {};\n};\n\nconst setStorage = function () {};\n\nexport default {\n  id: \"smaaUltra\",\n  name: \"SMAA 高质量抗锯齿\",\n  meta: meta,\n  install: install,\n  getStorage: getStorage,\n  setStorage: setStorage,\n};\n"
+    },
+    {
+      "id": "aaSharpen",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { ShaderPass } from \"three/addons/postprocessing/ShaderPass.js\";\n\nconst meta = {\n  props: [\n    { key: \"uniforms.strength.value\", type: \"number\", label: \"锐化强度\", min: 0, max: 1.5, step: 0.01 },\n  ],\n};\n\nconst SharpenShader = {\n  name: \"AASharpenShader\",\n  uniforms: {\n    tDiffuse: { value: null },\n    strength: { value: 0.32 },\n    resolution: { value: new THREE.Vector2(1920, 1080) },\n  },\n  vertexShader:\n    \"varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }\",\n  fragmentShader: [\n    \"uniform sampler2D tDiffuse;\",\n    \"uniform float strength;\",\n    \"uniform vec2 resolution;\",\n    \"varying vec2 vUv;\",\n    \"void main() {\",\n    \"  vec2 px = 1.0 / max(resolution, vec2(1.0));\",\n    \"  vec3 c = texture2D(tDiffuse, vUv).rgb;\",\n    \"  vec3 n = texture2D(tDiffuse, vUv + vec2(0.0, px.y)).rgb;\",\n    \"  vec3 s = texture2D(tDiffuse, vUv - vec2(0.0, px.y)).rgb;\",\n    \"  vec3 e = texture2D(tDiffuse, vUv + vec2(px.x, 0.0)).rgb;\",\n    \"  vec3 w = texture2D(tDiffuse, vUv - vec2(px.x, 0.0)).rgb;\",\n    \"  vec3 blur = (n + s + e + w) * 0.25;\",\n    \"  vec3 detail = c - blur;\",\n    \"  float amt = clamp(length(detail) * 6.0, 0.0, 1.0);\",\n    \"  vec3 col = c + detail * strength * amt;\",\n    \"  gl_FragColor = vec4(max(col, vec3(0.0)), 1.0);\",\n    \"}\",\n  ].join(\"\\n\"),\n};\n\nclass SharpenPass extends ShaderPass {\n  constructor() {\n    super(SharpenShader);\n  }\n  setSize(width, height) {\n    this.uniforms.resolution.value.set(Math.max(1, width), Math.max(1, height));\n  }\n}\n\nfunction install() {\n  return new SharpenPass();\n}\n\nconst getStorage = (pass) => ({ strength: pass.uniforms.strength.value });\n\nconst setStorage = (pass, storage = {}) => {\n  if (storage.strength !== undefined) pass.uniforms.strength.value = storage.strength;\n};\n\nexport default {\n  id: \"aaSharpen\",\n  name: \"抗锯齿细节锐化\",\n  meta: meta,\n  install: install,\n  getStorage: getStorage,\n  setStorage: setStorage,\n};\n"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 50,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -3.173954592421667,
+      "y": 8.717161930956738,
+      "z": 24.718904910841843
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 14674418,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 0.23534064776381727,
+      "y": 4.348824241499295,
+      "z": -1.4174683570481559
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "环境光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 0.3
+      }
+    ],
+    "substationYard": [
+      {
+        "name": "变电站设备区",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "fieldWidth": 22,
+        "fieldDepth": 16,
+        "transformerCount": 2,
+        "equipmentColor": 6253158,
+        "groundColor": 10132630,
+        "lightIntensity": 1
+      }
+    ],
+    "yardNameplate": [
+      {
+        "name": "厂区标识牌",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 1.35,
+          "z": 7.83
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "北京优悦幻光科技",
+        "subText": "微信 z2586300277",
+        "plateColor": 1331324,
+        "accentColor": 12577023,
+        "emissiveIntensity": 0.45
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "substationYard",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst meta = {\n  init: [\n    { key: 'fieldWidth', type: 'number', label: '场地宽度(米)', min: 16, max: 40, step: 1 },\n    { key: 'fieldDepth', type: 'number', label: '场地进深(米)', min: 12, max: 30, step: 1 },\n    { key: 'transformerCount', type: 'number', label: '主变压器台数', min: 1, max: 4, step: 1 }\n  ],\n  props: [\n    { key: 'userData.equipmentColor', type: 'color', label: '设备漆色' },\n    { key: 'userData.groundColor', type: 'color', label: '场地地面色' },\n    { key: 'userData.lightIntensity', type: 'number', label: '灯光强度', min: 0, max: 3, step: 0.05 }\n  ]\n};\n\nconst initParams = {\n  fieldWidth: 22,\n  fieldDepth: 16,\n  transformerCount: 2,\n  equipmentColor: 0x5f6a66,\n  groundColor: 0x9a9c96,\n  lightIntensity: 1\n};\n\nfunction toNumber(value, fallback) {\n  return typeof value === 'number' && Number.isFinite(value) ? value : fallback;\n}\n\nfunction create(storage) {\n  const s = storage ?? {};\n  const root = new THREE.Group();\n  root.name = '变电站设备区';\n  const ud = root.userData;\n  ud.fieldWidth = toNumber(s.fieldWidth, initParams.fieldWidth);\n  ud.fieldDepth = toNumber(s.fieldDepth, initParams.fieldDepth);\n  ud.transformerCount = Math.round(toNumber(s.transformerCount, initParams.transformerCount));\n  ud.equipmentColor = toNumber(s.equipmentColor, initParams.equipmentColor);\n  ud.groundColor = toNumber(s.groundColor, initParams.groundColor);\n  ud.lightIntensity = toNumber(s.lightIntensity, initParams.lightIntensity);\n  Object.defineProperty(ud, '__internal', { value: {}, enumerable: false, writable: true, configurable: true });\n  build(root);\n  return root;\n}\n\nfunction clearGroup(group) {\n  for (let i = group.children.length - 1; i >= 0; i -= 1) {\n    group.remove(group.children[i]);\n  }\n}\n\nfunction build(root) {\n  const ud = root.userData;\n  const internal = ud.__internal;\n\n  if (typeof internal.dispose === 'function') {\n    internal.dispose();\n  }\n  internal.dispose = null;\n  clearGroup(root);\n\n  const W = ud.fieldWidth;\n  const D = ud.fieldDepth;\n  const halfW = W / 2;\n  const halfD = D / 2;\n\n  const geometries = [];\n  const materials = [];\n  const G = (geo) => { geometries.push(geo); return geo; };\n  const M = (material) => { materials.push(material); return material; };\n  const mesh = (geo, material) => new THREE.Mesh(geo, material);\n\n  const mats = {\n    ground: M(new THREE.MeshStandardMaterial({ color: ud.groundColor, roughness: 1 })),\n    concrete: M(new THREE.MeshStandardMaterial({ color: 0xc6c4bc, roughness: 0.9 })),\n    road: M(new THREE.MeshStandardMaterial({ color: 0xb3b2ab, roughness: 0.85 })),\n    steel: M(new THREE.MeshStandardMaterial({ color: 0xb0b6b9, roughness: 0.42, metalness: 0.8 })),\n    equip: M(new THREE.MeshStandardMaterial({ color: ud.equipmentColor, roughness: 0.55, metalness: 0.45 })),\n    equipDark: M(new THREE.MeshStandardMaterial({ color: 0x4a5350, roughness: 0.5, metalness: 0.5 })),\n    metal: M(new THREE.MeshStandardMaterial({ color: 0xa8aeb2, roughness: 0.3, metalness: 0.92 })),\n    porcelain: M(new THREE.MeshStandardMaterial({ color: 0xe9e7df, roughness: 0.22, metalness: 0.05 })),\n    wire: M(new THREE.MeshStandardMaterial({ color: 0x2b2e31, roughness: 0.6, metalness: 0.4 })),\n    wall: M(new THREE.MeshStandardMaterial({ color: 0xeceae2, roughness: 0.9 })),\n    roof: M(new THREE.MeshStandardMaterial({ color: 0x8d9398, roughness: 0.7, metalness: 0.2 })),\n    dark: M(new THREE.MeshStandardMaterial({ color: 0x2b2f33, roughness: 0.6 })),\n    glass: M(new THREE.MeshStandardMaterial({ color: 0x9fc0d8, roughness: 0.15, metalness: 0.3 })),\n    warning: M(new THREE.MeshStandardMaterial({ color: 0xe8b73a, roughness: 0.7 })),\n    glow: M(new THREE.MeshStandardMaterial({ color: 0xfff4dc, emissive: 0xffe2ac, emissiveIntensity: 1.2, roughness: 0.5 }))\n  };\n  internal.mats = mats;\n\n  // 场地地面\n  const ground = mesh(G(new THREE.BoxGeometry(W, 0.3, D)), mats.ground);\n  ground.position.y = -0.15;\n  ground.receiveShadow = true;\n  root.add(ground);\n\n  const apron = mesh(G(new THREE.BoxGeometry(W - 1.0, 0.04, 3.4)), mats.concrete);\n  apron.position.set(0, 0.02, 4.6);\n  apron.receiveShadow = true;\n  root.add(apron);\n\n  const road = mesh(G(new THREE.BoxGeometry(W - 1.0, 0.04, 1.4)), mats.road);\n  road.position.set(0, 0.02, -3.6);\n  road.receiveShadow = true;\n  root.add(road);\n\n  const lineGeo = G(new THREE.BoxGeometry(W - 3.0, 0.01, 0.14));\n  [2.8, 6.4].forEach((lz) => {\n    const line = mesh(lineGeo, mats.warning);\n    line.position.set(0, 0.05, lz);\n    root.add(line);\n  });\n\n  const makeWire = (parent, from, to, radius, material) => {\n    const dir = new THREE.Vector3().subVectors(to, from);\n    const length = dir.length();\n    if (length < 0.0001) return null;\n    const wire = new THREE.Mesh(G(new THREE.CylinderGeometry(radius, radius, length, 6)), material);\n    wire.position.copy(from).addScaledVector(dir, 0.5);\n    wire.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());\n    parent.add(wire);\n    return wire;\n  };\n\n  const makeBushing = (parent, px, py, pz, height, radius, material) => {\n    const bush = new THREE.Group();\n\n    const body = mesh(G(new THREE.CylinderGeometry(radius * 0.55, radius, height, 12)), material);\n    body.position.y = height / 2;\n    bush.add(body);\n\n    const discGeo = G(new THREE.CylinderGeometry(radius * 1.55, radius * 1.4, 0.05, 14));\n    for (let i = 0; i < 4; i += 1) {\n      const disc = mesh(discGeo, material);\n      disc.position.y = height * (0.25 + i * 0.18);\n      bush.add(disc);\n    }\n\n    const cap = mesh(G(new THREE.CylinderGeometry(radius * 0.72, radius * 0.72, 0.12, 12)), mats.metal);\n    cap.position.y = height + 0.06;\n    bush.add(cap);\n\n    bush.position.set(px, py, pz);\n    parent.add(bush);\n    return bush;\n  };\n\n  // 主变压器\n  const makeTransformer = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(3.6, 0.3, 2.8)), mats.concrete);\n    pad.position.y = 0.15;\n    pad.receiveShadow = true;\n    g.add(pad);\n\n    const plinth = mesh(G(new THREE.BoxGeometry(3.0, 0.3, 2.2)), mats.equipDark);\n    plinth.position.y = 0.45;\n    g.add(plinth);\n\n    const tank = mesh(G(new THREE.BoxGeometry(2.8, 2.0, 2.0)), mats.equip);\n    tank.position.y = 1.3;\n    g.add(tank);\n\n    const lid = mesh(G(new THREE.BoxGeometry(2.9, 0.14, 2.1)), mats.equipDark);\n    lid.position.y = 2.37;\n    g.add(lid);\n\n    const finGeo = G(new THREE.BoxGeometry(0.1, 1.5, 1.5));\n    const headerGeo = G(new THREE.CylinderGeometry(0.09, 0.09, 1.9, 8));\n    const fanGeo = G(new THREE.CylinderGeometry(0.34, 0.34, 0.14, 16));\n\n    [-1, 1].forEach((side) => {\n      for (let i = 0; i < 7; i += 1) {\n        const fin = mesh(finGeo, mats.equipDark);\n        fin.position.set(side * 1.52, 1.32, -0.75 + i * 0.25);\n        g.add(fin);\n      }\n      [2.05, 0.6].forEach((hy) => {\n        const header = mesh(headerGeo, mats.equipDark);\n        header.rotation.x = Math.PI / 2;\n        header.position.set(side * 1.52, hy, 0);\n        g.add(header);\n      });\n      const fan = mesh(fanGeo, mats.metal);\n      fan.rotation.z = Math.PI / 2;\n      fan.position.set(side * 1.72, 0.95, 0.2);\n      g.add(fan);\n    });\n\n    const conservator = mesh(G(new THREE.CylinderGeometry(0.32, 0.32, 2.1, 16)), mats.equip);\n    conservator.rotation.z = Math.PI / 2;\n    conservator.position.set(0, 2.78, -0.62);\n    g.add(conservator);\n\n    const bracketGeo = G(new THREE.BoxGeometry(0.1, 0.36, 0.1));\n    [-0.7, 0.7].forEach((cx) => {\n      const bracket = mesh(bracketGeo, mats.equipDark);\n      bracket.position.set(cx, 2.55, -0.62);\n      g.add(bracket);\n    });\n\n    [-0.85, 0, 0.85].forEach((bx) => {\n      makeBushing(g, bx, 2.44, 0.42, 1.15, 0.14, mats.porcelain);\n    });\n    [-0.9, -0.3, 0.3, 0.9].forEach((bx) => {\n      makeBushing(g, bx, 2.44, -0.45, 0.55, 0.1, mats.porcelain);\n    });\n\n    const plate = mesh(G(new THREE.BoxGeometry(0.72, 0.42, 0.03)), mats.metal);\n    plate.position.set(0, 1.75, 1.02);\n    g.add(plate);\n\n    const earth = mesh(G(new THREE.CylinderGeometry(0.035, 0.035, 1.7, 8)), mats.metal);\n    earth.position.set(1.3, 0.85, 1.02);\n    g.add(earth);\n\n    parent.add(g);\n    return g;\n  };\n\n  // 断路器\n  const makeBreaker = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(2.0, 0.22, 1.6)), mats.concrete);\n    pad.position.y = 0.11;\n    pad.receiveShadow = true;\n    g.add(pad);\n\n    const frame = mesh(G(new THREE.BoxGeometry(1.7, 0.14, 0.6)), mats.steel);\n    frame.position.y = 0.3;\n    g.add(frame);\n\n    const postGeo = G(new THREE.CylinderGeometry(0.11, 0.14, 2.2, 10));\n    const armGeo = G(new THREE.CylinderGeometry(0.26, 0.26, 1.1, 14));\n    const terminalGeo = G(new THREE.CylinderGeometry(0.06, 0.06, 0.4, 8));\n\n    [-0.5, 0, 0.5].forEach((px) => {\n      const post = mesh(postGeo, mats.porcelain);\n      post.position.set(px, 1.45, 0);\n      g.add(post);\n\n      const arm = mesh(armGeo, mats.metal);\n      arm.rotation.x = Math.PI / 2;\n      arm.position.set(px, 2.6, 0);\n      g.add(arm);\n\n      const terminal = mesh(terminalGeo, mats.metal);\n      terminal.position.set(px, 3.2, 0);\n      g.add(terminal);\n    });\n\n    parent.add(g);\n    return g;\n  };\n\n  // 隔离开关\n  const makeDisconnector = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(1.8, 0.2, 1.2)), mats.concrete);\n    pad.position.y = 0.1;\n    pad.receiveShadow = true;\n    g.add(pad);\n\n    const frame = mesh(G(new THREE.BoxGeometry(1.4, 0.12, 0.5)), mats.steel);\n    frame.position.y = 0.26;\n    g.add(frame);\n\n    const postGeo = G(new THREE.CylinderGeometry(0.1, 0.13, 1.7, 10));\n    const headGeo = G(new THREE.BoxGeometry(0.16, 0.1, 0.16));\n\n    [-0.45, 0.45].forEach((px) => {\n      const post = mesh(postGeo, mats.porcelain);\n      post.position.set(px, 1.12, 0);\n      g.add(post);\n\n      const head = mesh(headGeo, mats.metal);\n      head.position.set(px, 2.0, 0);\n      g.add(head);\n    });\n\n    makeWire(g, new THREE.Vector3(-0.45, 2.02, 0), new THREE.Vector3(0.42, 2.85, 0), 0.045, mats.metal);\n    makeWire(g, new THREE.Vector3(0.45, 2.02, 0), new THREE.Vector3(0.45, 2.5, 0), 0.04, mats.metal);\n\n    parent.add(g);\n    return g;\n  };\n\n  // 避雷器\n  const makeArrester = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(0.9, 0.18, 0.9)), mats.concrete);\n    pad.position.y = 0.09;\n    pad.receiveShadow = true;\n    g.add(pad);\n\n    const body = mesh(G(new THREE.CylinderGeometry(0.11, 0.13, 1.9, 12)), mats.porcelain);\n    body.position.y = 1.12;\n    g.add(body);\n\n    const ringGeo = G(new THREE.CylinderGeometry(0.19, 0.17, 0.05, 12));\n    for (let i = 0; i < 6; i += 1) {\n      const ring = mesh(ringGeo, mats.porcelain);\n      ring.position.y = 0.4 + i * 0.28;\n      g.add(ring);\n    }\n\n    const cap = mesh(G(new THREE.CylinderGeometry(0.09, 0.09, 0.12, 10)), mats.metal);\n    cap.position.y = 2.12;\n    g.add(cap);\n\n    const counter = mesh(G(new THREE.BoxGeometry(0.22, 0.16, 0.22)), mats.metal);\n    counter.position.set(0, 0.3, 0.14);\n    g.add(counter);\n\n    parent.add(g);\n    return g;\n  };\n\n  // 门型构架\n  const makeGantry = (parent, x, z, span, height) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const padGeo = G(new THREE.BoxGeometry(0.9, 0.3, 0.9));\n    const columnGeo = G(new THREE.BoxGeometry(0.3, height, 0.3));\n    const headGeo = G(new THREE.BoxGeometry(0.18, 0.16, 1.7));\n    const braceGeo = G(new THREE.BoxGeometry(0.14, 1.6, 0.14));\n\n    [-1, 1].forEach((sign) => {\n      const pad = mesh(padGeo, mats.concrete);\n      pad.position.set((sign * span) / 2, 0.15, 0);\n      pad.receiveShadow = true;\n      g.add(pad);\n\n      const column = mesh(columnGeo, mats.steel);\n      column.position.set((sign * span) / 2, height / 2, 0);\n      g.add(column);\n\n      const head = mesh(headGeo, mats.steel);\n      head.position.set((sign * span) / 2, height - 0.45, 0);\n      g.add(head);\n\n      const brace = mesh(braceGeo, mats.steel);\n      brace.position.set((sign * span) / 2 + sign * 0.55, height - 1.05, 0);\n      brace.rotation.z = sign * 0.5;\n      g.add(brace);\n    });\n\n    const beam = mesh(G(new THREE.BoxGeometry(span + 0.5, 0.28, 0.28)), mats.steel);\n    beam.position.set(0, height, 0);\n    g.add(beam);\n\n    const hangerGeo = G(new THREE.CylinderGeometry(0.09, 0.09, 0.55, 10));\n    [-0.24, 0, 0.24].forEach((offset) => {\n      const hanger = mesh(hangerGeo, mats.porcelain);\n      hanger.position.set(offset * span, height - 0.42, 0);\n      g.add(hanger);\n    });\n\n    parent.add(g);\n    return g;\n  };\n\n  // 控制室\n  const makeControlRoom = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(4.6, 0.24, 3.6)), mats.concrete);\n    pad.position.y = 0.12;\n    pad.receiveShadow = true;\n    g.add(pad);\n\n    const body = mesh(G(new THREE.BoxGeometry(4.2, 2.8, 3.2)), mats.wall);\n    body.position.y = 1.64;\n    g.add(body);\n\n    const roof = mesh(G(new THREE.BoxGeometry(4.5, 0.22, 3.5)), mats.roof);\n    roof.position.y = 3.15;\n    g.add(roof);\n\n    const door = mesh(G(new THREE.BoxGeometry(1.0, 2.0, 0.09)), mats.dark);\n    door.position.set(-0.9, 1.24, 1.62);\n    g.add(door);\n\n    const winGeo = G(new THREE.BoxGeometry(1.0, 0.72, 0.07));\n    [0.45, 1.5].forEach((wx) => {\n      const win = mesh(winGeo, mats.glass);\n      win.position.set(wx, 2.1, 1.62);\n      g.add(win);\n    });\n\n    const ac = mesh(G(new THREE.BoxGeometry(0.9, 0.6, 0.45)), mats.metal);\n    ac.position.set(1.6, 0.6, 1.85);\n    g.add(ac);\n\n    const plate = mesh(G(new THREE.BoxGeometry(1.1, 0.34, 0.03)), mats.warning);\n    plate.position.set(0.3, 2.65, 1.63);\n    g.add(plate);\n\n    parent.add(g);\n    return g;\n  };\n\n  // 照明灯杆\n  const makeLightTower = (parent, x, z) => {\n    const g = new THREE.Group();\n    g.position.set(x, 0, z);\n\n    const pad = mesh(G(new THREE.BoxGeometry(0.6, 0.3, 0.6)), mats.concrete);\n    pad.position.y = 0.15;\n    g.add(pad);\n\n    const pole = mesh(G(new THREE.CylinderGeometry(0.07, 0.12, 8, 10)), mats.steel);\n    pole.position.y = 4.15;\n    g.add(pole);\n\n    const head = mesh(G(new THREE.BoxGeometry(0.78, 0.18, 0.42)), mats.metal);\n    head.position.set(0.18, 8.2, 0);\n    g.add(head);\n\n    const lamp = mesh(G(new THREE.BoxGeometry(0.66, 0.06, 0.32)), mats.glow);\n    lamp.position.set(0.18, 8.08, 0);\n    g.add(lamp);\n\n    const spot = new THREE.SpotLight(0xfff0d2, 6 * ud.lightIntensity, 26, Math.PI / 5, 0.45, 1.6);\n    spot.position.set(0.18, 8.0, 0);\n    spot.target.position.set(0.18, 0, 0);\n    g.add(spot);\n    g.add(spot.target);\n\n    parent.add(g);\n    return { group: g, spot };\n  };\n\n  // 围栏\n  const makeFenceRun = (x1, z1, x2, z2) => {\n    const dx = x2 - x1;\n    const dz = z2 - z1;\n    const length = Math.hypot(dx, dz);\n    const posts = Math.max(2, Math.round(length / 2.6));\n\n    const postGeo = G(new THREE.BoxGeometry(0.09, 2.2, 0.09));\n    for (let i = 0; i <= posts; i += 1) {\n      const t = i / posts;\n      const post = mesh(postGeo, mats.steel);\n      post.position.set(x1 + dx * t, 1.1, z1 + dz * t);\n      root.add(post);\n    }\n\n    const barGeo = G(new THREE.BoxGeometry(length, 0.06, 0.06));\n    [0.55, 1.45, 2.05].forEach((barY) => {\n      const bar = mesh(barGeo, mats.steel);\n      bar.position.set((x1 + x2) / 2, barY, (z1 + z2) / 2);\n      bar.rotation.y = -Math.atan2(dz, dx);\n      root.add(bar);\n    });\n  };\n\n  // 布置主变压器\n  const count = Math.max(1, Math.min(4, Math.round(ud.transformerCount)));\n  const gap = count > 1 ? Math.min(8.5, (W - 6) / (count - 1)) : 0;\n  const transformerXs = [];\n  for (let i = 0; i < count; i += 1) {\n    const tx = (i - (count - 1) / 2) * gap;\n    transformerXs.push(tx);\n    makeTransformer(root, tx, -1.5);\n  }\n\n  // 门型构架与引线\n  const gantrySpan = W * 0.34;\n  [-1, 1].forEach((sign) => {\n    makeGantry(root, sign * W * 0.26, -6, gantrySpan, 7.2);\n  });\n\n  transformerXs.forEach((tx) => {\n    [-0.85, 0, 0.85].forEach((bx) => {\n      makeWire(root, new THREE.Vector3(tx + bx, 7.15, -6), new THREE.Vector3(tx + bx, 3.72, -1.1), 0.03, mats.wire);\n    });\n  });\n\n  // 间隔设备\n  const bays = 4;\n  const baySpan = W - 4;\n  for (let i = 0; i < bays; i += 1) {\n    const x = -baySpan / 2 + (baySpan * i) / (bays - 1);\n    makeBreaker(root, x, 2.0);\n    makeDisconnector(root, x, 4.0);\n  }\n\n  [-2, 0, 2].forEach((k) => {\n    makeArrester(root, (k * (W - 4)) / 4, 5.4);\n  });\n\n  // 控制室\n  makeControlRoom(root, halfW - 2.6, halfD - 2.4);\n\n  // 照明灯杆\n  const spots = [];\n  [[-(halfW - 1.2), -(halfD - 1.2)], [halfW - 1.2, -(halfD - 1.2)], [-(halfW - 1.2), halfD - 1.2], [halfW - 1.2, halfD - 1.2]]\n    .forEach((pair) => {\n      const tower = makeLightTower(root, pair[0], pair[1]);\n      spots.push(tower.spot);\n    });\n\n  // 围栏\n  makeFenceRun(-halfW + 0.3, -halfD + 0.3, halfW - 0.3, -halfD + 0.3);\n  makeFenceRun(-halfW + 0.3, halfD - 0.3, halfW - 0.3, halfD - 0.3);\n  makeFenceRun(-halfW + 0.3, -halfD + 0.3, -halfW + 0.3, halfD - 0.3);\n  makeFenceRun(halfW - 0.3, -halfD + 0.3, halfW - 0.3, halfD - 0.3);\n\n  // 入口警示牌\n  const signPost = mesh(G(new THREE.CylinderGeometry(0.05, 0.05, 1.6, 8)), mats.steel);\n  signPost.position.set(-1.6, 0.8, halfD - 0.9);\n  root.add(signPost);\n\n  const signBoard = mesh(G(new THREE.BoxGeometry(0.9, 0.62, 0.05)), mats.warning);\n  signBoard.position.set(-1.6, 1.75, halfD - 0.9);\n  root.add(signBoard);\n\n  const signBar = mesh(G(new THREE.BoxGeometry(0.7, 0.1, 0.06)), mats.dark);\n  signBar.position.set(-1.6, 1.78, halfD - 0.88);\n  root.add(signBar);\n\n  // 灯光\n  const sun = new THREE.DirectionalLight(0xfff4e2, 2.4 * ud.lightIntensity);\n  sun.position.set(W * 0.35, 16, D * 0.45);\n  sun.castShadow = true;\n  sun.shadow.mapSize.width = 2048;\n  sun.shadow.mapSize.height = 2048;\n  const shadowCam = sun.shadow.camera;\n  shadowCam.left = -W * 0.7;\n  shadowCam.right = W * 0.7;\n  shadowCam.top = D * 0.7;\n  shadowCam.bottom = -D * 0.7;\n  shadowCam.near = 1;\n  shadowCam.far = 60;\n  shadowCam.updateProjectionMatrix();\n  sun.shadow.bias = -0.0008;\n  sun.shadow.normalBias = 0.03;\n  sun.target.position.set(0, 0, 0);\n  root.add(sun);\n  root.add(sun.target);\n\n  const hemi = new THREE.HemisphereLight(0xdfeaf5, 0x8a8d84, 0.5 * ud.lightIntensity);\n  root.add(hemi);\n\n  root.traverse((child) => {\n    if (child.isMesh) {\n      child.castShadow = true;\n      child.receiveShadow = true;\n    }\n  });\n  ground.castShadow = false;\n\n  internal.lights = { sun, hemi, spots, base: { sun: 2.4, hemi: 0.5, spot: 6 } };\n  internal.dispose = () => {\n    if (sun.shadow && sun.shadow.map) sun.shadow.map.dispose();\n    geometries.forEach((geo) => geo.dispose());\n    materials.forEach((material) => material.dispose());\n  };\n}\n\nfunction applyLook(root) {\n  const ud = root.userData;\n  const internal = ud.__internal;\n  const mats = internal.mats;\n  if (mats) {\n    mats.equip.color.setHex(ud.equipmentColor);\n    mats.ground.color.setHex(ud.groundColor);\n    mats.glow.emissiveIntensity = 0.3 + 0.8 * ud.lightIntensity;\n  }\n  const lights = internal.lights;\n  if (lights) {\n    lights.sun.intensity = lights.base.sun * ud.lightIntensity;\n    lights.hemi.intensity = lights.base.hemi * ud.lightIntensity;\n    lights.spots.forEach((spot) => {\n      spot.intensity = lights.base.spot * ud.lightIntensity;\n    });\n  }\n}\n\nfunction setStorage(root, storage) {\n  const ud = root.userData;\n  const s = {};\n  if (storage && typeof storage === 'object') {\n    Object.assign(s, storage);\n    if (s.userData && typeof s.userData === 'object') Object.assign(s, s.userData);\n  }\n\n  let rebuild = false;\n  const applyNumber = (key, value, min, max, integer) => {\n    if (typeof value !== 'number' || !Number.isFinite(value)) return;\n    let next = Math.max(min, Math.min(max, value));\n    if (integer) next = Math.round(next);\n    if (ud[key] !== next) {\n      ud[key] = next;\n      rebuild = true;\n    }\n  };\n\n  applyNumber('fieldWidth', s.fieldWidth, 16, 40);\n  applyNumber('fieldDepth', s.fieldDepth, 12, 30);\n  applyNumber('transformerCount', s.transformerCount, 1, 4, true);\n\n  if (typeof s.equipmentColor === 'number') ud.equipmentColor = s.equipmentColor;\n  if (typeof s.groundColor === 'number') ud.groundColor = s.groundColor;\n  if (typeof s.lightIntensity === 'number') ud.lightIntensity = Math.max(0, Math.min(3, s.lightIntensity));\n\n  if (rebuild) build(root);\n  applyLook(root);\n}\n\nfunction getStorage(root) {\n  const ud = root.userData;\n  return {\n    fieldWidth: ud.fieldWidth,\n    fieldDepth: ud.fieldDepth,\n    transformerCount: ud.transformerCount,\n    equipmentColor: ud.equipmentColor,\n    groundColor: ud.groundColor,\n    lightIntensity: ud.lightIntensity\n  };\n}\n\nexport default {\n  id: 'substationYard',\n  name: '变电站设备区',\n  description: '程序化生成含主变压器、断路器、隔离开关、避雷器、门型构架、控制室与围栏的户外变电站',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage\n};"
+    },
+    {
+      "id": "yardNameplate",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {\n  text: \"北京优悦幻光科技\",\n  subText: \"微信 z2586300277\",\n};\n\nconst meta = {\n  init: [\n    { key: \"text\", type: \"string\", label: \"主文字\" },\n    { key: \"subText\", type: \"string\", label: \"副文字\" },\n  ],\n  props: [\n    { key: \"userData.text\", type: \"string\", label: \"主文字\" },\n    { key: \"userData.subText\", type: \"string\", label: \"副文字\" },\n    { key: \"userData.plateColor\", type: \"color\", label: \"牌面底色\" },\n    { key: \"userData.accentColor\", type: \"color\", label: \"副文字颜色\" },\n    { key: \"userData.emissiveIntensity\", type: \"number\", label: \"自发光强度\", min: 0, max: 1.5, step: 0.05 },\n  ],\n};\n\nconst rgbOf = (hex) => ({ r: (hex >> 16) & 255, g: (hex >> 8) & 255, b: hex & 255 });\nconst lighten = (hex, t) => {\n  const c = rgbOf(hex);\n  const f = (v) => Math.round(v + (255 - v) * t);\n  return `rgb(${f(c.r)},${f(c.g)},${f(c.b)})`;\n};\nconst darken = (hex, t) => {\n  const c = rgbOf(hex);\n  const f = (v) => Math.round(v * (1 - t));\n  return `rgb(${f(c.r)},${f(c.g)},${f(c.b)})`;\n};\nconst toRgb = (hex) => {\n  const c = rgbOf(hex);\n  return `rgb(${c.r},${c.g},${c.b})`;\n};\n\nfunction roundRect(ctx, x, y, w, h, r) {\n  ctx.beginPath();\n  ctx.moveTo(x + r, y);\n  ctx.arcTo(x + w, y, x + w, y + h, r);\n  ctx.arcTo(x + w, y + h, x, y + h, r);\n  ctx.arcTo(x, y + h, x, y, r);\n  ctx.arcTo(x, y, x + w, y, r);\n  ctx.closePath();\n}\n\nfunction drawPlate(root) {\n  const ud = root.userData;\n  const { canvas, texture } = ud.canvasInfo;\n  const ctx = canvas.getContext(\"2d\");\n  const W = canvas.width;\n  const H = canvas.height;\n  const base = ud._plateColor;\n  const accent = ud._accentColor;\n\n  ctx.clearRect(0, 0, W, H);\n\n  // 牌面底色渐变\n  const bg = ctx.createLinearGradient(0, 0, W, H);\n  bg.addColorStop(0, darken(base, 0.18));\n  bg.addColorStop(0.45, toRgb(base));\n  bg.addColorStop(1, darken(base, 0.32));\n  roundRect(ctx, 8, 8, W - 16, H - 16, 26);\n  ctx.fillStyle = bg;\n  ctx.fill();\n\n  // 斜向流光\n  ctx.save();\n  roundRect(ctx, 8, 8, W - 16, H - 16, 26);\n  ctx.clip();\n  const streak = ctx.createLinearGradient(0, H, W * 0.75, 0);\n  streak.addColorStop(0, \"rgba(255,255,255,0)\");\n  streak.addColorStop(0.48, \"rgba(255,255,255,0.09)\");\n  streak.addColorStop(1, \"rgba(255,255,255,0)\");\n  ctx.fillStyle = streak;\n  ctx.fillRect(0, 0, W, H);\n  ctx.restore();\n\n  // 白色内描边\n  ctx.save();\n  roundRect(ctx, 26, 26, W - 52, H - 52, 16);\n  ctx.lineWidth = 3;\n  ctx.strokeStyle = \"rgba(255,255,255,0.5)\";\n  ctx.stroke();\n  ctx.restore();\n\n  // 企业徽标：光圈 + 八向射线\n  ctx.save();\n  ctx.beginPath();\n  ctx.arc(172, 240, 92, 0, Math.PI * 2);\n  ctx.lineWidth = 8;\n  ctx.strokeStyle = \"rgba(255,255,255,0.85)\";\n  ctx.stroke();\n  ctx.beginPath();\n  ctx.arc(172, 240, 38, 0, Math.PI * 2);\n  ctx.fillStyle = \"rgba(255,255,255,0.95)\";\n  ctx.fill();\n  ctx.lineWidth = 6;\n  ctx.strokeStyle = \"rgba(255,255,255,0.8)\";\n  for (let i = 0; i < 8; i += 1) {\n    const a = (Math.PI / 4) * i;\n    ctx.beginPath();\n    ctx.moveTo(172 + Math.cos(a) * 54, 240 + Math.sin(a) * 54);\n    ctx.lineTo(172 + Math.cos(a) * 74, 240 + Math.sin(a) * 74);\n    ctx.stroke();\n  }\n  ctx.restore();\n\n  // 主文字\n  const centerX = 1130;\n  ctx.save();\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n  ctx.font = 'bold 132px \"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif';\n  try {\n    ctx.letterSpacing = \"8px\";\n  } catch (e) {\n    /* 旧浏览器忽略 */\n  }\n  ctx.shadowColor = \"rgba(0,0,0,0.35)\";\n  ctx.shadowOffsetY = 4;\n  ctx.shadowBlur = 6;\n  ctx.fillStyle = \"#ffffff\";\n  ctx.fillText(ud.text, centerX, 202);\n  ctx.restore();\n\n  // 分隔线\n  ctx.save();\n  const line = ctx.createLinearGradient(330, 0, 1930, 0);\n  line.addColorStop(0, \"rgba(255,255,255,0)\");\n  line.addColorStop(0.15, \"rgba(255,255,255,0.45)\");\n  line.addColorStop(0.85, \"rgba(255,255,255,0.45)\");\n  line.addColorStop(1, \"rgba(255,255,255,0)\");\n  ctx.fillStyle = line;\n  ctx.fillRect(330, 293, 1600, 2.5);\n  ctx.restore();\n\n  // 副文字\n  ctx.save();\n  ctx.textAlign = \"center\";\n  ctx.textBaseline = \"middle\";\n  ctx.font = '500 82px \"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif';\n  try {\n    ctx.letterSpacing = \"6px\";\n  } catch (e) {\n    /* ignore */\n  }\n  ctx.shadowColor = \"rgba(0,0,0,0.3)\";\n  ctx.shadowOffsetY = 3;\n  ctx.shadowBlur = 5;\n  ctx.fillStyle = toRgb(accent);\n  ctx.fillText(ud.subText, centerX, 378);\n  ctx.restore();\n\n  texture.needsUpdate = true;\n}\n\nfunction apply(root) {\n  const ud = root.userData;\n  ud.frontMat.emissiveIntensity = ud._emissiveIntensity;\n  drawPlate(root);\n}\n\nfunction defineState(root) {\n  const ud = root.userData;\n  [\"text\", \"subText\", \"plateColor\", \"accentColor\", \"emissiveIntensity\"].forEach((key) => {\n    let value = ud[`_${key}`];\n    Object.defineProperty(ud, key, {\n      enumerable: true,\n      configurable: true,\n      get() {\n        return value;\n      },\n      set(next) {\n        if (next === undefined || next === value) return;\n        value = next;\n        ud[`_${key}`] = next;\n        apply(root);\n      },\n    });\n  });\n}\n\nfunction create(storage) {\n  const data = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const root = new THREE.Group();\n  root.name = \"厂区标识牌\";\n\n  const WIDTH = 6.4;\n  const HEIGHT = 1.5;\n  const DEPTH = 0.1;\n\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 2048;\n  canvas.height = 480;\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.colorSpace = THREE.SRGBColorSpace;\n  texture.anisotropy = 8;\n  texture.minFilter = THREE.LinearMipmapLinearFilter;\n  texture.needsUpdate = true;\n\n  const ud = root.userData;\n  ud._text = data.text ?? initParams.text;\n  ud._subText = data.subText ?? initParams.subText;\n  ud._plateColor = data.plateColor ?? 0x14507c;\n  ud._accentColor = data.accentColor ?? 0xbfe8ff;\n  ud._emissiveIntensity = data.emissiveIntensity ?? 0.45;\n  ud.canvasInfo = { canvas, texture };\n\n  // 金属背板\n  const frameMat = new THREE.MeshStandardMaterial({\n    color: 0x2a3b4a,\n    metalness: 0.65,\n    roughness: 0.45,\n  });\n  const frame = new THREE.Mesh(new THREE.BoxGeometry(WIDTH, HEIGHT, DEPTH), frameMat);\n  frame.castShadow = true;\n  root.add(frame);\n\n  // 牌面（贴图 + 轻微自发光，融入日光环境）\n  const frontMat = new THREE.MeshStandardMaterial({\n    map: texture,\n    emissive: 0xffffff,\n    emissiveMap: texture,\n    emissiveIntensity: ud._emissiveIntensity,\n    metalness: 0.15,\n    roughness: 0.55,\n  });\n  const front = new THREE.Mesh(new THREE.PlaneGeometry(WIDTH, HEIGHT), frontMat);\n  front.position.z = DEPTH / 2 + 0.004;\n  root.add(front);\n\n  // 固定支架\n  const bracketMat = new THREE.MeshStandardMaterial({\n    color: 0x37474f,\n    metalness: 0.7,\n    roughness: 0.4,\n  });\n  const bracketGeo = new THREE.BoxGeometry(0.08, 0.08, 0.12);\n  [[-2.6, 0.5], [2.6, 0.5], [-2.6, -0.5], [2.6, -0.5]].forEach(([x, y]) => {\n    const bracket = new THREE.Mesh(bracketGeo, bracketMat);\n    bracket.position.set(x, y, -DEPTH / 2 - 0.06);\n    root.add(bracket);\n  });\n\n  ud.frameMat = frameMat;\n  ud.frontMat = frontMat;\n\n  defineState(root);\n  apply(root);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const ud = root.userData;\n  storage ??= {};\n  if (storage.text !== undefined) ud._text = storage.text;\n  if (storage.subText !== undefined) ud._subText = storage.subText;\n  if (storage.plateColor !== undefined) ud._plateColor = storage.plateColor;\n  if (storage.accentColor !== undefined) ud._accentColor = storage.accentColor;\n  if (storage.emissiveIntensity !== undefined) ud._emissiveIntensity = storage.emissiveIntensity;\n  apply(root);\n}\n\nfunction getStorage(root) {\n  const ud = root.userData;\n  return {\n    text: ud._text,\n    subText: ud._subText,\n    plateColor: ud._plateColor,\n    accentColor: ud._accentColor,\n    emissiveIntensity: ud._emissiveIntensity,\n  };\n}\n\nexport default {\n  id: \"yardNameplate\",\n  name: \"厂区标识牌\",\n  description: \"蓝底白字的实体厂区标识牌，含金属边框与固定支架，贴合变电站等工业场景\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    }
+  ]
+}
