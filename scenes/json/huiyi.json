@@ -1,0 +1,2007 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 52,
+    "near": 0.1,
+    "far": 200,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -2.6785183627871665,
+      "y": 3.17789286036517,
+      "z": 11.675270674781022
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.05,
+    "shadowMap": {
+      "enabled": true,
+      "type": 1
+    },
+    "color": 658964,
+    "opacity": 0,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 1.5,
+    "maxDistance": 45,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 1.65,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": -2.7277629755821464,
+      "y": 0.3764869692394847,
+      "z": -2.427793630179501
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "softBloom",
+        "enabled": false,
+        "strength": 0.5,
+        "radius": 0.75,
+        "threshold": 0.72
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "环境补光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 13429759,
+        "intensity": 1.1
+      },
+      {
+        "name": "主天光",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": true,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 9,
+          "y": 12,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "DirectionalLight",
+        "color": 16775138,
+        "intensity": 2.4,
+        "shadow": {
+          "bias": -0.0005,
+          "radius": 2,
+          "mapSize": {
+            "x": 2048,
+            "y": 2048
+          },
+          "normalBias": 0.02,
+          "camera": {
+            "near": 0.5,
+            "far": 70,
+            "left": -16,
+            "right": 16,
+            "top": 16,
+            "bottom": -16
+          }
+        },
+        "target": {
+          "x": 0,
+          "y": 1,
+          "z": -2
+        }
+      },
+      {
+        "name": "办公区灯1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5,
+          "y": 3.7,
+          "z": -4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "PointLight",
+        "color": 16774104,
+        "intensity": 55,
+        "shadow": {
+          "bias": 0,
+          "radius": 1,
+          "mapSize": {
+            "x": 512,
+            "y": 512
+          },
+          "normalBias": 0,
+          "camera": {
+            "near": 0.5,
+            "far": 500,
+            "fov": 90
+          }
+        },
+        "distance": 18,
+        "decay": 2,
+        "power": 691.1503837897545
+      },
+      {
+        "name": "办公区灯2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5,
+          "y": 3.7,
+          "z": -4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "PointLight",
+        "color": 16774104,
+        "intensity": 55,
+        "shadow": {
+          "bias": 0,
+          "radius": 1,
+          "mapSize": {
+            "x": 512,
+            "y": 512
+          },
+          "normalBias": 0,
+          "camera": {
+            "near": 0.5,
+            "far": 500,
+            "fov": 90
+          }
+        },
+        "distance": 18,
+        "decay": 2,
+        "power": 691.1503837897545
+      },
+      {
+        "name": "办公区灯3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 3.7,
+          "z": 3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "PointLight",
+        "color": 13429759,
+        "intensity": 45,
+        "shadow": {
+          "bias": 0,
+          "radius": 1,
+          "mapSize": {
+            "x": 512,
+            "y": 512
+          },
+          "normalBias": 0,
+          "camera": {
+            "near": 0.5,
+            "far": 500,
+            "fov": 90
+          }
+        },
+        "distance": 18,
+        "decay": 2,
+        "power": 565.4866776461628
+      }
+    ],
+    "officeChair": [
+      {
+        "name": "座椅A1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.8,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅A2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.4,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅A3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5.4,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅A4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7.8,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅B1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.8,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅B2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.4,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅B3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5.4,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "座椅B4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7.8,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.3,
+          "y": 0,
+          "z": 3.22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.7,
+          "y": 0,
+          "z": 3.22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.3,
+          "y": 0,
+          "z": 5.18
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.7,
+          "y": 0,
+          "z": 5.18
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅5",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -8.4,
+          "y": 0,
+          "z": 4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      },
+      {
+        "name": "会议椅6",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -4.6,
+          "y": 0,
+          "z": 4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": -1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1,
+        "layers": 1,
+        "seatColor": 2435378
+      }
+    ],
+    "pottedPlant": [
+      {
+        "name": "绿植1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -9.7,
+          "y": 0,
+          "z": -6.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1.7,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      },
+      {
+        "name": "绿植2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 9.7,
+          "y": 0,
+          "z": -6.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1.7,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      },
+      {
+        "name": "绿植3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -9.6,
+          "y": 0,
+          "z": 5.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1.25,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      },
+      {
+        "name": "绿植4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 9.6,
+          "y": 0,
+          "z": 5.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1.25,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      },
+      {
+        "name": "落地大绿植1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 9.9,
+          "y": 0,
+          "z": 6.9
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 2.1,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      },
+      {
+        "name": "落地大绿植2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -10.2,
+          "y": 0,
+          "z": 6.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": 1.9,
+        "layers": 1,
+        "leafColor": 1986610,
+        "sway": 0.035
+      }
+    ],
+    "officeDesk": [
+      {
+        "name": "工位A1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.8,
+          "y": 0,
+          "z": -4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位A2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.4,
+          "y": 0,
+          "z": -4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位A3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5.4,
+          "y": 0,
+          "z": -4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位A4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7.8,
+          "y": 0,
+          "z": -4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位B1",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.8,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位B2",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.4,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位B3",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5.4,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      },
+      {
+        "name": "工位B4",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7.8,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 1.1,
+        "screenColor": 10476799
+      }
+    ],
+    "posterBoard": [
+      {
+        "name": "侧墙海报",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -10.92,
+          "y": 2.35,
+          "z": -2.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.8,
+        "glowColor": 4182271
+      },
+      {
+        "name": "左侧品牌灯箱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7,
+          "y": 2.42,
+          "z": -7.86
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.8,
+        "glowColor": 4182271
+      },
+      {
+        "name": "右侧墙海报",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 10.92,
+          "y": 2.35,
+          "z": -2.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": -1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.8,
+        "glowColor": 4182271
+      },
+      {
+        "name": "右侧品牌灯箱",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7,
+          "y": 2.42,
+          "z": -7.86
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.8,
+        "glowColor": 4182271
+      }
+    ],
+    "officeRoom": [
+      {
+        "name": "优悦幻光办公室",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "width": 22,
+        "depth": 16,
+        "height": 4.2,
+        "lightIntensity": 2.4,
+        "lightColor": 16773593
+      }
+    ],
+    "meetingTable": [
+      {
+        "name": "会议长桌",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -6.5,
+          "y": 0,
+          "z": 4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "topColor": 2830392
+      }
+    ],
+    "infoScreen": [
+      {
+        "name": "运营数据大屏",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -10.95,
+          "y": 2.3,
+          "z": 4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "screenGlow": 0.75,
+        "accentColor": 4182271
+      }
+    ],
+    "wallClock": [
+      {
+        "name": "挂钟-左",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -4.6,
+          "y": 3.55,
+          "z": -7.93
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.2,
+        "glowColor": 4182271
+      },
+      {
+        "name": "挂钟-右",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 4.6,
+          "y": 3.55,
+          "z": -7.93
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 1.2,
+        "glowColor": 4182271
+      }
+    ],
+    "linearPendant": [
+      {
+        "name": "会议吊灯",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -6.5,
+          "y": 0,
+          "z": 4.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 2.6,
+        "glowColor": 16773853
+      }
+    ],
+    "loungeSet": [
+      {
+        "name": "休闲会客区",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 6.4,
+          "y": 0,
+          "z": 4.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "sofaColor": 3885662,
+        "lampIntensity": 1.5
+      }
+    ],
+    "consoleCabinet": [
+      {
+        "name": "右墙边柜",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 10.76,
+          "y": 0,
+          "z": 0.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": -1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bodyColor": 2501685
+      }
+    ],
+    "ceilingTrack": [
+      {
+        "name": "轨道射灯-前",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 4.2,
+          "z": 2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "lampIntensity": 1.9,
+        "lampColor": 16770749
+      },
+      {
+        "name": "轨道射灯-后",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 4.2,
+          "z": -2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "lampIntensity": 1.9,
+        "lampColor": 16770749
+      }
+    ],
+    "officePerson": [
+      {
+        "name": "员工-张悦",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.8,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 3039184,
+        "skinColor": 15778722,
+        "lines": "这个版本的光影质感好多了|泛光再过一点就更完美了|下午把演示场景定下来吧",
+        "phase": 0,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-林川",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.4,
+          "y": 0,
+          "z": -3.35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 4148826,
+        "skinColor": 15250837,
+        "lines": "交互链路今晚能联调完|我先把接口冻结一下|记得帮我看下加载性能",
+        "phase": 1.3,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-苏晴",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 5.4,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 10247888,
+        "skinColor": 15977134,
+        "lines": "品牌色我调了三版|这版更符合优悦的调性|灯光再暖一点点会更高级",
+        "phase": 2.6,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "long"
+      },
+      {
+        "name": "员工-陈默",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7.8,
+          "y": 0,
+          "z": 0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.1416,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 3116906,
+        "skinColor": 14466203,
+        "lines": "渲染管线优化了 40%|现场演示这下稳了|我再去压一压显存占用",
+        "phase": 0.7,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-周野",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -1.1,
+          "y": 0,
+          "z": 2.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2.24,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "stand",
+        "shirtColor": 2051988,
+        "skinColor": 15778722,
+        "lines": "下午三点的评审准备好了吗？|我把演示场景重新搭了一遍|客户很看重沉浸感",
+        "phase": 1.9,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-许诺",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0.55,
+          "y": 0,
+          "z": 1.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": -0.9,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "stand",
+        "shirtColor": 14726256,
+        "skinColor": 15977134,
+        "lines": "已经发群里了，你帮我看下节奏|动效还要再收一收|这版的呼吸感刚刚好",
+        "phase": 3.1,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "long"
+      },
+      {
+        "name": "员工-陆行",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -7.3,
+          "y": 0,
+          "z": 3.22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.5,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 3163742,
+        "skinColor": 15250837,
+        "lines": "我们把定制化能力讲清楚|客户最关心交付周期|性能数据要拿得出手",
+        "phase": 0.4,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-何鹿",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -5.7,
+          "y": 0,
+          "z": 5.18
+        },
+        "rotation": {
+          "x": 0,
+          "y": 3.5,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "sit",
+        "shirtColor": 9064266,
+        "skinColor": 14466203,
+        "lines": "排期我重新拉了一版|本周先出可交互 Demo|评审会半小时内结束",
+        "phase": 2.2,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "bun"
+      },
+      {
+        "name": "员工-顾清",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -4.15,
+          "y": 0,
+          "z": 3
+        },
+        "rotation": {
+          "x": 0,
+          "y": -1.3,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "stand",
+        "shirtColor": 5531514,
+        "skinColor": 15778722,
+        "lines": "大屏数据已经接好了|官网 ciyuan3d.com 有完整方案|合作微信 z2586300277",
+        "phase": 1,
+        "wander": 0,
+        "walkSpeed": 0.55,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-李然",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 5.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "walk",
+        "shirtColor": 2581958,
+        "skinColor": 15778722,
+        "lines": "我刚把客户案例整理好了|待会放到大屏上轮播|这个 slogan 太提气了",
+        "phase": 0.5,
+        "wander": 1.35,
+        "walkSpeed": 0.5,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      },
+      {
+        "name": "员工-赵岚",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -2.8,
+          "y": 0,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "pose": "walk",
+        "shirtColor": 7961450,
+        "skinColor": 15250837,
+        "lines": "客户明天上午到访|动线我重新走了一遍|从标语墙开始讲最有冲击力",
+        "phase": 2.4,
+        "wander": 1.1,
+        "walkSpeed": 0.62,
+        "bubbleVisible": true,
+        "hairStyle": "short"
+      }
+    ],
+    "sloganWall": [
+      {
+        "name": "标识牌-会议中心",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -10.9,
+          "y": 2.45,
+          "z": 1.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 0.8,
+        "sweepSpeed": 0
+      },
+      {
+        "name": "标识牌-休闲会客区",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 10.9,
+          "y": 2.45,
+          "z": 4.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": -1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 0.8,
+        "sweepSpeed": 0
+      },
+      {
+        "name": "标识牌-研发中心",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -10.9,
+          "y": 2.45,
+          "z": -5.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1.5708,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 0.8,
+        "sweepSpeed": 0
+      },
+      {
+        "name": "品牌标语墙",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 2.55,
+          "z": -7.86
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "glowIntensity": 0.9,
+        "sweepSpeed": 0
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "officeChair",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { scale: 1 };\n\nconst meta = {\n  init: [{ key: \"scale\", type: \"number\", label: \"缩放\", min: 0.5, max: 2, step: 0.01 }],\n  props: [\n    { key: \"userData.seatColor\", type: \"color\", label: \"座面颜色\" },\n    { key: \"scale.x\", type: \"number\", label: \"整体缩放\", min: 0.5, max: 2, step: 0.01 },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const scale = Number(cfg.scale) || 1;\n\n  const root = new THREE.Group();\n  root.name = \"officeChair\";\n\n  const fabric = new THREE.MeshStandardMaterial({ color: 0x252932, roughness: 0.88, metalness: 0.04 });\n  const metal = new THREE.MeshStandardMaterial({ color: 0x9aa2ad, roughness: 0.28, metalness: 0.95 });\n  const dark = new THREE.MeshStandardMaterial({ color: 0x121419, roughness: 0.6, metalness: 0.35 });\n\n  for (let i = 0; i < 5; i += 1) {\n    const angle = (i / 5) * Math.PI * 2;\n    const arm = new THREE.Mesh(new RoundedBoxGeometry(0.36, 0.038, 0.06, 2, 0.012), dark);\n    arm.position.set(Math.cos(angle) * 0.17, 0.095, Math.sin(angle) * 0.17);\n    arm.rotation.y = -angle;\n    arm.castShadow = true;\n    root.add(arm);\n\n    const caster = new THREE.Mesh(new THREE.SphereGeometry(0.036, 14, 10), dark);\n    caster.position.set(Math.cos(angle) * 0.33, 0.05, Math.sin(angle) * 0.33);\n    root.add(caster);\n  }\n\n  const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.075, 0.06, 20), metal);\n  hub.position.y = 0.12;\n  root.add(hub);\n\n  const post = new THREE.Mesh(new THREE.CylinderGeometry(0.034, 0.045, 0.28, 20), metal);\n  post.position.y = 0.28;\n  post.castShadow = true;\n  root.add(post);\n\n  const seat = new THREE.Mesh(new RoundedBoxGeometry(0.52, 0.1, 0.5, 4, 0.038), fabric);\n  seat.position.y = 0.44;\n  seat.castShadow = true;\n  seat.receiveShadow = true;\n  root.add(seat);\n\n  const spine = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.5, 0.05), metal);\n  spine.position.set(0, 0.66, -0.26);\n  spine.castShadow = true;\n  root.add(spine);\n\n  const backRest = new THREE.Mesh(new RoundedBoxGeometry(0.47, 0.58, 0.1, 4, 0.04), fabric);\n  backRest.position.set(0, 0.76, -0.245);\n  backRest.rotation.x = -0.14;\n  backRest.castShadow = true;\n  root.add(backRest);\n\n  const headRest = new THREE.Mesh(new RoundedBoxGeometry(0.3, 0.15, 0.09, 4, 0.032), fabric);\n  headRest.position.set(0, 1.09, -0.28);\n  headRest.rotation.x = -0.16;\n  headRest.castShadow = true;\n  root.add(headRest);\n\n  for (const s of [-1, 1]) {\n    const armBar = new THREE.Mesh(new RoundedBoxGeometry(0.05, 0.24, 0.05, 2, 0.012), metal);\n    armBar.position.set(s * 0.27, 0.5, 0.02);\n    armBar.castShadow = true;\n    root.add(armBar);\n\n    const padBar = new THREE.Mesh(new RoundedBoxGeometry(0.08, 0.032, 0.28, 3, 0.014), dark);\n    padBar.position.set(s * 0.27, 0.63, 0.02);\n    padBar.castShadow = true;\n    root.add(padBar);\n  }\n\n  root.scale.setScalar(scale);\n\n  Object.defineProperty(root.userData, \"seatColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._seatColorMaterial ? this._seatColorMaterial.color.getHex() : 0x252932;\n    },\n    set(value) {\n      if (this._seatColorMaterial) this._seatColorMaterial.color.set(value);\n    },\n  });\n  root.userData._seatColorMaterial = fabric;\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.seatColor !== undefined) root.userData.seatColor = storage.seatColor;\n}\n\nfunction getStorage(root) {\n  return {\n    seatColor: root.userData.seatColor,\n    scale: root.scale.x,\n  };\n}\n\nfunction update() {}\n\nexport default {\n  id: \"officeChair\",\n  name: \"人体工学椅\",\n  description: \"带五爪滚轮底座与头枕的人体工学办公椅\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "pottedPlant",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { scale: 1, leaves: 18, potColor: 0x2b2f36, leafColor: 0x2f7d4f };\n\nconst meta = {\n  init: [\n    { key: \"scale\", type: \"number\", label: \"缩放\", min: 0.4, max: 3, step: 0.01 },\n    { key: \"leaves\", type: \"number\", label: \"叶片数量\", min: 4, max: 60, step: 1 },\n  ],\n  props: [\n    { key: \"userData.leafColor\", type: \"color\", label: \"叶片颜色\" },\n    { key: \"userData.sway\", type: \"number\", label: \"摆动幅度\", min: 0, max: 0.2, step: 0.001 },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const scale = Number(cfg.scale) || 1;\n  const leafCount = Math.max(4, Math.round(Number(cfg.leaves) || initParams.leaves));\n\n  const root = new THREE.Group();\n  root.name = \"pottedPlant\";\n\n  const potMat = new THREE.MeshStandardMaterial({ color: cfg.potColor || 0x2b2f36, roughness: 0.72, metalness: 0.12 });\n  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.17, 0.36, 32, 1, false), potMat);\n  pot.position.y = 0.18;\n  pot.castShadow = true;\n  pot.receiveShadow = true;\n  root.add(pot);\n\n  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.228, 0.014, 10, 36), potMat);\n  rim.rotation.x = Math.PI / 2;\n  rim.position.y = 0.36;\n  root.add(rim);\n\n  const soilMat = new THREE.MeshStandardMaterial({ color: 0x2a2018, roughness: 1 });\n  const soil = new THREE.Mesh(new THREE.CylinderGeometry(0.215, 0.215, 0.03, 28), soilMat);\n  soil.position.y = 0.35;\n  root.add(soil);\n\n  const crown = new THREE.Group();\n  crown.position.y = 0.36;\n  root.add(crown);\n\n  const leafGeo = new THREE.SphereGeometry(0.5, 9, 7);\n  const baseColor = new THREE.Color(cfg.leafColor || initParams.leafColor);\n  const materials = [0, 1, 2].map((i) => {\n    const c = baseColor.clone();\n    c.offsetHSL(0, (i - 1) * 0.04, (i - 1) * 0.07);\n    return new THREE.MeshStandardMaterial({ color: c, roughness: 0.66, metalness: 0.02 });\n  });\n\n  for (let i = 0; i < leafCount; i += 1) {\n    const leaf = new THREE.Mesh(leafGeo, materials[i % materials.length]);\n    const angle = (i / leafCount) * Math.PI * 2 + Math.random() * 0.5;\n    const radius = 0.06 + Math.random() * 0.2;\n    const y = 0.12 + Math.random() * 0.62;\n    leaf.position.set(Math.cos(angle) * radius, y, Math.sin(angle) * radius);\n    leaf.scale.set(0.09 + Math.random() * 0.05, 0.26 + Math.random() * 0.16, 0.045);\n    leaf.rotation.y = -angle + Math.PI / 2;\n    leaf.rotation.x = -0.45 - Math.random() * 0.6;\n    leaf.rotation.z = (Math.random() - 0.5) * 0.4;\n    leaf.castShadow = true;\n    crown.add(leaf);\n  }\n\n  const stemMat = new THREE.MeshStandardMaterial({ color: 0x2f5c39, roughness: 0.8 });\n  for (let i = 0; i < 3; i += 1) {\n    const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.018, 0.4 + Math.random() * 0.3, 8), stemMat);\n    stem.position.set((Math.random() - 0.5) * 0.1, 0.2 + Math.random() * 0.1, (Math.random() - 0.5) * 0.1);\n    stem.rotation.z = (Math.random() - 0.5) * 0.3;\n    crown.add(stem);\n  }\n\n  root.scale.setScalar(scale);\n  root.userData.crown = crown;\n  root.userData.leafMaterials = materials;\n  root.userData._sway = 0.035;\n\n  Object.defineProperty(root.userData, \"sway\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._sway;\n    },\n    set(value) {\n      this._sway = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"leafColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.leafMaterials[0].color.getHex();\n    },\n    set(value) {\n      const c = new THREE.Color(value);\n      this.leafMaterials.forEach((m, i) => {\n        const cc = c.clone();\n        cc.offsetHSL(0, (i - 1) * 0.04, (i - 1) * 0.07);\n        m.color.copy(cc);\n      });\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.leafColor !== undefined) root.userData.leafColor = storage.leafColor;\n  if (storage.sway !== undefined) root.userData.sway = storage.sway;\n}\n\nfunction getStorage(root) {\n  return {\n    leafColor: root.userData.leafColor,\n    sway: root.userData.sway,\n    scale: root.scale.x,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const crown = root.userData.crown;\n  if (!crown) return;\n  const sway = root.userData._sway ?? 0.035;\n  crown.rotation.z = Math.sin(elapsed * 0.85) * sway;\n  crown.rotation.x = Math.cos(elapsed * 0.65) * sway * 0.7;\n}\n\nexport default {\n  id: \"pottedPlant\",\n  name: \"办公绿植\",\n  description: \"带陶盆与茂密叶片、可随风轻摆的办公绿植\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "officeDesk",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { width: 1.9, depth: 0.85, height: 0.74, screens: 1 };\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"桌宽\", min: 1, max: 4, step: 0.05 },\n    { key: \"depth\", type: \"number\", label: \"桌深\", min: 0.5, max: 2, step: 0.05 },\n    { key: \"height\", type: \"number\", label: \"桌高\", min: 0.6, max: 1.1, step: 0.01 },\n  ],\n  props: [\n    { key: \"userData.screenGlow\", type: \"number\", label: \"屏幕亮度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.screenColor\", type: \"color\", label: \"屏幕主色\" },\n  ],\n};\n\nfunction makeCanvas(w, h) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = w;\n  canvas.height = h;\n  return { canvas, ctx: canvas.getContext(\"2d\") };\n}\n\nfunction makeWoodTexture() {\n  const { canvas, ctx } = makeCanvas(512, 512);\n  ctx.fillStyle = \"#c9a882\";\n  ctx.fillRect(0, 0, 512, 512);\n  for (let i = 0; i < 240; i += 1) {\n    const y = Math.random() * 512;\n    ctx.strokeStyle =\n      \"rgba(\" + (120 + Math.random() * 60) + \",\" + (92 + Math.random() * 50) + \",\" + (64 + Math.random() * 40) + \",\" +\n      (0.05 + Math.random() * 0.12) + \")\";\n    ctx.lineWidth = 0.6 + Math.random() * 2;\n    ctx.beginPath();\n    ctx.moveTo(0, y);\n    ctx.bezierCurveTo(170, y + (Math.random() - 0.5) * 24, 340, y + (Math.random() - 0.5) * 24, 512, y + (Math.random() - 0.5) * 14);\n    ctx.stroke();\n  }\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  return tex;\n}\n\nfunction makeScreenTexture(accent) {\n  const { canvas, ctx } = makeCanvas(640, 400);\n  ctx.fillStyle = \"#070c12\";\n  ctx.fillRect(0, 0, 640, 400);\n  ctx.strokeStyle = \"rgba(90,190,255,0.10)\";\n  ctx.lineWidth = 1;\n  for (let x = 0; x <= 640; x += 40) {\n    ctx.beginPath();\n    ctx.moveTo(x, 0);\n    ctx.lineTo(x, 400);\n    ctx.stroke();\n  }\n  for (let y = 0; y <= 400; y += 40) {\n    ctx.beginPath();\n    ctx.moveTo(0, y);\n    ctx.lineTo(640, y);\n    ctx.stroke();\n  }\n  ctx.fillStyle = accent;\n  ctx.fillRect(28, 26, 168, 12);\n  ctx.fillStyle = \"rgba(190,225,255,0.35)\";\n  ctx.fillRect(28, 50, 104, 8);\n\n  for (let i = 0; i < 9; i += 1) {\n    const h = 30 + Math.random() * 110;\n    ctx.fillStyle = \"rgba(90,200,255,0.55)\";\n    ctx.fillRect(340 + i * 30, 210 - h, 16, h);\n  }\n\n  ctx.strokeStyle = accent;\n  ctx.lineWidth = 3;\n  ctx.beginPath();\n  let py = 130;\n  for (let x = 28; x <= 300; x += 7) {\n    py += (Math.random() - 0.5) * 26;\n    py = Math.max(80, Math.min(180, py));\n    if (x === 28) ctx.moveTo(x, py);\n    else ctx.lineTo(x, py);\n  }\n  ctx.stroke();\n\n  ctx.fillStyle = \"rgba(120,210,255,0.75)\";\n  for (let r = 0; r < 5; r += 1) {\n    const w = 90 + Math.random() * 200;\n    ctx.fillRect(340, 250 + r * 22, w, 8);\n  }\n\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 4;\n  return tex;\n}\n\nfunction makeKeyboardTexture() {\n  const { canvas, ctx } = makeCanvas(512, 176);\n  ctx.fillStyle = \"#1b1f26\";\n  ctx.fillRect(0, 0, 512, 176);\n  ctx.fillStyle = \"#2c3138\";\n  for (let r = 0; r < 5; r += 1) {\n    for (let c = 0; c < 15; c += 1) {\n      ctx.fillRect(10 + c * 33, 10 + r * 32, 27, 25);\n    }\n  }\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  return tex;\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = Number(cfg.width) || initParams.width;\n  const depth = Number(cfg.depth) || initParams.depth;\n  const height = Number(cfg.height) || initParams.height;\n\n  const root = new THREE.Group();\n  root.name = \"officeDesk\";\n\n  const topMat = new THREE.MeshStandardMaterial({ map: makeWoodTexture(), roughness: 0.42, metalness: 0.05 });\n  const top = new THREE.Mesh(new RoundedBoxGeometry(width, 0.05, depth, 3, 0.012), topMat);\n  top.position.y = height;\n  top.castShadow = true;\n  top.receiveShadow = true;\n  root.add(top);\n\n  const legMat = new THREE.MeshStandardMaterial({ color: 0x2b2f36, metalness: 0.88, roughness: 0.32 });\n  const legGeo = new THREE.BoxGeometry(0.06, height, 0.06);\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      const leg = new THREE.Mesh(legGeo, legMat);\n      leg.position.set(sx * (width / 2 - 0.1), height / 2, sz * (depth / 2 - 0.1));\n      leg.castShadow = true;\n      root.add(leg);\n    }\n  }\n  for (const sz of [-1, 1]) {\n    const beam = new THREE.Mesh(new THREE.BoxGeometry(width - 0.24, 0.05, 0.05), legMat);\n    beam.position.set(0, height - 0.14, sz * (depth / 2 - 0.1));\n    root.add(beam);\n  }\n\n  const darkMat = new THREE.MeshStandardMaterial({ color: 0x15181d, metalness: 0.7, roughness: 0.3 });\n  const screenTex = makeScreenTexture(\"#3fd0ff\");\n  const screenMat = new THREE.MeshStandardMaterial({\n    map: screenTex,\n    emissiveMap: screenTex,\n    emissive: 0x9fdcff,\n    emissiveIntensity: 1.1,\n    roughness: 0.25,\n    metalness: 0.1,\n  });\n\n  const screenW = Math.min(1.12, width * 0.62);\n  const screenH = screenW * 0.56;\n  const monitor = new THREE.Group();\n  monitor.position.set(0, height + 0.025, -depth * 0.18);\n\n  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.17, 0.02, 32), darkMat);\n  base.position.y = 0.01;\n  base.castShadow = true;\n  monitor.add(base);\n\n  const neck = new THREE.Mesh(new RoundedBoxGeometry(0.055, 0.28, 0.055, 2, 0.012), darkMat);\n  neck.position.set(0, 0.15, 0);\n  neck.castShadow = true;\n  monitor.add(neck);\n\n  const shellY = 0.3 + (screenH + 0.07) / 2;\n  const shell = new THREE.Mesh(new RoundedBoxGeometry(screenW + 0.07, screenH + 0.07, 0.035, 3, 0.012), darkMat);\n  shell.position.set(0, shellY, 0);\n  shell.castShadow = true;\n  monitor.add(shell);\n\n  const display = new THREE.Mesh(new THREE.PlaneGeometry(screenW, screenH), screenMat);\n  display.position.set(0, shellY, 0.02);\n  monitor.add(display);\n\n  const scanMat = new THREE.MeshBasicMaterial({\n    color: 0xbfeaff,\n    transparent: true,\n    opacity: 0.16,\n    blending: THREE.AdditiveBlending,\n    depthWrite: false,\n  });\n  const scan = new THREE.Mesh(new THREE.PlaneGeometry(screenW, 0.05), scanMat);\n  scan.position.set(0, shellY, 0.024);\n  monitor.add(scan);\n\n  monitor.userData.scan = scan;\n  monitor.userData.shellY = shellY;\n  monitor.userData.screenH = screenH;\n  root.add(monitor);\n  root.userData.monitor = monitor;\n\n  const kbMat = new THREE.MeshStandardMaterial({ map: makeKeyboardTexture(), metalness: 0.45, roughness: 0.6 });\n  const keyboard = new THREE.Mesh(new RoundedBoxGeometry(0.44, 0.018, 0.15, 2, 0.006), kbMat);\n  keyboard.position.set(-0.06, height + 0.034, depth * 0.24);\n  keyboard.castShadow = true;\n  root.add(keyboard);\n\n  const mouseMat = new THREE.MeshStandardMaterial({ color: 0x22262d, metalness: 0.3, roughness: 0.45 });\n  const mouse = new THREE.Mesh(new THREE.SphereGeometry(0.045, 18, 14), mouseMat);\n  mouse.scale.set(1, 0.62, 1.35);\n  mouse.position.set(0.28, height + 0.045, depth * 0.24);\n  mouse.castShadow = true;\n  root.add(mouse);\n\n  const mugMat = new THREE.MeshStandardMaterial({ color: 0xf2f4f7, roughness: 0.25, metalness: 0.05 });\n  const mugX = width / 2 - 0.26;\n  const mugZ = depth * 0.16;\n  const mug = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 0.1, 24, 1, true), mugMat);\n  mug.position.set(mugX, height + 0.075, mugZ);\n  mug.castShadow = true;\n  root.add(mug);\n  const mugBottom = new THREE.Mesh(new THREE.CircleGeometry(0.04, 24), mugMat);\n  mugBottom.rotation.x = -Math.PI / 2;\n  mugBottom.position.set(mugX, height + 0.026, mugZ);\n  root.add(mugBottom);\n  const handle = new THREE.Mesh(new THREE.TorusGeometry(0.033, 0.008, 10, 20, Math.PI * 1.3), mugMat);\n  handle.position.set(mugX + 0.05, height + 0.078, mugZ);\n  handle.rotation.y = Math.PI / 2;\n  root.add(handle);\n\n  const noteMat = new THREE.MeshStandardMaterial({ color: 0xf6e7b4, roughness: 0.9 });\n  const note = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.006, 0.15), noteMat);\n  note.position.set(-width / 2 + 0.22, height + 0.028, depth * 0.12);\n  note.rotation.y = 0.22;\n  root.add(note);\n\n  root.userData.screenMaterial = screenMat;\n  root.userData._screenGlow = 1.1;\n  Object.defineProperty(root.userData, \"screenGlow\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._screenGlow;\n    },\n    set(value) {\n      this._screenGlow = value;\n      this.screenMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"screenColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.screenMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.screenMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.screenGlow !== undefined) root.userData.screenGlow = storage.screenGlow;\n  if (storage.screenColor !== undefined) root.userData.screenColor = storage.screenColor;\n}\n\nfunction getStorage(root) {\n  return {\n    screenGlow: root.userData.screenGlow,\n    screenColor: root.userData.screenColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const monitor = root.userData.monitor;\n  if (!monitor) return;\n  const scan = monitor.userData.scan;\n  const screenH = monitor.userData.screenH ?? 0.6;\n  const shellY = monitor.userData.shellY ?? 0.6;\n  if (scan) {\n    const t = (elapsed * 0.35) % 1;\n    scan.position.y = shellY - screenH / 2 + t * screenH;\n    scan.scale.y = 1 + Math.sin(elapsed * 2.4) * 0.25;\n  }\n}\n\nexport default {\n  id: \"officeDesk\",\n  name: \"现代工位\",\n  description: \"含木纹桌面、显示器、键盘、鼠标与马克杯的现代办公工位\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "posterBoard",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {\n  url: \"https://z2586300277.github.io/file-server/images/business.png\",\n  width: 4.4,\n  maxHeight: 2.6,\n  glow: true,\n};\n\nconst meta = {\n  init: [\n    { key: \"url\", type: \"string\", label: \"海报地址\" },\n    { key: \"width\", type: \"number\", label: \"最大宽度\", min: 0.5, max: 14, step: 0.1 },\n    { key: \"maxHeight\", type: \"number\", label: \"最大高度\", min: 0.5, max: 6, step: 0.1 },\n    { key: \"glow\", type: \"boolean\", label: \"发光边框\" },\n  ],\n  props: [\n    { key: \"userData.glowIntensity\", type: \"number\", label: \"边框光强\", min: 0, max: 8, step: 0.01 },\n    { key: \"userData.glowColor\", type: \"color\", label: \"边框颜色\" },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const url = typeof cfg.url === \"string\" ? cfg.url : initParams.url;\n  const maxWidth = Number(cfg.width) || initParams.width;\n  const maxHeight = Number(cfg.maxHeight) || initParams.maxHeight;\n  const glow = cfg.glow !== false;\n\n  let w = maxWidth;\n  let h = Math.min(maxWidth * 0.62, maxHeight);\n\n  const root = new THREE.Group();\n  root.name = \"posterBoard\";\n\n  const frameMat = new THREE.MeshStandardMaterial({ color: 0x11141a, metalness: 0.9, roughness: 0.3 });\n  const glowMat = new THREE.MeshStandardMaterial({\n    color: 0x0b1620,\n    emissive: 0x3fd0ff,\n    emissiveIntensity: 1.8,\n    roughness: 0.35,\n    metalness: 0.1,\n  });\n  const screenMat = new THREE.MeshStandardMaterial({\n    color: 0x0f141a,\n    roughness: 0.35,\n    metalness: 0.05,\n    emissive: 0x16202c,\n    emissiveIntensity: 0.7,\n  });\n\n  const back = new THREE.Mesh(new THREE.BoxGeometry(w + 0.14, h + 0.14, 0.07), frameMat);\n  back.castShadow = true;\n  root.add(back);\n\n  const screen = new THREE.Mesh(new THREE.PlaneGeometry(w, Math.max(0.1, h - 0.02)), screenMat);\n  screen.position.z = 0.041;\n  root.add(screen);\n\n  const bars = [];\n  for (let i = 0; i < 4; i += 1) {\n    const bar = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 0.03), glowMat);\n    bar.visible = glow;\n    root.add(bar);\n    bars.push(bar);\n  }\n\n  function layout() {\n    const hw = w / 2 + 0.085;\n    const hh = h / 2 + 0.085;\n    const t = 0.035;\n    bars[0].position.set(0, hh, 0.05);\n    bars[0].scale.set(w + 0.24, t, 1);\n    bars[1].position.set(0, -hh, 0.05);\n    bars[1].scale.set(w + 0.24, t, 1);\n    bars[2].position.set(hw, 0, 0.05);\n    bars[2].scale.set(t, h + 0.24, 1);\n    bars[3].position.set(-hw, 0, 0.05);\n    bars[3].scale.set(t, h + 0.24, 1);\n    back.geometry.dispose();\n    back.geometry = new THREE.BoxGeometry(w + 0.14, h + 0.14, 0.07);\n    screen.geometry.dispose();\n    screen.geometry = new THREE.PlaneGeometry(w, Math.max(0.1, h - 0.02));\n  }\n  layout();\n\n  function fit(naturalWidth, naturalHeight) {\n    if (!naturalWidth || !naturalHeight) return;\n    const ratio = naturalHeight / naturalWidth;\n    let nextW = maxWidth;\n    let nextH = nextW * ratio;\n    if (nextH > maxHeight) {\n      nextH = maxHeight;\n      nextW = nextH / ratio;\n    }\n    w = nextW;\n    h = nextH;\n    layout();\n  }\n\n  if (url) {\n    const loader = new THREE.TextureLoader();\n    loader.setCrossOrigin(\"anonymous\");\n    loader.load(\n      url,\n      (tex) => {\n        tex.colorSpace = THREE.SRGBColorSpace;\n        tex.anisotropy = 8;\n        const img = tex.image;\n        if (img && img.width && img.height) fit(img.width, img.height);\n        screenMat.map = tex;\n        screenMat.emissiveMap = tex;\n        screenMat.emissive = new THREE.Color(0xffffff);\n        screenMat.emissiveIntensity = 0.5;\n        screenMat.color = new THREE.Color(0xffffff);\n        screenMat.needsUpdate = true;\n      },\n      undefined,\n      () => {}\n    );\n  }\n\n  root.userData.glowMaterial = glowMat;\n  root.userData.screenMaterial = screenMat;\n  root.userData._glowIntensity = 1.8;\n  Object.defineProperty(root.userData, \"glowIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._glowIntensity;\n    },\n    set(value) {\n      this._glowIntensity = value;\n      this.glowMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"glowColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.glowMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.glowMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.glowIntensity !== undefined) root.userData.glowIntensity = storage.glowIntensity;\n  if (storage.glowColor !== undefined) root.userData.glowColor = storage.glowColor;\n}\n\nfunction getStorage(root) {\n  return {\n    glowIntensity: root.userData.glowIntensity,\n    glowColor: root.userData.glowColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const glowMat = root.userData.glowMaterial;\n  const screenMat = root.userData.screenMaterial;\n  const base = root.userData._glowIntensity ?? 1.8;\n  if (glowMat) glowMat.emissiveIntensity = base * (0.82 + Math.sin(elapsed * 1.8) * 0.18);\n  if (screenMat) screenMat.emissiveIntensity = 0.5 + Math.sin(elapsed * 0.9) * 0.05;\n}\n\nexport default {\n  id: \"posterBoard\",\n  name: \"海报灯箱\",\n  description: \"加载海报图片的发光灯箱，自动适配图片比例，可作品牌墙与展示墙\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "officeRoom",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { width: 22, depth: 16, height: 4.2 };\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"宽度\", min: 6, max: 60, step: 0.5 },\n    { key: \"depth\", type: \"number\", label: \"深度\", min: 6, max: 60, step: 0.5 },\n    { key: \"height\", type: \"number\", label: \"层高\", min: 2.4, max: 8, step: 0.1 },\n  ],\n  props: [\n    { key: \"userData.lightIntensity\", type: \"number\", label: \"灯带亮度\", min: 0, max: 6, step: 0.01 },\n    { key: \"userData.lightColor\", type: \"color\", label: \"灯带颜色\" },\n  ],\n};\n\nfunction makeCanvas(size) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = size;\n  canvas.height = size;\n  return { canvas, ctx: canvas.getContext(\"2d\") };\n}\n\nfunction toTexture(canvas, repeatX, repeatY) {\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.repeat.set(repeatX, repeatY);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  return tex;\n}\n\nfunction makeConcrete(base, variance, repeat) {\n  const { canvas, ctx } = makeCanvas(512);\n  const img = ctx.createImageData(512, 512);\n  for (let i = 0; i < img.data.length; i += 4) {\n    const v = base + (Math.random() - 0.5) * variance;\n    img.data[i] = v;\n    img.data[i + 1] = v;\n    img.data[i + 2] = v;\n    img.data[i + 3] = 255;\n  }\n  ctx.putImageData(img, 0, 0);\n  for (let i = 0; i < 46; i += 1) {\n    const x = Math.random() * 512;\n    const y = Math.random() * 512;\n    const r = 16 + Math.random() * 80;\n    const grad = ctx.createRadialGradient(x, y, 0, x, y, r);\n    grad.addColorStop(0, \"rgba(255,255,255,\" + (0.02 + Math.random() * 0.05) + \")\");\n    grad.addColorStop(1, \"rgba(255,255,255,0)\");\n    ctx.fillStyle = grad;\n    ctx.beginPath();\n    ctx.arc(x, y, r, 0, Math.PI * 2);\n    ctx.fill();\n  }\n  return toTexture(canvas, repeat, repeat);\n}\n\nfunction makeWood(repeatX) {\n  const { canvas, ctx } = makeCanvas(512);\n  const grad = ctx.createLinearGradient(0, 0, 0, 512);\n  grad.addColorStop(0, \"#6d4d36\");\n  grad.addColorStop(0.5, \"#5a3f2b\");\n  grad.addColorStop(1, \"#6b4b35\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, 512, 512);\n  for (let i = 0; i < 280; i += 1) {\n    const y = Math.random() * 512;\n    ctx.strokeStyle =\n      \"rgba(\" +\n      (25 + Math.random() * 50) + \",\" +\n      (18 + Math.random() * 35) + \",\" +\n      (10 + Math.random() * 25) + \",\" +\n      (0.03 + Math.random() * 0.09) + \")\";\n    ctx.lineWidth = 0.5 + Math.random() * 2.2;\n    ctx.beginPath();\n    ctx.moveTo(0, y);\n    ctx.bezierCurveTo(\n      170, y + (Math.random() - 0.5) * 26,\n      340, y + (Math.random() - 0.5) * 26,\n      512, y + (Math.random() - 0.5) * 16\n    );\n    ctx.stroke();\n  }\n  return toTexture(canvas, repeatX, 1);\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = Number(cfg.width) || initParams.width;\n  const depth = Number(cfg.depth) || initParams.depth;\n  const height = Number(cfg.height) || initParams.height;\n\n  const root = new THREE.Group();\n  root.name = \"officeRoom\";\n\n  const floorTex = makeConcrete(150, 20, Math.max(3, Math.round(depth / 4)));\n  const floorMat = new THREE.MeshStandardMaterial({\n    map: floorTex,\n    roughness: 0.45,\n    metalness: 0.14,\n    color: 0xffffff,\n    envMapIntensity: 1.1,\n  });\n  const floor = new THREE.Mesh(new THREE.PlaneGeometry(width, depth), floorMat);\n  floor.rotation.x = -Math.PI / 2;\n  floor.receiveShadow = true;\n  root.add(floor);\n\n  const wallMat = new THREE.MeshStandardMaterial({ color: 0xdde2ea, roughness: 0.92, metalness: 0 });\n  const ceilMat = new THREE.MeshStandardMaterial({ color: 0xf4f6f9, roughness: 0.88, metalness: 0 });\n\n  const backWall = new THREE.Mesh(new THREE.PlaneGeometry(width, height), wallMat);\n  backWall.position.set(0, height / 2, -depth / 2);\n  backWall.receiveShadow = true;\n  root.add(backWall);\n\n  const leftWall = new THREE.Mesh(new THREE.PlaneGeometry(depth, height), wallMat);\n  leftWall.rotation.y = Math.PI / 2;\n  leftWall.position.set(-width / 2, height / 2, 0);\n  leftWall.receiveShadow = true;\n  root.add(leftWall);\n\n  const rightWall = new THREE.Mesh(new THREE.PlaneGeometry(depth, height), wallMat);\n  rightWall.rotation.y = -Math.PI / 2;\n  rightWall.position.set(width / 2, height / 2, 0);\n  rightWall.receiveShadow = true;\n  root.add(rightWall);\n\n  const ceiling = new THREE.Mesh(new THREE.PlaneGeometry(width, depth), ceilMat);\n  ceiling.rotation.x = Math.PI / 2;\n  ceiling.position.y = height;\n  root.add(ceiling);\n\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x9aa2ad, metalness: 0.95, roughness: 0.24 });\n  const seamMat = new THREE.MeshStandardMaterial({ color: 0x0d0f12, roughness: 0.8, metalness: 0.2 });\n  const woodTex = makeWood(Math.max(2, Math.round(width / 8)));\n  const woodMat = new THREE.MeshStandardMaterial({ map: woodTex, roughness: 0.5, metalness: 0.1, envMapIntensity: 1.2 });\n\n  const wainHeight = 1.15;\n  const wain = new THREE.Mesh(new THREE.BoxGeometry(width - 0.06, wainHeight, 0.06), woodMat);\n  wain.position.set(0, wainHeight / 2, -depth / 2 + 0.035);\n  wain.castShadow = true;\n  wain.receiveShadow = true;\n  root.add(wain);\n\n  for (let x = -width / 2 + 2; x < width / 2 - 1; x += 2) {\n    const seam = new THREE.Mesh(new THREE.BoxGeometry(0.014, wainHeight, 0.075), seamMat);\n    seam.position.set(x, wainHeight / 2, -depth / 2 + 0.035);\n    root.add(seam);\n  }\n\n  const cap = new THREE.Mesh(new THREE.BoxGeometry(width - 0.04, 0.022, 0.09), metalMat);\n  cap.position.set(0, wainHeight + 0.011, -depth / 2 + 0.045);\n  root.add(cap);\n\n  const stripMat = new THREE.MeshStandardMaterial({\n    color: 0xffffff,\n    emissive: 0xfff1d9,\n    emissiveIntensity: 2.4,\n    roughness: 0.4,\n    metalness: 0,\n  });\n\n  const ambStrip = new THREE.Mesh(new THREE.BoxGeometry(width - 1.4, 0.05, 0.06), stripMat);\n  ambStrip.position.set(0, wainHeight + 0.2, -depth / 2 + 0.07);\n  root.add(ambStrip);\n\n  for (let i = 0; i < 3; i += 1) {\n    const z = -depth / 2 + (depth * (i + 1)) / 4;\n    const housing = new THREE.Mesh(new THREE.BoxGeometry(width * 0.64, 0.04, 0.22), metalMat);\n    housing.position.set(0, height - 0.028, z);\n    root.add(housing);\n    const tube = new THREE.Mesh(new THREE.BoxGeometry(width * 0.62, 0.05, 0.13), stripMat);\n    tube.position.set(0, height - 0.075, z);\n    root.add(tube);\n  }\n\n  const skirtL = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.09, depth), seamMat);\n  skirtL.position.set(-width / 2 + 0.03, 0.045, 0);\n  root.add(skirtL);\n  const skirtR = skirtL.clone();\n  skirtR.position.x = width / 2 - 0.03;\n  root.add(skirtR);\n\n  root.userData.stripMaterial = stripMat;\n  root.userData.width = width;\n  root.userData.depth = depth;\n  root.userData.height = height;\n  root.userData._lightIntensity = 2.4;\n  Object.defineProperty(root.userData, \"lightIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._lightIntensity;\n    },\n    set(value) {\n      this._lightIntensity = value;\n      this.stripMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"lightColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.stripMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.stripMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.lightIntensity !== undefined) root.userData.lightIntensity = storage.lightIntensity;\n  if (storage.lightColor !== undefined) root.userData.lightColor = storage.lightColor;\n}\n\nfunction getStorage(root) {\n  return {\n    width: root.userData.width,\n    depth: root.userData.depth,\n    height: root.userData.height,\n    lightIntensity: root.userData.lightIntensity,\n    lightColor: root.userData.lightColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const strip = root.userData.stripMaterial;\n  if (!strip) return;\n  const base = root.userData._lightIntensity ?? 2.4;\n  strip.emissiveIntensity = base * (0.94 + Math.sin(elapsed * 1.2) * 0.06);\n}\n\nexport default {\n  id: \"officeRoom\",\n  name: \"现代办公空间\",\n  description: \"带木饰面墙、吊顶灯带与发光氛围灯条的现代办公空间\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "meetingTable",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { length: 2.8, width: 1.15, height: 0.74 };\n\nconst meta = {\n  init: [\n    { key: \"length\", type: \"number\", label: \"长度\", min: 1.2, max: 8, step: 0.05 },\n    { key: \"width\", type: \"number\", label: \"宽度\", min: 0.7, max: 2.4, step: 0.05 },\n    { key: \"height\", type: \"number\", label: \"高度\", min: 0.6, max: 1.1, step: 0.01 },\n  ],\n  props: [{ key: \"userData.topColor\", type: \"color\", label: \"桌面颜色\" }],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const length = Number(cfg.length) || initParams.length;\n  const width = Number(cfg.width) || initParams.width;\n  const height = Number(cfg.height) || initParams.height;\n\n  const root = new THREE.Group();\n  root.name = \"meetingTable\";\n\n  const topMat = new THREE.MeshStandardMaterial({\n    color: 0x2b3038,\n    roughness: 0.24,\n    metalness: 0.6,\n    envMapIntensity: 1.5,\n  });\n  const top = new THREE.Mesh(new RoundedBoxGeometry(length, 0.06, width, 4, 0.025), topMat);\n  top.position.y = height;\n  top.castShadow = true;\n  top.receiveShadow = true;\n  root.add(top);\n\n  const slotMat = new THREE.MeshStandardMaterial({ color: 0x151a20, roughness: 0.6, metalness: 0.3 });\n  const slot = new THREE.Mesh(new RoundedBoxGeometry(length - 0.7, 0.012, 0.13, 3, 0.008), slotMat);\n  slot.position.y = height + 0.028;\n  root.add(slot);\n\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x8f979f, roughness: 0.3, metalness: 0.95 });\n  for (const s of [-1, 1]) {\n    const x = s * (length / 2 - 0.34);\n    const plate = new THREE.Mesh(new RoundedBoxGeometry(0.06, height - 0.06, width - 0.28, 3, 0.015), metalMat);\n    plate.position.set(x, (height - 0.06) / 2, 0);\n    plate.castShadow = true;\n    root.add(plate);\n    const foot = new THREE.Mesh(new RoundedBoxGeometry(0.1, 0.02, width - 0.2, 3, 0.008), metalMat);\n    foot.position.set(x, 0.01, 0);\n    root.add(foot);\n  }\n\n  const paperMat = new THREE.MeshStandardMaterial({ color: 0xf3f5f7, roughness: 0.85 });\n  const coverMat = new THREE.MeshStandardMaterial({ color: 0x1c2229, roughness: 0.55, metalness: 0.2 });\n  for (let i = 0; i < 3; i += 1) {\n    const x = -length / 2 + 0.42 + i * (length / 2.1);\n    const z = i % 2 === 0 ? -width * 0.18 : width * 0.2;\n    const cover = new THREE.Mesh(new RoundedBoxGeometry(0.32, 0.012, 0.22, 2, 0.006), coverMat);\n    cover.position.set(x, height + 0.036, z);\n    cover.rotation.y = (i - 1) * 0.16;\n    cover.castShadow = true;\n    root.add(cover);\n    const sheet = new THREE.Mesh(new THREE.PlaneGeometry(0.29, 0.19), paperMat);\n    sheet.rotation.x = -Math.PI / 2;\n    sheet.position.set(x, height + 0.043, z);\n    sheet.rotation.z = (i - 1) * 0.16;\n    root.add(sheet);\n  }\n\n  const mugMat = new THREE.MeshStandardMaterial({ color: 0xf0f3f6, roughness: 0.25, metalness: 0.05 });\n  for (const s of [-1, 1]) {\n    const mug = new THREE.Mesh(new THREE.CylinderGeometry(0.042, 0.038, 0.095, 22, 1, true), mugMat);\n    mug.position.set(s * (length / 2 - 0.32), height + 0.078, s * (width * 0.26));\n    mug.castShadow = true;\n    root.add(mug);\n    const bottom = new THREE.Mesh(new THREE.CircleGeometry(0.038, 22), mugMat);\n    bottom.rotation.x = -Math.PI / 2;\n    bottom.position.set(mug.position.x, height + 0.032, mug.position.z);\n    root.add(bottom);\n  }\n\n  const penMat = new THREE.MeshStandardMaterial({ color: 0x2b6fd0, roughness: 0.4, metalness: 0.3 });\n  for (let i = 0; i < 3; i += 1) {\n    const pen = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.15, 8), penMat);\n    pen.rotation.set(Math.PI / 2, 0, 0.4 + i * 0.3);\n    pen.position.set(0.2 + i * 0.05, height + 0.034, 0.02);\n    root.add(pen);\n  }\n\n  const potMat = new THREE.MeshStandardMaterial({ color: 0x2e3238, roughness: 0.7, metalness: 0.15 });\n  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.055, 0.1, 20), potMat);\n  pot.position.set(0, height + 0.08, 0);\n  pot.castShadow = true;\n  root.add(pot);\n  const leafMat = new THREE.MeshStandardMaterial({ color: 0x2f7d4f, roughness: 0.68 });\n  for (let i = 0; i < 6; i += 1) {\n    const angle = (i / 6) * Math.PI * 2;\n    const leaf = new THREE.Mesh(new THREE.SphereGeometry(0.5, 8, 6), leafMat);\n    leaf.scale.set(0.028, 0.05, 0.012);\n    leaf.position.set(Math.cos(angle) * 0.035, height + 0.17, Math.sin(angle) * 0.035);\n    leaf.rotation.set(-0.5, -angle, 0.2);\n    root.add(leaf);\n  }\n\n  Object.defineProperty(root.userData, \"topColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return topMat.color.getHex();\n    },\n    set(value) {\n      topMat.color.set(value);\n    },\n  });\n  root.userData.topMaterial = topMat;\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.topColor !== undefined && root.userData.topMaterial) root.userData.topMaterial.color.set(storage.topColor);\n}\n\nfunction getStorage(root) {\n  return { topColor: root.userData.topColor };\n}\n\nfunction update() {}\n\nexport default {\n  id: \"meetingTable\",\n  name: \"会议长桌\",\n  description: \"带走线槽、笔记本、马克杯与桌面小绿植的现代会议长桌\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "infoScreen",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { width: 2.6, ratio: 0.56 };\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"屏宽\", min: 0.8, max: 8, step: 0.05 },\n    { key: \"ratio\", type: \"number\", label: \"高宽比\", min: 0.3, max: 1.2, step: 0.01 },\n  ],\n  props: [\n    { key: \"userData.screenGlow\", type: \"number\", label: \"屏幕亮度\", min: 0, max: 3, step: 0.01 },\n    { key: \"userData.accentColor\", type: \"color\", label: \"主色调\" },\n  ],\n};\n\nfunction makeDashboardTexture(accent) {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 768;\n  canvas.height = 432;\n  const ctx = canvas.getContext(\"2d\");\n\n  ctx.fillStyle = \"#060b12\";\n  ctx.fillRect(0, 0, 768, 432);\n\n  ctx.strokeStyle = \"rgba(90,180,255,0.08)\";\n  ctx.lineWidth = 1;\n  for (let x = 0; x <= 768; x += 48) {\n    ctx.beginPath();\n    ctx.moveTo(x, 0);\n    ctx.lineTo(x, 432);\n    ctx.stroke();\n  }\n  for (let y = 0; y <= 432; y += 48) {\n    ctx.beginPath();\n    ctx.moveTo(0, y);\n    ctx.lineTo(768, y);\n    ctx.stroke();\n  }\n\n  ctx.fillStyle = accent;\n  ctx.fillRect(32, 28, 196, 12);\n  ctx.fillStyle = \"rgba(180,220,255,0.35)\";\n  ctx.fillRect(32, 50, 120, 7);\n\n  ctx.fillStyle = \"rgba(120,200,255,0.9)\";\n  ctx.font = \"bold 34px 'PingFang SC','Microsoft YaHei',sans-serif\";\n  ctx.fillText(\"98.6%\", 32, 118);\n  ctx.font = \"13px 'PingFang SC','Microsoft YaHei',sans-serif\";\n  ctx.fillStyle = \"rgba(150,200,235,0.6)\";\n  ctx.fillText(\"项目交付准时率\", 32, 140);\n\n  ctx.strokeStyle = accent;\n  ctx.lineWidth = 3;\n  ctx.beginPath();\n  let py = 260;\n  for (let x = 32; x <= 420; x += 8) {\n    py += (Math.random() - 0.5) * 26;\n    py = Math.max(190, Math.min(330, py));\n    if (x === 32) ctx.moveTo(x, py);\n    else ctx.lineTo(x, py);\n  }\n  ctx.stroke();\n\n  ctx.strokeStyle = \"rgba(255,180,90,0.8)\";\n  ctx.lineWidth = 2;\n  ctx.beginPath();\n  let py2 = 300;\n  for (let x = 32; x <= 420; x += 8) {\n    py2 += (Math.random() - 0.5) * 20;\n    py2 = Math.max(210, Math.min(350, py2));\n    if (x === 32) ctx.moveTo(x, py2);\n    else ctx.lineTo(x, py2);\n  }\n  ctx.stroke();\n\n  const cx = 600;\n  const cy = 250;\n  const r = 78;\n  ctx.lineWidth = 16;\n  ctx.strokeStyle = \"rgba(90,180,255,0.18)\";\n  ctx.beginPath();\n  ctx.arc(cx, cy, r, 0, Math.PI * 2);\n  ctx.stroke();\n  ctx.strokeStyle = accent;\n  ctx.beginPath();\n  ctx.arc(cx, cy, r, -Math.PI / 2, Math.PI * 0.85);\n  ctx.stroke();\n  ctx.fillStyle = \"rgba(220,240,255,0.92)\";\n  ctx.font = \"bold 26px 'PingFang SC','Microsoft YaHei',sans-serif\";\n  ctx.textAlign = \"center\";\n  ctx.fillText(\"76%\", cx, cy + 9);\n  ctx.textAlign = \"left\";\n\n  for (let i = 0; i < 12; i += 1) {\n    const h = 20 + Math.random() * 70;\n    ctx.fillStyle = \"rgba(90,200,255,0.55)\";\n    ctx.fillRect(32 + i * 28, 396 - h, 16, h);\n  }\n\n  ctx.fillStyle = \"rgba(140,200,240,0.55)\";\n  ctx.font = \"12px 'PingFang SC','Microsoft YaHei',sans-serif\";\n  ctx.fillText(\"优悦幻光科技 · 实时运营看板\", 32, 424);\n\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  return tex;\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = Number(cfg.width) || initParams.width;\n  const ratio = Number(cfg.ratio) || initParams.ratio;\n  const height = width * ratio;\n\n  const root = new THREE.Group();\n  root.name = \"infoScreen\";\n\n  const frameMat = new THREE.MeshStandardMaterial({ color: 0x0f1319, roughness: 0.35, metalness: 0.85 });\n  const frame = new THREE.Mesh(new RoundedBoxGeometry(width + 0.09, height + 0.09, 0.06, 3, 0.015), frameMat);\n  frame.castShadow = true;\n  root.add(frame);\n\n  const tex = makeDashboardTexture(\"#3fd0ff\");\n  const screenMat = new THREE.MeshStandardMaterial({\n    map: tex,\n    emissiveMap: tex,\n    emissive: 0xffffff,\n    emissiveIntensity: 0.75,\n    roughness: 0.3,\n    metalness: 0.1,\n  });\n  const screen = new THREE.Mesh(new THREE.PlaneGeometry(width, height), screenMat);\n  screen.position.z = 0.034;\n  root.add(screen);\n\n  const scanMat = new THREE.MeshBasicMaterial({\n    color: 0x9fe0ff,\n    transparent: true,\n    opacity: 0.1,\n    blending: THREE.AdditiveBlending,\n    depthWrite: false,\n  });\n  const scan = new THREE.Mesh(new THREE.PlaneGeometry(width, 0.09), scanMat);\n  scan.position.z = 0.038;\n  root.add(scan);\n\n  const glowBarMat = new THREE.MeshStandardMaterial({\n    color: 0x0b1620,\n    emissive: 0x3fd0ff,\n    emissiveIntensity: 1.6,\n    roughness: 0.4,\n  });\n  const glowBar = new THREE.Mesh(new THREE.BoxGeometry(width + 0.12, 0.022, 0.03), glowBarMat);\n  glowBar.position.set(0, -(height + 0.09) / 2 - 0.02, 0.02);\n  root.add(glowBar);\n\n  root.userData.screenMaterial = screenMat;\n  root.userData.glowMaterial = glowBarMat;\n  root.userData.scan = scan;\n  root.userData.screenHeight = height;\n  root.userData._screenGlow = 0.75;\n\n  Object.defineProperty(root.userData, \"screenGlow\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._screenGlow;\n    },\n    set(value) {\n      this._screenGlow = value;\n      this.screenMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"accentColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.glowMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.glowMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.screenGlow !== undefined) root.userData.screenGlow = storage.screenGlow;\n  if (storage.accentColor !== undefined) root.userData.accentColor = storage.accentColor;\n}\n\nfunction getStorage(root) {\n  return {\n    screenGlow: root.userData.screenGlow,\n    accentColor: root.userData.accentColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const scan = root.userData.scan;\n  const h = root.userData.screenHeight ?? 1.4;\n  if (scan) {\n    const t = (elapsed * 0.28) % 1;\n    scan.position.y = h / 2 - t * h;\n  }\n  const glow = root.userData.glowMaterial;\n  if (glow) glow.emissiveIntensity = 1.5 + Math.sin(elapsed * 1.4) * 0.35;\n}\n\nexport default {\n  id: \"infoScreen\",\n  name: \"数据大屏\",\n  description: \"带实时运营看板画面、扫描光带与发光底条的会议室数据大屏\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "wallClock",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = { radius: 0.34 };\n\nconst meta = {\n  init: [{ key: \"radius\", type: \"number\", label: \"半径\", min: 0.15, max: 1.2, step: 0.01 }],\n  props: [\n    { key: \"userData.glowIntensity\", type: \"number\", label: \"发光强度\", min: 0, max: 5, step: 0.01 },\n    { key: \"userData.glowColor\", type: \"color\", label: \"发光颜色\" },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const radius = Number(cfg.radius) || initParams.radius;\n\n  const root = new THREE.Group();\n  root.name = \"wallClock\";\n\n  const faceMat = new THREE.MeshStandardMaterial({ color: 0x0d1218, roughness: 0.55, metalness: 0.25 });\n  const face = new THREE.Mesh(new THREE.CircleGeometry(radius, 48), faceMat);\n  face.position.z = 0.012;\n  root.add(face);\n\n  const caseMat = new THREE.MeshStandardMaterial({ color: 0x9aa2ad, roughness: 0.25, metalness: 0.95 });\n  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, radius * 0.055, 12, 56), caseMat);\n  root.add(ring);\n\n  const tickMat = new THREE.MeshStandardMaterial({\n    color: 0x0a1520,\n    emissive: 0x3fd0ff,\n    emissiveIntensity: 1.2,\n    roughness: 0.4,\n  });\n  for (let i = 0; i < 12; i += 1) {\n    const angle = (i / 12) * Math.PI * 2;\n    const major = i % 3 === 0;\n    const tick = new THREE.Mesh(\n      new THREE.BoxGeometry(major ? radius * 0.055 : radius * 0.03, major ? radius * 0.16 : radius * 0.1, 0.006),\n      tickMat\n    );\n    tick.position.set(Math.sin(angle) * radius * 0.82, Math.cos(angle) * radius * 0.82, 0.018);\n    tick.rotation.z = -angle;\n    root.add(tick);\n  }\n\n  const handMat = new THREE.MeshStandardMaterial({ color: 0xe8eef5, roughness: 0.4, metalness: 0.5 });\n  const secondMat = new THREE.MeshStandardMaterial({ color: 0x3fd0ff, emissive: 0x3fd0ff, emissiveIntensity: 1.4, roughness: 0.4 });\n\n  function makeHand(length, thickness, mat) {\n    const hand = new THREE.Mesh(new THREE.BoxGeometry(thickness, length, 0.005), mat);\n    hand.position.z = 0.024;\n    const holder = new THREE.Group();\n    holder.add(hand);\n    hand.position.y = length / 2 - length * 0.12;\n    root.add(holder);\n    return holder;\n  }\n\n  const hourHand = makeHand(radius * 0.5, radius * 0.055, handMat);\n  const minuteHand = makeHand(radius * 0.76, radius * 0.04, handMat);\n  const secondHand = makeHand(radius * 0.86, radius * 0.014, secondMat);\n\n  const capMat = new THREE.MeshStandardMaterial({ color: 0x151b22, roughness: 0.4, metalness: 0.8 });\n  const cap = new THREE.Mesh(new THREE.CylinderGeometry(radius * 0.055, radius * 0.055, 0.02, 20), capMat);\n  cap.rotation.x = Math.PI / 2;\n  cap.position.z = 0.03;\n  root.add(cap);\n\n  root.userData.hands = { hourHand, minuteHand, secondHand };\n  root.userData.tickMaterial = tickMat;\n  root.userData.secondMaterial = secondMat;\n  root.userData._glowIntensity = 1.2;\n\n  Object.defineProperty(root.userData, \"glowIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._glowIntensity;\n    },\n    set(value) {\n      this._glowIntensity = value;\n      this.tickMaterial.emissiveIntensity = value;\n      this.secondMaterial.emissiveIntensity = value * 1.2;\n    },\n  });\n  Object.defineProperty(root.userData, \"glowColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.tickMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.tickMaterial.emissive.set(value);\n      this.secondMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.glowIntensity !== undefined) root.userData.glowIntensity = storage.glowIntensity;\n  if (storage.glowColor !== undefined) root.userData.glowColor = storage.glowColor;\n}\n\nfunction getStorage(root) {\n  return {\n    glowIntensity: root.userData.glowIntensity,\n    glowColor: root.userData.glowColor,\n  };\n}\n\nfunction update(root) {\n  const hands = root.userData.hands;\n  if (!hands) return;\n  const now = new Date();\n  const seconds = now.getSeconds() + now.getMilliseconds() / 1000;\n  const minutes = now.getMinutes() + seconds / 60;\n  const hours = (now.getHours() % 12) + minutes / 60;\n  hands.secondHand.rotation.z = -(seconds / 60) * Math.PI * 2;\n  hands.minuteHand.rotation.z = -(minutes / 60) * Math.PI * 2;\n  hands.hourHand.rotation.z = -(hours / 12) * Math.PI * 2;\n}\n\nexport default {\n  id: \"wallClock\",\n  name: \"实时挂钟\",\n  description: \"指针按真实时间走动的发光刻度挂钟\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "linearPendant",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { length: 2.6, dropTo: 2.35, ceiling: 4.2 };\n\nconst meta = {\n  init: [\n    { key: \"length\", type: \"number\", label: \"长度\", min: 0.6, max: 8, step: 0.05 },\n    { key: \"dropTo\", type: \"number\", label: \"悬挂高度\", min: 1.6, max: 4, step: 0.05 },\n    { key: \"ceiling\", type: \"number\", label: \"天花板高度\", min: 2.4, max: 8, step: 0.05 },\n  ],\n  props: [\n    { key: \"userData.glowIntensity\", type: \"number\", label: \"发光强度\", min: 0, max: 8, step: 0.01 },\n    { key: \"userData.glowColor\", type: \"color\", label: \"光色\" },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const length = Number(cfg.length) || initParams.length;\n  const dropTo = Number(cfg.dropTo) || initParams.dropTo;\n  const ceiling = Number(cfg.ceiling) || initParams.ceiling;\n  const dropLength = Math.max(0.2, ceiling - dropTo);\n\n  const root = new THREE.Group();\n  root.name = \"linearPendant\";\n\n  const body = new THREE.Group();\n  root.add(body);\n\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x1b1f26, roughness: 0.35, metalness: 0.9 });\n  const cableMat = new THREE.MeshStandardMaterial({ color: 0x2a2e35, roughness: 0.6, metalness: 0.6 });\n\n  for (const s of [-1, 1]) {\n    const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, dropLength, 8), cableMat);\n    cable.position.set(s * length * 0.34, dropTo + dropLength / 2, 0);\n    root.add(cable);\n    const anchor = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.02, 16), metalMat);\n    anchor.position.set(s * length * 0.34, ceiling - 0.012, 0);\n    root.add(anchor);\n  }\n\n  const shell = new THREE.Mesh(new RoundedBoxGeometry(length, 0.07, 0.11, 3, 0.025), metalMat);\n  shell.position.y = dropTo;\n  shell.castShadow = true;\n  body.add(shell);\n\n  const glowMat = new THREE.MeshStandardMaterial({\n    color: 0xffffff,\n    emissive: 0xfff2dd,\n    emissiveIntensity: 2.6,\n    roughness: 0.35,\n  });\n  const tube = new THREE.Mesh(new THREE.BoxGeometry(length * 0.93, 0.03, 0.065), glowMat);\n  tube.position.y = dropTo - 0.045;\n  body.add(tube);\n\n  for (const s of [-1, 1]) {\n    const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.075, 16), metalMat);\n    cap.rotation.x = Math.PI / 2;\n    cap.position.set((s * length) / 2, dropTo, 0);\n    body.add(cap);\n  }\n\n  root.userData.body = body;\n  root.userData.glowMaterial = glowMat;\n  root.userData._glowIntensity = 2.6;\n\n  Object.defineProperty(root.userData, \"glowIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._glowIntensity;\n    },\n    set(value) {\n      this._glowIntensity = value;\n      this.glowMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"glowColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.glowMaterial.emissive.getHex();\n    },\n    set(value) {\n      this.glowMaterial.emissive.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.glowIntensity !== undefined) root.userData.glowIntensity = storage.glowIntensity;\n  if (storage.glowColor !== undefined) root.userData.glowColor = storage.glowColor;\n}\n\nfunction getStorage(root) {\n  return {\n    glowIntensity: root.userData.glowIntensity,\n    glowColor: root.userData.glowColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const body = root.userData.body;\n  const glow = root.userData.glowMaterial;\n  if (body) {\n    body.rotation.z = Math.sin(elapsed * 0.5) * 0.006;\n    body.position.x = Math.sin(elapsed * 0.35) * 0.012;\n  }\n  if (glow) {\n    const base = root.userData._glowIntensity ?? 2.6;\n    glow.emissiveIntensity = base * (0.95 + Math.sin(elapsed * 1.1) * 0.05);\n  }\n}\n\nexport default {\n  id: \"linearPendant\",\n  name: \"线性吊灯\",\n  description: \"带钢丝悬挂与发光灯管的会议室线性吊灯，会轻微摇曳与呼吸\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "loungeSet",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { width: 2.4, rugWidth: 4.6, rugDepth: 3.4 };\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"沙发宽度\", min: 1.4, max: 4, step: 0.05 },\n    { key: \"rugWidth\", type: \"number\", label: \"地毯宽度\", min: 2, max: 8, step: 0.1 },\n    { key: \"rugDepth\", type: \"number\", label: \"地毯深度\", min: 1.6, max: 6, step: 0.1 },\n  ],\n  props: [\n    { key: \"userData.sofaColor\", type: \"color\", label: \"沙发布色\" },\n    { key: \"userData.lampIntensity\", type: \"number\", label: \"落地灯亮度\", min: 0, max: 8, step: 0.01 },\n  ],\n};\n\nfunction makeRugTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 256;\n  canvas.height = 256;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.fillStyle = \"#2a3240\";\n  ctx.fillRect(0, 0, 256, 256);\n  for (let i = 0; i < 4200; i += 1) {\n    const x = Math.random() * 256;\n    const y = Math.random() * 256;\n    const v = 30 + Math.random() * 45;\n    ctx.fillStyle = \"rgba(\" + v + \",\" + (v + 8) + \",\" + (v + 20) + \",0.5)\";\n    ctx.fillRect(x, y, 2, 2);\n  }\n  ctx.strokeStyle = \"rgba(120,170,220,0.16)\";\n  ctx.lineWidth = 2;\n  for (let i = 0; i < 5; i += 1) {\n    ctx.beginPath();\n    ctx.arc(128, 128, 30 + i * 18, 0, Math.PI * 2);\n    ctx.stroke();\n  }\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.wrapS = THREE.RepeatWrapping;\n  tex.wrapT = THREE.RepeatWrapping;\n  tex.repeat.set(2, 1.5);\n  return tex;\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = Number(cfg.width) || initParams.width;\n  const rugWidth = Number(cfg.rugWidth) || initParams.rugWidth;\n  const rugDepth = Number(cfg.rugDepth) || initParams.rugDepth;\n\n  const root = new THREE.Group();\n  root.name = \"loungeSet\";\n\n  const rug = new THREE.Mesh(\n    new THREE.PlaneGeometry(rugWidth, rugDepth),\n    new THREE.MeshStandardMaterial({ map: makeRugTexture(), roughness: 0.96, metalness: 0.02 })\n  );\n  rug.rotation.x = -Math.PI / 2;\n  rug.position.y = 0.008;\n  rug.receiveShadow = true;\n  root.add(rug);\n\n  const fabricMat = new THREE.MeshStandardMaterial({ color: 0x3b4a5e, roughness: 0.92, metalness: 0.02 });\n  const cushionMat = new THREE.MeshStandardMaterial({ color: 0x5a728c, roughness: 0.9 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x9aa2ad, roughness: 0.3, metalness: 0.95 });\n  const stoneMat = new THREE.MeshStandardMaterial({ color: 0x22262d, roughness: 0.22, metalness: 0.45, envMapIntensity: 1.4 });\n\n  const sofa = new THREE.Group();\n  sofa.position.set(0, 0, -0.35);\n  root.add(sofa);\n\n  const base = new THREE.Mesh(new RoundedBoxGeometry(width, 0.3, 0.92, 4, 0.06), fabricMat);\n  base.position.y = 0.3;\n  base.castShadow = true;\n  base.receiveShadow = true;\n  sofa.add(base);\n\n  const seat = new THREE.Mesh(new RoundedBoxGeometry(width - 0.4, 0.16, 0.82, 4, 0.05), cushionMat);\n  seat.position.set(0, 0.47, 0.02);\n  seat.castShadow = true;\n  sofa.add(seat);\n\n  const back = new THREE.Mesh(new RoundedBoxGeometry(width, 0.58, 0.22, 4, 0.07), fabricMat);\n  back.position.set(0, 0.66, -0.36);\n  back.rotation.x = 0.1;\n  back.castShadow = true;\n  sofa.add(back);\n\n  for (const s of [-1, 1]) {\n    const arm = new THREE.Mesh(new RoundedBoxGeometry(0.2, 0.44, 0.94, 4, 0.07), fabricMat);\n    arm.position.set(s * (width / 2 - 0.06), 0.45, 0);\n    arm.castShadow = true;\n    sofa.add(arm);\n  }\n\n  const pillowColors = [0x6f8fb0, 0x8a6f9c, 0x7ba08f];\n  for (let i = 0; i < 3; i += 1) {\n    const pillow = new THREE.Mesh(\n      new RoundedBoxGeometry(0.42, 0.42, 0.14, 4, 0.06),\n      new THREE.MeshStandardMaterial({ color: pillowColors[i], roughness: 0.95 })\n    );\n    pillow.position.set(-0.68 + i * 0.68, 0.62, -0.2);\n    pillow.rotation.x = -0.22;\n    pillow.rotation.z = (i - 1) * 0.08;\n    pillow.castShadow = true;\n    sofa.add(pillow);\n  }\n\n  for (const s of [-1, 1]) {\n    for (const t of [-1, 1]) {\n      const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.16, 10), metalMat);\n      leg.position.set(s * (width / 2 - 0.14), 0.08, t * 0.3);\n      sofa.add(leg);\n    }\n  }\n\n  const table = new THREE.Group();\n  table.position.set(0, 0, 1.15);\n  root.add(table);\n\n  const tableTop = new THREE.Mesh(new RoundedBoxGeometry(1.35, 0.06, 0.66, 4, 0.025), stoneMat);\n  tableTop.position.y = 0.42;\n  tableTop.castShadow = true;\n  tableTop.receiveShadow = true;\n  table.add(tableTop);\n\n  for (const s of [-1, 1]) {\n    const leg = new THREE.Mesh(new RoundedBoxGeometry(0.04, 0.4, 0.5, 2, 0.012), metalMat);\n    leg.position.set(s * 0.52, 0.2, 0);\n    leg.castShadow = true;\n    table.add(leg);\n  }\n\n  const cupMat = new THREE.MeshStandardMaterial({ color: 0xf2f5f8, roughness: 0.22, metalness: 0.05 });\n  for (const s of [-1, 1]) {\n    const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.036, 0.09, 20), cupMat);\n    cup.position.set(s * 0.3, 0.495, s * 0.1);\n    cup.castShadow = true;\n    table.add(cup);\n  }\n\n  const magMat = new THREE.MeshStandardMaterial({ color: 0xd8e4ef, roughness: 0.8 });\n  const magazine = new THREE.Mesh(new RoundedBoxGeometry(0.28, 0.012, 0.2, 2, 0.005), magMat);\n  magazine.position.set(-0.15, 0.455, -0.06);\n  magazine.rotation.y = 0.3;\n  table.add(magazine);\n\n  const lamp = new THREE.Group();\n  lamp.position.set(width / 2 + 0.55, 0, -0.55);\n  root.add(lamp);\n\n  const lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.19, 0.035, 24), metalMat);\n  lampBase.position.y = 0.018;\n  lampBase.castShadow = true;\n  lamp.add(lampBase);\n\n  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.022, 1.5, 12), metalMat);\n  pole.position.y = 0.75;\n  lamp.add(pole);\n\n  const shadeMat = new THREE.MeshStandardMaterial({\n    color: 0xfff6e6,\n    emissive: 0xffd9a0,\n    emissiveIntensity: 1.5,\n    roughness: 0.5,\n    side: THREE.DoubleSide,\n    transparent: true,\n    opacity: 0.94,\n  });\n  const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.21, 0.24, 24, 1, true), shadeMat);\n  shade.position.y = 1.58;\n  lamp.add(shade);\n\n  const bulb = new THREE.Mesh(\n    new THREE.SphereGeometry(0.06, 14, 12),\n    new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffe7bf, emissiveIntensity: 3, roughness: 0.4 })\n  );\n  bulb.position.y = 1.54;\n  lamp.add(bulb);\n\n  root.userData.fabricMaterial = fabricMat;\n  root.userData.glowMaterial = shadeMat;\n  root.userData._lampIntensity = 1.5;\n\n  Object.defineProperty(root.userData, \"sofaColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.fabricMaterial.color.getHex();\n    },\n    set(value) {\n      this.fabricMaterial.color.set(value);\n    },\n  });\n  Object.defineProperty(root.userData, \"lampIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._lampIntensity;\n    },\n    set(value) {\n      this._lampIntensity = value;\n      this.glowMaterial.emissiveIntensity = value;\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.sofaColor !== undefined) root.userData.sofaColor = storage.sofaColor;\n  if (storage.lampIntensity !== undefined) root.userData.lampIntensity = storage.lampIntensity;\n}\n\nfunction getStorage(root) {\n  return {\n    sofaColor: root.userData.sofaColor,\n    lampIntensity: root.userData.lampIntensity,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const glow = root.userData.glowMaterial;\n  if (!glow) return;\n  const base = root.userData._lampIntensity ?? 1.5;\n  glow.emissiveIntensity = base * (0.96 + Math.sin(elapsed * 1.7) * 0.04);\n}\n\nexport default {\n  id: \"loungeSet\",\n  name: \"休息区组合\",\n  description: \"含圆形纹样地毯、布艺沙发、靠枕、石材茶几与发光落地灯的休息区\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "consoleCabinet",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { width: 2.6, depth: 0.42, height: 0.8 };\n\nconst meta = {\n  init: [\n    { key: \"width\", type: \"number\", label: \"宽度\", min: 1, max: 6, step: 0.05 },\n    { key: \"depth\", type: \"number\", label: \"深度\", min: 0.3, max: 0.8, step: 0.01 },\n    { key: \"height\", type: \"number\", label: \"高度\", min: 0.5, max: 1.2, step: 0.01 },\n  ],\n  props: [\n    { key: \"userData.bodyColor\", type: \"color\", label: \"柜体颜色\" },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const width = Number(cfg.width) || initParams.width;\n  const depth = Number(cfg.depth) || initParams.depth;\n  const height = Number(cfg.height) || initParams.height;\n\n  const root = new THREE.Group();\n  root.name = \"consoleCabinet\";\n\n  const bodyMat = new THREE.MeshStandardMaterial({ color: 0x262c35, roughness: 0.5, metalness: 0.15 });\n  const topMat = new THREE.MeshStandardMaterial({ color: 0x151a21, roughness: 0.22, metalness: 0.5, envMapIntensity: 1.4 });\n  const metalMat = new THREE.MeshStandardMaterial({ color: 0x9aa2ad, roughness: 0.28, metalness: 0.95 });\n\n  const plinth = new THREE.Mesh(new RoundedBoxGeometry(width - 0.1, 0.07, depth - 0.05, 2, 0.01), bodyMat);\n  plinth.position.y = 0.035;\n  root.add(plinth);\n\n  const body = new THREE.Mesh(new RoundedBoxGeometry(width, height, depth, 3, 0.015), bodyMat);\n  body.position.y = height / 2 + 0.07;\n  body.castShadow = true;\n  body.receiveShadow = true;\n  root.add(body);\n\n  const top = new THREE.Mesh(new RoundedBoxGeometry(width + 0.05, 0.035, depth + 0.03, 3, 0.012), topMat);\n  top.position.y = height + 0.087;\n  top.castShadow = true;\n  top.receiveShadow = true;\n  root.add(top);\n\n  const panels = Math.max(2, Math.round(width / 0.9));\n  for (let i = 1; i < panels; i += 1) {\n    const seam = new THREE.Mesh(new THREE.BoxGeometry(0.008, height * 0.86, 0.01), topMat);\n    seam.position.set(-width / 2 + (width / panels) * i, height / 2 + 0.07, depth / 2 + 0.002);\n    root.add(seam);\n  }\n\n  for (let i = 0; i < panels; i += 1) {\n    const cx = -width / 2 + (width / panels) * (i + 0.5);\n    const handle = new THREE.Mesh(new THREE.BoxGeometry(Math.min(0.42, width / panels - 0.2), 0.014, 0.02), metalMat);\n    handle.position.set(cx, height * 0.72 + 0.07, depth / 2 + 0.012);\n    root.add(handle);\n  }\n\n  const surfaceY = height + 0.105;\n\n  const bookColors = [0x8a4a4a, 0x2f5c8a, 0x3f6b4f, 0xb08a3f, 0x5a4a7a, 0x2f3a4a];\n  for (let i = 0; i < 6; i += 1) {\n    const bh = 0.2 + Math.random() * 0.12;\n    const book = new THREE.Mesh(\n      new RoundedBoxGeometry(0.045, bh, 0.2, 2, 0.006),\n      new THREE.MeshStandardMaterial({ color: bookColors[i % bookColors.length], roughness: 0.75 })\n    );\n    book.position.set(-width / 2 + 0.16 + i * 0.052, surfaceY + bh / 2, 0.02);\n    book.rotation.z = i === 5 ? -0.16 : 0;\n    book.castShadow = true;\n    root.add(book);\n  }\n\n  const frameMat = new THREE.MeshStandardMaterial({ color: 0x1b2028, roughness: 0.4, metalness: 0.4 });\n  const photoMat = new THREE.MeshStandardMaterial({ color: 0xa8c4d8, roughness: 0.5, metalness: 0.1 });\n  const frame = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.26, 0.02, 2, 0.008), frameMat);\n  frame.position.set(-0.35, surfaceY + 0.13, -0.02);\n  frame.rotation.x = -0.12;\n  frame.castShadow = true;\n  root.add(frame);\n  const photo = new THREE.Mesh(new THREE.PlaneGeometry(0.29, 0.21), photoMat);\n  photo.position.set(-0.35, surfaceY + 0.13, -0.005);\n  photo.rotation.x = -0.12;\n  root.add(photo);\n\n  const trophyBase = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.075, 0.035, 18), frameMat);\n  trophyBase.position.set(0.45, surfaceY + 0.018, 0.05);\n  root.add(trophyBase);\n  const trophyStem = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.02, 0.16, 12), metalMat);\n  trophyStem.position.set(0.45, surfaceY + 0.11, 0.05);\n  trophyStem.castShadow = true;\n  root.add(trophyStem);\n  const trophyBall = new THREE.Mesh(new THREE.SphereGeometry(0.055, 16, 12), metalMat);\n  trophyBall.position.set(0.45, surfaceY + 0.22, 0.05);\n  trophyBall.castShadow = true;\n  root.add(trophyBall);\n\n  const potMat = new THREE.MeshStandardMaterial({ color: 0x323a42, roughness: 0.7, metalness: 0.15 });\n  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.11, 18), potMat);\n  pot.position.set(width / 2 - 0.28, surfaceY + 0.055, 0.02);\n  pot.castShadow = true;\n  root.add(pot);\n  const leafMat = new THREE.MeshStandardMaterial({ color: 0x2f7d4f, roughness: 0.7 });\n  for (let i = 0; i < 7; i += 1) {\n    const angle = (i / 7) * Math.PI * 2;\n    const leaf = new THREE.Mesh(new THREE.SphereGeometry(0.5, 8, 6), leafMat);\n    leaf.scale.set(0.03, 0.055, 0.013);\n    leaf.position.set(pot.position.x + Math.cos(angle) * 0.038, surfaceY + 0.15, 0.02 + Math.sin(angle) * 0.038);\n    leaf.rotation.set(-0.5, -angle, 0.2);\n    root.add(leaf);\n  }\n\n  root.userData.bodyMaterial = bodyMat;\n  Object.defineProperty(root.userData, \"bodyColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.bodyMaterial.color.getHex();\n    },\n    set(value) {\n      this.bodyMaterial.color.set(value);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.bodyColor !== undefined && root.userData.bodyMaterial) {\n    root.userData.bodyMaterial.color.set(storage.bodyColor);\n  }\n}\n\nfunction getStorage(root) {\n  return { bodyColor: root.userData.bodyColor };\n}\n\nfunction update() {}\n\nexport default {\n  id: \"consoleCabinet\",\n  name: \"装饰边柜\",\n  description: \"带书本、相框、奖杯与桌面绿植的现代边柜\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "ceilingTrack",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = { length: 18, count: 7 };\n\nconst meta = {\n  init: [\n    { key: \"length\", type: \"number\", label: \"轨道长度\", min: 2, max: 40, step: 0.5 },\n    { key: \"count\", type: \"number\", label: \"射灯数量\", min: 2, max: 20, step: 1 },\n  ],\n  props: [\n    { key: \"userData.lampIntensity\", type: \"number\", label: \"射灯亮度\", min: 0, max: 6, step: 0.01 },\n    { key: \"userData.lampColor\", type: \"color\", label: \"射灯光色\" },\n  ],\n};\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const length = Number(cfg.length) || initParams.length;\n  const count = Math.max(2, Math.round(Number(cfg.count) || initParams.count));\n\n  const root = new THREE.Group();\n  root.name = \"ceilingTrack\";\n\n  const railMat = new THREE.MeshStandardMaterial({ color: 0x1d222a, roughness: 0.42, metalness: 0.85 });\n  const rail = new THREE.Mesh(new RoundedBoxGeometry(length, 0.05, 0.07, 2, 0.015), railMat);\n  rail.position.y = -0.028;\n  root.add(rail);\n\n  for (const s of [-1, 1]) {\n    const cap = new THREE.Mesh(new RoundedBoxGeometry(0.06, 0.058, 0.078, 2, 0.012), railMat);\n    cap.position.set((s * length) / 2, -0.028, 0);\n    root.add(cap);\n  }\n\n  const shadeMat = new THREE.MeshStandardMaterial({ color: 0x22272e, roughness: 0.35, metalness: 0.9 });\n  const lensMats = [];\n  const step = count > 1 ? (length - 1.2) / (count - 1) : 0;\n\n  for (let i = 0; i < count; i += 1) {\n    const x = -length / 2 + 0.6 + i * step;\n    const head = new THREE.Group();\n    head.position.set(x, -0.07, 0);\n    root.add(head);\n\n    const yoke = new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.075, 8), railMat);\n    yoke.position.y = -0.035;\n    head.add(yoke);\n\n    const tilt = new THREE.Group();\n    tilt.rotation.x = i % 2 === 0 ? 0.26 : -0.26;\n    tilt.position.y = -0.07;\n    head.add(tilt);\n\n    const body = new THREE.Mesh(new THREE.CylinderGeometry(0.048, 0.055, 0.13, 18), shadeMat);\n    body.position.y = -0.065;\n    body.castShadow = true;\n    tilt.add(body);\n\n    const lensMat = new THREE.MeshStandardMaterial({\n      color: 0xfff6e6,\n      emissive: 0xffe6bd,\n      emissiveIntensity: 1.9,\n      roughness: 0.4,\n    });\n    const lens = new THREE.Mesh(new THREE.CircleGeometry(0.044, 18), lensMat);\n    lens.rotation.x = Math.PI / 2;\n    lens.position.y = -0.132;\n    tilt.add(lens);\n    lensMats.push(lensMat);\n  }\n\n  root.userData.lensMaterials = lensMats;\n  root.userData._lampIntensity = 1.9;\n\n  Object.defineProperty(root.userData, \"lampIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._lampIntensity;\n    },\n    set(value) {\n      this._lampIntensity = value;\n      this.lensMaterials.forEach((m) => {\n        m.emissiveIntensity = value;\n      });\n    },\n  });\n  Object.defineProperty(root.userData, \"lampColor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this.lensMaterials[0] ? this.lensMaterials[0].emissive.getHex() : 0xffe6bd;\n    },\n    set(value) {\n      this.lensMaterials.forEach((m) => m.emissive.set(value));\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.lampIntensity !== undefined) root.userData.lampIntensity = storage.lampIntensity;\n  if (storage.lampColor !== undefined) root.userData.lampColor = storage.lampColor;\n}\n\nfunction getStorage(root) {\n  return {\n    lampIntensity: root.userData.lampIntensity,\n    lampColor: root.userData.lampColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const mats = root.userData.lensMaterials;\n  if (!mats) return;\n  const base = root.userData._lampIntensity ?? 1.9;\n  mats.forEach((m, i) => {\n    m.emissiveIntensity = base * (0.97 + Math.sin(elapsed * 1.4 + i * 0.9) * 0.03);\n  });\n}\n\nexport default {\n  id: \"ceilingTrack\",\n  name: \"轨道射灯\",\n  description: \"吊顶磁吸轨道与可调角射灯，灯头交替洗向两侧\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "officePerson",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\nimport { CSS2DObject } from \"three/addons/renderers/CSS2DRenderer.js\";\n\nconst initParams = {\n  pose: \"stand\",\n  shirtColor: 0x2f6fd0,\n  skinColor: 0xf0c3a2,\n  name: \"同事\",\n  role: \"\",\n  lines: \"\",\n  phase: 0,\n  wander: 0,\n  walkSpeed: 0.55,\n};\n\nconst meta = {\n  init: [\n    {\n      key: \"pose\",\n      type: \"select\",\n      label: \"姿态\",\n      options: [\n        { label: \"站立\", value: \"stand\" },\n        { label: \"坐下\", value: \"sit\" },\n        { label: \"行走\", value: \"walk\" },\n      ],\n    },\n    { key: \"shirtColor\", type: \"color\", label: \"上衣颜色\" },\n    { key: \"skinColor\", type: \"color\", label: \"肤色\" },\n    { key: \"name\", type: \"string\", label: \"姓名\" },\n    { key: \"role\", type: \"string\", label: \"职位\" },\n    { key: \"lines\", type: \"string\", label: \"对话（用 | 分隔）\" },\n    { key: \"phase\", type: \"number\", label: \"动画相位\", min: 0, max: 30, step: 0.1 },\n    { key: \"wander\", type: \"number\", label: \"走动半径\", min: 0, max: 6, step: 0.05 },\n    { key: \"walkSpeed\", type: \"number\", label: \"走动速度\", min: 0, max: 2, step: 0.01 },\n  ],\n  props: [\n    { key: \"userData.bubbleVisible\", type: \"boolean\", label: \"显示头顶标签\" },\n    {\n      key: \"userData.hairStyle\",\n      type: \"select\",\n      label: \"发型\",\n      options: [\n        { label: \"短发\", value: \"short\" },\n        { label: \"长发\", value: \"long\" },\n        { label: \"丸子头\", value: \"bun\" },\n      ],\n    },\n  ],\n};\n\nfunction makeShadowTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 128;\n  canvas.height = 128;\n  const ctx = canvas.getContext(\"2d\");\n  const grad = ctx.createRadialGradient(64, 64, 0, 64, 64, 64);\n  grad.addColorStop(0, \"rgba(0,0,0,0.52)\");\n  grad.addColorStop(0.55, \"rgba(0,0,0,0.2)\");\n  grad.addColorStop(1, \"rgba(0,0,0,0)\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, 128, 128);\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  return tex;\n}\n\nfunction createBubble(displayName, lines) {\n  const wrap = document.createElement(\"div\");\n  wrap.style.cssText =\n    \"display:flex;flex-direction:column;align-items:center;gap:5px;pointer-events:none;user-select:none;\";\n\n  const tag = document.createElement(\"div\");\n  tag.textContent = displayName;\n  tag.style.cssText =\n    \"font:600 11px/1.4 'PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.05em;color:#d8f2ff;\" +\n    \"background:rgba(8,18,28,.74);border:1px solid rgba(63,208,255,.4);border-radius:999px;padding:2px 10px;\" +\n    \"backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.4);white-space:nowrap;\";\n  wrap.appendChild(tag);\n\n  const bubble = document.createElement(\"div\");\n  bubble.style.cssText =\n    \"max-width:240px;font:500 12.5px/1.6 'PingFang SC','Microsoft YaHei',sans-serif;color:#eef8ff;\" +\n    \"background:linear-gradient(135deg,rgba(10,22,34,.94),rgba(14,34,52,.9));\" +\n    \"border:1px solid rgba(63,208,255,.5);border-radius:14px;padding:7px 12px;backdrop-filter:blur(8px);\" +\n    \"box-shadow:0 10px 28px rgba(0,0,0,.45),inset 0 0 16px rgba(63,208,255,.12);\" +\n    \"opacity:0;transition:opacity .4s ease;white-space:normal;text-align:left;display:none;\";\n  wrap.appendChild(bubble);\n\n  const tail = document.createElement(\"div\");\n  tail.style.cssText =\n    \"width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;\" +\n    \"border-top:7px solid rgba(14,34,52,.92);margin-top:-4px;display:none;\";\n  wrap.appendChild(tail);\n\n  return { wrap, tag, bubble, tail };\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const pose = cfg.pose === \"sit\" ? \"sit\" : cfg.pose === \"walk\" ? \"walk\" : \"stand\";\n  const phase = Number(cfg.phase) || 0;\n  const wander = Math.max(0, Number(cfg.wander) || 0);\n  const walkSpeed = Number(cfg.walkSpeed) || initParams.walkSpeed;\n  const name = typeof cfg.name === \"string\" ? cfg.name : initParams.name;\n  const role = typeof cfg.role === \"string\" ? cfg.role : \"\";\n  const lines =\n    typeof cfg.lines === \"string\" && cfg.lines.trim()\n      ? cfg.lines.split(\"|\").map((s) => s.trim()).filter(Boolean)\n      : [];\n\n  const root = new THREE.Group();\n  root.name = \"officePerson\";\n\n  const walker = new THREE.Group();\n  root.add(walker);\n\n  const skinMat = new THREE.MeshStandardMaterial({ color: cfg.skinColor || initParams.skinColor, roughness: 0.62, metalness: 0.02 });\n  const shirtMat = new THREE.MeshStandardMaterial({ color: cfg.shirtColor || initParams.shirtColor, roughness: 0.82, metalness: 0.04 });\n  const pantsMat = new THREE.MeshStandardMaterial({ color: 0x252b34, roughness: 0.88, metalness: 0.03 });\n  const hairMat = new THREE.MeshStandardMaterial({ color: 0x17161a, roughness: 0.78 });\n  const shoeMat = new THREE.MeshStandardMaterial({ color: 0x101216, roughness: 0.5, metalness: 0.15 });\n  const beltMat = new THREE.MeshStandardMaterial({ color: 0x14171d, roughness: 0.55, metalness: 0.25 });\n\n  const hipY = pose === \"sit\" ? 0.48 : 0.94;\n\n  const shadow = new THREE.Mesh(\n    new THREE.PlaneGeometry(0.95, 0.95),\n    new THREE.MeshBasicMaterial({ map: makeShadowTexture(), transparent: true, opacity: 0.6, depthWrite: false })\n  );\n  shadow.rotation.x = -Math.PI / 2;\n  shadow.position.y = 0.012;\n  walker.add(shadow);\n\n  const legs = [];\n  if (pose === \"sit\") {\n    for (const s of [-1, 1]) {\n      const thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.072, 0.078, 0.42, 12), pantsMat);\n      thigh.position.set(s * 0.1, hipY, 0.21);\n      thigh.rotation.x = Math.PI / 2;\n      thigh.castShadow = true;\n      walker.add(thigh);\n\n      const shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 0.4, 12), pantsMat);\n      shin.position.set(s * 0.1, 0.28, 0.42);\n      shin.castShadow = true;\n      walker.add(shin);\n\n      const foot = new THREE.Mesh(new RoundedBoxGeometry(0.1, 0.07, 0.24, 2, 0.02), shoeMat);\n      foot.position.set(s * 0.1, 0.05, 0.5);\n      foot.castShadow = true;\n      walker.add(foot);\n    }\n  } else {\n    for (const s of [-1, 1]) {\n      const legGroup = new THREE.Group();\n      legGroup.position.set(s * 0.1, hipY, 0);\n      walker.add(legGroup);\n\n      const thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.08, 0.44, 12), pantsMat);\n      thigh.position.y = -0.22;\n      thigh.castShadow = true;\n      legGroup.add(thigh);\n\n      const shin = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.065, 0.44, 12), pantsMat);\n      shin.position.y = -0.66;\n      shin.castShadow = true;\n      legGroup.add(shin);\n\n      const foot = new THREE.Mesh(new RoundedBoxGeometry(0.1, 0.07, 0.25, 2, 0.02), shoeMat);\n      foot.position.set(0, -0.895, 0.05);\n      foot.castShadow = true;\n      legGroup.add(foot);\n\n      legs.push({ group: legGroup, side: s });\n    }\n  }\n\n  const torso = new THREE.Group();\n  torso.position.y = hipY;\n  walker.add(torso);\n\n  const waist = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.18, 0.22, 3, 0.07), shirtMat);\n  waist.position.y = 0.04;\n  waist.castShadow = true;\n  torso.add(waist);\n\n  const belt = new THREE.Mesh(new RoundedBoxGeometry(0.348, 0.032, 0.228, 2, 0.008), beltMat);\n  belt.position.y = 0.132;\n  torso.add(belt);\n\n  const buckle = new THREE.Mesh(new RoundedBoxGeometry(0.05, 0.026, 0.012, 2, 0.005), beltMat);\n  buckle.position.set(0, 0.132, 0.118);\n  torso.add(buckle);\n\n  const chest = new THREE.Mesh(new RoundedBoxGeometry(0.4, 0.5, 0.24, 3, 0.08), shirtMat);\n  chest.position.y = 0.3;\n  chest.castShadow = true;\n  torso.add(chest);\n\n  const collar = new THREE.Mesh(new THREE.CylinderGeometry(0.062, 0.075, 0.05, 14), shirtMat);\n  collar.position.y = 0.55;\n  torso.add(collar);\n\n  const strapMat = new THREE.MeshStandardMaterial({ color: 0x24406e, roughness: 0.86 });\n  for (const s of [-1, 1]) {\n    const strap = new THREE.Mesh(new THREE.BoxGeometry(0.016, 0.17, 0.01), strapMat);\n    strap.position.set(s * 0.062, 0.425, 0.121);\n    strap.rotation.z = s * 0.3;\n    torso.add(strap);\n  }\n\n  const cardMat = new THREE.MeshStandardMaterial({ color: 0xe7eef6, roughness: 0.42, metalness: 0.08 });\n  const card = new THREE.Mesh(new RoundedBoxGeometry(0.085, 0.115, 0.006, 2, 0.004), cardMat);\n  card.position.set(0, 0.325, 0.127);\n  torso.add(card);\n\n  const cardStripMat = new THREE.MeshStandardMaterial({ color: 0x2f6fd0, roughness: 0.6 });\n  const cardStrip = new THREE.Mesh(new THREE.BoxGeometry(0.085, 0.02, 0.0016), cardStripMat);\n  cardStrip.position.set(0, 0.367, 0.131);\n  torso.add(cardStrip);\n\n  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.056, 0.09, 12), skinMat);\n  neck.position.y = 0.575;\n  torso.add(neck);\n\n  const head = new THREE.Group();\n  head.position.y = 0.69;\n  torso.add(head);\n\n  const skull = new THREE.Mesh(new THREE.SphereGeometry(0.108, 20, 16), skinMat);\n  skull.scale.set(0.94, 1.06, 1);\n  skull.castShadow = true;\n  head.add(skull);\n\n  const hairTop = new THREE.Mesh(new THREE.SphereGeometry(0.113, 20, 14, 0, Math.PI * 2, 0, Math.PI * 0.52), hairMat);\n  hairTop.position.set(0, 0.012, -0.008);\n  hairTop.scale.set(0.98, 1.02, 1.02);\n  head.add(hairTop);\n\n  const hairBack = new THREE.Mesh(new RoundedBoxGeometry(0.205, 0.28, 0.105, 3, 0.05), hairMat);\n  hairBack.position.set(0, -0.075, -0.082);\n  hairBack.visible = false;\n  head.add(hairBack);\n\n  const hairBun = new THREE.Mesh(new THREE.SphereGeometry(0.055, 14, 12), hairMat);\n  hairBun.position.set(0, 0.105, -0.062);\n  hairBun.visible = false;\n  head.add(hairBun);\n\n  const eyeMat = new THREE.MeshStandardMaterial({ color: 0x1b2028, roughness: 0.4 });\n  for (const s of [-1, 1]) {\n    const eye = new THREE.Mesh(new THREE.SphereGeometry(0.0125, 10, 8), eyeMat);\n    eye.position.set(s * 0.04, 0.012, 0.098);\n    head.add(eye);\n  }\n\n  const arms = [];\n  for (const s of [-1, 1]) {\n    const shoulder = new THREE.Group();\n    shoulder.position.set(s * 0.21, 0.47, 0);\n    torso.add(shoulder);\n\n    const upper = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.045, 0.3, 12), shirtMat);\n    upper.position.y = -0.15;\n    upper.castShadow = true;\n    shoulder.add(upper);\n\n    const elbow = new THREE.Group();\n    elbow.position.y = -0.3;\n    shoulder.add(elbow);\n\n    const fore = new THREE.Mesh(new THREE.CylinderGeometry(0.044, 0.038, 0.28, 12), shirtMat);\n    fore.position.y = -0.14;\n    fore.castShadow = true;\n    elbow.add(fore);\n\n    const hand = new THREE.Mesh(new THREE.SphereGeometry(0.048, 14, 12), skinMat);\n    hand.position.y = -0.3;\n    hand.scale.set(1, 1.15, 0.72);\n    hand.castShadow = true;\n    elbow.add(hand);\n\n    const baseShoulderZ = pose === \"sit\" ? s * 0.12 : s * 0.09;\n    const baseElbowX = pose === \"sit\" ? -1.32 : pose === \"walk\" ? -0.45 : -0.16;\n    shoulder.rotation.z = baseShoulderZ;\n    elbow.rotation.x = baseElbowX;\n\n    arms.push({ shoulder, elbow, side: s, baseShoulderZ, baseElbowX });\n  }\n\n  const headTop = hipY + 0.69 + 0.14;\n  const displayName = role ? name + \" · \" + role : name;\n  let bubbleState = null;\n  let wrapEl = null;\n\n  if (typeof document !== \"undefined\" && (name || lines.length)) {\n    const parts = createBubble(displayName, lines);\n    wrapEl = parts.wrap;\n    if (lines.length) {\n      parts.bubble.style.display = \"block\";\n      parts.tail.style.display = \"block\";\n    }\n    const label = new CSS2DObject(parts.wrap);\n    label.position.set(0, headTop + 0.58, 0);\n    walker.add(label);\n    bubbleState = { el: parts.bubble, tail: parts.tail, lines, index: -1, phase };\n  }\n\n  root.userData.anim = {\n    walker,\n    torso,\n    head,\n    arms,\n    legs,\n    pose,\n    hipY,\n    phase,\n    wander,\n    walkSpeed,\n    walking: pose === \"walk\" || wander > 0,\n  };\n  root.userData.bubbleState = bubbleState;\n  root.userData.bubbleWrap = wrapEl;\n  root.userData.shirtMaterial = shirtMat;\n  root.userData.skinMaterial = skinMat;\n  root.userData.pose = pose;\n  root.userData.hair = { top: hairTop, back: hairBack, bun: hairBun };\n\n  root.userData._bubbleVisible = true;\n  Object.defineProperty(root.userData, \"bubbleVisible\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._bubbleVisible;\n    },\n    set(value) {\n      this._bubbleVisible = value;\n      if (this.bubbleWrap) this.bubbleWrap.style.display = value ? \"flex\" : \"none\";\n    },\n  });\n\n  root.userData._hairStyle = \"short\";\n  Object.defineProperty(root.userData, \"hairStyle\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._hairStyle;\n    },\n    set(value) {\n      this._hairStyle = value === \"long\" || value === \"bun\" ? value : \"short\";\n      const hair = this.hair;\n      if (!hair) return;\n      hair.back.visible = this._hairStyle === \"long\";\n      hair.bun.visible = this._hairStyle === \"bun\";\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.bubbleVisible !== undefined) root.userData.bubbleVisible = storage.bubbleVisible;\n  if (storage.hairStyle !== undefined) root.userData.hairStyle = storage.hairStyle;\n\n  if (storage.lines !== undefined) {\n    const arr = String(storage.lines)\n      .split(\"|\")\n      .map((s) => s.trim())\n      .filter(Boolean);\n    const bubble = root.userData.bubbleState;\n    if (bubble) {\n      bubble.lines = arr;\n      bubble.index = -1;\n      const show = arr.length > 0;\n      if (bubble.el) {\n        bubble.el.style.display = show ? \"block\" : \"none\";\n        bubble.el.style.opacity = \"0\";\n        if (show) bubble.el.textContent = arr[0];\n      }\n      if (bubble.tail) bubble.tail.style.display = show ? \"block\" : \"none\";\n    }\n  }\n}\n\nfunction getStorage(root) {\n  const bubble = root.userData.bubbleState;\n  const anim = root.userData.anim;\n  return {\n    pose: root.userData.pose,\n    shirtColor: root.userData.shirtMaterial ? root.userData.shirtMaterial.color.getHex() : 0x2f6fd0,\n    skinColor: root.userData.skinMaterial ? root.userData.skinMaterial.color.getHex() : 0xf0c3a2,\n    lines: bubble && bubble.lines.length ? bubble.lines.join(\"|\") : \"\",\n    phase: anim ? anim.phase : 0,\n    wander: anim ? anim.wander : 0,\n    walkSpeed: anim ? anim.walkSpeed : 0.55,\n    bubbleVisible: root.userData.bubbleVisible,\n    hairStyle: root.userData.hairStyle,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const anim = root.userData.anim;\n  if (!anim) return;\n  const t = elapsed + (anim.phase || 0);\n\n  if (anim.wander > 0 && anim.walker) {\n    const angular = anim.walkSpeed / anim.wander;\n    const angle = t * angular;\n    anim.walker.position.x = Math.cos(angle) * anim.wander;\n    anim.walker.position.z = Math.sin(angle) * anim.wander;\n    anim.walker.rotation.y = -angle;\n  }\n\n  if (anim.legs && anim.legs.length) {\n    const walking = anim.walking;\n    const amp = walking ? 0.4 : 0.015;\n    const freq = walking ? 5.0 : 0.9;\n    anim.legs.forEach((leg) => {\n      const off = leg.side > 0 ? 0 : Math.PI;\n      leg.group.rotation.x = Math.sin(t * freq + off) * amp;\n    });\n  }\n\n  if (anim.torso) {\n    const bob = anim.walking ? Math.abs(Math.sin(t * 5.0)) * 0.028 : Math.sin(t * 1.55) * 0.006;\n    anim.torso.position.y = anim.hipY + bob;\n    anim.torso.rotation.z = anim.walking ? Math.sin(t * 5.0) * 0.02 : Math.sin(t * 0.7) * 0.013;\n  }\n  if (anim.head) {\n    anim.head.rotation.x = Math.sin(t * 0.85) * 0.05;\n    anim.head.rotation.y = Math.sin(t * 0.42) * 0.16;\n  }\n  anim.arms.forEach((arm) => {\n    if (anim.pose === \"sit\") {\n      arm.elbow.rotation.x = arm.baseElbowX + Math.sin(t * 7 + arm.side) * 0.09;\n      arm.shoulder.rotation.z = arm.baseShoulderZ + Math.sin(t * 3.2 + arm.side) * 0.015;\n    } else if (anim.walking) {\n      arm.shoulder.rotation.x = Math.sin(t * 5.0 + (arm.side > 0 ? Math.PI : 0)) * 0.42;\n      arm.elbow.rotation.x = arm.baseElbowX + Math.sin(t * 5.0 + arm.side) * 0.16;\n      arm.shoulder.rotation.z = arm.baseShoulderZ + Math.sin(t * 1.1 + arm.side) * 0.02;\n    } else {\n      arm.shoulder.rotation.x = Math.sin(t * 1.15 + arm.side * 0.7) * 0.16;\n      arm.elbow.rotation.x = arm.baseElbowX + Math.sin(t * 1.6 + arm.side) * 0.22;\n      arm.shoulder.rotation.z = arm.baseShoulderZ + Math.sin(t * 0.8 + arm.side) * 0.035;\n    }\n  });\n\n  const bubble = root.userData.bubbleState;\n  if (bubble && bubble.el && bubble.lines.length) {\n    const interval = 3.8;\n    const idx = Math.floor((t / interval) % bubble.lines.length);\n    if (idx !== bubble.index) {\n      bubble.index = idx;\n      bubble.el.style.opacity = \"0\";\n      const text = bubble.lines[idx];\n      window.setTimeout(() => {\n        bubble.el.textContent = text;\n        bubble.el.style.opacity = \"1\";\n      }, 200);\n    }\n  }\n}\n\nexport default {\n  id: \"officePerson\",\n  name: \"职场人物\",\n  description: \"带工牌、腰带、三种发型、行走与手势动画、头顶 CSS 对话气泡的职场人物\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "sloganWall",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { RoundedBoxGeometry } from \"three/addons/geometries/RoundedBoxGeometry.js\";\n\nconst initParams = {\n  text: \"AI 时代 · 数字孪生三维可视化领军者\",\n  subtitle: \"\",\n  width: 7.2,\n  height: 1.15,\n  color: 0x3fd0ff,\n};\n\nconst meta = {\n  init: [\n    { key: \"text\", type: \"string\", label: \"标语文字\" },\n    { key: \"subtitle\", type: \"string\", label: \"副标题（可空）\" },\n    { key: \"width\", type: \"number\", label: \"宽度\", min: 2, max: 24, step: 0.1 },\n    { key: \"height\", type: \"number\", label: \"高度\", min: 0.4, max: 3, step: 0.05 },\n    { key: \"color\", type: \"color\", label: \"发光颜色\" },\n  ],\n  props: [\n    { key: \"userData.glowIntensity\", type: \"number\", label: \"光条强度\", min: 0, max: 6, step: 0.01 },\n    { key: \"userData.sweepSpeed\", type: \"number\", label: \"扫光速度（0 关闭）\", min: 0, max: 3, step: 0.01 },\n  ],\n};\n\nfunction eachGlyph(ctx, text, cx, y, tracking, fn) {\n  let total = 0;\n  for (const ch of text) total += ctx.measureText(ch).width + tracking;\n  total -= tracking;\n  let x = cx - total / 2;\n  for (const ch of text) {\n    const w = ctx.measureText(ch).width;\n    fn(ch, x, y, w);\n    x += w + tracking;\n  }\n}\n\nfunction makeBandTexture(text, subtitle, colTop, colMid, colBot, aspect) {\n  const W = 3200;\n  const H = Math.max(420, Math.round(W / Math.max(aspect, 0.06)));\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = W;\n  canvas.height = H;\n  const ctx = canvas.getContext(\"2d\");\n  ctx.clearRect(0, 0, W, H);\n\n  const hasSub = !!subtitle && subtitle.trim().length > 0;\n  const mainY = hasSub ? H * 0.4 : H * 0.5;\n\n  const setFont = (size, weight) => {\n    ctx.font = weight + \" \" + size + \"px 'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif\";\n  };\n\n  let size = Math.round(H * (hasSub ? 0.44 : 0.5));\n  let tracking = Math.round(size * 0.045);\n  setFont(size, 600);\n  let total = 0;\n  for (const ch of text) total += ctx.measureText(ch).width + tracking;\n  total -= tracking;\n  let guard = 0;\n  while (total > W * 0.88 && size > 16 && guard < 400) {\n    size -= 2;\n    tracking = Math.round(size * 0.045);\n    setFont(size, 600);\n    total = 0;\n    for (const ch of text) total += ctx.measureText(ch).width + tracking;\n    total -= tracking;\n    guard += 1;\n  }\n\n  ctx.textAlign = \"left\";\n  ctx.textBaseline = \"middle\";\n\n  const grad = ctx.createLinearGradient(0, mainY - size * 0.62, 0, mainY + size * 0.62);\n  grad.addColorStop(0, colTop);\n  grad.addColorStop(0.5, colMid);\n  grad.addColorStop(1, colBot);\n\n  // 克制的柔和外发光（避免淹没字芯）\n  ctx.save();\n  ctx.globalAlpha = 0.45;\n  ctx.shadowColor = colMid;\n  ctx.shadowBlur = size * 0.14;\n  ctx.fillStyle = colMid;\n  eachGlyph(ctx, text, W / 2, mainY, tracking, (ch, x, y) => ctx.fillText(ch, x, y));\n  ctx.restore();\n\n  // 锐利实心字（无模糊）\n  ctx.shadowBlur = 0;\n  ctx.fillStyle = grad;\n  eachGlyph(ctx, text, W / 2, mainY, tracking, (ch, x, y) => ctx.fillText(ch, x, y));\n\n  if (hasSub) {\n    const lineY = Math.round(H * 0.62);\n    const lineW = W * 0.42;\n    const lineGrad = ctx.createLinearGradient(W / 2 - lineW / 2, 0, W / 2 + lineW / 2, 0);\n    lineGrad.addColorStop(0, \"rgba(63,208,255,0)\");\n    lineGrad.addColorStop(0.5, colMid);\n    lineGrad.addColorStop(1, \"rgba(63,208,255,0)\");\n    ctx.globalAlpha = 0.42;\n    ctx.fillStyle = lineGrad;\n    ctx.fillRect(W / 2 - lineW / 2, lineY, lineW, Math.max(2, H * 0.004));\n    ctx.globalAlpha = 1;\n\n    const subSize = Math.max(14, Math.round(H * 0.062));\n    setFont(subSize, 500);\n    let subTrack = Math.round(subSize * 0.3);\n    let subTotal = 0;\n    for (const ch of subtitle) subTotal += ctx.measureText(ch).width + subTrack;\n    if (subTotal > W * 0.84) subTrack = Math.max(1, Math.round(subTrack * ((W * 0.84) / subTotal)));\n    ctx.fillStyle = colMid;\n    ctx.globalAlpha = 0.82;\n    eachGlyph(ctx, subtitle, W / 2, H * 0.79, subTrack, (ch, x, y) => ctx.fillText(ch, x, y));\n    ctx.globalAlpha = 1;\n  }\n\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  tex.anisotropy = 8;\n  tex.minFilter = THREE.LinearMipmapLinearFilter;\n  tex.magFilter = THREE.LinearFilter;\n  return tex;\n}\n\nfunction makeSweepTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 256;\n  canvas.height = 8;\n  const ctx = canvas.getContext(\"2d\");\n  const grad = ctx.createLinearGradient(0, 0, 256, 0);\n  grad.addColorStop(0, \"rgba(255,255,255,0)\");\n  grad.addColorStop(0.35, \"rgba(255,255,255,0.35)\");\n  grad.addColorStop(0.5, \"rgba(255,255,255,0.8)\");\n  grad.addColorStop(0.65, \"rgba(255,255,255,0.35)\");\n  grad.addColorStop(1, \"rgba(255,255,255,0)\");\n  ctx.fillStyle = grad;\n  ctx.fillRect(0, 0, 256, 8);\n  const tex = new THREE.CanvasTexture(canvas);\n  tex.colorSpace = THREE.SRGBColorSpace;\n  return tex;\n}\n\nfunction create(storage) {\n  const cfg = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n  const text = typeof cfg.text === \"string\" && cfg.text.trim() ? cfg.text : initParams.text;\n  const subtitle = typeof cfg.subtitle === \"string\" ? cfg.subtitle : \"\";\n  const width = Number(cfg.width) || initParams.width;\n  const height = Number(cfg.height) || initParams.height;\n  const color = cfg.color || initParams.color;\n\n  const base = new THREE.Color(color);\n  const white = new THREE.Color(0xffffff);\n  const colTop = \"#\" + base.clone().lerp(white, 0.55).getHexString();\n  const colMid = \"#\" + base.clone().lerp(white, 0.12).getHexString();\n  const colBot = \"#\" + base.clone().lerp(white, 0.36).getHexString();\n\n  const root = new THREE.Group();\n  root.name = \"sloganWall\";\n\n  const backMat = new THREE.MeshStandardMaterial({\n    color: 0x080d13,\n    roughness: 0.36,\n    metalness: 0.4,\n    transparent: true,\n    opacity: 0.92,\n  });\n  const back = new THREE.Mesh(new RoundedBoxGeometry(width + 0.56, height + 0.34, 0.055, 3, 0.02), backMat);\n  back.castShadow = true;\n  back.receiveShadow = true;\n  root.add(back);\n\n  const textTex = makeBandTexture(text, subtitle, colTop, colMid, colBot, width / height);\n  const textMat = new THREE.MeshBasicMaterial({\n    map: textTex,\n    transparent: true,\n    depthWrite: false,\n    opacity: 1,\n  });\n  const textMesh = new THREE.Mesh(new THREE.PlaneGeometry(width, height), textMat);\n  textMesh.position.z = 0.031;\n  root.add(textMesh);\n\n  const edgeMat = new THREE.MeshStandardMaterial({ color: 0x7d858f, metalness: 0.9, roughness: 0.38 });\n  for (const s of [-1, 1]) {\n    const edge = new THREE.Mesh(new THREE.BoxGeometry(width + 0.56, 0.012, 0.064), edgeMat);\n    edge.position.set(0, (s * (height + 0.34)) / 2, 0.003);\n    root.add(edge);\n  }\n\n  const barMat = new THREE.MeshStandardMaterial({\n    color: 0xffffff,\n    emissive: color,\n    emissiveIntensity: 1.0,\n    roughness: 0.45,\n    metalness: 0,\n  });\n  const bar = new THREE.Mesh(new THREE.BoxGeometry(width * 0.94, 0.014, 0.026), barMat);\n  bar.position.set(0, -(height + 0.34) / 2 - 0.032, 0.026);\n  root.add(bar);\n\n  const sweepMat = new THREE.MeshBasicMaterial({\n    map: makeSweepTexture(),\n    color: new THREE.Color(color),\n    transparent: true,\n    opacity: 0,\n    blending: THREE.AdditiveBlending,\n    depthWrite: false,\n  });\n  const sweep = new THREE.Mesh(new THREE.PlaneGeometry(width * 0.45, height + 0.12), sweepMat);\n  sweep.position.z = 0.033;\n  sweep.visible = false;\n  root.add(sweep);\n\n  root.userData.textMaterial = textMat;\n  root.userData.barMaterial = barMat;\n  root.userData.sweep = sweep;\n  root.userData.sweepMaterial = sweepMat;\n  root.userData.width = width;\n  root.userData._glowIntensity = 1.0;\n  root.userData._sweepSpeed = 0;\n\n  Object.defineProperty(root.userData, \"glowIntensity\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._glowIntensity;\n    },\n    set(value) {\n      this._glowIntensity = value;\n      this.barMaterial.emissiveIntensity = value;\n    },\n  });\n  Object.defineProperty(root.userData, \"sweepSpeed\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return this._sweepSpeed;\n    },\n    set(value) {\n      this._sweepSpeed = value;\n      this.sweep.visible = value > 0;\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage = {}) {\n  if (storage.glowIntensity !== undefined) root.userData.glowIntensity = storage.glowIntensity;\n  if (storage.sweepSpeed !== undefined) root.userData.sweepSpeed = storage.sweepSpeed;\n}\n\nfunction getStorage(root) {\n  return {\n    glowIntensity: root.userData.glowIntensity,\n    sweepSpeed: root.userData.sweepSpeed,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (data.sweep && data._sweepSpeed > 0 && data.width) {\n    const cycle = 7;\n    const p = ((elapsed * data._sweepSpeed) % cycle) / cycle;\n    data.sweep.position.x = -data.width / 2 + p * data.width;\n    data.sweepMaterial.opacity = Math.sin(p * Math.PI) * 0.1;\n  }\n  if (data.barMaterial) {\n    data.barMaterial.emissiveIntensity = (data._glowIntensity ?? 1) * (0.96 + Math.sin(elapsed * 1.1) * 0.04);\n  }\n}\n\nexport default {\n  id: \"sloganWall\",\n  name: \"发光标语墙\",\n  description: \"高分辨率清晰发光字标语墙：青色渐变字、克制光晕、细分隔线与副标题\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "softBloom",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { UnrealBloomPass } from \"three/addons/postprocessing/UnrealBloomPass.js\";\n\nconst meta = {\n  props: [\n    { key: \"strength\", type: \"number\", label: \"泛光强度\", min: 0, max: 3, step: 0.01 },\n    { key: \"radius\", type: \"number\", label: \"扩散半径\", min: 0, max: 1.5, step: 0.01 },\n    { key: \"threshold\", type: \"number\", label: \"亮度阈值\", min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction install({ renderer }) {\n  let width = 1024;\n  let height = 1024;\n  if (renderer && typeof renderer.getSize === \"function\") {\n    const size = renderer.getSize(new THREE.Vector2());\n    width = size.x || width;\n    height = size.y || height;\n  }\n  return new UnrealBloomPass(new THREE.Vector2(width, height), 0.42, 0.72, 0.78);\n}\n\nconst getStorage = (pass) => ({\n  strength: pass.strength,\n  radius: pass.radius,\n  threshold: pass.threshold,\n});\n\nconst setStorage = (pass, storage = {}) => {\n  if (storage.strength !== undefined) pass.strength = storage.strength;\n  if (storage.radius !== undefined) pass.radius = storage.radius;\n  if (storage.threshold !== undefined) pass.threshold = storage.threshold;\n};\n\nexport default {\n  id: \"softBloom\",\n  name: \"柔光泛光\",\n  meta,\n  install,\n  getStorage,\n  setStorage,\n};\n"
+    },
+    {
+      "type": "script",
+      "id": "c104d387-102a-4b55-a158-c69f1a57bf70",
+      "code": "import * as THREE from \"three\";\nimport { RoomEnvironment } from \"three/addons/environments/RoomEnvironment.js\";\nimport gsap from \"gsap\";\n\nexport default {\n  name: \"办公室氛围：环境反射与镜头巡游\",\n  execute(editor) {\n    const { scene, camera, renderer, controls } = editor;\n\n    if (!scene.userData.__officeAtmosphere) {\n      scene.userData.__officeAtmosphere = true;\n\n      try {\n        const pmrem = new THREE.PMREMGenerator(renderer);\n        const envScene = new RoomEnvironment();\n        const envTex = pmrem.fromScene(envScene, 0.04).texture;\n        scene.environment = envTex;\n        if (\"environmentIntensity\" in scene) scene.environmentIntensity = 0.55;\n        pmrem.dispose();\n        if (envScene.dispose) envScene.dispose();\n      } catch (error) {\n        console.warn(\"环境贴图生成失败\", error);\n      }\n\n      const count = 760;\n      const positions = new Float32Array(count * 3);\n      const speeds = new Float32Array(count);\n      for (let i = 0; i < count; i += 1) {\n        positions[i * 3] = (Math.random() - 0.5) * 20;\n        positions[i * 3 + 1] = Math.random() * 3.9;\n        positions[i * 3 + 2] = (Math.random() - 0.5) * 14;\n        speeds[i] = 0.04 + Math.random() * 0.12;\n      }\n      const geometry = new THREE.BufferGeometry();\n      geometry.setAttribute(\"position\", new THREE.BufferAttribute(positions, 3));\n      const material = new THREE.PointsMaterial({\n        color: 0xbfdcff,\n        size: 0.03,\n        transparent: true,\n        opacity: 0.45,\n        depthWrite: false,\n        blending: THREE.AdditiveBlending,\n        sizeAttenuation: true,\n      });\n      const dust = new THREE.Points(geometry, material);\n      dust.name = \"__officeDust\";\n      scene.add(dust);\n\n      const clock = new THREE.Clock();\n      const tick = () => {\n        const delta = Math.min(clock.getDelta(), 0.08);\n        const attr = dust.geometry.attributes.position;\n        const t = performance.now() * 0.0002;\n        for (let i = 0; i < count; i += 1) {\n          let y = attr.getY(i) + speeds[i] * delta;\n          if (y > 3.95) y = 0.05;\n          attr.setY(i, y);\n          attr.setX(i, attr.getX(i) + Math.sin(t + i * 0.7) * 0.0016);\n        }\n        attr.needsUpdate = true;\n        requestAnimationFrame(tick);\n      };\n      requestAnimationFrame(tick);\n    }\n\n    if (camera && controls) {\n      controls.target.set(0.2, 1.5, -1.2);\n      camera.position.set(0.8, 7.8, 23);\n      controls.update();\n\n      gsap.killTweensOf(camera.position);\n      gsap.to(camera.position, {\n        x: 1.4,\n        y: 3.0,\n        z: 9.6,\n        duration: 4.6,\n        ease: \"power3.inOut\",\n        onUpdate: () => controls.update(),\n      });\n\n      gsap.delayedCall(5.2, () => {\n        const tl = gsap.timeline({ repeat: -1, yoyo: true });\n        tl.to(camera.position, {\n          x: -3.6,\n          y: 2.75,\n          z: 8.4,\n          duration: 15,\n          ease: \"sine.inOut\",\n          onUpdate: () => controls.update(),\n        });\n        tl.to(camera.position, {\n          x: 5.0,\n          y: 2.7,\n          z: 7.8,\n          duration: 15,\n          ease: \"sine.inOut\",\n          onUpdate: () => controls.update(),\n        });\n      });\n    }\n  },\n};\n"
+    }
+  ]
+}

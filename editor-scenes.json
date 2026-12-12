@@ -1,5 +1,14 @@
 [
   {
+    "id": "huiyi",
+    "name": "会议中心",
+    "description": "",
+    "cover": "/scenes/cover/huiyi.webp",
+    "url": "/scenes/json/huiyi.json",
+    "created_at": "2026-12-12 12:53:09",
+    "updated_at": "2026-12-12 12:53:09"
+  },
+  {
     "id": "fengdianchang",
     "name": "风电",
     "description": "",
