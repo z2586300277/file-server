@@ -1,5 +1,14 @@
 [
   {
+    "id": "nongchang",
+    "name": "农场",
+    "description": "",
+    "cover": "/scenes/cover/nongchang.webp",
+    "url": "/scenes/json/nongchang.json",
+    "created_at": "2026-12-12 21:31:51",
+    "updated_at": "2026-12-12 21:31:51"
+  },
+  {
     "id": "sanweiditu",
     "name": "三维地图",
     "description": "",

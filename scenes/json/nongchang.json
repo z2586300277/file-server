@@ -1,0 +1,1243 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": [
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/2.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/3.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/4.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/5.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/6.png"
+    ],
+    "fog": {
+      "name": "",
+      "type": "linear",
+      "color": 13032172,
+      "near": 100,
+      "far": 520
+    },
+    "environmentEnabled": true
+  },
+  "camera": {
+    "fov": 55,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -5.3091888541952805,
+      "y": 8.838060334863309,
+      "z": 39.50008592858393
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 4,
+    "toneMappingExposure": 1.15,
+    "shadowMap": {
+      "enabled": false,
+      "type": 1
+    },
+    "color": 12178924,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": -0.5887891589053762,
+      "y": 4.558990842910389,
+      "z": 19.704992884762717
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 1
+      }
+    ],
+    "model": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0.012014463066144732,
+          "y": -0.3307682347937533,
+          "z": 24.670228956552936
+        },
+        "rotation": {
+          "x": 3.141592653589793,
+          "y": -1.1042515318068011,
+          "z": 3.141592653589793,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.02295981573856277,
+          "y": 0.02295981573856277,
+          "z": 0.02295981573856277
+        },
+        "layers": 1,
+        "group": {
+          "name": "",
+          "visible": true,
+          "renderOrder": 0,
+          "castShadow": false,
+          "frustumCulled": true,
+          "receiveShadow": false,
+          "position": {
+            "x": 0.012014463066144732,
+            "y": -0.3307682347937533,
+            "z": 24.670228956552936
+          },
+          "rotation": {
+            "x": 3.141592653589793,
+            "y": -1.1042515318068011,
+            "z": 3.141592653589793,
+            "order": "XYZ"
+          },
+          "scale": {
+            "x": 0.02295981573856277,
+            "y": 0.02295981573856277,
+            "z": 0.02295981573856277
+          },
+          "layers": 1,
+          "modelConfig": {
+            "useGlobalShadow": false,
+            "useGlobalMaterial": false,
+            "isSaveChildren": true,
+            "isSaveMaterials": true,
+            "castShadow": false,
+            "receiveShadow": false,
+            "envMap": false,
+            "envMapIntensity": 1,
+            "reflectivity": 0.98,
+            "isGlobalMap": true
+          },
+          "animationPlayParams": {
+            "initPlay": true,
+            "speed": 1,
+            "actionIndexs": [
+              false,
+              false,
+              true
+            ],
+            "startTime": 0,
+            "loop": true
+          },
+          "axesAnimationParams": {
+            "axis": "y",
+            "enable": false,
+            "speed": 1,
+            "loop": true
+          },
+          "RootMaterials": [
+            {
+              "visible": true,
+              "type": "MeshStandardMaterial",
+              "side": 0,
+              "wireframe": false,
+              "color": 16777215,
+              "transparent": false,
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.58,
+              "envMapIntensity": 1,
+              "emissive": 0,
+              "emissiveIntensity": 1,
+              "alphaTest": 0,
+              "depthTest": true,
+              "depthWrite": true,
+              "alphaHash": false,
+              "alphaToCoverage": false,
+              "blending": 1,
+              "flatShading": true,
+              "vertexColors": false,
+              "toneMapped": true,
+              "envMap": false,
+              "textures": {}
+            }
+          ],
+          "children": [
+            {
+              "name": "root",
+              "visible": true,
+              "renderOrder": 0,
+              "castShadow": false,
+              "frustumCulled": true,
+              "receiveShadow": false,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "order": "XYZ"
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "layers": 1,
+              "children": [
+                {
+                  "name": "fox",
+                  "visible": true,
+                  "renderOrder": 0,
+                  "castShadow": false,
+                  "frustumCulled": true,
+                  "receiveShadow": false,
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "order": "XYZ"
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  },
+                  "layers": 1,
+                  "children": []
+                },
+                {
+                  "name": "_rootJoint",
+                  "visible": true,
+                  "renderOrder": 0,
+                  "castShadow": false,
+                  "frustumCulled": true,
+                  "receiveShadow": false,
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "order": "XYZ"
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  },
+                  "layers": 1,
+                  "children": [
+                    {
+                      "name": "b_Root_00",
+                      "visible": true,
+                      "renderOrder": 0,
+                      "castShadow": false,
+                      "frustumCulled": true,
+                      "receiveShadow": false,
+                      "position": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "rotation": {
+                        "x": -1.570800035717629,
+                        "y": 0,
+                        "z": 0,
+                        "order": "XYZ"
+                      },
+                      "scale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                      },
+                      "layers": 1,
+                      "children": [
+                        {
+                          "name": "b_Hip_01",
+                          "visible": true,
+                          "renderOrder": 0,
+                          "castShadow": false,
+                          "frustumCulled": true,
+                          "receiveShadow": false,
+                          "position": {
+                            "x": 0.0000024888504990280636,
+                            "y": 30.56701030476774,
+                            "z": 39.26517143890605
+                          },
+                          "rotation": {
+                            "x": 0.5326306000690834,
+                            "y": -1.5707963267948966,
+                            "z": 0,
+                            "order": "XYZ"
+                          },
+                          "scale": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          },
+                          "layers": 1,
+                          "children": [
+                            {
+                              "name": "b_Spine01_02",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 12.850601196289062,
+                                "y": 0,
+                                "z": 0
+                              },
+                              "rotation": {
+                                "x": -3.3693334387537683e-7,
+                                "y": -1.706783481726822e-8,
+                                "z": -1.258057837986782,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_Spine02_03",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 21.65575408935547,
+                                    "y": -0.000118255615234375,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 9.338962019532088e-8,
+                                    "y": 9.322391725397166e-9,
+                                    "z": 0.09949327340181487,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_Neck_04",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 25.64914321899414,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": 6.325105591634118e-15,
+                                        "y": 1.1394409789175243e-15,
+                                        "z": 0.17823413012740627,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_Head_05",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 13.376960754394531,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 3.568553716502496e-8,
+                                            "y": -5.837372035011944e-9,
+                                            "z": -0.16214208988243003,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "b_RightUpperArm_06",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 18.677913665771484,
+                                        "y": -4.297340393066406,
+                                        "z": 6.9675750732421875
+                                      },
+                                      "rotation": {
+                                        "x": -0.016353906117793405,
+                                        "y": -0.008049236244230248,
+                                        "z": -2.2484370180023294,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_RightForeArm_07",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 23.04512596130371,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 7.462235260559659e-8,
+                                            "y": 3.035874966885734e-9,
+                                            "z": 0.05221454087566594,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": [
+                                            {
+                                              "name": "b_RightHand_08",
+                                              "visible": true,
+                                              "renderOrder": 0,
+                                              "castShadow": false,
+                                              "frustumCulled": true,
+                                              "receiveShadow": false,
+                                              "position": {
+                                                "x": 19.350055694580078,
+                                                "y": -0.14598655700683594,
+                                                "z": 0
+                                              },
+                                              "rotation": {
+                                                "x": -0.021722839321313386,
+                                                "y": -0.005060117695103085,
+                                                "z": 0.9424136842049969,
+                                                "order": "XYZ"
+                                              },
+                                              "scale": {
+                                                "x": 1,
+                                                "y": 1,
+                                                "z": 1
+                                              },
+                                              "layers": 1,
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "b_LeftUpperArm_09",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 18.67791748046875,
+                                        "y": -4.297344207763672,
+                                        "z": -6.967987060546875
+                                      },
+                                      "rotation": {
+                                        "x": -0.00004195538433896428,
+                                        "y": 0.07282683139239023,
+                                        "z": -1.4926294912786051,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_LeftForeArm_010",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 23.045124053955078,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 4.212243385435818e-8,
+                                            "y": 5.879117456342002e-8,
+                                            "z": 1.0654875088166642,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": [
+                                            {
+                                              "name": "b_LeftHand_011",
+                                              "visible": true,
+                                              "renderOrder": 0,
+                                              "castShadow": false,
+                                              "frustumCulled": true,
+                                              "receiveShadow": false,
+                                              "position": {
+                                                "x": 19.350051879882812,
+                                                "y": -0.14599037170410156,
+                                                "z": 0
+                                              },
+                                              "rotation": {
+                                                "x": 0.04899865370550791,
+                                                "y": -0.0428978980574621,
+                                                "z": 0.7057245801393746,
+                                                "order": "XYZ"
+                                              },
+                                              "scale": {
+                                                "x": 1,
+                                                "y": 1,
+                                                "z": 1
+                                              },
+                                              "layers": 1,
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_Tail01_012",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.2603759765625,
+                                "y": 15.958770751953125,
+                                "z": 0
+                              },
+                              "rotation": {
+                                "x": -4.2743920142681755e-7,
+                                "y": 4.7158567746916847e-7,
+                                "z": 1.727836854190221,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_Tail02_013",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 12.411918640136719,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 3.896002026142774e-23,
+                                    "y": 1.5579345178762455e-22,
+                                    "z": -0.27609484342268714,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_Tail03_014",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 24.24032211303711,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": -2.442623247622935e-23,
+                                        "y": 1.2239423455384514e-22,
+                                        "z": 0.7426302565228288,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_LeftLeg01_015",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.813770294189453,
+                                "y": 5.154018402099609,
+                                "z": -6.968006134033203
+                              },
+                              "rotation": {
+                                "x": 0.09649218109506914,
+                                "y": -0.06518713304814508,
+                                "z": -2.4834046212217173,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_LeftLeg02_016",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 18.944175720214844,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 2.932735173265346e-8,
+                                    "y": -2.1424594523868452e-8,
+                                    "z": -2.3233729954708986,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_LeftFoot01_017",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 17.942811965942383,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": -0.020234148800183715,
+                                        "y": 0.040921411715214864,
+                                        "z": 1.4151854516400992,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_LeftFoot02_018",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 15.779938697814941,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 1.158241570830627,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_RightLeg01_019",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.813777923583984,
+                                "y": 5.154026031494141,
+                                "z": 6.967563629150391
+                              },
+                              "rotation": {
+                                "x": -0.06354621463947499,
+                                "y": 0.12306347494562073,
+                                "z": 2.9844444255451927,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_RightLeg02_020",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 18.944183349609375,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 3.768325840896991e-8,
+                                    "y": 1.1842435645726658e-9,
+                                    "z": -1.4611626643980924,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_RightFoot01_021",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 17.94281005859375,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": -0.013813225673152475,
+                                        "y": 0.03768558850978694,
+                                        "z": 1.1647938202527466,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_RightFoot02_022",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 15.779935836791992,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 1.158241570830627,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "modelInfo": {
+          "url": "https://z2586300277.github.io/file-server/model/Fox.glb",
+          "type": "GLB"
+        }
+      }
+    ],
+    "farmLabel": [
+      {
+        "name": "农场主头顶文字",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -8,
+          "y": 3.5,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "优雅永不过时",
+        "fontSize": 120,
+        "width": 4.6,
+        "color": 5978642,
+        "outlineColor": 16644330
+      }
+    ],
+    "farmSign": [
+      {
+        "name": "农场招牌",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 6.5572196510808896,
+          "y": 0,
+          "z": 25
+        },
+        "rotation": {
+          "x": -0.3000000000000001,
+          "y": -0.485357992276298,
+          "z": 2.9053193227271e-17,
+          "order": "YXZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "title": "北京优悦幻光科技农场",
+        "subtitle": "优雅永不过时",
+        "url": "https://z2586300277.github.io/",
+        "width": 8
+      }
+    ],
+    "realisticGrass": [
+      {
+        "name": "真实草地",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "bladeCount": 260000,
+        "areaWidth": 120,
+        "areaDepth": 120,
+        "bladeHeight": 1,
+        "pastureWidth": 46,
+        "pastureDepth": 34,
+        "ground": true,
+        "flowers": true,
+        "windStrength": 0.6,
+        "windSpeed": 1,
+        "heightScale": 1,
+        "dryness": 0.05,
+        "farVisibility": 3.4,
+        "deepColor": 1717014,
+        "tipColor": 8041276,
+        "dryColor": 10725724
+      }
+    ],
+    "farmBuildings": [
+      {
+        "name": "农场设施",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "fenceWidth": 46,
+        "fenceDepth": 34,
+        "barn": true,
+        "silo": true,
+        "trees": 6,
+        "hayBales": 6
+      }
+    ],
+    "farmAnimals": [
+      {
+        "name": "农场动物",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "cows": 4,
+        "sheep": 8,
+        "chickens": 12,
+        "pigs": 3,
+        "horses": 2,
+        "areaWidth": 36,
+        "areaDepth": 24,
+        "animated": true,
+        "moveSpeed": 1,
+        "grazing": 0.6
+      }
+    ],
+    "farmOwner": [
+      {
+        "name": "农场主",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.93,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1.1,
+          "y": 1.1,
+          "z": 1.1
+        },
+        "layers": 1,
+        "waving": true,
+        "bodyScale": 1,
+        "waveSpeed": 1
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "farmLabel",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = {\n  text: '优雅永不过时',\n  fontSize: 120,\n  color: 0x5b3a12,\n  outlineColor: 0xfdf8ea,\n  width: 4.4,\n};\n\nconst meta = {\n  init: [\n    { key: 'text', type: 'string', label: '文字内容' },\n    { key: 'fontSize', type: 'number', label: '字号', min: 40, max: 200, step: 2 },\n    { key: 'width', type: 'number', label: '显示宽度', min: 0.5, max: 20, step: 0.1 },\n  ],\n  props: [\n    { key: 'userData.text', type: 'string', label: '文字内容' },\n    { key: 'userData.width', type: 'number', label: '显示宽度', min: 0.5, max: 20, step: 0.1 },\n    { key: 'userData.color', type: 'color', label: '文字颜色' },\n    { key: 'userData.outlineColor', type: 'color', label: '描边颜色' },\n  ],\n};\n\nconst contexts = new WeakMap();\n\nfunction toCss(color) {\n  return '#' + new THREE.Color(color).getHexString();\n}\n\nfunction drawLabel(sprite, state) {\n  const canvas = sprite._canvas;\n  const ctx = sprite._ctx;\n  const fontSize = state.fontSize;\n  const family = '\"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif';\n\n  ctx.font = `700 ${fontSize}px ${family}`;\n  const metrics = ctx.measureText(state.text);\n  const textWidth = Math.ceil(metrics.width);\n  const padX = Math.round(fontSize * 0.55);\n  const padY = Math.round(fontSize * 0.5);\n\n  const w = Math.max(64, textWidth + padX * 2);\n  const h = Math.max(64, fontSize + padY * 2);\n  if (canvas.width !== w || canvas.height !== h) {\n    canvas.width = w;\n    canvas.height = h;\n  }\n\n  ctx.clearRect(0, 0, w, h);\n  ctx.textAlign = 'center';\n  ctx.textBaseline = 'middle';\n  ctx.lineJoin = 'round';\n  ctx.font = `700 ${fontSize}px ${family}`;\n\n  ctx.globalAlpha = 0.35;\n  ctx.lineWidth = Math.round(fontSize * 0.26);\n  ctx.strokeStyle = 'rgba(30, 18, 4, 0.9)';\n  ctx.strokeText(state.text, w / 2, h / 2 + fontSize * 0.06);\n\n  ctx.globalAlpha = 1;\n  ctx.lineWidth = Math.round(fontSize * 0.2);\n  ctx.strokeStyle = toCss(state.outlineColor);\n  ctx.strokeText(state.text, w / 2, h / 2);\n\n  ctx.fillStyle = toCss(state.color);\n  ctx.fillText(state.text, w / 2, h / 2);\n\n  if (sprite.material.map) sprite.material.map.dispose();\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.anisotropy = 8;\n  if ('colorSpace' in texture) {\n    texture.colorSpace = THREE.SRGBColorSpace;\n  } else {\n    texture.encoding = THREE.sRGBEncoding;\n  }\n  sprite.material.map = texture;\n  sprite.material.needsUpdate = true;\n\n  const aspect = w / h;\n  const width = state.width;\n  sprite.scale.set(width, width / aspect, 1);\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n\n  const state = {\n    text: typeof params.text === 'string' && params.text ? params.text : initParams.text,\n    fontSize: Math.max(40, Math.min(200, Number(params.fontSize) || initParams.fontSize)),\n    width: Math.max(0.5, Number(params.width) || initParams.width),\n    color: new THREE.Color(params.color !== undefined ? params.color : initParams.color),\n    outlineColor: new THREE.Color(params.outlineColor !== undefined ? params.outlineColor : initParams.outlineColor),\n  };\n\n  const root = new THREE.Group();\n  root.name = '文字标签';\n\n  const canvas = document.createElement('canvas');\n  canvas.width = 512;\n  canvas.height = 160;\n  const ctx = canvas.getContext('2d');\n\n  const material = new THREE.SpriteMaterial({\n    transparent: true,\n    depthWrite: false,\n    fog: false,\n  });\n\n  const sprite = new THREE.Sprite(material);\n  sprite._canvas = canvas;\n  sprite._ctx = ctx;\n  sprite.frustumCulled = false;\n  root.add(sprite);\n\n  contexts.set(root, { sprite, state });\n  drawLabel(sprite, state);\n\n  Object.defineProperties(root.userData, {\n    text: {\n      enumerable: true,\n      configurable: true,\n      get() { return state.text; },\n      set(v) {\n        if (typeof v !== 'string' || !v) return;\n        state.text = v;\n        drawLabel(sprite, state);\n      },\n    },\n    width: {\n      enumerable: true,\n      configurable: true,\n      get() { return state.width; },\n      set(v) {\n        const num = Number(v);\n        if (!Number.isFinite(num)) return;\n        state.width = Math.max(0.5, num);\n        drawLabel(sprite, state);\n      },\n    },\n    color: {\n      enumerable: true,\n      configurable: true,\n      get() { return state.color.getHex(); },\n      set(v) {\n        if (v === undefined || v === null) return;\n        state.color.set(v);\n        drawLabel(sprite, state);\n      },\n    },\n    outlineColor: {\n      enumerable: true,\n      configurable: true,\n      get() { return state.outlineColor.getHex(); },\n      set(v) {\n        if (v === undefined || v === null) return;\n        state.outlineColor.set(v);\n        drawLabel(sprite, state);\n      },\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const ctx = contexts.get(root);\n  if (!ctx || !storage) return;\n  const data = root.userData;\n  if (storage.text !== undefined) data.text = storage.text;\n  if (storage.width !== undefined) data.width = storage.width;\n  if (storage.color !== undefined) data.color = storage.color;\n  if (storage.outlineColor !== undefined) data.outlineColor = storage.outlineColor;\n}\n\nfunction getStorage(root) {\n  const ctx = contexts.get(root);\n  if (!ctx) return {};\n  const s = ctx.state;\n  return {\n    text: s.text,\n    fontSize: s.fontSize,\n    width: s.width,\n    color: s.color.getHex(),\n    outlineColor: s.outlineColor.getHex(),\n  };\n}\n\nfunction update() {}\n\nexport default {\n  id: 'farmLabel',\n  name: '文字标签',\n  description: '始终面向相机的 Canvas 文字精灵，白描边深色字，清晰不糊',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "farmSign",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = {\n  title: '北京优悦幻光科技农场',\n  subtitle: '优雅永不过时',\n  url: 'https://z2586300277.github.io/',\n  width: 8,\n};\n\nconst meta = {\n  init: [\n    { key: 'title', type: 'string', label: '主标题' },\n    { key: 'subtitle', type: 'string', label: '副标题' },\n    { key: 'url', type: 'string', label: '网址' },\n    { key: 'width', type: 'number', label: '牌面宽度', min: 2, max: 30, step: 0.5 },\n  ],\n  props: [],\n};\n\nconst POST_COLOR = 0x3a2a1b;\nconst FRAME_COLOR = 0x2e2116;\nconst ROOF_COLOR = 0x2a1f16;\n\nfunction roundRect(ctx, x, y, w, h, r) {\n  ctx.beginPath();\n  ctx.moveTo(x + r, y);\n  ctx.lineTo(x + w - r, y);\n  ctx.quadraticCurveTo(x + w, y, x + w, y + r);\n  ctx.lineTo(x + w, y + h - r);\n  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);\n  ctx.lineTo(x + r, y + h);\n  ctx.quadraticCurveTo(x, y + h, x, y + h - r);\n  ctx.lineTo(x, y + r);\n  ctx.quadraticCurveTo(x, y, x + r, y);\n  ctx.closePath();\n}\n\nfunction createSignTexture(state) {\n  const canvas = document.createElement('canvas');\n  canvas.width = 1280;\n  canvas.height = 640;\n  const ctx = canvas.getContext('2d');\n\n  const bg = ctx.createLinearGradient(0, 0, 0, 640);\n  bg.addColorStop(0, '#4b3625');\n  bg.addColorStop(0.5, '#392a1b');\n  bg.addColorStop(1, '#523b27');\n  ctx.fillStyle = bg;\n  ctx.fillRect(0, 0, 1280, 640);\n\n  ctx.globalAlpha = 0.12;\n  ctx.strokeStyle = '#c9a97a';\n  for (let i = 0; i < 70; i += 1) {\n    const y = i * 9.4 + (i % 3) * 2;\n    ctx.beginPath();\n    ctx.moveTo(0, y);\n    ctx.bezierCurveTo(340, y + 9, 940, y - 7, 1280, y + 5);\n    ctx.lineWidth = 1 + (i % 4) * 0.8;\n    ctx.stroke();\n  }\n  ctx.globalAlpha = 1;\n\n  ctx.strokeStyle = '#c9a25a';\n  ctx.lineWidth = 22;\n  roundRect(ctx, 16, 16, 1248, 608, 26);\n  ctx.stroke();\n\n  ctx.strokeStyle = 'rgba(232, 205, 145, 0.45)';\n  ctx.lineWidth = 4;\n  roundRect(ctx, 52, 52, 1176, 536, 16);\n  ctx.stroke();\n\n  ctx.textAlign = 'center';\n  ctx.textBaseline = 'middle';\n  ctx.lineJoin = 'round';\n\n  ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';\n  ctx.shadowBlur = 16;\n  ctx.shadowOffsetY = 5;\n  ctx.fillStyle = '#f4dda0';\n  ctx.font = '700 100px \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif';\n  ctx.fillText(state.title, 640, 196);\n  ctx.shadowBlur = 0;\n  ctx.shadowOffsetY = 0;\n\n  ctx.strokeStyle = '#c9a25a';\n  ctx.lineWidth = 3;\n  ctx.beginPath();\n  ctx.moveTo(292, 288);\n  ctx.lineTo(592, 288);\n  ctx.stroke();\n  ctx.beginPath();\n  ctx.moveTo(688, 288);\n  ctx.lineTo(988, 288);\n  ctx.stroke();\n  ctx.save();\n  ctx.translate(640, 288);\n  ctx.rotate(Math.PI / 4);\n  ctx.fillStyle = '#c9a25a';\n  ctx.fillRect(-9, -9, 18, 18);\n  ctx.restore();\n\n  ctx.fillStyle = '#f7f0e2';\n  ctx.font = '600 60px \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif';\n  ctx.fillText(state.subtitle, 640, 390);\n\n  ctx.fillStyle = '#d8c6a4';\n  ctx.font = '500 40px \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif';\n  ctx.fillText(state.url, 640, 502);\n\n  const texture = new THREE.CanvasTexture(canvas);\n  texture.anisotropy = 8;\n  if ('colorSpace' in texture) {\n    texture.colorSpace = THREE.SRGBColorSpace;\n  } else {\n    texture.encoding = THREE.sRGBEncoding;\n  }\n  return texture;\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n  const title = typeof params.title === 'string' && params.title ? params.title : initParams.title;\n  const subtitle = typeof params.subtitle === 'string' ? params.subtitle : initParams.subtitle;\n  const url = typeof params.url === 'string' ? params.url : initParams.url;\n  const width = Math.max(2, Number(params.width) || initParams.width);\n  const height = width * 0.5;\n\n  const root = new THREE.Group();\n  root.name = '农场招牌';\n\n  const boardY = height / 2 + 1.75;\n  const boardDepth = 0.32;\n\n  const texture = createSignTexture({ title, subtitle, url });\n  const frontMaterial = new THREE.MeshBasicMaterial({ map: texture });\n  const edgeMaterial = new THREE.MeshBasicMaterial({ color: FRAME_COLOR });\n  const board = new THREE.Mesh(\n    new THREE.BoxGeometry(width, height, boardDepth),\n    [edgeMaterial, edgeMaterial, edgeMaterial, edgeMaterial, frontMaterial, edgeMaterial]\n  );\n  board.position.set(0, boardY, 0);\n  board.frustumCulled = false;\n  root.add(board);\n\n  const postMaterial = new THREE.MeshBasicMaterial({ color: POST_COLOR });\n  const postW = 0.3;\n  const postH = boardY + height / 2 + 0.55;\n  for (const sx of [-1, 1]) {\n    const post = new THREE.Mesh(new THREE.BoxGeometry(postW, postH, postW), postMaterial);\n    post.position.set(sx * (width / 2 + postW / 2 + 0.08), postH / 2, -0.04);\n    post.frustumCulled = false;\n    root.add(post);\n  }\n\n  const frameMaterial = new THREE.MeshBasicMaterial({ color: FRAME_COLOR });\n  const beam = new THREE.Mesh(new THREE.BoxGeometry(width + 1.5, 0.3, 0.42), frameMaterial);\n  beam.position.set(0, boardY + height / 2 + 0.28, 0);\n  beam.frustumCulled = false;\n  root.add(beam);\n\n  const roofMaterial = new THREE.MeshBasicMaterial({ color: ROOF_COLOR });\n  for (const sx of [-1, 1]) {\n    const panel = new THREE.Mesh(new THREE.BoxGeometry(width / 2 + 0.95, 0.14, 1.1), roofMaterial);\n    panel.position.set(sx * (width / 4 + 0.1), boardY + height / 2 + 0.62, 0);\n    panel.rotation.z = -sx * 0.2;\n    panel.frustumCulled = false;\n    root.add(panel);\n  }\n\n  const shadowGeometry = new THREE.PlaneGeometry(width + 1.8, 2.1);\n  shadowGeometry.rotateX(-Math.PI / 2);\n  const shadow = new THREE.Mesh(\n    shadowGeometry,\n    new THREE.MeshBasicMaterial({ color: 0x0d1a08, transparent: true, opacity: 0.3, depthWrite: false })\n  );\n  shadow.position.set(0, 0.03, 0);\n  shadow.renderOrder = 1;\n  shadow.frustumCulled = false;\n  root.add(shadow);\n\n  const data = root.userData;\n  data.title = title;\n  data.subtitle = subtitle;\n  data.url = url;\n  data.width = width;\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const source = storage || {};\n  if (typeof source.title === 'string') root.userData.title = source.title;\n  if (typeof source.subtitle === 'string') root.userData.subtitle = source.subtitle;\n  if (typeof source.url === 'string') root.userData.url = source.url;\n}\n\nfunction getStorage(root) {\n  const data = root.userData;\n  return {\n    title: data.title,\n    subtitle: data.subtitle,\n    url: data.url,\n    width: data.width,\n  };\n}\n\nfunction update() {}\n\nexport default {\n  id: 'farmSign',\n  name: '农场招牌',\n  description: '深胡桃木厚板招牌配烫金文字，立柱在牌面两侧外，绝不遮挡文字',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "realisticGrass",
+      "type": "component",
+      "code": "import * as THREE from 'three';\n\nconst initParams = {\n  bladeCount: 280000,\n  areaWidth: 120,\n  areaDepth: 120,\n  bladeHeight: 1,\n  pastureWidth: 46,\n  pastureDepth: 34,\n  ground: true,\n  flowers: true,\n};\n\nconst meta = {\n  init: [\n    { key: 'bladeCount', type: 'number', label: '草叶数量', min: 1000, max: 400000, step: 1000 },\n    { key: 'areaWidth', type: 'number', label: '草地宽度', min: 2, max: 200, step: 1 },\n    { key: 'areaDepth', type: 'number', label: '草地深度', min: 2, max: 200, step: 1 },\n    { key: 'bladeHeight', type: 'number', label: '草高倍率', min: 0.2, max: 3, step: 0.01 },\n    { key: 'pastureWidth', type: 'number', label: '牧场宽度(矮草)', min: 0, max: 140, step: 1 },\n    { key: 'pastureDepth', type: 'number', label: '牧场深度(矮草)', min: 0, max: 140, step: 1 },\n    { key: 'ground', type: 'boolean', label: '包含地面' },\n    { key: 'flowers', type: 'boolean', label: '野花点缀' },\n  ],\n  props: [\n    { key: 'userData.windStrength', type: 'number', label: '风力', min: 0, max: 2, step: 0.01 },\n    { key: 'userData.windSpeed', type: 'number', label: '风速', min: 0, max: 4, step: 0.01 },\n    { key: 'userData.heightScale', type: 'number', label: '整体高度', min: 0.2, max: 3, step: 0.01 },\n    { key: 'userData.dryness', type: 'number', label: '枯黄程度', min: 0, max: 1, step: 0.01 },\n    { key: 'userData.farVisibility', type: 'number', label: '远景观感', min: 0, max: 6, step: 0.1 },\n    { key: 'userData.deepColor', type: 'color', label: '根部色' },\n    { key: 'userData.tipColor', type: 'color', label: '叶尖色' },\n    { key: 'userData.dryColor', type: 'color', label: '枯草色' },\n  ],\n};\n\nconst revision = parseInt(THREE.REVISION, 10) || 160;\nconst COLORSPACE_CHUNK = revision >= 152 ? '#include <colorspace_fragment>' : '#include <encodings_fragment>';\n\nconst WIND_UNIFORMS = [\n  'uniform float uTime;',\n  'uniform float uWindStrength;',\n  'uniform vec3 uWindDir;',\n  'uniform float uHeightScale;',\n  'uniform float uFarBoost;',\n].join('\\n');\n\nconst WIND_FN = [\n  'vec3 grassWind(vec3 basePos, float phaseSeed, float hNorm, float heightScale) {',\n  '  float phase = phaseSeed * 6.2831853 + uTime * 1.35 + basePos.x * 0.22 + basePos.z * 0.30;',\n  '  float sway = sin(phase) * 0.60 + sin(phase * 2.11 + 1.3) * 0.26 + sin(phase * 0.37 - 0.8) * 0.45;',\n  '  float gust = 0.62 + 0.38 * sin(uTime * 0.45 + basePos.x * 0.06 + basePos.z * 0.08);',\n  '  float weight = pow(clamp(hNorm, 0.0, 1.0), 1.45);',\n  '  return uWindDir * (sway * gust * 0.34 + 0.15) * uWindStrength * weight * heightScale;',\n  '}',\n].join('\\n');\n\nconst LIGHT_UNIFORMS = [\n  'uniform vec3 uSunDir;',\n  'uniform vec3 uSunColor;',\n  'uniform vec3 uSkyColor;',\n  'uniform vec3 uBounce;',\n  'uniform vec3 uFogColor;',\n  'uniform float uFogNear;',\n  'uniform float uFogFar;',\n  'uniform float uFogAmount;',\n].join('\\n');\n\nconst GRASS_COLOR_UNIFORMS = [\n  'uniform vec3 uDeepColor;',\n  'uniform vec3 uTipColor;',\n  'uniform vec3 uDryColor;',\n  'uniform float uDryness;',\n].join('\\n');\n\nconst GRASS_VERTEX = [\n  WIND_UNIFORMS,\n  GRASS_COLOR_UNIFORMS,\n  WIND_FN,\n  'attribute float aPhase;',\n  'attribute float aColorVar;',\n  'attribute float aDry;',\n  'attribute float aTint;',\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'varying float vHeight;',\n  'void main() {',\n  '  vec3 basePos = instanceMatrix[3].xyz;',\n  '  float instHeight = length(instanceMatrix[1].xyz);',\n  '  float camDist = length(cameraPosition - (modelMatrix * vec4(basePos, 1.0)).xyz);',\n  '  float farBoost = smoothstep(24.0, 110.0, camDist);',\n  '  vec3 p = position;',\n  '  p.y *= uHeightScale * (1.0 + farBoost * 0.22);',\n  '  p.x *= 1.0 + farBoost * uFarBoost;',\n  '  vec4 ip = instanceMatrix * vec4(p, 1.0);',\n  '  ip.xyz += grassWind(basePos, aPhase, position.y, instHeight * uHeightScale);',\n  '  vec4 worldPosition = modelMatrix * ip;',\n  '  vWorldPos = worldPosition.xyz;',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '  vec3 widthDir = normalize(vec3(instanceMatrix[0].x, 0.0, instanceMatrix[0].z) + vec3(0.0001, 0.0, 0.0));',\n  '  vec3 faceNormal = normalize(cross(vec3(0.0, 1.0, 0.0), widthDir));',\n  '  vNormalW = normalize(mat3(modelMatrix) * normalize(mix(vec3(0.0, 1.0, 0.0), faceNormal, 0.75)));',\n  '  vHeight = clamp(position.y, 0.0, 1.0);',\n  '  vec3 col = mix(uDeepColor, uTipColor, pow(vHeight, 0.8));',\n  '  float dryAmount = clamp(aDry * uDryness * 1.1, 0.0, 0.55) * (0.25 + 0.75 * vHeight);',\n  '  col = mix(col, uDryColor, dryAmount);',\n  '  col *= 0.78 + 0.38 * aColorVar;',\n  '  col *= mix(vec3(0.92, 1.02, 0.97), vec3(1.03, 1.03, 0.92), aTint);',\n  '  vColor = col;',\n  '}',\n].join('\\n');\n\nconst BLADE_FRAGMENT = [\n  LIGHT_UNIFORMS,\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'varying float vHeight;',\n  'void main() {',\n  '  vec3 V = normalize(cameraPosition - vWorldPos);',\n  '  vec3 N = normalize(vNormalW);',\n  '  if (!gl_FrontFacing) { N = -N; }',\n  '  N = normalize(mix(N, vec3(0.0, 1.0, 0.0), 0.35));',\n  '  vec3 L = normalize(uSunDir);',\n  '  float wrap = dot(N, L) * 0.5 + 0.5;',\n  '  float ao = mix(0.3, 1.0, pow(vHeight, 0.65));',\n  '  vec3 ambient = mix(uBounce, uSkyColor, 0.5 + 0.5 * N.y);',\n  '  float trans = pow(clamp(dot(-V, L), 0.0, 1.0), 2.0) * 0.4;',\n  '  vec3 col = vColor * (ambient * 0.74 * ao + uSunColor * (wrap * 0.95 + trans) * ao * 0.82);',\n  '  float dist = length(cameraPosition - vWorldPos);',\n  '  col = mix(col, uFogColor, clamp(smoothstep(uFogNear, uFogFar, dist) * uFogAmount, 0.0, 1.0));',\n  '  gl_FragColor = vec4(col, 1.0);',\n  '  #include <tonemapping_fragment>',\n  '  ' + COLORSPACE_CHUNK,\n  '}',\n].join('\\n');\n\nconst FLOWER_VERTEX = [\n  WIND_UNIFORMS,\n  WIND_FN,\n  'attribute float aPhase;',\n  'attribute float aTint;',\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'varying float vHeight;',\n  'void main() {',\n  '  vec3 basePos = instanceMatrix[3].xyz;',\n  '  vec4 ip = instanceMatrix * vec4(position, 1.0);',\n  '  ip.xyz += grassWind(basePos, aPhase, 1.0, basePos.y * 1.1) * 1.5;',\n  '  vec4 worldPosition = modelMatrix * ip;',\n  '  vWorldPos = worldPosition.xyz;',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '  vNormalW = normalize(mat3(modelMatrix) * (mat3(instanceMatrix) * normal));',\n  '  vHeight = 1.0;',\n  '  vColor = aTint < 0.55 ? mix(vec3(0.95, 0.96, 0.94), vec3(0.96, 0.95, 0.86), aTint * 1.8) : mix(vec3(0.95, 0.90, 0.62), vec3(0.88, 0.85, 0.96), (aTint - 0.55) * 2.2);',\n  '}',\n].join('\\n');\n\nconst GROUND_VERTEX = [\n  'varying vec3 vWorldPos;',\n  'varying vec3 vNormalW;',\n  'void main() {',\n  '  vec4 worldPosition = modelMatrix * vec4(position, 1.0);',\n  '  vWorldPos = worldPosition.xyz;',\n  '  vNormalW = normalize(mat3(modelMatrix) * normal);',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '}',\n].join('\\n');\n\nconst GROUND_FRAGMENT = [\n  LIGHT_UNIFORMS,\n  'uniform vec3 uSoilDark;',\n  'uniform vec3 uSoilLight;',\n  'varying vec3 vWorldPos;',\n  'varying vec3 vNormalW;',\n  'float gHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }',\n  'float gNoise(vec2 p) {',\n  '  vec2 i = floor(p);',\n  '  vec2 f = fract(p);',\n  '  f = f * f * (3.0 - 2.0 * f);',\n  '  float a = gHash(i);',\n  '  float b = gHash(i + vec2(1.0, 0.0));',\n  '  float c = gHash(i + vec2(0.0, 1.0));',\n  '  float d = gHash(i + vec2(1.0, 1.0));',\n  '  return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);',\n  '}',\n  'void main() {',\n  '  vec2 p = vWorldPos.xz;',\n  '  float dist = length(cameraPosition - vWorldPos);',\n  '  float detail = 1.0 - smoothstep(25.0, 110.0, dist);',\n  '  float n1 = gNoise(p * 0.09);',\n  '  float n2 = gNoise(p * 0.55);',\n  '  float n3 = gNoise(p * 2.6);',\n  '  float n4 = gNoise(p * 11.0);',\n  '  float blend = clamp(n1 * 0.38 + n2 * 0.30 + n3 * 0.22 + n4 * 0.16 * detail, 0.0, 1.0);',\n  '  vec3 albedo = mix(uSoilDark, uSoilLight, blend);',\n  '  float speck = gNoise(p * 34.0);',\n  '  albedo *= 0.9 + 0.2 * speck * detail;',\n  '  vec3 N = normalize(vNormalW);',\n  '  vec3 L = normalize(uSunDir);',\n  '  float wrap = dot(N, L) * 0.5 + 0.5;',\n  '  vec3 ambient = mix(uBounce, uSkyColor, 0.5 + 0.5 * N.y);',\n  '  vec3 col = albedo * (ambient * 0.58 + uSunColor * wrap * 0.60);',\n  '  col = mix(col, uFogColor, clamp(smoothstep(uFogNear, uFogFar, dist) * uFogAmount, 0.0, 1.0));',\n  '  gl_FragColor = vec4(col, 1.0);',\n  '  #include <tonemapping_fragment>',\n  '  ' + COLORSPACE_CHUNK,\n  '}',\n].join('\\n');\n\nfunction createBladeGeometry(segments) {\n  const positions = [];\n  const normals = [];\n  const indices = [];\n  const ny = 0.45;\n  const nz = 1.0;\n  const nlen = Math.sqrt(ny * ny + nz * nz);\n\n  for (let i = 0; i <= segments; i += 1) {\n    const t = i / segments;\n    const halfWidth = 0.5 * Math.pow(1 - t, 0.7);\n    const curve = 0.22 * t * t;\n    positions.push(-halfWidth, t, curve, halfWidth, t, curve);\n    normals.push(0, ny / nlen, nz / nlen, 0, ny / nlen, nz / nlen);\n  }\n\n  for (let i = 0; i < segments; i += 1) {\n    const a = i * 2;\n    const b = a + 1;\n    const c = a + 2;\n    const d = a + 3;\n    indices.push(a, b, c, b, d, c);\n  }\n\n  const geometry = new THREE.BufferGeometry();\n  geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));\n  geometry.setAttribute('normal', new THREE.Float32BufferAttribute(normals, 3));\n  geometry.setIndex(indices);\n  return geometry;\n}\n\nfunction defineUniformNumber(userData, key, uniform) {\n  Object.defineProperty(userData, key, {\n    enumerable: true,\n    configurable: true,\n    get() { return uniform.value; },\n    set(value) {\n      const num = Number(value);\n      if (Number.isFinite(num)) uniform.value = num;\n    },\n  });\n}\n\nfunction defineUniformColor(userData, key, uniform) {\n  Object.defineProperty(userData, key, {\n    enumerable: true,\n    configurable: true,\n    get() { return uniform.value.getHex(); },\n    set(value) {\n      if (value === null || value === undefined) return;\n      uniform.value.set(value);\n    },\n  });\n}\n\nfunction syncFog(root, uniforms) {\n  let node = root;\n  while (node.parent && !node.parent.isScene) node = node.parent;\n  const scene = node.parent;\n  const fog = scene && scene.fog ? scene.fog : null;\n  if (!fog) {\n    uniforms.uFogAmount.value = 0;\n    return;\n  }\n  uniforms.uFogColor.value.copy(fog.color);\n  uniforms.uFogAmount.value = 1;\n  if (fog.isFogExp2) {\n    uniforms.uFogNear.value = 6;\n    uniforms.uFogFar.value = Math.max(25, 3.2 / Math.max(fog.density, 0.0005));\n  } else {\n    uniforms.uFogNear.value = fog.near;\n    uniforms.uFogFar.value = fog.far;\n  }\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n\n  const bladeCount = Math.max(1000, Math.min(400000, Math.floor(Number(params.bladeCount) || initParams.bladeCount)));\n  const areaWidth = Math.max(2, Number(params.areaWidth) || initParams.areaWidth);\n  const areaDepth = Math.max(2, Number(params.areaDepth) || initParams.areaDepth);\n  const heightFactor = Math.max(0.2, Number(params.bladeHeight) || 1);\n  const pastureWidth = Math.max(0, Number(params.pastureWidth) || 0);\n  const pastureDepth = Math.max(0, Number(params.pastureDepth) || 0);\n  const halfPW = pastureWidth / 2;\n  const halfPD = pastureDepth / 2;\n  const withGround = params.ground !== false;\n  const withFlowers = params.flowers !== false;\n\n  const root = new THREE.Group();\n  root.name = '真实草地';\n\n  const uniforms = {\n    uTime: { value: 0 },\n    uWindStrength: { value: 0.6 },\n    uWindDir: { value: new THREE.Vector3(1, 0, 0.42).normalize() },\n    uHeightScale: { value: 1 },\n    uFarBoost: { value: 3.4 },\n    uDryness: { value: 0.05 },\n    uDeepColor: { value: new THREE.Color(0x1a3316) },\n    uTipColor: { value: new THREE.Color(0x7ab33c) },\n    uDryColor: { value: new THREE.Color(0xa3a95c) },\n    uSunDir: { value: new THREE.Vector3(-0.55, 0.72, 0.42).normalize() },\n    uSunColor: { value: new THREE.Color(0xfff2d8).multiplyScalar(1.12) },\n    uSkyColor: { value: new THREE.Color(0xa6c8ea) },\n    uBounce: { value: new THREE.Color(0x3a4726) },\n    uFogColor: { value: new THREE.Color(0xc2d6e8) },\n    uFogNear: { value: 100 },\n    uFogFar: { value: 520 },\n    uFogAmount: { value: 1 },\n    uSoilDark: { value: new THREE.Color(0x27441c) },\n    uSoilLight: { value: new THREE.Color(0x497a30) },\n  };\n\n  const grassMaterial = new THREE.ShaderMaterial({\n    uniforms,\n    vertexShader: GRASS_VERTEX,\n    fragmentShader: BLADE_FRAGMENT,\n    side: THREE.DoubleSide,\n  });\n\n  const bladeGeometry = createBladeGeometry(4);\n  const grass = new THREE.InstancedMesh(bladeGeometry, grassMaterial, bladeCount);\n  grass.name = '草叶';\n  grass.frustumCulled = false;\n\n  const phases = new Float32Array(bladeCount);\n  const colorVars = new Float32Array(bladeCount);\n  const dryVars = new Float32Array(bladeCount);\n  const tints = new Float32Array(bladeCount);\n  const dummy = new THREE.Object3D();\n  const halfWidth = areaWidth * 0.5;\n  const halfDepth = areaDepth * 0.5;\n\n  const densityAt = (x, z) => {\n    const a = Math.sin(x * 0.12 + 1.7) * Math.cos(z * 0.09 - 0.6);\n    const b = Math.sin(x * 0.31 - z * 0.27) * 0.5;\n    const c = Math.cos(x * 0.05 + z * 0.06) * 0.45;\n    return Math.min(1, Math.max(0.2, 0.58 + a * 0.34 + b * 0.22 + c * 0.18));\n  };\n\n  for (let i = 0; i < bladeCount; i += 1) {\n    let x = 0;\n    let z = 0;\n    for (let attempt = 0; attempt < 8; attempt += 1) {\n      x = (Math.random() - 0.5) * areaWidth;\n      z = (Math.random() - 0.5) * areaDepth;\n      if (Math.random() <= densityAt(x, z)) break;\n    }\n\n    const edge = Math.max(Math.abs(x) / halfWidth, Math.abs(z) / halfDepth);\n    const edgeFade = 1 - THREE.MathUtils.smoothstep(edge, 0.72, 1.0) * 0.4;\n\n    let height = (0.42 + Math.pow(Math.random(), 1.5) * 0.6) * heightFactor;\n    if (Math.random() < 0.12) height *= 1.15 + Math.random() * 0.35;\n\n    const inPasture = pastureWidth > 0 && pastureDepth > 0 && Math.abs(x) < halfPW && Math.abs(z) < halfPD;\n    if (inPasture) height *= 0.46;\n\n    height *= edgeFade;\n\n    dummy.position.set(x, 0, z);\n    dummy.rotation.set((Math.random() - 0.5) * 0.4, Math.random() * Math.PI * 2, (Math.random() - 0.5) * 0.34, 'YXZ');\n    dummy.scale.set(0.012 + Math.random() * 0.016, height, 0.55 + Math.random() * 1.05);\n    dummy.updateMatrix();\n\n    grass.setMatrixAt(i, dummy.matrix);\n\n    phases[i] = Math.random();\n    colorVars[i] = Math.random();\n    const patch = 0.5 + 0.5 * Math.sin(x * 0.21 + 1.2) * Math.cos(z * 0.17 - 0.4);\n    dryVars[i] = Math.min(1, Math.max(0, patch * 0.9 + Math.random() * 0.45));\n    tints[i] = Math.min(1, Math.max(0, 0.5 + 0.45 * Math.sin(z * 0.08 + x * 0.05) + Math.random() * 0.4));\n  }\n\n  bladeGeometry.setAttribute('aPhase', new THREE.InstancedBufferAttribute(phases, 1));\n  bladeGeometry.setAttribute('aColorVar', new THREE.InstancedBufferAttribute(colorVars, 1));\n  bladeGeometry.setAttribute('aDry', new THREE.InstancedBufferAttribute(dryVars, 1));\n  bladeGeometry.setAttribute('aTint', new THREE.InstancedBufferAttribute(tints, 1));\n  grass.instanceMatrix.needsUpdate = true;\n  root.add(grass);\n\n  let flowerMesh = null;\n  if (withFlowers) {\n    const flowerCount = Math.max(16, Math.min(6000, Math.floor(bladeCount * 0.004)));\n    const flowerGeometry = new THREE.CircleGeometry(0.036, 7);\n    flowerGeometry.rotateX(-Math.PI / 2);\n    const flowerMaterial = new THREE.ShaderMaterial({\n      uniforms,\n      vertexShader: FLOWER_VERTEX,\n      fragmentShader: BLADE_FRAGMENT,\n      side: THREE.DoubleSide,\n    });\n    flowerMesh = new THREE.InstancedMesh(flowerGeometry, flowerMaterial, flowerCount);\n    flowerMesh.name = '野花';\n    flowerMesh.frustumCulled = false;\n\n    const fPhases = new Float32Array(flowerCount);\n    const fTints = new Float32Array(flowerCount);\n    const fDummy = new THREE.Object3D();\n\n    for (let i = 0; i < flowerCount; i += 1) {\n      const x = (Math.random() - 0.5) * areaWidth * 0.94;\n      const z = (Math.random() - 0.5) * areaDepth * 0.94;\n      const inPasture = pastureWidth > 0 && pastureDepth > 0 && Math.abs(x) < halfPW && Math.abs(z) < halfPD;\n      const fh = inPasture ? 0.2 + Math.random() * 0.16 : 0.36 + Math.random() * 0.42;\n      fDummy.position.set(x, fh * heightFactor, z);\n      fDummy.rotation.set((Math.random() - 0.5) * 0.6, Math.random() * Math.PI * 2, (Math.random() - 0.5) * 0.6, 'YXZ');\n      const s = 0.7 + Math.random() * 0.7;\n      fDummy.scale.set(s, s, s);\n      fDummy.updateMatrix();\n      flowerMesh.setMatrixAt(i, fDummy.matrix);\n      fPhases[i] = Math.random();\n      fTints[i] = Math.random();\n    }\n\n    flowerGeometry.setAttribute('aPhase', new THREE.InstancedBufferAttribute(fPhases, 1));\n    flowerGeometry.setAttribute('aTint', new THREE.InstancedBufferAttribute(fTints, 1));\n    flowerMesh.instanceMatrix.needsUpdate = true;\n    root.add(flowerMesh);\n  }\n\n  let ground = null;\n  if (withGround) {\n    const size = Math.max(areaWidth, areaDepth) * 12;\n    const groundGeometry = new THREE.PlaneGeometry(size, size, 1, 1);\n    groundGeometry.rotateX(-Math.PI / 2);\n    const groundMaterial = new THREE.ShaderMaterial({\n      uniforms,\n      vertexShader: GROUND_VERTEX,\n      fragmentShader: GROUND_FRAGMENT,\n    });\n    ground = new THREE.Mesh(groundGeometry, groundMaterial);\n    ground.name = '草地地表';\n    ground.position.y = -0.02;\n    ground.frustumCulled = false;\n    root.add(ground);\n  }\n\n  const data = root.userData;\n  data._uniforms = uniforms;\n  data.bladeCount = bladeCount;\n  data.areaWidth = areaWidth;\n  data.areaDepth = areaDepth;\n  data.bladeHeight = heightFactor;\n  data.pastureWidth = pastureWidth;\n  data.pastureDepth = pastureDepth;\n\n  let windSpeed = 1;\n  Object.defineProperty(data, 'windSpeed', {\n    enumerable: true,\n    configurable: true,\n    get() { return windSpeed; },\n    set(value) {\n      const num = Number(value);\n      if (Number.isFinite(num)) windSpeed = num;\n    },\n  });\n\n  defineUniformNumber(data, 'windStrength', uniforms.uWindStrength);\n  defineUniformNumber(data, 'heightScale', uniforms.uHeightScale);\n  defineUniformNumber(data, 'dryness', uniforms.uDryness);\n  defineUniformNumber(data, 'farVisibility', uniforms.uFarBoost);\n  defineUniformColor(data, 'deepColor', uniforms.uDeepColor);\n  defineUniformColor(data, 'tipColor', uniforms.uTipColor);\n  defineUniformColor(data, 'dryColor', uniforms.uDryColor);\n\n  syncFog(root, uniforms);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const data = root.userData;\n  const source = storage || {};\n  const nested = source.initParams || {};\n  const keys = ['windStrength', 'windSpeed', 'heightScale', 'dryness', 'farVisibility', 'deepColor', 'tipColor', 'dryColor'];\n  for (const key of keys) {\n    if (source[key] !== undefined) data[key] = source[key];\n    if (nested[key] !== undefined) data[key] = nested[key];\n  }\n}\n\nfunction getStorage(root) {\n  const data = root.userData;\n  return {\n    bladeCount: data.bladeCount,\n    areaWidth: data.areaWidth,\n    areaDepth: data.areaDepth,\n    bladeHeight: data.bladeHeight,\n    pastureWidth: data.pastureWidth,\n    pastureDepth: data.pastureDepth,\n    ground: true,\n    flowers: true,\n    windStrength: data.windStrength,\n    windSpeed: data.windSpeed,\n    heightScale: data.heightScale,\n    dryness: data.dryness,\n    farVisibility: data.farVisibility,\n    deepColor: data.deepColor,\n    tipColor: data.tipColor,\n    dryColor: data.dryColor,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  const uniforms = data._uniforms;\n  if (!uniforms) return;\n  const speed = Number(data.windSpeed);\n  uniforms.uTime.value += Math.min(delta, 0.1) * (Number.isFinite(speed) ? speed : 1);\n  syncFog(root, uniforms);\n}\n\nexport default {\n  id: 'realisticGrass',\n  name: '真实草地',\n  description: '高草甸：纯绿无黄调，围栏外高草、牧场内矮草，距离自适应加宽',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "farmBuildings",
+      "type": "component",
+      "code": "import * as THREE from 'three';\nimport * as BufferGeometryUtils from 'three/addons/utils/BufferGeometryUtils.js';\n\nconst mergeGeometries = BufferGeometryUtils.mergeGeometries || BufferGeometryUtils.mergeBufferGeometries;\n\nconst initParams = {\n  fenceWidth: 46,\n  fenceDepth: 34,\n  barn: true,\n  silo: true,\n  trees: 6,\n  hayBales: 6,\n};\n\nconst meta = {\n  init: [\n    { key: 'fenceWidth', type: 'number', label: '围栏宽度', min: 6, max: 140, step: 1 },\n    { key: 'fenceDepth', type: 'number', label: '围栏深度', min: 6, max: 140, step: 1 },\n    { key: 'barn', type: 'boolean', label: '谷仓' },\n    { key: 'silo', type: 'boolean', label: '筒仓' },\n    { key: 'trees', type: 'number', label: '树木数量', min: 0, max: 12, step: 1 },\n    { key: 'hayBales', type: 'number', label: '干草堆', min: 0, max: 12, step: 1 },\n  ],\n  props: [],\n};\n\nconst WOOD = 0x7d5c3c;\nconst WOOD_DARK = 0x5a4028;\nconst ROOF = 0x5a5f63;\nconst ROOF_DARK = 0x474c50;\nconst WHITE_TRIM = 0xf3ecdc;\nconst HAY = 0xd8b95c;\nconst LEAF = 0x4f7d38;\nconst LEAF_DARK = 0x36602a;\nconst LEAF_LIGHT = 0x6b9a4c;\nconst LEAF_WARM = 0x7c9445;\nconst TRUNK = 0x54402c;\nconst SILO = 0xa9b4bd;\nconst SILO_RING = 0x87929b;\nconst SILO_TOP = 0x4a5560;\nconst WATER = 0x5590a8;\nconst CLOTH = 0x5f7fa8;\nconst STONE = 0x8f8d84;\nconst IRON = 0x4a4038;\n\nconst BARN_WALL_A = 0xa8845c;\nconst BARN_WALL_B = 0x95724a;\nconst BARN_DOOR = 0x6d4a2c;\nconst GLASS = 0x2a343b;\nconst METAL = 0x8a8a8a;\nconst CRATE = 0x9a7548;\n\nfunction colorize(geometry, color) {\n  const c = new THREE.Color(color);\n  const count = geometry.attributes.position.count;\n  const array = new Float32Array(count * 3);\n  for (let i = 0; i < count; i += 1) {\n    array[i * 3] = c.r;\n    array[i * 3 + 1] = c.g;\n    array[i * 3 + 2] = c.b;\n  }\n  geometry.setAttribute('color', new THREE.BufferAttribute(array, 3));\n  return geometry;\n}\n\nfunction part(geometry, color, options) {\n  const opts = options || {};\n  const position = opts.position || [0, 0, 0];\n  const rotation = opts.rotation || [0, 0, 0];\n  const scale = opts.scale || [1, 1, 1];\n\n  const geo = geometry.index ? geometry.toNonIndexed() : geometry;\n  geo.deleteAttribute('uv');\n  if (geo.attributes.uv1) geo.deleteAttribute('uv1');\n\n  const quat = new THREE.Quaternion().setFromEuler(new THREE.Euler(rotation[0], rotation[1], rotation[2]));\n  const matrix = new THREE.Matrix4().compose(\n    new THREE.Vector3(position[0], position[1], position[2]),\n    quat,\n    new THREE.Vector3(scale[0], scale[1], scale[2])\n  );\n  geo.applyMatrix4(matrix);\n  return colorize(geo, color);\n}\n\nfunction finishGeometry(parts) {\n  const geometry = mergeGeometries(parts);\n  geometry.computeBoundingBox();\n  const box = geometry.boundingBox;\n  const minY = box.min.y;\n  const range = Math.max(0.0001, box.max.y - minY);\n  const position = geometry.attributes.position;\n  const color = geometry.attributes.color;\n\n  for (let i = 0; i < position.count; i += 1) {\n    const x = position.getX(i);\n    const y = position.getY(i);\n    const z = position.getZ(i);\n    const t = Math.min(1, Math.max(0, (y - minY) / range));\n    const ao = 0.62 + 0.38 * Math.pow(t, 0.45);\n    const raw = Math.sin(x * 121.3 + y * 297.1 + z * 77.9) * 43758.5453;\n    const noise = raw - Math.floor(raw);\n    const shade = ao * (0.94 + 0.12 * noise);\n    color.setXYZ(i, color.getX(i) * shade, color.getY(i) * shade, color.getZ(i) * shade);\n  }\n  color.needsUpdate = true;\n  geometry.computeBoundingSphere();\n  return geometry;\n}\n\nfunction buildFence(parts, width, depth) {\n  const halfW = width / 2;\n  const halfD = depth / 2;\n  const spacing = 3.4;\n  const countX = Math.max(2, Math.round(width / spacing));\n  const countZ = Math.max(2, Math.round(depth / spacing));\n\n  for (let i = 0; i <= countX; i += 1) {\n    const x = -halfW + (width * i) / countX;\n    parts.push(part(new THREE.BoxGeometry(0.2, 1.5, 0.2), WOOD_DARK, { position: [x, 0.75, -halfD] }));\n    parts.push(part(new THREE.BoxGeometry(0.2, 1.5, 0.2), WOOD_DARK, { position: [x, 0.75, halfD] }));\n  }\n  for (let i = 1; i < countZ; i += 1) {\n    const z = -halfD + (depth * i) / countZ;\n    parts.push(part(new THREE.BoxGeometry(0.2, 1.5, 0.2), WOOD_DARK, { position: [-halfW, 0.75, z] }));\n    parts.push(part(new THREE.BoxGeometry(0.2, 1.5, 0.2), WOOD_DARK, { position: [halfW, 0.75, z] }));\n  }\n\n  for (const y of [0.52, 1.02]) {\n    parts.push(part(new THREE.BoxGeometry(width, 0.13, 0.08), WOOD, { position: [0, y, -halfD - 0.06] }));\n    parts.push(part(new THREE.BoxGeometry(width, 0.13, 0.08), WOOD, { position: [0, y, halfD + 0.06] }));\n    parts.push(part(new THREE.BoxGeometry(0.08, 0.13, depth), WOOD, { position: [-halfW - 0.06, y, 0] }));\n    parts.push(part(new THREE.BoxGeometry(0.08, 0.13, depth), WOOD, { position: [halfW + 0.06, y, 0] }));\n  }\n}\n\nfunction buildWindow(parts, cx, cy, cz, size, depthOut) {\n  const frameT = 0.2;\n  const half = size / 2;\n  const zf = cz + depthOut;\n  const zs = zf - 0.12;\n\n  parts.push(part(new THREE.BoxGeometry(size, frameT, 0.2), WHITE_TRIM, { position: [cx, cy + half - frameT / 2, zf] }));\n  parts.push(part(new THREE.BoxGeometry(size, frameT, 0.2), WHITE_TRIM, { position: [cx, cy - half + frameT / 2, zf] }));\n  parts.push(part(new THREE.BoxGeometry(frameT, size - frameT * 2, 0.2), WHITE_TRIM, { position: [cx - half + frameT / 2, cy, zf] }));\n  parts.push(part(new THREE.BoxGeometry(frameT, size - frameT * 2, 0.2), WHITE_TRIM, { position: [cx + half - frameT / 2, cy, zf] }));\n\n  parts.push(part(new THREE.BoxGeometry(size - frameT * 2, size - frameT * 2, 0.1), GLASS, { position: [cx, cy, zs] }));\n\n  parts.push(part(new THREE.BoxGeometry(0.09, size - frameT * 2, 0.12), WHITE_TRIM, { position: [cx, cy, zs + 0.05] }));\n  parts.push(part(new THREE.BoxGeometry(size - frameT * 2, 0.09, 0.12), WHITE_TRIM, { position: [cx, cy, zs + 0.05] }));\n}\n\nfunction buildBarn(parts, cx, cz, width, depth, wallHeight) {\n  const halfW = width / 2;\n  const halfD = depth / 2;\n  const wallT = 0.42;\n  const doorW = 5.6;\n  const doorH = 6.2;\n  const roofHeight = 5.2;\n  const sideW = (width - doorW) / 2;\n\n  const plankCount = Math.max(4, Math.round(wallHeight / 0.8));\n  const plankH = wallHeight / plankCount;\n\n  for (let i = 0; i < plankCount; i += 1) {\n    const y = i * plankH + plankH / 2;\n    const color = i % 2 === 0 ? BARN_WALL_A : BARN_WALL_B;\n    const th = plankH * 0.96;\n\n    parts.push(part(new THREE.BoxGeometry(width, th, wallT), color, { position: [cx, y, cz - halfD + wallT / 2] }));\n    parts.push(part(new THREE.BoxGeometry(wallT, th, depth - wallT * 2), color, { position: [cx - halfW + wallT / 2, y, cz] }));\n    parts.push(part(new THREE.BoxGeometry(wallT, th, depth - wallT * 2), color, { position: [cx + halfW - wallT / 2, y, cz] }));\n    parts.push(part(new THREE.BoxGeometry(sideW, th, wallT), color, { position: [cx - halfW + sideW / 2, y, cz + halfD - wallT / 2] }));\n    parts.push(part(new THREE.BoxGeometry(sideW, th, wallT), color, { position: [cx + halfW - sideW / 2, y, cz + halfD - wallT / 2] }));\n    if (y - plankH / 2 > doorH - 0.02) {\n      parts.push(part(new THREE.BoxGeometry(doorW, th, wallT), color, { position: [cx, y, cz + halfD - wallT / 2] }));\n    }\n  }\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      parts.push(part(new THREE.BoxGeometry(0.58, wallHeight, 0.58), WHITE_TRIM, {\n        position: [cx + sx * (halfW - 0.24), wallHeight / 2, cz + sz * (halfD - 0.24)],\n      }));\n    }\n  }\n\n  const corniceY = wallHeight - 0.24;\n  parts.push(part(new THREE.BoxGeometry(width + 0.76, 0.4, 0.56), WHITE_TRIM, { position: [cx, corniceY, cz + halfD + 0.07] }));\n  parts.push(part(new THREE.BoxGeometry(width + 0.76, 0.4, 0.56), WHITE_TRIM, { position: [cx, corniceY, cz - halfD - 0.07] }));\n  parts.push(part(new THREE.BoxGeometry(0.56, 0.4, depth + 0.76), WHITE_TRIM, { position: [cx - halfW - 0.07, corniceY, cz] }));\n  parts.push(part(new THREE.BoxGeometry(0.56, 0.4, depth + 0.76), WHITE_TRIM, { position: [cx + halfW + 0.07, corniceY, cz] }));\n\n  const gableShape = new THREE.Shape();\n  gableShape.moveTo(-halfW, 0);\n  gableShape.lineTo(halfW, 0);\n  gableShape.lineTo(0, roofHeight);\n  gableShape.closePath();\n\n  parts.push(part(new THREE.ExtrudeGeometry(gableShape, { depth: 0.42, bevelEnabled: false }), BARN_WALL_A, {\n    position: [cx, wallHeight, cz + halfD - 0.42],\n  }));\n  parts.push(part(new THREE.ExtrudeGeometry(gableShape, { depth: 0.42, bevelEnabled: false }), BARN_WALL_A, {\n    position: [cx, wallHeight, cz - halfD],\n  }));\n\n  const slope = Math.atan2(roofHeight, halfW);\n  const panelLen = Math.sqrt(halfW * halfW + roofHeight * roofHeight) + 1.0;\n  const roofDepth = depth + 2.0;\n  const segLen = panelLen / 3;\n\n  for (let i = 0; i < 3; i += 1) {\n    const off = (i - 1) * segLen;\n    const color = i % 2 === 0 ? ROOF : ROOF_DARK;\n\n    parts.push(part(new THREE.BoxGeometry(segLen - 0.04, 0.34, roofDepth), color, {\n      position: [cx - halfW / 2 + Math.cos(slope) * off, wallHeight + roofHeight / 2 + Math.sin(slope) * off, cz],\n      rotation: [0, 0, slope],\n    }));\n    parts.push(part(new THREE.BoxGeometry(segLen - 0.04, 0.34, roofDepth), color, {\n      position: [cx + halfW / 2 + Math.cos(-slope) * off, wallHeight + roofHeight / 2 + Math.sin(-slope) * off, cz],\n      rotation: [0, 0, -slope],\n    }));\n  }\n\n  parts.push(part(new THREE.BoxGeometry(0.72, 0.46, roofDepth), ROOF_DARK, { position: [cx, wallHeight + roofHeight + 0.16, cz] }));\n\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(0.5, 0.9, 0.5), WHITE_TRIM, {\n      position: [cx + sx * (halfW - 1.6), wallHeight - 0.9, cz + halfD + 0.24],\n      rotation: [0.6, 0, sx * 0.5],\n    }));\n  }\n\n  const doorZ = cz + halfD + 0.02;\n  parts.push(part(new THREE.BoxGeometry(doorW + 0.45, 0.32, 0.24), WHITE_TRIM, { position: [cx, doorH + 0.16, doorZ + 0.04] }));\n  parts.push(part(new THREE.BoxGeometry(0.32, doorH, 0.24), WHITE_TRIM, { position: [cx - doorW / 2, doorH / 2, doorZ + 0.04] }));\n  parts.push(part(new THREE.BoxGeometry(0.32, doorH, 0.24), WHITE_TRIM, { position: [cx + doorW / 2, doorH / 2, doorZ + 0.04] }));\n\n  parts.push(part(new THREE.BoxGeometry(doorW - 0.6, doorH, 0.16), BARN_DOOR, { position: [cx, doorH / 2, doorZ] }));\n  for (let i = -1; i <= 1; i += 1) {\n    parts.push(part(new THREE.BoxGeometry(0.09, doorH - 0.24, 0.05), 0x4e341f, { position: [cx + i * 1.25, doorH / 2, doorZ + 0.13] }));\n  }\n\n  const crossW = doorW - 1.0;\n  const crossH = doorH - 0.9;\n  const crossLen = Math.sqrt(crossW * crossW + crossH * crossH);\n  const crossAng = Math.atan2(crossH, crossW);\n  parts.push(part(new THREE.BoxGeometry(crossLen, 0.24, 0.07), WHITE_TRIM, { position: [cx, doorH / 2, doorZ + 0.145], rotation: [0, 0, crossAng] }));\n  parts.push(part(new THREE.BoxGeometry(crossLen, 0.24, 0.07), WHITE_TRIM, { position: [cx, doorH / 2, doorZ + 0.145], rotation: [0, 0, -crossAng] }));\n\n  for (const sx of [-1, 1]) {\n    buildWindow(parts, cx + sx * (halfW - 4.3), 4.7, cz + halfD, 2.1, 0.06);\n  }\n\n  buildWindow(parts, cx, wallHeight + 1.7, cz + halfD, 1.5, 0.06);\n\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(0.85, 1.05, 0.16), WHITE_TRIM, {\n      position: [cx + sx * 3.3, wallHeight + 1.35, cz + halfD + 0.06],\n    }));\n    for (let i = 0; i < 3; i += 1) {\n      parts.push(part(new THREE.BoxGeometry(0.72, 0.09, 0.14), 0x8a6f4c, {\n        position: [cx + sx * 3.3, wallHeight + 1.05 + i * 0.3, cz + halfD + 0.12],\n        rotation: [0.35, 0, 0],\n      }));\n    }\n  }\n\n  parts.push(part(new THREE.BoxGeometry(doorW + 1.0, 0.24, 2.3), WHITE_TRIM, {\n    position: [cx, doorH + 1.05, cz + halfD + 1.0],\n    rotation: [-0.16, 0, 0],\n  }));\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(0.18, 1.5, 0.18), WHITE_TRIM, {\n      position: [cx + sx * (doorW / 2 - 0.15), doorH + 0.35, cz + halfD + 1.05],\n      rotation: [-0.55, 0, 0],\n    }));\n  }\n\n  parts.push(part(new THREE.BoxGeometry(doorW + 0.7, 0.26, 1.3), WOOD_DARK, {\n    position: [cx, 0.13, cz + halfD + 0.85],\n  }));\n\n  parts.push(part(new THREE.BoxGeometry(0.16, 3.4, 2.2), BARN_DOOR, {\n    position: [cx - halfW - 0.06, 1.7, cz + 1.6],\n  }));\n  parts.push(part(new THREE.BoxGeometry(0.14, 3.6, 0.26), WHITE_TRIM, {\n    position: [cx - halfW - 0.14, 1.8, cz + 0.45],\n  }));\n  parts.push(part(new THREE.BoxGeometry(0.14, 3.6, 0.26), WHITE_TRIM, {\n    position: [cx - halfW - 0.14, 1.8, cz + 2.75],\n  }));\n}\n\nfunction buildSilo(parts, cx, cz, radius, height) {\n  parts.push(part(new THREE.CylinderGeometry(radius, radius, height, 24), SILO, { position: [cx, height / 2, cz] }));\n  parts.push(part(new THREE.ConeGeometry(radius * 1.14, 3.4, 24), SILO_TOP, { position: [cx, height + 1.7, cz] }));\n  parts.push(part(new THREE.CylinderGeometry(0.35, 0.35, 0.5, 12), METAL, { position: [cx, height + 3.5, cz] }));\n\n  for (let i = 1; i <= 3; i += 1) {\n    parts.push(part(new THREE.CylinderGeometry(radius + 0.06, radius + 0.06, 0.18, 24), SILO_RING, { position: [cx, (height * i) / 4, cz] }));\n  }\n\n  const ladderX = cx - radius - 0.16;\n  for (const dz of [-0.36, 0.36]) {\n    parts.push(part(new THREE.BoxGeometry(0.08, height - 0.8, 0.08), METAL, { position: [ladderX, (height - 0.8) / 2 + 0.4, cz + dz] }));\n  }\n  for (let i = 0; i < 12; i += 1) {\n    parts.push(part(new THREE.BoxGeometry(0.06, 0.06, 0.8), 0x9a9a9a, { position: [ladderX, 0.7 + i * 1.0, cz] }));\n  }\n}\n\nfunction buildTree(parts, x, z, scale) {\n  const s = scale;\n\n  parts.push(part(new THREE.CylinderGeometry(0.15 * s, 0.33 * s, 2.5 * s, 8), TRUNK, { position: [x, 1.25 * s, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.07 * s, 0.13 * s, 1.4 * s, 6), TRUNK, {\n    position: [x + 0.45 * s, 2.5 * s, z - 0.28 * s], rotation: [0.36, 0, -0.6],\n  }));\n  parts.push(part(new THREE.CylinderGeometry(0.07 * s, 0.13 * s, 1.3 * s, 6), TRUNK, {\n    position: [x - 0.4 * s, 2.6 * s, z + 0.32 * s], rotation: [-0.3, 0, 0.55],\n  }));\n\n  const crowns = [\n    [0, 3.8, 0, 1.72, LEAF],\n    [0.98, 3.2, 0.5, 1.15, LEAF_DARK],\n    [-0.92, 3.35, -0.45, 1.1, LEAF_LIGHT],\n    [0.32, 4.65, -0.55, 0.95, LEAF_WARM],\n    [-0.45, 4.35, 0.6, 0.9, LEAF],\n    [0.78, 2.8, -0.85, 0.85, LEAF_DARK],\n    [-0.8, 2.9, 0.78, 0.82, LEAF_DARK],\n    [0.05, 5.15, 0.15, 0.85, LEAF_LIGHT],\n    [1.18, 3.95, -0.3, 0.78, LEAF_LIGHT],\n    [-1.12, 4.05, 0.22, 0.75, LEAF_WARM],\n  ];\n  for (const c of crowns) {\n    parts.push(part(new THREE.IcosahedronGeometry(c[3] * s, 1), c[4], {\n      position: [x + c[0] * s, c[1] * s, z + c[2] * s],\n      scale: [1, 0.92, 1],\n    }));\n  }\n}\n\nfunction buildHayBale(parts, x, z, rotationY) {\n  parts.push(part(new THREE.CylinderGeometry(0.82, 0.82, 1.3, 14), HAY, {\n    position: [x, 0.82, z],\n    rotation: [0, rotationY, Math.PI / 2],\n  }));\n}\n\nfunction buildBarrel(parts, x, z, scale) {\n  const s = scale;\n  parts.push(part(new THREE.CylinderGeometry(0.42 * s, 0.36 * s, 1.0 * s, 14), 0x8a6238, { position: [x, 0.5 * s, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.44 * s, 0.44 * s, 0.09 * s, 14), IRON, { position: [x, 0.24 * s, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.44 * s, 0.44 * s, 0.09 * s, 14), IRON, { position: [x, 0.76 * s, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.37 * s, 0.37 * s, 0.06 * s, 14), 0x5c4630, { position: [x, 1.02 * s, z] }));\n}\n\nfunction buildCrate(parts, x, z, size) {\n  parts.push(part(new THREE.BoxGeometry(size, size * 0.8, size * 0.9), CRATE, { position: [x, size * 0.4, z] }));\n  for (let i = -1; i <= 1; i += 1) {\n    parts.push(part(new THREE.BoxGeometry(size * 1.02, size * 0.08, size * 0.92), WOOD_DARK, {\n      position: [x, size * 0.4 + i * size * 0.25, z],\n    }));\n  }\n}\n\nfunction buildWell(parts, x, z) {\n  parts.push(part(new THREE.CylinderGeometry(1.05, 1.12, 1.15, 18), STONE, { position: [x, 0.57, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.82, 0.82, 0.1, 18), 0x2c3a44, { position: [x, 1.06, z] }));\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(0.14, 2.2, 0.14), WOOD_DARK, { position: [x + sx * 0.95, 1.1, z] }));\n  }\n  parts.push(part(new THREE.BoxGeometry(2.1, 0.14, 0.14), WOOD_DARK, { position: [x, 2.2, z] }));\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(1.25, 0.1, 1.7), ROOF_DARK, {\n      position: [x + sx * 0.56, 2.5, z], rotation: [0, 0, -sx * 0.42],\n    }));\n  }\n  parts.push(part(new THREE.CylinderGeometry(0.19, 0.16, 0.32, 12), WOOD_DARK, { position: [x, 1.6, z] }));\n}\n\nfunction buildScarecrow(parts, x, z) {\n  parts.push(part(new THREE.BoxGeometry(0.16, 2.0, 0.16), WOOD_DARK, { position: [x, 1.0, z] }));\n  parts.push(part(new THREE.BoxGeometry(1.7, 0.13, 0.13), WOOD_DARK, { position: [x, 1.55, z] }));\n  parts.push(part(new THREE.BoxGeometry(0.75, 0.85, 0.4), CLOTH, { position: [x, 1.35, z] }));\n  parts.push(part(new THREE.SphereGeometry(0.26, 12, 10), HAY, { position: [x, 1.98, z] }));\n  parts.push(part(new THREE.ConeGeometry(0.55, 0.34, 12), 0x6b5231, { position: [x, 2.22, z] }));\n  parts.push(part(new THREE.CylinderGeometry(0.56, 0.56, 0.06, 12), 0x6b5231, { position: [x, 2.06, z] }));\n}\n\nfunction buildWaterTrough(parts, x, z, width, depth) {\n  parts.push(part(new THREE.BoxGeometry(width, 0.55, depth), WOOD_DARK, { position: [x, 0.28, z] }));\n  parts.push(part(new THREE.BoxGeometry(width - 0.3, 0.08, depth - 0.3), WATER, { position: [x, 0.5, z] }));\n}\n\nconst LIGHT_UNIFORMS = [\n  'uniform vec3 uSunDir;',\n  'uniform vec3 uSunColor;',\n  'uniform vec3 uSkyColor;',\n  'uniform vec3 uBounce;',\n  'uniform vec3 uFogColor;',\n  'uniform float uFogNear;',\n  'uniform float uFogFar;',\n  'uniform float uFogAmount;',\n].join('\\n');\n\nconst revision = parseInt(THREE.REVISION, 10) || 160;\nconst COLORSPACE_CHUNK = revision >= 152 ? '#include <colorspace_fragment>' : '#include <encodings_fragment>';\n\nconst LIT_VERTEX = [\n  'attribute vec3 color;',\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec4 worldPosition = modelMatrix * vec4(position, 1.0);',\n  '  vWorldPos = worldPosition.xyz;',\n  '  vNormalW = normalize(mat3(modelMatrix) * normal);',\n  '  vColor = color;',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '}',\n].join('\\n');\n\nconst LIT_FRAGMENT = [\n  LIGHT_UNIFORMS,\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec3 N = normalize(vNormalW);',\n  '  vec3 L = normalize(uSunDir);',\n  '  float ndl = max(dot(N, L), 0.0);',\n  '  float fres = pow(1.0 - max(dot(N, normalize(cameraPosition - vWorldPos)), 0.0), 3.0) * 0.18;',\n  '  vec3 ambient = mix(uBounce, uSkyColor, 0.5 + 0.5 * N.y);',\n  '  vec3 col = vColor * (ambient * 0.62 + uSunColor * ndl * 0.75);',\n  '  col += uSkyColor * fres * vColor;',\n  '  float dist = length(cameraPosition - vWorldPos);',\n  '  col = mix(col, uFogColor, clamp(smoothstep(uFogNear, uFogFar, dist) * uFogAmount, 0.0, 1.0));',\n  '  gl_FragColor = vec4(col, 1.0);',\n  '  #include <tonemapping_fragment>',\n  '  ' + COLORSPACE_CHUNK,\n  '}',\n].join('\\n');\n\nfunction syncFog(root, uniforms) {\n  let node = root;\n  while (node.parent && !node.parent.isScene) node = node.parent;\n  const scene = node.parent;\n  const fog = scene && scene.fog ? scene.fog : null;\n  if (!fog) {\n    uniforms.uFogAmount.value = 0;\n    return;\n  }\n  uniforms.uFogColor.value.copy(fog.color);\n  uniforms.uFogAmount.value = 1;\n  if (fog.isFogExp2) {\n    uniforms.uFogNear.value = 12;\n    uniforms.uFogFar.value = Math.max(40, 3.2 / Math.max(fog.density, 0.0005));\n  } else {\n    uniforms.uFogNear.value = fog.near;\n    uniforms.uFogFar.value = fog.far;\n  }\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n  const fenceWidth = Math.max(6, Number(params.fenceWidth) || initParams.fenceWidth);\n  const fenceDepth = Math.max(6, Number(params.fenceDepth) || initParams.fenceDepth);\n  const withBarn = params.barn !== false;\n  const withSilo = params.silo !== false;\n  const treeCount = Math.max(0, Math.min(12, Math.round(Number(params.trees) || 0)));\n  const hayCount = Math.max(0, Math.min(12, Math.round(Number(params.hayBales) || 0)));\n\n  const halfW = fenceWidth / 2;\n  const halfD = fenceDepth / 2;\n  const barnCz = -halfD - 16;\n  const barnFront = barnCz + 6.5;\n\n  const root = new THREE.Group();\n  root.name = '农场设施';\n\n  const uniforms = {\n    uSunDir: { value: new THREE.Vector3(-0.55, 0.72, 0.42).normalize() },\n    uSunColor: { value: new THREE.Color(0xfff2d8).multiplyScalar(1.12) },\n    uSkyColor: { value: new THREE.Color(0xa6c8ea) },\n    uBounce: { value: new THREE.Color(0x3a4726) },\n    uFogColor: { value: new THREE.Color(0xc2d6e8) },\n    uFogNear: { value: 100 },\n    uFogFar: { value: 520 },\n    uFogAmount: { value: 1 },\n  };\n\n  const material = new THREE.ShaderMaterial({\n    uniforms,\n    vertexShader: LIT_VERTEX,\n    fragmentShader: LIT_FRAGMENT,\n  });\n\n  const parts = [];\n  buildFence(parts, fenceWidth, fenceDepth);\n\n  if (withBarn) {\n    buildBarn(parts, 0, barnCz, 20, 13, 8);\n    buildBarrel(parts, 7.4, barnFront + 2.2, 1.0);\n    buildBarrel(parts, 8.8, barnFront + 2.9, 0.86);\n    buildBarrel(parts, 7.9, barnFront + 4.0, 0.72);\n    buildCrate(parts, -8.0, barnFront + 2.0, 1.5);\n    buildCrate(parts, -8.4, barnFront + 3.6, 1.2);\n  }\n  if (withSilo) {\n    buildSilo(parts, halfW - 5, -halfD - 12, 3.1, 13);\n  }\n\n  if (treeCount > 0) {\n    const treeSpots = [\n      [-halfW - 9, -halfD + 4, 1.15],\n      [halfW + 10, halfD - 6, 1.0],\n      [-halfW - 14, halfD - 2, 1.3],\n      [halfW + 16, -halfD + 2, 0.95],\n      [-halfW - 5, -halfD - 20, 1.2],\n      [halfW + 5, halfD + 17, 1.1],\n      [-halfW - 22, -halfD - 6, 1.05],\n      [halfW + 24, halfD + 6, 1.25],\n      [-halfW - 18, halfD + 16, 0.9],\n      [halfW + 20, -halfD - 18, 1.15],\n      [-halfW - 28, halfD - 12, 1.0],\n      [halfW + 29, -halfD + 12, 1.2],\n    ];\n    for (let i = 0; i < treeCount; i += 1) {\n      const spot = treeSpots[i % treeSpots.length];\n      buildTree(parts, spot[0], spot[1], spot[2]);\n    }\n  }\n\n  if (hayCount > 0) {\n    const haySpots = [\n      [-halfW + 5, -halfD + 5],\n      [-halfW + 6.6, -halfD + 5.6],\n      [-halfW + 5.4, -halfD + 6.9],\n      [halfW - 6, halfD - 5],\n      [halfW - 7.5, halfD - 5.6],\n      [halfW - 6.2, halfD - 7.2],\n      [halfW - 9, halfD - 5.2],\n      [-halfW + 9, -halfD + 5.2],\n      [halfW - 5.2, -halfD + 6],\n      [-halfW + 6, halfD - 5.4],\n      [halfW - 12, halfD - 6],\n      [-halfW + 12, -halfD + 6],\n    ];\n    for (let i = 0; i < hayCount; i += 1) {\n      const spot = haySpots[i % haySpots.length];\n      buildHayBale(parts, spot[0], spot[1], i * 0.7);\n    }\n  }\n\n  buildWaterTrough(parts, 0, -halfD + 4, 4.2, 1.2);\n  buildScarecrow(parts, halfW - 8, -halfD + 6);\n  buildWell(parts, -halfW + 8, halfD - 8);\n\n  const geometry = finishGeometry(parts);\n  const mesh = new THREE.Mesh(geometry, material);\n  mesh.name = '农场建筑';\n  mesh.frustumCulled = false;\n  root.add(mesh);\n\n  const shadows = [];\n  const addShadow = (x, z, rx, rz) => {\n    const disc = new THREE.CircleGeometry(1, 20);\n    disc.rotateX(-Math.PI / 2);\n    disc.scale(rx, 1, rz);\n    disc.translate(x, 0.03, z);\n    shadows.push(disc.toNonIndexed());\n  };\n\n  addShadow(0, -halfD + 4.5, 2.4, 1.0);\n  addShadow(halfW - 8, -halfD + 6, 1.1, 1.1);\n  addShadow(-halfW + 8, halfD - 8, 1.5, 1.5);\n  if (withBarn) {\n    addShadow(8.0, barnFront + 3.0, 1.3, 1.6);\n    addShadow(-8.2, barnFront + 2.8, 1.2, 1.4);\n    addShadow(0, barnCz, 12, 8.6);\n  }\n  if (withSilo) addShadow(halfW - 5, -halfD - 12, 3.7, 3.7);\n\n  const shadowGeometry = mergeGeometries(shadows);\n  const shadowMesh = new THREE.Mesh(\n    shadowGeometry,\n    new THREE.MeshBasicMaterial({ color: 0x0d1a08, transparent: true, opacity: 0.3, depthWrite: false })\n  );\n  shadowMesh.position.y = 0.02;\n  shadowMesh.renderOrder = 1;\n  shadowMesh.frustumCulled = false;\n  root.add(shadowMesh);\n\n  root.userData._uniforms = uniforms;\n  root.userData.fenceWidth = fenceWidth;\n  root.userData.fenceDepth = fenceDepth;\n  root.userData.barn = withBarn;\n  root.userData.silo = withSilo;\n  root.userData.trees = treeCount;\n  root.userData.hayBales = hayCount;\n\n  syncFog(root, uniforms);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const source = storage || {};\n  if (source.fenceWidth !== undefined) root.userData.fenceWidth = source.fenceWidth;\n}\n\nfunction getStorage(root) {\n  const data = root.userData;\n  return {\n    fenceWidth: data.fenceWidth,\n    fenceDepth: data.fenceDepth,\n    barn: data.barn,\n    silo: data.silo,\n    trees: data.trees,\n    hayBales: data.hayBales,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const uniforms = root.userData._uniforms;\n  if (uniforms) syncFog(root, uniforms);\n}\n\nexport default {\n  id: 'farmBuildings',\n  name: '农场设施',\n  description: '原木谷仓 + 镀锌筒仓 + 石砌水井 + 谷仓门口木桶木箱 + 蓬松树木干草堆',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "farmAnimals",
+      "type": "component",
+      "code": "import * as THREE from 'three';\nimport * as BufferGeometryUtils from 'three/addons/utils/BufferGeometryUtils.js';\n\nconst mergeGeometries = BufferGeometryUtils.mergeGeometries || BufferGeometryUtils.mergeBufferGeometries;\n\nconst initParams = {\n  cows: 4,\n  sheep: 8,\n  chickens: 12,\n  pigs: 3,\n  horses: 2,\n  areaWidth: 36,\n  areaDepth: 24,\n  animated: true,\n};\n\nconst meta = {\n  init: [\n    { key: 'cows', type: 'number', label: '奶牛', min: 0, max: 30, step: 1 },\n    { key: 'sheep', type: 'number', label: '绵羊', min: 0, max: 40, step: 1 },\n    { key: 'chickens', type: 'number', label: '鸡', min: 0, max: 60, step: 1 },\n    { key: 'pigs', type: 'number', label: '猪', min: 0, max: 30, step: 1 },\n    { key: 'horses', type: 'number', label: '马', min: 0, max: 20, step: 1 },\n    { key: 'areaWidth', type: 'number', label: '活动宽度', min: 4, max: 120, step: 1 },\n    { key: 'areaDepth', type: 'number', label: '活动深度', min: 4, max: 120, step: 1 },\n    { key: 'animated', type: 'boolean', label: '动物动画' },\n  ],\n  props: [\n    { key: 'userData.moveSpeed', type: 'number', label: '活动速度', min: 0, max: 3, step: 0.01 },\n    { key: 'userData.grazing', type: 'number', label: '低头吃草', min: 0, max: 1, step: 0.01 },\n  ],\n};\n\nfunction colorize(geometry, color) {\n  const c = new THREE.Color(color);\n  const count = geometry.attributes.position.count;\n  const array = new Float32Array(count * 3);\n  for (let i = 0; i < count; i += 1) {\n    array[i * 3] = c.r;\n    array[i * 3 + 1] = c.g;\n    array[i * 3 + 2] = c.b;\n  }\n  geometry.setAttribute('color', new THREE.BufferAttribute(array, 3));\n  return geometry;\n}\n\nfunction part(geometry, color, options) {\n  const opts = options || {};\n  const position = opts.position || [0, 0, 0];\n  const rotation = opts.rotation || [0, 0, 0];\n  const scale = opts.scale || [1, 1, 1];\n\n  const geo = geometry.index ? geometry.toNonIndexed() : geometry;\n  geo.deleteAttribute('uv');\n  if (geo.attributes.uv1) geo.deleteAttribute('uv1');\n\n  const quat = new THREE.Quaternion().setFromEuler(new THREE.Euler(rotation[0], rotation[1], rotation[2]));\n  const matrix = new THREE.Matrix4().compose(\n    new THREE.Vector3(position[0], position[1], position[2]),\n    quat,\n    new THREE.Vector3(scale[0], scale[1], scale[2])\n  );\n  geo.applyMatrix4(matrix);\n  return colorize(geo, color);\n}\n\nfunction finishGeometry(parts) {\n  const geometry = mergeGeometries(parts);\n  geometry.computeBoundingBox();\n  const box = geometry.boundingBox;\n  const minY = box.min.y;\n  const range = Math.max(0.0001, box.max.y - minY);\n  const position = geometry.attributes.position;\n  const color = geometry.attributes.color;\n\n  for (let i = 0; i < position.count; i += 1) {\n    const x = position.getX(i);\n    const y = position.getY(i);\n    const z = position.getZ(i);\n    const t = Math.min(1, Math.max(0, (y - minY) / range));\n    const ao = 0.56 + 0.44 * Math.pow(t, 0.5);\n    const raw = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453;\n    const noise = raw - Math.floor(raw);\n    const shade = ao * (0.95 + 0.1 * noise);\n    color.setXYZ(i, color.getX(i) * shade, color.getY(i) * shade, color.getZ(i) * shade);\n  }\n  color.needsUpdate = true;\n  geometry.computeBoundingSphere();\n  return geometry;\n}\n\nfunction buildCow() {\n  const parts = [];\n  const hide = 0xf8f4ea;\n  const spot = 0x2a2622;\n  const muzzle = 0xdcb2a6;\n  const hoof = 0x3b332c;\n  const horn = 0xe4d8b8;\n  const dark = 0x141110;\n\n  parts.push(part(new THREE.CapsuleGeometry(0.44, 1.0, 6, 18), hide, {\n    position: [0, 1.18, -0.02], rotation: [Math.PI / 2, 0, 0], scale: [1, 1, 0.9],\n  }));\n  parts.push(part(new THREE.SphereGeometry(0.42, 15, 13), hide, { position: [0, 1.32, 0.4], scale: [1, 0.96, 1] }));\n  parts.push(part(new THREE.SphereGeometry(0.4, 15, 13), hide, { position: [0, 1.24, -0.62], scale: [1, 0.98, 1] }));\n\n  parts.push(part(new THREE.CapsuleGeometry(0.25, 0.3, 6, 14), hide, {\n    position: [0, 1.44, 0.78], rotation: [Math.PI / 2 + 0.42, 0, 0],\n  }));\n  parts.push(part(new THREE.CapsuleGeometry(0.23, 0.26, 6, 15), hide, {\n    position: [0, 1.54, 1.1], rotation: [Math.PI / 2, 0, 0], scale: [1, 1, 0.92],\n  }));\n  parts.push(part(new THREE.SphereGeometry(0.17, 13, 11), muzzle, { position: [0, 1.42, 1.34], scale: [1.05, 0.85, 0.95] }));\n  parts.push(part(new THREE.SphereGeometry(0.026, 8, 6), 0x8a5f58, { position: [-0.07, 1.42, 1.46] }));\n  parts.push(part(new THREE.SphereGeometry(0.026, 8, 6), 0x8a5f58, { position: [0.07, 1.42, 1.46] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.045, 10, 8), dark, { position: [-0.16, 1.62, 1.2] }));\n  parts.push(part(new THREE.SphereGeometry(0.045, 10, 8), dark, { position: [0.16, 1.62, 1.2] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.13, 11, 9), hide, { position: [-0.3, 1.64, 1.02], rotation: [0, 0.45, 0.5], scale: [1, 0.4, 0.72] }));\n  parts.push(part(new THREE.SphereGeometry(0.13, 11, 9), hide, { position: [0.3, 1.64, 1.02], rotation: [0, -0.45, -0.5], scale: [1, 0.4, 0.72] }));\n\n  parts.push(part(new THREE.ConeGeometry(0.055, 0.24, 8), horn, { position: [-0.16, 1.76, 1.04], rotation: [-0.2, 0, 0.5] }));\n  parts.push(part(new THREE.ConeGeometry(0.055, 0.24, 8), horn, { position: [0.16, 1.76, 1.04], rotation: [-0.2, 0, -0.5] }));\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      parts.push(part(new THREE.CapsuleGeometry(0.12, 0.42, 5, 12), hide, { position: [sx * 0.3, 0.72, sz * 0.6] }));\n      parts.push(part(new THREE.CapsuleGeometry(0.085, 0.36, 5, 11), hide, { position: [sx * 0.3, 0.34, sz * 0.6] }));\n      parts.push(part(new THREE.CylinderGeometry(0.105, 0.115, 0.16, 10), hoof, { position: [sx * 0.3, 0.08, sz * 0.6] }));\n    }\n  }\n\n  const spots = [\n    [0.34, 1.3, 0.34, 0.24, 1.0, 1.1],\n    [-0.34, 1.16, -0.3, 0.22, 0.9, 1.15],\n    [0.3, 1.08, -0.58, 0.18, 0.85, 1.0],\n    [-0.31, 1.4, 0.6, 0.16, 0.9, 0.95],\n    [0.3, 1.42, -0.06, 0.14, 0.9, 0.9],\n  ];\n  for (const s of spots) {\n    parts.push(part(new THREE.SphereGeometry(s[3], 12, 10), spot, {\n      position: [s[0], s[1], s[2]], scale: [0.5, s[4], s[5]],\n    }));\n  }\n\n  parts.push(part(new THREE.SphereGeometry(0.15, 12, 10), muzzle, { position: [0, 0.86, -0.45], scale: [1, 0.85, 1] }));\n  parts.push(part(new THREE.CapsuleGeometry(0.035, 0.55, 4, 8), hide, { position: [0, 1.0, -0.92], rotation: [0.35, 0, 0] }));\n  parts.push(part(new THREE.SphereGeometry(0.075, 10, 8), spot, { position: [0, 0.72, -1.06] }));\n\n  return finishGeometry(parts);\n}\n\nfunction buildSheep() {\n  const parts = [];\n  const wool = 0xfbf8f1;\n  const dark = 0x4c4740;\n  const nose = 0x2b2723;\n  const darkEye = 0x100e0c;\n\n  parts.push(part(new THREE.SphereGeometry(0.5, 16, 14), wool, { position: [0, 0.86, -0.02], scale: [0.95, 0.92, 1.28] }));\n  const clumps = [\n    [0.28, 1.0, 0.26, 0.26], [-0.28, 1.0, 0.26, 0.26],\n    [0.31, 0.82, -0.34, 0.26], [-0.31, 0.82, -0.34, 0.26],\n    [0, 1.08, 0.1, 0.3], [0, 0.7, 0.44, 0.24],\n    [0, 0.98, -0.56, 0.26], [0.23, 0.68, 0.06, 0.24],\n    [-0.23, 0.68, 0.06, 0.24], [0.16, 1.06, -0.1, 0.22],\n  ];\n  for (const c of clumps) {\n    parts.push(part(new THREE.SphereGeometry(c[3], 12, 10), wool, { position: [c[0], c[1], c[2]] }));\n  }\n\n  parts.push(part(new THREE.SphereGeometry(0.19, 14, 12), dark, { position: [0, 0.92, 0.64], scale: [0.95, 1, 1.15] }));\n  parts.push(part(new THREE.SphereGeometry(0.1, 11, 9), nose, { position: [0, 0.86, 0.8], scale: [1, 0.85, 1] }));\n  parts.push(part(new THREE.SphereGeometry(0.03, 8, 6), darkEye, { position: [-0.09, 0.97, 0.74] }));\n  parts.push(part(new THREE.SphereGeometry(0.03, 8, 6), darkEye, { position: [0.09, 0.97, 0.74] }));\n  parts.push(part(new THREE.SphereGeometry(0.11, 11, 9), dark, { position: [-0.21, 0.98, 0.6], rotation: [0, 0, 0.6], scale: [1, 0.35, 0.6] }));\n  parts.push(part(new THREE.SphereGeometry(0.11, 11, 9), dark, { position: [0.21, 0.98, 0.6], rotation: [0, 0, -0.6], scale: [1, 0.35, 0.6] }));\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      parts.push(part(new THREE.CapsuleGeometry(0.055, 0.34, 4, 10), dark, { position: [sx * 0.17, 0.25, sz * 0.3] }));\n      parts.push(part(new THREE.CylinderGeometry(0.062, 0.068, 0.07, 9), nose, { position: [sx * 0.17, 0.04, sz * 0.3] }));\n    }\n  }\n  parts.push(part(new THREE.SphereGeometry(0.09, 10, 8), wool, { position: [0, 0.82, -0.64] }));\n\n  return finishGeometry(parts);\n}\n\nfunction buildChicken() {\n  const parts = [];\n  const feather = 0xf6f1e4;\n  const comb = 0xd63b2c;\n  const beak = 0xe8b93f;\n  const leg = 0xddb04a;\n  const darkEye = 0x141210;\n\n  parts.push(part(new THREE.SphereGeometry(0.19, 15, 13), feather, { position: [0, 0.31, 0], scale: [1, 1.05, 1.25] }));\n  parts.push(part(new THREE.SphereGeometry(0.13, 12, 11), feather, { position: [0, 0.36, -0.14], scale: [1, 1, 1.2] }));\n  parts.push(part(new THREE.CapsuleGeometry(0.07, 0.1, 4, 10), feather, { position: [0, 0.46, 0.1], rotation: [0.4, 0, 0] }));\n  parts.push(part(new THREE.SphereGeometry(0.095, 13, 11), feather, { position: [0, 0.55, 0.16] }));\n\n  parts.push(part(new THREE.ConeGeometry(0.05, 0.1, 6), comb, { position: [0, 0.65, 0.17] }));\n  parts.push(part(new THREE.ConeGeometry(0.035, 0.07, 6), comb, { position: [0, 0.63, 0.23] }));\n  parts.push(part(new THREE.SphereGeometry(0.035, 8, 7), comb, { position: [0, 0.48, 0.22] }));\n  parts.push(part(new THREE.ConeGeometry(0.032, 0.1, 6), beak, { position: [0, 0.545, 0.27], rotation: [Math.PI / 2, 0, 0] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.022, 8, 7), darkEye, { position: [-0.06, 0.58, 0.22] }));\n  parts.push(part(new THREE.SphereGeometry(0.022, 8, 7), darkEye, { position: [0.06, 0.58, 0.22] }));\n\n  parts.push(part(new THREE.ConeGeometry(0.09, 0.26, 6), 0xe4dfd0, { position: [0, 0.4, -0.28], rotation: [-1.0, 0, 0] }));\n  parts.push(part(new THREE.ConeGeometry(0.06, 0.2, 6), 0xd6d1be, { position: [-0.06, 0.36, -0.3], rotation: [-1.15, 0, 0.25] }));\n  parts.push(part(new THREE.ConeGeometry(0.06, 0.2, 6), 0xd6d1be, { position: [0.06, 0.36, -0.3], rotation: [-1.15, 0, -0.25] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.11, 11, 9), 0xebe6d6, { position: [-0.16, 0.33, 0], rotation: [0, 0, 0.3], scale: [0.5, 0.9, 1.1] }));\n  parts.push(part(new THREE.SphereGeometry(0.11, 11, 9), 0xebe6d6, { position: [0.16, 0.33, 0], rotation: [0, 0, -0.3], scale: [0.5, 0.9, 1.1] }));\n\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.CapsuleGeometry(0.022, 0.12, 4, 8), leg, { position: [sx * 0.07, 0.1, 0.02] }));\n    parts.push(part(new THREE.BoxGeometry(0.09, 0.02, 0.1), leg, { position: [sx * 0.07, 0.015, 0.06] }));\n  }\n\n  return finishGeometry(parts);\n}\n\nfunction buildPig() {\n  const parts = [];\n  const skin = 0xeaa8a0;\n  const darker = 0xd28a82;\n  const snout = 0xc97c74;\n  const hoof = 0x6a5148;\n  const darkEye = 0x1a1512;\n\n  parts.push(part(new THREE.CapsuleGeometry(0.4, 0.5, 7, 17), skin, {\n    position: [0, 0.6, -0.02], rotation: [Math.PI / 2, 0, 0], scale: [1, 1, 0.92],\n  }));\n  parts.push(part(new THREE.SphereGeometry(0.34, 15, 13), skin, { position: [0, 0.62, 0.52], scale: [1, 0.95, 1.05] }));\n\n  parts.push(part(new THREE.CylinderGeometry(0.12, 0.13, 0.1, 15), snout, { position: [0, 0.58, 0.86], rotation: [Math.PI / 2, 0, 0] }));\n  parts.push(part(new THREE.SphereGeometry(0.02, 8, 6), 0x9c5d56, { position: [-0.045, 0.58, 0.9] }));\n  parts.push(part(new THREE.SphereGeometry(0.02, 8, 6), 0x9c5d56, { position: [0.045, 0.58, 0.9] }));\n  parts.push(part(new THREE.SphereGeometry(0.035, 9, 7), darkEye, { position: [-0.15, 0.74, 0.72] }));\n  parts.push(part(new THREE.SphereGeometry(0.035, 9, 7), darkEye, { position: [0.15, 0.74, 0.72] }));\n\n  parts.push(part(new THREE.ConeGeometry(0.12, 0.2, 5), darker, { position: [-0.19, 0.86, 0.56], rotation: [0.5, 0, 0.5] }));\n  parts.push(part(new THREE.ConeGeometry(0.12, 0.2, 5), darker, { position: [0.19, 0.86, 0.56], rotation: [0.5, 0, -0.5] }));\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      parts.push(part(new THREE.CapsuleGeometry(0.09, 0.22, 4, 10), skin, { position: [sx * 0.22, 0.26, sz * 0.34] }));\n      parts.push(part(new THREE.CylinderGeometry(0.095, 0.1, 0.09, 10), hoof, { position: [sx * 0.22, 0.045, sz * 0.34] }));\n    }\n  }\n  parts.push(part(new THREE.TorusGeometry(0.07, 0.022, 7, 14), darker, { position: [0, 0.72, -0.76], rotation: [0, Math.PI / 2, 0] }));\n\n  return finishGeometry(parts);\n}\n\nfunction buildHorse() {\n  const parts = [];\n  const coat = 0x8a5a33;\n  const mane = 0x3f2814;\n  const hoof = 0x33271c;\n  const muzzle = 0x9c6f47;\n  const darkEye = 0x151110;\n\n  parts.push(part(new THREE.CapsuleGeometry(0.4, 0.85, 7, 18), coat, {\n    position: [0, 1.34, -0.02], rotation: [Math.PI / 2, 0, 0], scale: [1, 1, 0.9],\n  }));\n  parts.push(part(new THREE.SphereGeometry(0.38, 15, 13), coat, { position: [0, 1.38, 0.48], scale: [1, 1, 0.95] }));\n  parts.push(part(new THREE.SphereGeometry(0.36, 15, 13), coat, { position: [0, 1.36, -0.6], scale: [1, 1, 1] }));\n\n  parts.push(part(new THREE.CapsuleGeometry(0.22, 0.6, 6, 14), coat, { position: [0, 1.86, 0.78], rotation: [0.55, 0, 0], scale: [0.85, 1, 1] }));\n  parts.push(part(new THREE.CapsuleGeometry(0.16, 0.34, 6, 14), coat, { position: [0, 2.24, 1.16], rotation: [Math.PI / 2 - 0.35, 0, 0], scale: [0.9, 1, 1] }));\n  parts.push(part(new THREE.SphereGeometry(0.13, 12, 10), muzzle, { position: [0, 2.06, 1.44], scale: [0.95, 0.9, 0.9] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.045, 10, 8), darkEye, { position: [-0.14, 2.28, 1.2] }));\n  parts.push(part(new THREE.SphereGeometry(0.045, 10, 8), darkEye, { position: [0.14, 2.28, 1.2] }));\n  parts.push(part(new THREE.ConeGeometry(0.05, 0.16, 6), coat, { position: [-0.11, 2.4, 1.0], rotation: [-0.2, 0, 0.25] }));\n  parts.push(part(new THREE.ConeGeometry(0.05, 0.16, 6), coat, { position: [0.11, 2.4, 1.0], rotation: [-0.2, 0, -0.25] }));\n\n  for (let i = 0; i < 5; i += 1) {\n    const t = i / 4;\n    parts.push(part(new THREE.BoxGeometry(0.09, 0.22, 0.17), mane, {\n      position: [0, 1.62 + t * 0.62, 1.06 - t * 0.44], rotation: [0.55, 0, 0],\n    }));\n  }\n\n  for (const sx of [-1, 1]) {\n    for (const sz of [-1, 1]) {\n      parts.push(part(new THREE.CapsuleGeometry(0.1, 0.5, 4, 12), coat, { position: [sx * 0.26, 0.95, sz * 0.6] }));\n      parts.push(part(new THREE.CapsuleGeometry(0.07, 0.5, 4, 10), coat, { position: [sx * 0.26, 0.45, sz * 0.6] }));\n      parts.push(part(new THREE.CylinderGeometry(0.085, 0.1, 0.14, 10), hoof, { position: [sx * 0.26, 0.07, sz * 0.6] }));\n    }\n  }\n  parts.push(part(new THREE.CapsuleGeometry(0.07, 0.6, 4, 10), mane, { position: [0, 1.28, -0.95], rotation: [0.5, 0, 0] }));\n\n  return finishGeometry(parts);\n}\n\nconst LIGHT_UNIFORMS = [\n  'uniform vec3 uSunDir;',\n  'uniform vec3 uSunColor;',\n  'uniform vec3 uSkyColor;',\n  'uniform vec3 uBounce;',\n  'uniform vec3 uFogColor;',\n  'uniform float uFogNear;',\n  'uniform float uFogFar;',\n  'uniform float uFogAmount;',\n].join('\\n');\n\nconst revision = parseInt(THREE.REVISION, 10) || 160;\nconst COLORSPACE_CHUNK = revision >= 152 ? '#include <colorspace_fragment>' : '#include <encodings_fragment>';\n\nconst LIT_VERTEX = [\n  'attribute vec3 color;',\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec4 worldPosition = modelMatrix * vec4(position, 1.0);',\n  '  vWorldPos = worldPosition.xyz;',\n  '  vNormalW = normalize(mat3(modelMatrix) * normal);',\n  '  vColor = color;',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '}',\n].join('\\n');\n\nconst LIT_FRAGMENT = [\n  LIGHT_UNIFORMS,\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec3 N = normalize(vNormalW);',\n  '  vec3 L = normalize(uSunDir);',\n  '  float ndl = max(dot(N, L), 0.0);',\n  '  float fres = pow(1.0 - max(dot(N, normalize(cameraPosition - vWorldPos)), 0.0), 3.0) * 0.25;',\n  '  vec3 ambient = mix(uBounce, uSkyColor, 0.5 + 0.5 * N.y);',\n  '  vec3 col = vColor * (ambient * 0.62 + uSunColor * ndl * 0.75);',\n  '  col += uSkyColor * fres * vColor;',\n  '  float dist = length(cameraPosition - vWorldPos);',\n  '  col = mix(col, uFogColor, clamp(smoothstep(uFogNear, uFogFar, dist) * uFogAmount, 0.0, 1.0));',\n  '  gl_FragColor = vec4(col, 1.0);',\n  '  #include <tonemapping_fragment>',\n  '  ' + COLORSPACE_CHUNK,\n  '}',\n].join('\\n');\n\nfunction syncFog(root, uniforms) {\n  let node = root;\n  while (node.parent && !node.parent.isScene) node = node.parent;\n  const scene = node.parent;\n  const fog = scene && scene.fog ? scene.fog : null;\n  if (!fog) {\n    uniforms.uFogAmount.value = 0;\n    return;\n  }\n  uniforms.uFogColor.value.copy(fog.color);\n  uniforms.uFogAmount.value = 1;\n  if (fog.isFogExp2) {\n    uniforms.uFogNear.value = 12;\n    uniforms.uFogFar.value = Math.max(40, 3.2 / Math.max(fog.density, 0.0005));\n  } else {\n    uniforms.uFogNear.value = fog.near;\n    uniforms.uFogFar.value = fog.far;\n  }\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n\n  const areaWidth = Math.max(4, Number(params.areaWidth) || initParams.areaWidth);\n  const areaDepth = Math.max(4, Number(params.areaDepth) || initParams.areaDepth);\n\n  const root = new THREE.Group();\n  root.name = '农场动物';\n\n  const uniforms = {\n    uSunDir: { value: new THREE.Vector3(-0.55, 0.72, 0.42).normalize() },\n    uSunColor: { value: new THREE.Color(0xfff2d8).multiplyScalar(1.12) },\n    uSkyColor: { value: new THREE.Color(0xa6c8ea) },\n    uBounce: { value: new THREE.Color(0x3a4726) },\n    uFogColor: { value: new THREE.Color(0xc2d6e8) },\n    uFogNear: { value: 100 },\n    uFogFar: { value: 520 },\n    uFogAmount: { value: 1 },\n  };\n\n  const material = new THREE.ShaderMaterial({\n    uniforms,\n    vertexShader: LIT_VERTEX,\n    fragmentShader: LIT_FRAGMENT,\n  });\n\n  const shadowGeometry = new THREE.CircleGeometry(1, 16);\n  shadowGeometry.rotateX(-Math.PI / 2);\n  const shadowMaterial = new THREE.MeshBasicMaterial({\n    color: 0x101d0a,\n    transparent: true,\n    opacity: 0.34,\n    depthWrite: false,\n  });\n\n  const templates = {\n    cow: { geometry: buildCow(), pivotY: 1.15, gap: 2.6, sx: 1.05, sz: 1.6 },\n    sheep: { geometry: buildSheep(), pivotY: 0.7, gap: 1.7, sx: 0.68, sz: 0.95 },\n    chicken: { geometry: buildChicken(), pivotY: 0.35, gap: 0.9, sx: 0.24, sz: 0.3 },\n    pig: { geometry: buildPig(), pivotY: 0.45, gap: 1.7, sx: 0.55, sz: 0.85 },\n    horse: { geometry: buildHorse(), pivotY: 1.35, gap: 2.8, sx: 0.95, sz: 1.55 },\n  };\n\n  const animals = [];\n  const placed = [];\n\n  const spawn = (type, count) => {\n    const template = templates[type];\n    const total = Math.max(0, Math.round(Number(count) || 0));\n    for (let i = 0; i < total; i += 1) {\n      let x = 0;\n      let z = 0;\n      for (let attempt = 0; attempt < 40; attempt += 1) {\n        x = (Math.random() - 0.5) * areaWidth * 0.88;\n        z = (Math.random() - 0.5) * areaDepth * 0.88;\n        let ok = true;\n        for (const p of placed) {\n          if ((p.x - x) * (p.x - x) + (p.z - z) * (p.z - z) < template.gap * template.gap) {\n            ok = false;\n            break;\n          }\n        }\n        if (ok) break;\n      }\n      placed.push({ x, z });\n\n      const group = new THREE.Group();\n      group.position.set(x, 0, z);\n      group.rotation.y = Math.random() * Math.PI * 2;\n\n      const shadow = new THREE.Mesh(shadowGeometry, shadowMaterial);\n      shadow.scale.set(template.sx, 1, template.sz);\n      shadow.position.y = 0.035;\n      shadow.renderOrder = 1;\n      group.add(shadow);\n\n      const pivot = new THREE.Group();\n      pivot.position.y = template.pivotY;\n\n      const mesh = new THREE.Mesh(template.geometry, material);\n      mesh.position.y = -template.pivotY;\n      mesh.frustumCulled = false;\n\n      pivot.add(mesh);\n      group.add(pivot);\n      root.add(group);\n\n      animals.push({\n        group,\n        pivot,\n        mesh,\n        pivotY: template.pivotY,\n        baseX: x,\n        baseZ: z,\n        phase: Math.random() * Math.PI * 2,\n        radius: 1.1 + Math.random() * 2.6,\n        speed: 0.05 + Math.random() * 0.09,\n        bob: 0.02 + Math.random() * 0.03,\n      });\n    }\n  };\n\n  spawn('cow', params.cows);\n  spawn('sheep', params.sheep);\n  spawn('chicken', params.chickens);\n  spawn('pig', params.pigs);\n  spawn('horse', params.horses);\n\n  const data = root.userData;\n  data._animals = animals;\n  data._uniforms = uniforms;\n  data.animated = params.animated !== false;\n  data.cows = Math.round(Number(params.cows) || 0);\n  data.sheep = Math.round(Number(params.sheep) || 0);\n  data.chickens = Math.round(Number(params.chickens) || 0);\n  data.pigs = Math.round(Number(params.pigs) || 0);\n  data.horses = Math.round(Number(params.horses) || 0);\n  data.areaWidth = areaWidth;\n  data.areaDepth = areaDepth;\n\n  let moveSpeed = 1;\n  Object.defineProperty(data, 'moveSpeed', {\n    enumerable: true,\n    configurable: true,\n    get() { return moveSpeed; },\n    set(value) {\n      const num = Number(value);\n      if (Number.isFinite(num)) moveSpeed = num;\n    },\n  });\n\n  let grazing = 0.6;\n  Object.defineProperty(data, 'grazing', {\n    enumerable: true,\n    configurable: true,\n    get() { return grazing; },\n    set(value) {\n      const num = Number(value);\n      if (Number.isFinite(num)) grazing = num;\n    },\n  });\n\n  syncFog(root, uniforms);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const source = storage || {};\n  if (source.moveSpeed !== undefined) root.userData.moveSpeed = source.moveSpeed;\n  if (source.grazing !== undefined) root.userData.grazing = source.grazing;\n}\n\nfunction getStorage(root) {\n  const data = root.userData;\n  return {\n    cows: data.cows,\n    sheep: data.sheep,\n    chickens: data.chickens,\n    pigs: data.pigs,\n    horses: data.horses,\n    areaWidth: data.areaWidth,\n    areaDepth: data.areaDepth,\n    animated: data.animated,\n    moveSpeed: data.moveSpeed,\n    grazing: data.grazing,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  if (data._uniforms) syncFog(root, data._uniforms);\n\n  const animals = data._animals;\n  if (!animals || !animals.length || !data.animated) return;\n\n  const moveSpeed = Number(data.moveSpeed);\n  const grazeAmount = Number(data.grazing);\n  const scale = Number.isFinite(moveSpeed) ? moveSpeed : 1;\n  const graze = Number.isFinite(grazeAmount) ? grazeAmount : 0.6;\n  const t = elapsed * scale;\n  const dt = Math.min(delta, 0.1);\n\n  for (let i = 0; i < animals.length; i += 1) {\n    const a = animals[i];\n    const angle = t * a.speed + a.phase;\n    const x = a.baseX + Math.cos(angle) * a.radius;\n    const z = a.baseZ + Math.sin(angle * 0.8 + a.phase * 0.7) * a.radius * 0.72;\n    const dx = x - a.group.position.x;\n    const dz = z - a.group.position.z;\n    a.group.position.x = x;\n    a.group.position.z = z;\n\n    if (Math.abs(dx) + Math.abs(dz) > 0.0004) {\n      let diff = Math.atan2(dx, dz) - a.group.rotation.y;\n      while (diff > Math.PI) diff -= Math.PI * 2;\n      while (diff < -Math.PI) diff += Math.PI * 2;\n      a.group.rotation.y += diff * Math.min(1, dt * 3);\n    }\n\n    const stride = Math.sin(t * 4.5 + a.phase * 3);\n    a.mesh.position.y = -a.pivotY + Math.abs(stride) * a.bob;\n\n    const grazeWave = Math.sin(t * 1.4 + a.phase * 2.3);\n    const target = grazeWave > 0.35 ? 0.2 * graze : 0;\n    a.pivot.rotation.x += (target - a.pivot.rotation.x) * Math.min(1, dt * 2.5);\n  }\n}\n\nexport default {\n  id: 'farmAnimals',\n  name: '农场动物',\n  description: '奶牛、绵羊、小鸡、猪与马（圆润精细建模 + 顶点环境光遮蔽），会漫步、转身与低头吃草',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "farmOwner",
+      "type": "component",
+      "code": "import * as THREE from 'three';\nimport * as BufferGeometryUtils from 'three/addons/utils/BufferGeometryUtils.js';\n\nconst mergeGeometries = BufferGeometryUtils.mergeGeometries || BufferGeometryUtils.mergeBufferGeometries;\n\nconst initParams = {\n  waving: true,\n  bodyScale: 1,\n};\n\nconst meta = {\n  init: [\n    { key: 'waving', type: 'boolean', label: '挥手欢迎' },\n    { key: 'bodyScale', type: 'number', label: '身高比例', min: 0.5, max: 2, step: 0.01 },\n  ],\n  props: [\n    { key: 'userData.waveSpeed', type: 'number', label: '挥手速度', min: 0, max: 6, step: 0.01 },\n  ],\n};\n\nfunction colorize(geometry, color) {\n  const c = new THREE.Color(color);\n  const count = geometry.attributes.position.count;\n  const array = new Float32Array(count * 3);\n  for (let i = 0; i < count; i += 1) {\n    array[i * 3] = c.r;\n    array[i * 3 + 1] = c.g;\n    array[i * 3 + 2] = c.b;\n  }\n  geometry.setAttribute('color', new THREE.BufferAttribute(array, 3));\n  return geometry;\n}\n\nfunction part(geometry, color, options) {\n  const opts = options || {};\n  const position = opts.position || [0, 0, 0];\n  const rotation = opts.rotation || [0, 0, 0];\n  const scale = opts.scale || [1, 1, 1];\n\n  const geo = geometry.index ? geometry.toNonIndexed() : geometry;\n  geo.deleteAttribute('uv');\n  if (geo.attributes.uv1) geo.deleteAttribute('uv1');\n\n  const quat = new THREE.Quaternion().setFromEuler(new THREE.Euler(rotation[0], rotation[1], rotation[2]));\n  const matrix = new THREE.Matrix4().compose(\n    new THREE.Vector3(position[0], position[1], position[2]),\n    quat,\n    new THREE.Vector3(scale[0], scale[1], scale[2])\n  );\n  geo.applyMatrix4(matrix);\n  return colorize(geo, color);\n}\n\nfunction finishGeometry(parts) {\n  const geometry = mergeGeometries(parts);\n  geometry.computeBoundingBox();\n  const box = geometry.boundingBox;\n  const minY = box.min.y;\n  const range = Math.max(0.0001, box.max.y - minY);\n  const position = geometry.attributes.position;\n  const color = geometry.attributes.color;\n\n  for (let i = 0; i < position.count; i += 1) {\n    const y = position.getY(i);\n    const t = Math.min(1, Math.max(0, (y - minY) / range));\n    const ao = 0.62 + 0.38 * Math.pow(t, 0.55);\n    color.setXYZ(i, color.getX(i) * ao, color.getY(i) * ao, color.getZ(i) * ao);\n  }\n  color.needsUpdate = true;\n  geometry.computeBoundingSphere();\n  return geometry;\n}\n\nconst SKIN = 0xe9b992;\nconst SHIRT = 0xf2eee2;\nconst DENIM = 0x3f5d86;\nconst DENIM_DARK = 0x33496b;\nconst BOOT = 0x4a3526;\nconst STRAW = 0xd8b96a;\nconst STRAW_DARK = 0xa8904c;\nconst HAIR = 0x4a3524;\nconst EYE = 0x1b1713;\n\nfunction buildBody() {\n  const parts = [];\n\n  for (const sx of [-1, 1]) {\n    parts.push(part(new THREE.BoxGeometry(0.17, 0.14, 0.3), BOOT, { position: [sx * 0.13, 0.07, 0.04] }));\n    parts.push(part(new THREE.CapsuleGeometry(0.075, 0.32, 4, 11), DENIM_DARK, { position: [sx * 0.13, 0.36, 0] }));\n  }\n\n  parts.push(part(new THREE.CapsuleGeometry(0.215, 0.26, 6, 15), DENIM, { position: [0, 0.78, 0], scale: [1, 1, 0.86] }));\n  parts.push(part(new THREE.CapsuleGeometry(0.225, 0.34, 6, 15), SHIRT, { position: [0, 1.17, 0], scale: [1, 1, 0.82] }));\n\n  parts.push(part(new THREE.BoxGeometry(0.08, 0.52, 0.05), DENIM, { position: [-0.12, 1.3, 0.18], rotation: [0, 0, 0.07] }));\n  parts.push(part(new THREE.BoxGeometry(0.08, 0.52, 0.05), DENIM, { position: [0.12, 1.3, 0.18], rotation: [0, 0, -0.07] }));\n\n  parts.push(part(new THREE.CylinderGeometry(0.07, 0.085, 0.12, 11), SKIN, { position: [0, 1.46, 0] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.15, 17, 15), SKIN, { position: [0, 1.58, 0.01], scale: [0.95, 1.05, 0.95] }));\n  parts.push(part(new THREE.SphereGeometry(0.155, 14, 12), HAIR, { position: [0, 1.62, -0.03], scale: [0.98, 0.72, 0.98] }));\n\n  parts.push(part(new THREE.SphereGeometry(0.024, 9, 7), EYE, { position: [-0.055, 1.6, 0.135] }));\n  parts.push(part(new THREE.SphereGeometry(0.024, 9, 7), EYE, { position: [0.055, 1.6, 0.135] }));\n  parts.push(part(new THREE.SphereGeometry(0.035, 10, 8), SKIN, { position: [0, 1.555, 0.155], scale: [1, 0.85, 0.9] }));\n  parts.push(part(new THREE.BoxGeometry(0.075, 0.014, 0.02), 0xc0705c, { position: [0, 1.51, 0.14] }));\n  parts.push(part(new THREE.SphereGeometry(0.02, 8, 6), 0xc0705c, { position: [-0.13, 1.57, 0.09], scale: [1, 1, 0.6] }));\n  parts.push(part(new THREE.SphereGeometry(0.02, 8, 6), 0xc0705c, { position: [0.13, 1.57, 0.09], scale: [1, 1, 0.6] }));\n\n  parts.push(part(new THREE.CylinderGeometry(0.31, 0.31, 0.025, 22), STRAW, { position: [0, 1.71, 0.01], rotation: [0.05, 0, 0] }));\n  parts.push(part(new THREE.CylinderGeometry(0.155, 0.175, 0.17, 18), STRAW, { position: [0, 1.8, 0.01], rotation: [0.05, 0, 0] }));\n  parts.push(part(new THREE.CylinderGeometry(0.178, 0.178, 0.045, 18), STRAW_DARK, { position: [0, 1.735, 0.012], rotation: [0.05, 0, 0] }));\n\n  parts.push(part(new THREE.CapsuleGeometry(0.072, 0.3, 5, 11), SHIRT, { position: [-0.25, 1.18, 0], rotation: [0, 0, 0.22] }));\n  parts.push(part(new THREE.SphereGeometry(0.078, 11, 9), SKIN, { position: [-0.29, 0.99, 0] }));\n\n  return finishGeometry(parts);\n}\n\nfunction buildArm() {\n  const parts = [];\n  parts.push(part(new THREE.CapsuleGeometry(0.072, 0.3, 5, 11), SHIRT, { position: [0, -0.19, 0] }));\n  parts.push(part(new THREE.SphereGeometry(0.078, 11, 9), SKIN, { position: [0, -0.4, 0] }));\n  return finishGeometry(parts);\n}\n\nconst LIGHT_UNIFORMS = [\n  'uniform vec3 uSunDir;',\n  'uniform vec3 uSunColor;',\n  'uniform vec3 uSkyColor;',\n  'uniform vec3 uBounce;',\n  'uniform vec3 uFogColor;',\n  'uniform float uFogNear;',\n  'uniform float uFogFar;',\n  'uniform float uFogAmount;',\n].join('\\n');\n\nconst revision = parseInt(THREE.REVISION, 10) || 160;\nconst COLORSPACE_CHUNK = revision >= 152 ? '#include <colorspace_fragment>' : '#include <encodings_fragment>';\n\nconst LIT_VERTEX = [\n  'attribute vec3 color;',\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec4 worldPosition = modelMatrix * vec4(position, 1.0);',\n  '  vWorldPos = worldPosition.xyz;',\n  '  vNormalW = normalize(mat3(modelMatrix) * normal);',\n  '  vColor = color;',\n  '  gl_Position = projectionMatrix * viewMatrix * worldPosition;',\n  '}',\n].join('\\n');\n\nconst LIT_FRAGMENT = [\n  LIGHT_UNIFORMS,\n  'varying vec3 vColor;',\n  'varying vec3 vNormalW;',\n  'varying vec3 vWorldPos;',\n  'void main() {',\n  '  vec3 N = normalize(vNormalW);',\n  '  vec3 L = normalize(uSunDir);',\n  '  float ndl = max(dot(N, L), 0.0);',\n  '  float fres = pow(1.0 - max(dot(N, normalize(cameraPosition - vWorldPos)), 0.0), 3.0) * 0.22;',\n  '  vec3 ambient = mix(uBounce, uSkyColor, 0.5 + 0.5 * N.y);',\n  '  vec3 col = vColor * (ambient * 0.62 + uSunColor * ndl * 0.75);',\n  '  col += uSkyColor * fres * vColor;',\n  '  float dist = length(cameraPosition - vWorldPos);',\n  '  col = mix(col, uFogColor, clamp(smoothstep(uFogNear, uFogFar, dist) * uFogAmount, 0.0, 1.0));',\n  '  gl_FragColor = vec4(col, 1.0);',\n  '  #include <tonemapping_fragment>',\n  '  ' + COLORSPACE_CHUNK,\n  '}',\n].join('\\n');\n\nfunction syncFog(root, uniforms) {\n  let node = root;\n  while (node.parent && !node.parent.isScene) node = node.parent;\n  const scene = node.parent;\n  const fog = scene && scene.fog ? scene.fog : null;\n  if (!fog) {\n    uniforms.uFogAmount.value = 0;\n    return;\n  }\n  uniforms.uFogColor.value.copy(fog.color);\n  uniforms.uFogAmount.value = 1;\n  if (fog.isFogExp2) {\n    uniforms.uFogNear.value = 12;\n    uniforms.uFogFar.value = Math.max(40, 3.2 / Math.max(fog.density, 0.0005));\n  } else {\n    uniforms.uFogNear.value = fog.near;\n    uniforms.uFogFar.value = fog.far;\n  }\n}\n\nfunction create(storage) {\n  const params = { ...initParams, ...(storage || {}), ...(storage && storage.initParams ? storage.initParams : {}) };\n  const bodyScale = Math.max(0.5, Math.min(2, Number(params.bodyScale) || 1));\n\n  const root = new THREE.Group();\n  root.name = '农场主';\n\n  const uniforms = {\n    uSunDir: { value: new THREE.Vector3(-0.55, 0.72, 0.42).normalize() },\n    uSunColor: { value: new THREE.Color(0xfff2d8).multiplyScalar(1.12) },\n    uSkyColor: { value: new THREE.Color(0xa6c8ea) },\n    uBounce: { value: new THREE.Color(0x3a4726) },\n    uFogColor: { value: new THREE.Color(0xc2d6e8) },\n    uFogNear: { value: 100 },\n    uFogFar: { value: 520 },\n    uFogAmount: { value: 1 },\n  };\n\n  const material = new THREE.ShaderMaterial({\n    uniforms,\n    vertexShader: LIT_VERTEX,\n    fragmentShader: LIT_FRAGMENT,\n  });\n\n  const holder = new THREE.Group();\n  holder.scale.setScalar(bodyScale);\n  root.add(holder);\n\n  const bodyMesh = new THREE.Mesh(buildBody(), material);\n  bodyMesh.frustumCulled = false;\n  holder.add(bodyMesh);\n\n  const armPivot = new THREE.Group();\n  armPivot.position.set(0.25, 1.36, 0);\n  const armMesh = new THREE.Mesh(buildArm(), material);\n  armMesh.frustumCulled = false;\n  armPivot.add(armMesh);\n  holder.add(armPivot);\n\n  const shadowGeometry = new THREE.CircleGeometry(1, 16);\n  shadowGeometry.rotateX(-Math.PI / 2);\n  const shadow = new THREE.Mesh(\n    shadowGeometry,\n    new THREE.MeshBasicMaterial({ color: 0x101d0a, transparent: true, opacity: 0.32, depthWrite: false })\n  );\n  shadow.scale.set(0.42 * bodyScale, 1, 0.42 * bodyScale);\n  shadow.position.y = 0.035;\n  shadow.renderOrder = 1;\n  root.add(shadow);\n\n  const data = root.userData;\n  data._arm = armPivot;\n  data._body = holder;\n  data._uniforms = uniforms;\n  data.waving = params.waving !== false;\n  data.bodyScale = bodyScale;\n\n  let waveSpeed = 1;\n  Object.defineProperty(data, 'waveSpeed', {\n    enumerable: true,\n    configurable: true,\n    get() { return waveSpeed; },\n    set(value) {\n      const num = Number(value);\n      if (Number.isFinite(num)) waveSpeed = num;\n    },\n  });\n\n  syncFog(root, uniforms);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const source = storage || {};\n  if (source.waveSpeed !== undefined) root.userData.waveSpeed = source.waveSpeed;\n  if (typeof source.waving === 'boolean') root.userData.waving = source.waving;\n}\n\nfunction getStorage(root) {\n  const data = root.userData;\n  return {\n    waving: data.waving,\n    bodyScale: data.bodyScale,\n    waveSpeed: data.waveSpeed,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const data = root.userData;\n  const uniforms = data._uniforms;\n  if (uniforms) syncFog(root, uniforms);\n\n  const arm = data._arm;\n  if (!arm) return;\n\n  const speed = Number.isFinite(Number(data.waveSpeed)) ? Number(data.waveSpeed) : 1;\n  const t = elapsed * speed;\n  const dt = Math.min(delta, 0.1);\n\n  const waving = data.waving !== false;\n  const target = waving ? 1.75 + Math.sin(t * 3.4) * 0.38 : 0.12;\n  arm.rotation.z += (target - arm.rotation.z) * Math.min(1, dt * 5);\n\n  const body = data._body;\n  if (body) {\n    body.position.y = Math.sin(t * 1.7) * 0.012;\n    body.rotation.y = Math.sin(t * 0.6) * 0.12;\n  }\n}\n\nexport default {\n  id: 'farmOwner',\n  name: '农场主',\n  description: '戴草帽的农场主，站在牧场入口挥手欢迎（参数与基础变换不再冲突）',\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    }
+  ]
+}
