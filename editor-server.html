@@ -25,9 +25,17 @@
         .msg.err { background: #3f1515; color: #fca5a5; }
         .msg.ok { background: #14321f; color: #86efac; }
         input[type="text"], input[type="password"], select { width: 100%; }
-        .drop { position: relative; display: flex; align-items: center; gap: 12px; margin-top: 8px; padding: 14px; border: 1px dashed #3f3f3f; border-radius: 8px; background: #161616; cursor: pointer; }
-        .drop:hover, .drop.over { border-color: #2563eb; background: #182033; }
-        .drop input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; padding: 0; border: 0; }
+        .drop { position: relative; display: flex; align-items: center; gap: 8px; margin-top: 8px; padding: 14px; border: 1px dashed #3f3f3f; border-radius: 8px; background: #161616; }
+        .drop:hover, .drop.over, .drop.paste { border-color: #2563eb; background: #182033; }
+        .drop b, .drop .paste-btn { position: relative; z-index: 1; flex: none; cursor: pointer; }
+        .drop .paste-btn { padding: 6px 10px; font-size: 13px; }
+        .compress { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+        .compress label { display: flex; align-items: center; gap: 6px; margin: 0; cursor: pointer; color: #ccc; }
+        .compress input[type="checkbox"] { width: auto; }
+        .compress input[type="number"] { width: 72px; }
+        .compress select { width: 76px; }
+        .drop input, .drop .paste-catcher { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; opacity: 0; overflow: hidden; resize: none; }
+        .drop input { pointer-events: none; }
         .drop b { flex: none; padding: 6px 10px; border-radius: 6px; background: #2c2c2c; border: 1px solid #4a4a4a; font-size: 13px; font-weight: 500; }
         .drop span { min-width: 0; color: #8d8d8d; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .drop span.picked { color: #f2f2f2; }
@@ -99,17 +107,21 @@
                 <input id="ftype-new" type="text" class="hidden" placeholder="输入新类型" style="margin-top:8px">
                 <label>封面 <span class="muted">可上传，也可直接填地址，可空</span></label>
                 <input id="fassetcover" type="text" placeholder="https://... 或 /assets/cover/skybox0.webp">
-                <label class="drop">
+                <div class="drop">
                     <b>选择图片</b>
+                    <button type="button" class="paste-btn">Ctrl+V</button>
                     <span id="fassetcoverfile-name">或拖到这里，可空</span>
                     <input id="fassetcoverfile" type="file" accept="image/*">
-                </label>
+                    <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
+                </div>
                 <label>文件 <span class="muted">可多选。也可以在下面直接填已有地址，一行一个</span></label>
-                <label class="drop">
+                <div class="drop">
                     <b>选择文件</b>
+                    <button type="button" class="paste-btn">Ctrl+V</button>
                     <span id="ffile-name">可多选，或拖到这里</span>
                     <input id="ffile" type="file" multiple>
-                </label>
+                    <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
+                </div>
                 <textarea id="furls" placeholder="https://... 或 /assets/model/skybox0.glb"></textarea>
             </div>
             <div id="scene-fields" class="hidden">
@@ -117,18 +129,32 @@
                 <input id="fdesc" type="text">
                 <label>封面 <span class="muted">可上传，也可直接填地址，可空</span></label>
                 <input id="fcoverurl" type="text" placeholder="https://... 或 /scenes/cover/room.webp">
-                <label class="drop">
+                <div class="drop">
                     <b>选择图片</b>
+                    <button type="button" class="paste-btn">Ctrl+V</button>
                     <span id="fcover-name">或拖到这里，可空</span>
                     <input id="fcover" type="file" accept="image/*">
-                </label>
+                    <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
+                </div>
                 <label>场景 JSON <span class="muted">可上传，也可直接填地址</span></label>
                 <input id="fsceneurl" type="text" placeholder="https://... 或 /scenes/json/room.json">
-                <label class="drop">
+                <div class="drop">
                     <b>选择 JSON</b>
+                    <button type="button" class="paste-btn">Ctrl+V</button>
                     <span id="fscene-name">或拖到这里</span>
                     <input id="fscene" type="file" accept=".json,application/json">
-                </label>
+                    <textarea class="paste-catcher" tabindex="-1" aria-hidden="true"></textarea>
+                </div>
+            </div>
+            <div class="compress">
+                <label><input id="compress-on" type="checkbox" checked> 压缩图片</label>
+                <select id="compress-fmt">
+                    <option value="webp" selected>webp</option>
+                    <option value="jpg">jpg</option>
+                    <option value="png">png</option>
+                </select>
+                <input id="compress-kb" type="number" min="1" max="10240" value="10">
+                <span class="muted">KB。不勾选则按原文件上传</span>
             </div>
             <div id="previews" class="previews"></div>
             <div class="bar">
@@ -372,9 +398,16 @@ function toast(text) {
 }
 function copyText(value) {
     if (!value) return toast('没有链接');
-    const done = () => toast('已复制');
-    if (navigator.clipboard) navigator.clipboard.writeText(value).then(done).catch(() => toast('复制失败'));
-    else toast('复制失败');
+    const area = document.createElement('textarea');
+    area.value = value;
+    area.setAttribute('readonly', '');
+    area.style.cssText = 'position:fixed;left:-9999px;top:0';
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch {}
+    area.remove();
+    toast(ok ? '已复制' : '复制失败');
 }
 let previewBlobs = [];
 function showPreviews() {
@@ -476,6 +509,150 @@ const FILE_HINTS = {
     fcover: '或拖到这里，可空',
     fscene: '或拖到这里',
 };
+const EXT_TYPE = {
+    png: 'texture', jpg: 'texture', jpeg: 'texture', webp: 'texture', gif: 'texture', avif: 'texture', bmp: 'texture',
+    mp4: 'video', webm: 'video', mov: 'video',
+    mp3: 'mp3', wav: 'mp3', ogg: 'mp3',
+    glb: 'model', gltf: 'model', fbx: 'model', obj: 'model',
+    json: 'json', js: 'script', mjs: 'script',
+};
+let pasteTarget = null, typeTouched = false;
+function imageMime(file) {
+    const kind = ext(file.name);
+    if (file.type === 'image/jpeg' || kind === 'jpg' || kind === 'jpeg') return 'image/jpeg';
+    if (file.type === 'image/png' || kind === 'png') return 'image/png';
+    if (file.type === 'image/webp' || kind === 'webp') return 'image/webp';
+    return '';
+}
+function namedFile(file) {
+    if (ext(file.name)) return file;
+    const mime = imageMime(file) || file.type;
+    const kind = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif', 'application/json': 'json' }[mime];
+    return kind ? new File([file], `paste.${kind}`, { type: mime || file.type }) : file;
+}
+function accepts(input, file) {
+    const rules = (input.accept || '').split(',').map(item => item.trim().toLowerCase()).filter(Boolean);
+    if (!rules.length) return true;
+    const name = file.name.toLowerCase();
+    const type = (file.type || '').toLowerCase();
+    return rules.some(rule => {
+        if (rule === 'image/*') return type.startsWith('image/') || /^(png|jpe?g|gif|webp|bmp|svg|avif)$/.test(ext(file.name));
+        if (rule.endsWith('/*')) return type.startsWith(rule.slice(0, -1));
+        if (rule.startsWith('.')) return name.endsWith(rule);
+        return type === rule;
+    });
+}
+function guessType(file) {
+    const kind = ext(file.name);
+    if (!kind) return '';
+    const counts = new Map();
+    for (const row of assets) {
+        if (!row.type) continue;
+        const hits = urlsOf(row).filter(url => ext(url) === kind);
+        if (!hits.length) continue;
+        const info = counts.get(row.type) || { n: 0, single: 0 };
+        info.n += 1;
+        if (hits.length === 1) info.single += 1;
+        counts.set(row.type, info);
+    }
+    const singles = [...counts].filter(([, info]) => info.single > 0).sort((a, b) => b[1].single - a[1].single || b[1].n - a[1].n);
+    if (singles.length) {
+        const top = singles[0][1].single;
+        const tied = singles.filter(([, info]) => info.single === top);
+        const preferred = EXT_TYPE[kind];
+        return (tied.find(([type]) => type === preferred) || tied[0])[0];
+    }
+    const ranked = [...counts].sort((a, b) => b[1].n - a[1].n);
+    return ranked[0]?.[0] || EXT_TYPE[kind] || '';
+}
+function guessFrom(files) {
+    if (editId || typeTouched || tab !== 'assets') return;
+    const file = [...files].find(item => ext(item.name));
+    const type = file && guessType(file);
+    if (type) fillTypes(type);
+}
+function assignFiles(input, files) {
+    const list = files.map(namedFile).filter(file => accepts(input, file));
+    if (!list.length) return toast('这个文件不能粘贴到这里');
+    const picked = input.multiple ? list : list.slice(0, 1);
+    const data = new DataTransfer();
+    for (const file of picked) data.items.add(file);
+    input.files = data.files;
+    paintFile(input.id);
+    if (input.id === 'ffile') guessFrom(picked);
+}
+function clipboardFiles(data) {
+    const files = [...(data?.files || [])];
+    if (files.length) return files;
+    const out = [];
+    for (const item of data?.items || []) {
+        if (item.kind !== 'file') continue;
+        const file = item.getAsFile();
+        if (file) out.push(file);
+    }
+    return out;
+}
+function routeFile(file) {
+    const zone = pasteTarget?.closest('.drop');
+    if (pasteTarget && zone && !zone.closest('.hidden') && accepts(pasteTarget, file)) return pasteTarget;
+    if (tab === 'scenes') return accepts($('fscene'), file) ? $('fscene') : (accepts($('fcover'), file) ? $('fcover') : null);
+    return $('ffile');
+}
+function canvasBlob(bitmap, width, height, mime, quality) {
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(bitmap, 0, 0, width, height);
+    return new Promise(ok => canvas.toBlob(ok, mime, quality));
+}
+const OUT_FORMAT = {
+    webp: { mime: 'image/webp', ext: 'webp' },
+    jpg: { mime: 'image/jpeg', ext: 'jpg' },
+    png: { mime: 'image/png', ext: 'png' },
+};
+function canCompress(file) {
+    return !!imageMime(file) || /^image\/(gif|bmp)$/.test(file.type) || /^(gif|bmp)$/i.test(ext(file.name));
+}
+function namedAs(file, kind, mime) {
+    const base = file.name.replace(/\.[^.]+$/, '') || 'image';
+    return new File([file], base + '.' + kind, { type: mime });
+}
+async function compressImage(file, target, format) {
+    if (imageMime(file) === format.mime && file.size <= target) return file;
+    let bitmap;
+    try { bitmap = await createImageBitmap(file); }
+    catch { return file; }
+    const qualities = format.mime === 'image/png' ? [undefined] : [0.92, 0.86, 0.78, 0.7, 0.6, 0.5];
+    let scale = 1, best = null;
+    const pack = blob => namedAs(new File([blob], file.name, { type: blob.type || format.mime }), format.ext, blob.type || format.mime);
+    try {
+        for (let step = 0; step < 10; step++) {
+            const width = Math.max(1, Math.round(bitmap.width * scale));
+            const height = Math.max(1, Math.round(bitmap.height * scale));
+            for (const quality of qualities) {
+                const blob = await canvasBlob(bitmap, width, height, format.mime, quality);
+                if (!blob?.size) continue;
+                if (!best || blob.size < best.size) best = blob;
+                if (blob.size <= target) return pack(blob);
+            }
+            if (Math.max(width, height) <= 48) break;
+            scale *= 0.82;
+        }
+    } finally { bitmap.close?.(); }
+    if (!best || (imageMime(file) === format.mime && best.size >= file.size)) return file;
+    return pack(best);
+}
+async function readyFile(raw) {
+    const file = namedFile(raw);
+    if (!ext(file.name)) return msg((raw.name || '文件') + ' 需要扩展名'), null;
+    if (file.size > 25 * 1024 * 1024) return msg(file.name + ' 超过 25MB'), null;
+    if (!$('compress-on').checked || !canCompress(file)) return file;
+    const kb = Math.max(1, Number($('compress-kb').value) || 10);
+    return compressImage(file, kb * 1024, OUT_FORMAT[$('compress-fmt').value] || OUT_FORMAT.webp);
+}
 function paintFile(id) {
     const files = [...$(id).files];
     const name = $(id + '-name');
@@ -487,26 +664,43 @@ function paintFile(id) {
 function paintFiles() {
     for (const id of Object.keys(FILE_HINTS)) paintFile(id);
 }
+function markPaste(input) {
+    document.querySelectorAll('.drop.paste').forEach(item => item.classList.remove('paste'));
+    input.closest('.drop').classList.add('paste');
+    pasteTarget = input;
+}
+function pasteFromClipboard(input) {
+    markPaste(input);
+    const catcher = input.closest('.drop').querySelector('.paste-catcher');
+    catcher.value = '';
+    catcher.focus();
+}
 function hookDrop(id) {
     const input = $(id);
     const zone = input.closest('.drop');
-    input.addEventListener('change', () => paintFile(id));
+    zone.querySelector('b').addEventListener('click', () => input.click());
+    zone.querySelector('.paste-btn').addEventListener('click', (e) => {
+        e.preventDefault();
+        pasteFromClipboard(input);
+    });
+    input.addEventListener('change', () => {
+        paintFile(id);
+        if (id === 'ffile') guessFrom([...input.files]);
+    });
     zone.addEventListener('dragover', (e) => { e.preventDefault(); zone.classList.add('over'); });
     zone.addEventListener('dragleave', () => zone.classList.remove('over'));
     zone.addEventListener('drop', (e) => {
         e.preventDefault();
         zone.classList.remove('over');
         const incoming = [...e.dataTransfer.files];
-        if (!incoming.length) return;
-        const picked = input.multiple ? incoming : incoming.slice(0, 1);
-        const data = new DataTransfer();
-        for (const file of picked) data.items.add(file);
-        input.files = data.files;
-        paintFile(id);
+        if (incoming.length) assignFiles(input, incoming);
     });
 }
 function showForm(id) {
     editId = id || null;
+    typeTouched = false;
+    pasteTarget = null;
+    document.querySelectorAll('.drop.paste').forEach(item => item.classList.remove('paste'));
     const row = id ? rows().find(item => sameId(item.id, id)) : null;
     $('view-list').classList.add('hidden');
     $('view-form').classList.remove('hidden');
@@ -564,9 +758,9 @@ async function save(opts = {}) {
             const assetDir = `assets/${typeDir(type)}`;
             let index = nextIndex(urls, id, assetDir);
             const bareTaken = urls.some(item => new RegExp(`^/${reEsc(assetDir)}/${reEsc(id)}\\.[a-z0-9]+$`, 'i').test(item));
-            for (const file of picked) {
-                if (!ext(file.name)) return msg(file.name + ' 需要扩展名'), false;
-                if (file.size > 25 * 1024 * 1024) return msg(file.name + ' 超过 25MB'), false;
+            for (const raw of picked) {
+                const file = await readyFile(raw);
+                if (!file) return false;
                 const saved = uploadUrl(id, file.name, assetDir, bareTaken || picked.length > 1 ? index++ : 0);
                 pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
                 if (!urls.includes(saved.url)) urls.push(saved.url);
@@ -574,11 +768,11 @@ async function save(opts = {}) {
             const coverFile = $('fassetcoverfile').files[0];
             let cover = $('fassetcover').value.trim();
             if (coverFile) {
-                if (!ext(coverFile.name)) return msg('封面需要扩展名'), false;
-                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB'), false;
-                const saved = uploadUrl(id, coverFile.name, 'assets/cover', 0);
+                const file = await readyFile(coverFile);
+                if (!file) return false;
+                const saved = uploadUrl(id, file.name, 'assets/cover', 0);
                 cover = saved.url;
-                pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
             }
             const list = assets.filter(row => !sameId(row.id, id));
             list.unshift(assetOf(id, name, type, urls, cover, old));
@@ -588,21 +782,22 @@ async function save(opts = {}) {
             const typedUrl = $('fsceneurl').value.trim();
             let url = '';
             if (sceneFile) {
-                if (ext(sceneFile.name) !== 'json') return msg('场景文件需要是 json'), false;
-                if (sceneFile.size > 25 * 1024 * 1024) return msg('场景 JSON 超过 25MB'), false;
-                const saved = uploadUrl(id, sceneFile.name, 'scenes/json', 0);
+                const file = await readyFile(sceneFile);
+                if (!file) return false;
+                if (ext(file.name) !== 'json') return msg('场景文件需要是 json'), false;
+                const saved = uploadUrl(id, file.name, 'scenes/json', 0);
                 url = saved.url;
-                pending.push({ path: gitPath(saved.rel), base64: await toBase64(sceneFile) });
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
             } else if (typedUrl) url = typedUrl;
             else return msg('请上传场景 JSON 或填写 url'), false;
             const coverFile = $('fcover').files[0];
             let cover = $('fcoverurl').value.trim();
             if (coverFile) {
-                if (!ext(coverFile.name)) return msg('封面需要扩展名'), false;
-                if (coverFile.size > 25 * 1024 * 1024) return msg('封面超过 25MB'), false;
-                const saved = uploadUrl(id, coverFile.name, 'scenes/cover', 0);
+                const file = await readyFile(coverFile);
+                if (!file) return false;
+                const saved = uploadUrl(id, file.name, 'scenes/cover', 0);
                 cover = saved.url;
-                pending.push({ path: gitPath(saved.rel), base64: await toBase64(coverFile) });
+                pending.push({ path: gitPath(saved.rel), base64: await toBase64(file) });
             }
             const list = scenes.filter(row => !sameId(row.id, id));
             list.unshift({
@@ -724,10 +919,28 @@ $('filters').onclick = e => {
     render();
 };
 $('ftype').onchange = () => {
+    typeTouched = true;
     const custom = $('ftype').value === '__new__';
     $('ftype-new').classList.toggle('hidden', !custom);
     if (custom) $('ftype-new').focus();
 };
+$('ftype-new').oninput = () => { typeTouched = true; };
+$('compress-on').onchange = () => {
+    const on = $('compress-on').checked;
+    $('compress-kb').disabled = !on;
+    $('compress-fmt').disabled = !on;
+};
+document.addEventListener('paste', (e) => {
+    if ($('view-form').classList.contains('hidden')) return;
+    const files = clipboardFiles(e.clipboardData).map(namedFile);
+    if (!files.length) return;
+    const zone = e.target.closest?.('.drop');
+    let input = zone?.querySelector('input[type=file]');
+    if (!input || !accepts(input, files[0])) input = routeFile(files[0]);
+    if (!input) return toast('这个文件不能粘贴到这里');
+    e.preventDefault();
+    assignFiles(input, files);
+});
 $('btn-new').onclick = () => showForm(null);
 for (const id of Object.keys(FILE_HINTS)) hookDrop(id);
 $('btn-cancel').onclick = closeForm;
