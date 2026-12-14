@@ -1,5 +1,14 @@
 [
   {
+    "id": "senlin",
+    "name": "森林",
+    "description": "",
+    "cover": "/scenes/cover/senlin.webp",
+    "url": "/scenes/json/senlin.json",
+    "created_at": "2026-12-14 11:56:38",
+    "updated_at": "2026-12-14 11:56:38"
+  },
+  {
     "id": "diqiu",
     "name": "地球",
     "description": "",

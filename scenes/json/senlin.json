@@ -1,0 +1,1235 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": [
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/1.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/2.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/3.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/4.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/5.png",
+      "https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/6.png"
+    ],
+    "environmentEnabled": true
+  },
+  "camera": {
+    "fov": 57,
+    "near": 0.01,
+    "far": 4000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": 1.0175322302344278,
+      "y": 4.516022308102268,
+      "z": 8.316264088667621
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 0,
+    "toneMappingExposure": 1,
+    "shadowMap": {
+      "enabled": false,
+      "type": 1
+    },
+    "color": 0,
+    "opacity": 0,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.08,
+    "minDistance": 0.05,
+    "maxDistance": 120,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": -1.2908629087333543,
+      "y": 0.1393993242532872,
+      "z": -2.5423239852368322
+    }
+  },
+  "transformControls": {
+    "mode": "scale",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "effectComposer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": false,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "canopyBloom",
+        "enabled": true,
+        "strength": 0.16,
+        "threshold": 0.9
+      },
+      {
+        "id": "canopyGrade",
+        "enabled": true,
+        "exposure": 1.06,
+        "saturation": 0.94,
+        "warm": 0.16,
+        "vignette": 1.14,
+        "grain": 0.6
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "select",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": false,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "model": [
+      {
+        "name": "canopy-fox",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -2.5311835994654306,
+          "y": 0.7086706392303943,
+          "z": 2.702282693224206
+        },
+        "rotation": {
+          "x": -3.141592653589793,
+          "y": 0.18862449868156794,
+          "z": -3.141592653589793,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.01229130711952514,
+          "y": 0.01229130711952514,
+          "z": 0.01229130711952514
+        },
+        "layers": 1,
+        "group": {
+          "name": "canopy-fox",
+          "visible": true,
+          "renderOrder": 0,
+          "castShadow": false,
+          "frustumCulled": true,
+          "receiveShadow": false,
+          "position": {
+            "x": -2.5311835994654306,
+            "y": 0.7086706392303943,
+            "z": 2.702282693224206
+          },
+          "rotation": {
+            "x": -3.141592653589793,
+            "y": 0.18862449868156794,
+            "z": -3.141592653589793,
+            "order": "XYZ"
+          },
+          "scale": {
+            "x": 0.01229130711952514,
+            "y": 0.01229130711952514,
+            "z": 0.01229130711952514
+          },
+          "layers": 1,
+          "modelConfig": {
+            "useGlobalShadow": false,
+            "useGlobalMaterial": false,
+            "isSaveChildren": true,
+            "isSaveMaterials": true,
+            "castShadow": false,
+            "receiveShadow": false,
+            "envMap": false,
+            "envMapIntensity": 1,
+            "reflectivity": 0.98,
+            "isGlobalMap": true
+          },
+          "animationPlayParams": {
+            "initPlay": true,
+            "speed": 1,
+            "actionIndexs": [
+              false,
+              true,
+              false
+            ],
+            "startTime": 0,
+            "loop": true
+          },
+          "axesAnimationParams": {
+            "axis": "y",
+            "enable": false,
+            "speed": 1,
+            "loop": true
+          },
+          "RootMaterials": [
+            {
+              "visible": true,
+              "type": "MeshStandardMaterial",
+              "side": 0,
+              "wireframe": false,
+              "color": 16777215,
+              "transparent": false,
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.58,
+              "envMapIntensity": 1,
+              "emissive": 0,
+              "emissiveIntensity": 1,
+              "alphaTest": 0,
+              "depthTest": true,
+              "depthWrite": true,
+              "alphaHash": false,
+              "alphaToCoverage": false,
+              "blending": 1,
+              "flatShading": true,
+              "vertexColors": false,
+              "toneMapped": true,
+              "envMap": false,
+              "textures": {}
+            }
+          ],
+          "children": [
+            {
+              "name": "root",
+              "visible": true,
+              "renderOrder": 0,
+              "castShadow": false,
+              "frustumCulled": true,
+              "receiveShadow": false,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "order": "XYZ"
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "layers": 1,
+              "children": [
+                {
+                  "name": "fox",
+                  "visible": true,
+                  "renderOrder": 0,
+                  "castShadow": false,
+                  "frustumCulled": true,
+                  "receiveShadow": false,
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "order": "XYZ"
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  },
+                  "layers": 1,
+                  "children": []
+                },
+                {
+                  "name": "_rootJoint",
+                  "visible": true,
+                  "renderOrder": 0,
+                  "castShadow": false,
+                  "frustumCulled": true,
+                  "receiveShadow": false,
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "order": "XYZ"
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  },
+                  "layers": 1,
+                  "children": [
+                    {
+                      "name": "b_Root_00",
+                      "visible": true,
+                      "renderOrder": 0,
+                      "castShadow": false,
+                      "frustumCulled": true,
+                      "receiveShadow": false,
+                      "position": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "rotation": {
+                        "x": -1.570800035717629,
+                        "y": 0,
+                        "z": 0,
+                        "order": "XYZ"
+                      },
+                      "scale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                      },
+                      "layers": 1,
+                      "children": [
+                        {
+                          "name": "b_Hip_01",
+                          "visible": true,
+                          "renderOrder": 0,
+                          "castShadow": false,
+                          "frustumCulled": true,
+                          "receiveShadow": false,
+                          "position": {
+                            "x": -0.6149800157634894,
+                            "y": 24.55163096630431,
+                            "z": 40.96488515243719
+                          },
+                          "rotation": {
+                            "x": 0.00003094339457285777,
+                            "y": -1.5310929413904877,
+                            "z": -0.36312505239701953,
+                            "order": "XYZ"
+                          },
+                          "scale": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          },
+                          "layers": 1,
+                          "children": [
+                            {
+                              "name": "b_Spine01_02",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 12.850601196289062,
+                                "y": 0,
+                                "z": 0
+                              },
+                              "rotation": {
+                                "x": -3.36650909228392e-7,
+                                "y": -1.7138291967015033e-8,
+                                "z": -1.263147742181075,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_Spine02_03",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 21.65575408935547,
+                                    "y": -0.000118255615234375,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": -0.00003674010298708394,
+                                    "y": 0.006240530584487919,
+                                    "z": -0.09956882439868367,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_Neck_04",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 25.64914321899414,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": 0.02374441976688352,
+                                        "y": 0.004541524310060865,
+                                        "z": 0.5908374955566928,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_Head_05",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 13.376960754394531,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": -0.004768953025456167,
+                                            "y": -0.008796506415800443,
+                                            "z": -0.6041937619585201,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "b_RightUpperArm_06",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 18.677913665771484,
+                                        "y": -4.297340393066406,
+                                        "z": 6.9675750732421875
+                                      },
+                                      "rotation": {
+                                        "x": 0.04897834525759395,
+                                        "y": 0.007116273699909744,
+                                        "z": -1.925447792458882,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_RightForeArm_07",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 23.04512596130371,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 5.402709130384926e-8,
+                                            "y": 5.270083547249425e-8,
+                                            "z": 0.7732939416915225,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": [
+                                            {
+                                              "name": "b_RightHand_08",
+                                              "visible": true,
+                                              "renderOrder": 0,
+                                              "castShadow": false,
+                                              "frustumCulled": true,
+                                              "receiveShadow": false,
+                                              "position": {
+                                                "x": 19.350055694580078,
+                                                "y": -0.14598655700683594,
+                                                "z": 0
+                                              },
+                                              "rotation": {
+                                                "x": -0.015630528857430985,
+                                                "y": -0.033208585505789166,
+                                                "z": 0.7247685510620574,
+                                                "order": "XYZ"
+                                              },
+                                              "scale": {
+                                                "x": 1,
+                                                "y": 1,
+                                                "z": 1
+                                              },
+                                              "layers": 1,
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "b_LeftUpperArm_09",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 18.67791748046875,
+                                        "y": -4.297344207763672,
+                                        "z": -6.967987060546875
+                                      },
+                                      "rotation": {
+                                        "x": 0.054729852498831146,
+                                        "y": 0.0011104335514224672,
+                                        "z": -1.3897508388877124,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_LeftForeArm_010",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 23.045124053955078,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 2.1940577710030727e-8,
+                                            "y": 7.13862525077142e-8,
+                                            "z": 1.2699104365301863,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": [
+                                            {
+                                              "name": "b_LeftHand_011",
+                                              "visible": true,
+                                              "renderOrder": 0,
+                                              "castShadow": false,
+                                              "frustumCulled": true,
+                                              "receiveShadow": false,
+                                              "position": {
+                                                "x": 19.350051879882812,
+                                                "y": -0.14599037170410156,
+                                                "z": 0
+                                              },
+                                              "rotation": {
+                                                "x": 0.00741877283973916,
+                                                "y": -0.026590382172435218,
+                                                "z": -0.9614678286011596,
+                                                "order": "XYZ"
+                                              },
+                                              "scale": {
+                                                "x": 1,
+                                                "y": 1,
+                                                "z": 1
+                                              },
+                                              "layers": 1,
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_Tail01_012",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.2603759765625,
+                                "y": 15.958770751953125,
+                                "z": 0
+                              },
+                              "rotation": {
+                                "x": -5.641916448357862e-7,
+                                "y": 2.945931214357149e-7,
+                                "z": 2.0810895841259685,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_Tail02_013",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 12.411918640136719,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": -2.8752556991791862e-18,
+                                    "y": 4.447585194026109e-19,
+                                    "z": -0.1467769853065265,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_Tail03_014",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 24.24032211303711,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": 5.184746655642389e-19,
+                                        "y": -6.268422457397875e-20,
+                                        "z": -0.0842228833793854,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_LeftLeg01_015",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.813770294189453,
+                                "y": 5.154018402099609,
+                                "z": -6.968006134033203
+                              },
+                              "rotation": {
+                                "x": 0.009742459729467898,
+                                "y": -0.05029379086110398,
+                                "z": -2.4243623962434673,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_LeftLeg02_016",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 18.944175720214844,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 3.3779046339417625e-8,
+                                    "y": 1.805142682531496e-8,
+                                    "z": -1.0550633963073126,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_LeftFoot01_017",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 17.942811965942383,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": 0.0010458443473996158,
+                                        "y": -0.013302693634492773,
+                                        "z": 1.074163506754848,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_LeftFoot02_018",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 15.779938697814941,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 1.158241570830627,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "b_RightLeg01_019",
+                              "visible": true,
+                              "renderOrder": 0,
+                              "castShadow": false,
+                              "frustumCulled": true,
+                              "receiveShadow": false,
+                              "position": {
+                                "x": 4.813777923583984,
+                                "y": 5.154026031494141,
+                                "z": 6.967563629150391
+                              },
+                              "rotation": {
+                                "x": -0.005968805594299783,
+                                "y": -0.05002555431057477,
+                                "z": -2.372898473185885,
+                                "order": "XYZ"
+                              },
+                              "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              },
+                              "layers": 1,
+                              "children": [
+                                {
+                                  "name": "b_RightLeg02_020",
+                                  "visible": true,
+                                  "renderOrder": 0,
+                                  "castShadow": false,
+                                  "frustumCulled": true,
+                                  "receiveShadow": false,
+                                  "position": {
+                                    "x": 18.944183349609375,
+                                    "y": 0,
+                                    "z": 0
+                                  },
+                                  "rotation": {
+                                    "x": 3.713298491930837e-8,
+                                    "y": -8.893420625509731e-12,
+                                    "z": -1.558084784189851,
+                                    "order": "XYZ"
+                                  },
+                                  "scale": {
+                                    "x": 1,
+                                    "y": 1,
+                                    "z": 1
+                                  },
+                                  "layers": 1,
+                                  "children": [
+                                    {
+                                      "name": "b_RightFoot01_021",
+                                      "visible": true,
+                                      "renderOrder": 0,
+                                      "castShadow": false,
+                                      "frustumCulled": true,
+                                      "receiveShadow": false,
+                                      "position": {
+                                        "x": 17.94281005859375,
+                                        "y": 0,
+                                        "z": 0
+                                      },
+                                      "rotation": {
+                                        "x": -0.004591979682372274,
+                                        "y": -0.024913191157060317,
+                                        "z": 0.815889411982539,
+                                        "order": "XYZ"
+                                      },
+                                      "scale": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "z": 1
+                                      },
+                                      "layers": 1,
+                                      "children": [
+                                        {
+                                          "name": "b_RightFoot02_022",
+                                          "visible": true,
+                                          "renderOrder": 0,
+                                          "castShadow": false,
+                                          "frustumCulled": true,
+                                          "receiveShadow": false,
+                                          "position": {
+                                            "x": 15.779935836791992,
+                                            "y": 0,
+                                            "z": 0
+                                          },
+                                          "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 1.158241570830627,
+                                            "order": "XYZ"
+                                          },
+                                          "scale": {
+                                            "x": 1,
+                                            "y": 1,
+                                            "z": 1
+                                          },
+                                          "layers": 1,
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "modelInfo": {
+          "url": "https://z2586300277.github.io/file-server/model/Fox.glb",
+          "type": "GLB"
+        }
+      },
+      {
+        "name": "canopy-robot",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 2.005304004078953,
+          "y": 0.6693539171762648,
+          "z": -3.085601257779265
+        },
+        "rotation": {
+          "x": -3.141592653589793,
+          "y": 0.1583476710873792,
+          "z": -3.141592653589793,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "group": {
+          "name": "canopy-robot",
+          "visible": true,
+          "renderOrder": 0,
+          "castShadow": false,
+          "frustumCulled": true,
+          "receiveShadow": false,
+          "position": {
+            "x": 2.005304004078953,
+            "y": 0.6693539171762648,
+            "z": -3.085601257779265
+          },
+          "rotation": {
+            "x": -3.141592653589793,
+            "y": 0.1583476710873792,
+            "z": -3.141592653589793,
+            "order": "XYZ"
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "layers": 1,
+          "modelConfig": {
+            "useGlobalShadow": false,
+            "useGlobalMaterial": false,
+            "isSaveChildren": false,
+            "isSaveMaterials": false,
+            "castShadow": false,
+            "receiveShadow": false,
+            "envMap": false,
+            "envMapIntensity": 1,
+            "reflectivity": 0.98,
+            "isGlobalMap": true
+          },
+          "animationPlayParams": {
+            "initPlay": true,
+            "speed": 1,
+            "actionIndexs": [
+              false,
+              false,
+              false,
+              true
+            ],
+            "startTime": 0,
+            "loop": true
+          },
+          "axesAnimationParams": {
+            "axis": "y",
+            "enable": false,
+            "speed": 1,
+            "loop": true
+          }
+        },
+        "modelInfo": {
+          "url": "https://z2586300277.github.io/3d-file-server/files/model/Soldier.glb",
+          "type": "GLB"
+        }
+      }
+    ],
+    "canopyActors": [
+      {
+        "name": "canopy-actors",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "speedScale": 1
+      }
+    ],
+    "canopyForest": [
+      {
+        "name": "canopy-forest",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 21,
+        "density": 1,
+        "hour": 78,
+        "season": 0,
+        "wind": 24,
+        "weather": 0,
+        "brightness": 1
+      }
+    ],
+    "hotspot": [
+      {
+        "name": "热点信息",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0.1938692500454655,
+          "y": 0.5519140741561759,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "INFO_CONFIG": {
+          "title": "热点配置62",
+          "description": "这就是三维编辑器的热点配置组件, 在热点列表点击编辑即可修改内容。",
+          "mediaUrl": "https://z2586300277.github.io/file-server/video/camera_video.mp4",
+          "mediaType": "video",
+          "cardWidth": 300,
+          "cardHeight": 0,
+          "mediaAspect": 1.7777777777777777
+        }
+      }
+    ],
+    "css2dLink": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -3.2580150413231244,
+          "y": 3.200964291587394,
+          "z": 3.4513099316769695
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "text": "主页",
+        "fontSize": 15,
+        "color": "#d8ecff",
+        "bold": "600",
+        "url": "https://z2586300277.github.io",
+        "imgSrc": "https://z2586300277.github.io/three-cesium-examples/files/author/z2586300277.png"
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "canopyActors",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\n/* 全局朝向补偿；每个角色用 yawOffset 覆盖 */\nconst YAW_OFFSET = 0;\n\n/* 场景内 6 棵主树 [x, z, 半径]，用于运行时兜底避障 */\nconst HERO_TREES = [\n  [-3.25, 4, 0.478],\n  [4.94, 3.52, 0.423],\n  [3.51, -1.12, 0.5],\n  [-3.46, -2.51, 0.36],\n  [2.54, -6.1, 0.279],\n  [-6.46, 1.82, 0.577],\n];\n\nconst ACTORS = [\n  {\n    name: \"canopy-robot\",\n    uuid: \"8df56a76-b608-48bb-a62e-72ece64ef2cc\",\n    speed: 0.75,\n    lift: 0.02,\n    startAt: 0.0,\n    yawOffset: 0,\n    /* 右岸沿河岸的细长跑道：长约 4.7m、宽约 0.7m（长宽比 6.7:1），\n       走过去由 U 形端头折返，不是原地绕圈 */\n    points: [\n      [2.0, 0.1],\n      [1.7, -1.2],\n      [1.35, -2.6],\n      [1.12, -4.0],\n      [1.15, -4.5],\n      [1.78, -4.42],\n      [2.02, -3.0],\n      [2.32, -1.5],\n      [2.5, -0.2],\n    ],\n  },\n  {\n    name: \"canopy-fox\",\n    uuid: \"4303fa70-62aa-4a2a-962e-f1032b33c29e\",\n    speed: 0.7,\n    lift: 0.01,\n    startAt: 0.0,\n    yawOffset: Math.PI,\n    /* 左岸花丛边的细长跑道：长约 3.2m、宽约 0.5m（长宽比 6.4:1） */\n    points: [\n      [-2.5, 2.8],\n      [-2.55, 2.0],\n      [-2.55, 1.0],\n      [-2.45, 0.1],\n      [-2.3, -0.35],\n      [-2.05, -0.3],\n      [-2.1, 0.8],\n      [-2.15, 1.9],\n      [-2.1, 2.85],\n    ],\n  },\n];\n\nconst initParams = { speedScale: 1 };\n\nconst meta = {\n  init: [{ key: \"speedScale\", type: \"number\", label: \"速度倍率\", min: 0, max: 3, step: 0.05 }],\n  props: [\n    { key: \"userData.speedScale\", type: \"number\", label: \"速度倍率\", min: 0, max: 3, step: 0.05 },\n  ],\n};\n\n/* ---- 与 canopyForest 组件完全一致的高度场，用于贴地 ---- */\nfunction makeRandomField(seedIn) {\n  const N = 256;\n  const data = new Float32Array(N * N);\n  let q = (seedIn >>> 0) || 21;\n  for (let i = 0; i < data.length; i += 1) {\n    q = (q * 1664525 + 1013904223) >>> 0;\n    data[i] = q / 4294967296;\n  }\n  const sample = (x, y) => {\n    const fx = Math.floor(x);\n    const fy = Math.floor(y);\n    const tx = x - fx;\n    const ty = y - fy;\n    const ux = tx * tx * (3 - 2 * tx);\n    const uy = ty * ty * (3 - 2 * ty);\n    const i0 = ((fx % N) + N) % N;\n    const j0 = ((fy % N) + N) % N;\n    const i1 = (i0 + 1) % N;\n    const j1 = (j0 + 1) % N;\n    const a = data[j0 * N + i0];\n    const b = data[j0 * N + i1];\n    const c = data[j1 * N + i0];\n    const d = data[j1 * N + i1];\n    return (a + (b - a) * ux) * (1 - uy) + (c + (d - c) * ux) * uy;\n  };\n  return (x, y, octaves = 6) => {\n    let px = x * 0.11;\n    let py = y * 0.11;\n    let sum = 0;\n    let amp = 1;\n    let norm = 0;\n    for (let i = 0; i < octaves; i += 1) {\n      sum += sample(px, py) * amp;\n      norm += amp;\n      amp *= 0.51;\n      const nx = 1.62 * px - 1.28 * py;\n      const ny = 1.28 * px + 1.62 * py + 6.28;\n      px = nx;\n      py = ny;\n    }\n    return norm > 0 ? sum / norm : 0;\n  };\n}\n\nconst smoothstep = (a, b, x) => {\n  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));\n  return t * t * (3 - 2 * t);\n};\n\nfunction makeTerrain(root) {\n  const scene = root.parent;\n  const forest = scene ? scene.getObjectByName(\"canopy-forest\") : null;\n  const seed = (((forest && forest.userData && forest.userData.seed) || 21) | 0) + 7;\n  const field = makeRandomField(seed);\n  const bed = (z) => 0.89 * Math.sin(z * 0.36) + 0.51 * Math.sin(z * 0.76);\n  const width = (z) => 1.38 + 0.29 * Math.cos(z * 0.92);\n  const land = (x, z) => {\n    const d = Math.abs(x - bed(z)) - width(z);\n    const base =\n      0.19 + d * 0.069 + field(0.33 * x, 0.27 * z) * 0.57 + 0.071 * field(x * 2.36, z * 2, 4);\n    return (\n      -0.424 +\n      smoothstep(-0.51, 0.38, d) * (0.49 + Math.max(0.018, base)) +\n      smoothstep(4, 14, d) * Math.abs(field(x * 0.087, z * 0.056)) * 5\n    );\n  };\n  return { field, bed, width, land };\n}\n\nfunction create(storage) {\n  const cfg = {\n    ...initParams,\n    ...(storage && storage.initParams ? storage.initParams : {}),\n    ...(storage || {}),\n  };\n\n  const root = new THREE.Group();\n  root.name = \"canopy-actors\";\n\n  const state = { speedScale: cfg.speedScale !== undefined ? Number(cfg.speedScale) : 1 };\n  root.userData.state = state;\n\n  Object.defineProperty(root.userData, \"speedScale\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.speedScale;\n    },\n    set(value) {\n      state.speedScale = Number(value);\n    },\n  });\n\n  root.userData.walkers = ACTORS.map((actor) => {\n    const curve = new THREE.CatmullRomCurve3(\n      actor.points.map(([x, z]) => new THREE.Vector3(x, 0, z)),\n      true,\n      \"catmullrom\",\n      0.5,\n    );\n    curve.arcLengthDivisions = 600;\n    return {\n      cfg: actor,\n      curve,\n      length: Math.max(0.001, curve.getLength()),\n      startAt: actor.startAt,\n      obj: null,\n    };\n  });\n\n  return root;\n}\n\nfunction update(root, delta, elapsed) {\n  const scene = root.parent;\n  if (!scene) return;\n\n  const u = root.userData;\n  if (!u.terrain) u.terrain = makeTerrain(root);\n  const land = u.terrain.land;\n\n  const state = u.state;\n  const scale = Math.max(0, Number(state && state.speedScale !== undefined ? state.speedScale : 1));\n\n  for (const w of u.walkers) {\n    if (!w.obj || !w.obj.parent) {\n      w.obj =\n        scene.getObjectByName(w.cfg.name) || scene.getObjectByProperty(\"uuid\", w.cfg.uuid) || null;\n      if (!w.obj) continue;\n    }\n\n    const t = (((w.startAt + (elapsed * w.cfg.speed * scale) / w.length) % 1) + 1) % 1;\n    const p = w.curve.getPointAt(t);\n    const tan = w.curve.getTangentAt(t);\n\n    /* 兜底避障：万一路线被改动而贴近树干，沿径向推开 */\n    let px = p.x;\n    let pz = p.z;\n    for (const [tx, tz, tr] of HERO_TREES) {\n      const minR = tr + 0.75;\n      const dx = px - tx;\n      const dz = pz - tz;\n      const d = Math.hypot(dx, dz);\n      if (d < minR && d > 1e-4) {\n        px = tx + (dx / d) * minR;\n        pz = tz + (dz / d) * minR;\n      }\n    }\n\n    const y = land(px, pz) + w.cfg.lift;\n    w.obj.position.set(px, y, pz);\n\n    /* 实时朝向：每帧直接对齐运动切线 */\n    const offset = w.cfg.yawOffset !== undefined ? w.cfg.yawOffset : YAW_OFFSET;\n    w.obj.rotation.y = Math.atan2(tan.x, tan.z) + offset;\n  }\n}\n\nfunction setStorage(root, storage = {}) {\n  if (!root || !root.userData || !root.userData.state) return;\n  if (storage.speedScale !== undefined) root.userData.speedScale = Number(storage.speedScale);\n}\n\nfunction getStorage(root) {\n  const state = (root && root.userData && root.userData.state) || {};\n  return { speedScale: state.speedScale };\n}\n\nexport default {\n  id: \"canopyActors\",\n  name: \"森息 · 角色巡游（组件型）\",\n  description: \"机器人与狐狸各走一条细长折返跑道，实时朝向、无阴影、逐帧贴地\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "canopyForest",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport * as BGU from \"three/addons/utils/BufferGeometryUtils.js\";\n\nconst mergeGeometries = BGU.mergeGeometries || BGU.mergeBufferGeometries;\nconst TAU = Math.PI * 2;\n\nconst smoothstep = (a, b, x) => {\n  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));\n  return t * t * (3 - 2 * t);\n};\n\nconst initParams = { seed: 21, density: 1 };\n\nconst meta = {\n  init: [\n    { key: \"density\", type: \"number\", label: \"植被密度\", min: 0.25, max: 1.4, step: 0.05 },\n    { key: \"seed\", type: \"number\", label: \"随机种子\", min: 1, max: 999, step: 1 },\n  ],\n  props: [\n    { key: \"userData.hour\", type: \"number\", label: \"时刻 78=07:48\", min: 0, max: 240, step: 1 },\n    {\n      key: \"userData.season\",\n      type: \"select\",\n      label: \"季节\",\n      options: [\n        { label: \"春生\", value: 0 },\n        { label: \"夏盛\", value: 1 },\n        { label: \"秋染\", value: 2 },\n        { label: \"冬雪\", value: 3 },\n      ],\n    },\n    { key: \"userData.wind\", type: \"number\", label: \"风速\", min: 0, max: 100, step: 1 },\n    {\n      key: \"userData.weather\",\n      type: \"select\",\n      label: \"天气\",\n      options: [\n        { label: \"晴朗\", value: 0 },\n        { label: \"雨雾\", value: 1 },\n      ],\n    },\n    { key: \"userData.brightness\", type: \"number\", label: \"整体亮度\", min: 0.3, max: 2, step: 0.01 },\n  ],\n};\n\n/* ------------------------------------------------------------------ *\n * 程序化噪声 / 高度场（完全替代贴图）\n * ------------------------------------------------------------------ */\n\nfunction makeRandomField(seedIn) {\n  const N = 256;\n  const data = new Float32Array(N * N);\n  let q = (seedIn >>> 0) || 21;\n  for (let i = 0; i < data.length; i += 1) {\n    q = (q * 1664525 + 1013904223) >>> 0;\n    data[i] = q / 4294967296;\n  }\n  const sample = (x, y) => {\n    const fx = Math.floor(x);\n    const fy = Math.floor(y);\n    const tx = x - fx;\n    const ty = y - fy;\n    const ux = tx * tx * (3 - 2 * tx);\n    const uy = ty * ty * (3 - 2 * ty);\n    const i0 = ((fx % N) + N) % N;\n    const j0 = ((fy % N) + N) % N;\n    const i1 = (i0 + 1) % N;\n    const j1 = (j0 + 1) % N;\n    const a = data[j0 * N + i0];\n    const b = data[j0 * N + i1];\n    const c = data[j1 * N + i0];\n    const d = data[j1 * N + i1];\n    return (a + (b - a) * ux) * (1 - uy) + (c + (d - c) * ux) * uy;\n  };\n  return (x, y, octaves = 6) => {\n    let px = x * 0.11;\n    let py = y * 0.11;\n    let sum = 0;\n    let amp = 1;\n    let norm = 0;\n    for (let i = 0; i < octaves; i += 1) {\n      sum += sample(px, py) * amp;\n      norm += amp;\n      amp *= 0.51;\n      const nx = 1.62 * px - 1.28 * py;\n      const ny = 1.28 * px + 1.62 * py + 6.28;\n      px = nx;\n      py = ny;\n    }\n    return norm > 0 ? sum / norm : 0;\n  };\n}\n\n/* 可变半径管道 */\nfunction spine(points, segs, radial, radiusFn) {\n  const pts = points.map((p) => new THREE.Vector3(p[0], p[1], p[2]));\n  const curve = new THREE.CatmullRomCurve3(pts, false, \"catmullrom\", 0.5);\n  const positions = [];\n  const normals = [];\n  const uvs = [];\n  const indices = [];\n  const T = new THREE.Vector3();\n  const N = new THREE.Vector3();\n  const B = new THREE.Vector3();\n  const up = new THREE.Vector3(0, 0, 1);\n  for (let i = 0; i <= segs; i += 1) {\n    const t = i / segs;\n    const p = curve.getPoint(t);\n    curve.getTangent(t, T).normalize();\n    N.copy(up).addScaledVector(T, -up.dot(T));\n    if (N.lengthSq() < 1e-7) {\n      N.set(1, 0, 0).addScaledVector(T, -T.x);\n      if (N.lengthSq() < 1e-7) N.set(0, 0, 1).addScaledVector(T, -T.z);\n    }\n    N.normalize();\n    B.copy(T).cross(N).normalize();\n    up.copy(N);\n    const r = Math.max(0.0008, radiusFn(t));\n    for (let j = 0; j <= radial; j += 1) {\n      const ang = (j / radial) * TAU;\n      const cs = Math.cos(ang);\n      const sn = Math.sin(ang);\n      const nx = N.x * cs + B.x * sn;\n      const ny = N.y * cs + B.y * sn;\n      const nz = N.z * cs + B.z * sn;\n      positions.push(p.x + nx * r, p.y + ny * r, p.z + nz * r);\n      normals.push(nx, ny, nz);\n      uvs.push(t, j / radial);\n    }\n  }\n  for (let i = 0; i < segs; i += 1) {\n    for (let j = 0; j < radial; j += 1) {\n      const a = i * (radial + 1) + j;\n      const b = a + radial + 1;\n      indices.push(a, b, a + 1, b, b + 1, a + 1);\n    }\n  }\n  const g = new THREE.BufferGeometry();\n  g.setAttribute(\"position\", new THREE.Float32BufferAttribute(positions, 3));\n  g.setAttribute(\"normal\", new THREE.Float32BufferAttribute(normals, 3));\n  g.setAttribute(\"uv\", new THREE.Float32BufferAttribute(uvs, 2));\n  g.setIndex(indices);\n  return g;\n}\n\n/* 一片草叶：shape(2, 9) */\nfunction bladeGeometry(l, k) {\n  const SEG = 9;\n  const WSEG = 2;\n  const positions = [];\n  const normals = [];\n  const uvs = [];\n  const indices = [];\n  for (let iy = 0; iy <= SEG; iy += 1) {\n    const t = iy / SEG;\n    const lean = l * (1 - Math.pow(1 - t, 1.31));\n    for (let ix = 0; ix <= WSEG; ix += 1) {\n      const u = ix / WSEG;\n      const x = (u - 0.5) * Math.sin(Math.PI * t) * 0.085 * 2.2;\n      const y = k * t * 1.7 - 0.72 * t * t + 0.027 * (1 - Math.abs(2 * u - 1));\n      positions.push(x, y, lean);\n      normals.push(0, 0.35, 0.94);\n      uvs.push(u, t);\n    }\n  }\n  for (let iy = 0; iy < SEG; iy += 1) {\n    for (let ix = 0; ix < WSEG; ix += 1) {\n      const a = iy * (WSEG + 1) + ix;\n      const b = a + WSEG + 1;\n      indices.push(a, b, a + 1, b, b + 1, a + 1);\n    }\n  }\n  const g = new THREE.BufferGeometry();\n  g.setAttribute(\"position\", new THREE.Float32BufferAttribute(positions, 3));\n  g.setAttribute(\"normal\", new THREE.Float32BufferAttribute(normals, 3));\n  g.setAttribute(\"uv\", new THREE.Float32BufferAttribute(uvs, 2));\n  g.setIndex(indices);\n  return g;\n}\n\n/* ------------------------------------------------------------------ *\n * GLSL —— 林冠开孔 + 空气透视 + 季节 + 程序化材质\n * ------------------------------------------------------------------ */\n\nconst HEAD = `\nprecision highp float;\nuniform float t, wet, frost, sun, night, season, breeze, fall;\nuniform vec3 L;\nvarying vec3 vWorld;\n\nfloat hash21(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }\nfloat n2(vec2 p){\n  vec2 i = floor(p), f = fract(p);\n  f = f*f*(3.0-2.0*f);\n  float a = hash21(i), b = hash21(i+vec2(1.0,0.0)), c = hash21(i+vec2(0.0,1.0)), d = hash21(i+vec2(1.0,1.0));\n  return mix(mix(a,b,f.x), mix(c,d,f.x), f.y);\n}\nfloat fb2(vec2 p){\n  float s = 0.0, a = 0.5, n = 0.0;\n  for (int i = 0; i < 4; i++){ s += n2(p)*a; n += a; p = p*2.02 + 17.3; a *= 0.5; }\n  return s / max(n, 0.0001);\n}\nfloat n3(vec3 p){ return n2(p.xz*0.9 + p.y*0.7)*0.6 + n2(p.xy*1.7 - p.z)*0.4; }\n\nfloat opening(vec3 p){\n  vec2 q = p.xz - L.xz*p.y*1.74;\n  return smoothstep(0.41, 0.69, fb2(0.37*q + 0.017*t) + 0.14*n2(1.41*q) - 0.043);\n}\nvec3 aerial(vec3 w, vec3 c){\n  vec3 d = w - cameraPosition;\n  float a = max(0.0, dot(normalize(d), L));\n  float haze = 1.0 - exp(-(wet*0.019 + 0.028)*length(d));\n  vec3 tint = mix(vec3(0.335,0.405,0.305), vec3(0.92,0.703,0.38), pow(a,3.0));\n  tint = mix(tint, vec3(0.49,0.68,0.71), wet*0.71 + frost*0.22);\n  tint = mix(tint, vec3(0.012,0.045,0.102), night);\n  return mix(c, tint, haze*haze*0.99);\n}\nvec3 change(vec3 c, float f){\n  vec3 fallColor = mix(vec3(0.385,0.055,0.009), vec3(0.935,0.475,0.047), f);\n  vec3 plant = season < 0.5 ? c*vec3(1.28,1.27,1.11) : c;\n  return mix(plant, fallColor, fall);\n}\nvec3 shade(vec3 w, vec3 N, vec3 c){\n  float direct = max(0.0, dot(N, L));\n  float spill = opening(w);\n  vec3 sunColor = mix(vec3(2.78,1.49,0.507), vec3(1.67,1.44,1.09), sun);\n  vec3 light = vec3(0.24,0.338,0.39)*(0.66+0.34*abs(N.y))\n             + sunColor*(0.14+1.25*direct)*spill*(1.0-wet*0.81);\n  light = mix(light, vec3(0.024,0.057,0.121)*(0.36+spill+direct), night);\n  return aerial(w, c*light);\n}\n`;\n\nconst VERT_WORLD = `\nvarying vec3 vWorld;\nvarying vec3 vNormal;\nvoid main(){\n  vNormal = normalize(mat3(modelMatrix) * normal);\n  vec4 wp = modelMatrix * vec4(position, 1.0);\n  vWorld = wp.xyz;\n  gl_Position = projectionMatrix * viewMatrix * wp;\n}\n`;\n\nconst FRAG_SURFACE = HEAD + `\nuniform int kind;\nvarying vec3 vNormal;\nvoid main(){\n  vec3 w = vWorld;\n  vec3 N = normalize(vNormal);\n  float surface = fb2(w.xz*0.83) + 0.18*n3(w*7.0);\n  vec3 col;\n  if (kind == 0) {\n    float grit = fb2(w.xz*3.1);\n    float fleck = n2(w.xz*37.0);\n    col = mix(vec3(0.143,0.062,0.023), change(vec3(0.085,0.158,0.027), grit),\n              smoothstep(0.31,0.56, surface + 0.27*grit));\n    col *= 0.36 + 0.82*grit + 0.26*fleck;\n    col = mix(col, vec3(0.95,1.0,1.01), frost*0.91);\n    col *= 0.38 + 0.62*smoothstep(-0.11,0.39,w.y);\n  } else if (kind == 1) {\n    float grain = fb2(vec2((w.x + w.z*1.26)*10.0, w.y*0.43));\n    float cuts = n2(vec2(w.x*56.0 + w.z*43.0, w.y*2.93 + 0.49*surface));\n    float bark = 0.14 + 0.9*grain + 0.31*cuts;\n    col = mix(vec3(0.024,0.012,0.008), vec3(0.31,0.198,0.126), smoothstep(0.23,1.16,bark));\n    col *= 0.40 + 0.62*fb2(vec2(w.x + w.z, w.y*0.127)*4.7);\n    col = mix(col, vec3(0.126,0.214,0.096),\n              smoothstep(0.12,0.28,grain)*0.38*smoothstep(0.61,0.89,surface));\n    col *= 0.39 + 0.61*smoothstep(0.0,1.44,w.y);\n  } else {\n    float rn = fb2((w.xz + w.y*0.44)*2.36);\n    float rn2 = n2((w.xz + w.y*0.44)*17.0);\n    vec3 rockc = mix(vec3(0.26,0.25,0.24), vec3(0.6,0.58,0.54), rn) * (0.72 + 0.42*rn2);\n    col = rockc*0.33;\n    col = mix(col, change(vec3(0.143,0.229,0.034), surface)*(0.64+surface),\n              smoothstep(0.51,0.916, surface*N.y + 0.22)*smoothstep(0.11,0.58,w.y));\n    col = mix(col, vec3(0.84,0.93,1.04), frost*smoothstep(0.11,0.82,N.y));\n    col *= 0.44 + 0.56*smoothstep(-0.02,0.41,w.y);\n  }\n  gl_FragColor = vec4(shade(w, N, col), 1.0);\n}\n`;\n\nconst VERT_LEAF = `\nuniform float t, breeze;\nvarying vec3 vWorld;\nvarying vec2 vUv;\nvarying vec3 vNormal;\nvarying float vTilt;\nvoid main(){\n  vec3 loc = position;\n  vUv = uv;\n  float tilt = fract(0.62*instanceMatrix[3][0] + 0.321*instanceMatrix[3][2]);\n  float amp = uv.y * (0.043 + breeze*0.016);\n  float sw = sin(0.68*loc.x + 0.39*loc.z + t*(1.5 + tilt));\n  loc.x += 0.73 * amp * sw;\n  loc.z += 0.47 * amp * sw;\n  mat4 m = modelMatrix * instanceMatrix;\n  vec4 wp = m * vec4(loc, 1.0);\n  vWorld = wp.xyz;\n  vTilt = tilt;\n  vNormal = normalize(mat3(m) * normal);\n  gl_Position = projectionMatrix * viewMatrix * wp;\n}\n`;\n\nconst FRAG_LEAF = HEAD + `\nvarying vec2 vUv;\nvarying float vTilt;\nvarying vec3 vNormal;\n\nfloat leafMask(vec2 uv){\n  vec2 p = (uv - 0.5) * 2.0;\n  p.x *= 1.08;\n  float ang = atan(p.y, p.x);\n  float r = length(p) + (n2(uv*13.0 + 3.7) - 0.5)*0.20;\n  float shape = 0.90 + 0.14*sin(ang*3.0 + 1.7) + 0.11*sin(ang*7.0 + 0.4) + 0.06*sin(ang*13.0);\n  float edge = 1.0 - smoothstep(shape*0.58, shape, r);\n  vec2 g = uv * vec2(11.0, 8.0);\n  vec2 gi = floor(g);\n  vec2 gf = fract(g) - 0.5;\n  float h = hash21(gi + 11.3);\n  vec2 off = vec2(hash21(gi + 3.1), hash21(gi + 7.7)) - 0.5;\n  float d = length((gf - off*0.6) * vec2(1.0, 1.35));\n  float leaf = 1.0 - smoothstep(0.22, 0.42, d);\n  leaf *= step(0.24, h);\n  return clamp(edge*leaf, 0.0, 1.0);\n}\n\nvoid main(){\n  float a = leafMask(vUv);\n  if (a < 0.37) discard;\n  if (frost > 0.7 && vTilt < 0.61) discard;\n  vec3 w = vWorld;\n  vec2 gi = floor(vUv * vec2(11.0, 8.0));\n  float hv = hash21(gi + 11.3);\n  vec3 base = mix(vec3(0.17,0.29,0.095), vec3(0.36,0.45,0.15), hv);\n  vec3 albedo = change(base*vec3(0.73,0.81,0.49)*1.28, clamp(0.82*vTilt + 0.31*hv, 0.0, 1.0));\n  albedo = mix(albedo, base*0.64 + 0.16, frost);\n  float light = opening(w);\n  vec3 d = normalize(w - cameraPosition);\n  float back = smoothstep(0.06, 0.98, dot(L, d));\n  vec3 col = albedo * (vec3(0.22,0.29,0.21)\n           + (1.0 - wet*0.73)*(0.52 + 1.87*back)*light*vec3(1.42,1.14,0.61))\n           * (0.41 + 0.82*smoothstep(0.2, 1.0, vUv.y));\n  col = mix(col, col*vec3(0.019,0.052,0.19), night);\n  gl_FragColor = vec4(aerial(w, col), 1.0);\n}\n`;\n\nconst VERT_GRASS = `\nuniform float t, breeze;\nattribute float aPhase;\nvarying vec3 vWorld;\nvarying vec2 vUv;\nvarying vec3 vNormal;\nvoid main(){\n  vec3 loc = position;\n  vUv = uv;\n  float amp = (0.02 + breeze*0.014) * vUv.y * vUv.y;\n  float sw = sin(t*1.6 + aPhase + loc.z*0.9) + 0.4*sin(t*2.7 + aPhase*1.7);\n  loc.x += sw * amp * 0.9;\n  loc.z += sw * amp * 0.6;\n  vec4 wp = modelMatrix * vec4(loc, 1.0);\n  vWorld = wp.xyz;\n  vNormal = vec3(0.0, 1.0, 0.0);\n  gl_Position = projectionMatrix * viewMatrix * wp;\n}\n`;\n\nconst FRAG_GRASS = HEAD + `\nvarying vec2 vUv;\nvoid main(){\n  vec3 albedo = mix(vec3(0.012,0.048,0.010), vec3(0.22,0.36,0.055), vUv.y);\n  albedo *= 1.0 + 0.26*cos(vUv.y*68.0 + abs(vUv.x - 0.5)*7.0);\n  albedo += vec3(0.15,0.19,0.045)*exp(-abs(vUv.x - 0.5)*31.0);\n  albedo = mix(albedo, vec3(0.54,0.69,0.71), frost*0.9);\n  albedo = change(albedo, fall*0.62);\n  gl_FragColor = vec4(shade(vWorld, vec3(0.0,1.0,0.0), albedo), 1.0);\n}\n`;\n\nconst VERT_WATER = `\nvarying vec3 vWorld;\nvoid main(){\n  vec4 wp = modelMatrix * vec4(position, 1.0);\n  vWorld = wp.xyz;\n  gl_Position = projectionMatrix * viewMatrix * wp;\n}\n`;\n\nconst FRAG_WATER = HEAD + `\nfloat bedOf(float z){ return 0.89*sin(z*0.36) + 0.51*sin(z*0.76); }\nfloat widthOf(float z){ return 1.38 + 0.29*cos(z*0.92); }\nvoid main(){\n  vec3 w = vWorld;\n  float dd = abs(w.x - bedOf(w.z)) - widthOf(w.z);\n  if (dd > 0.52) discard;\n  vec2 q = w.xz;\n  vec2 flow = q - vec2(0.118*sin(1.31*q.y), t*0.98);\n  float swell = fb2(flow*vec2(1.43,2.75) + fb2(q*0.96));\n  float crest = fb2(flow*vec2(3.56,9.46) + swell*0.36);\n  vec3 V = normalize(cameraPosition - w);\n  float fres = 0.16 + 0.62*pow(1.0 - abs(V.y), 2.0);\n  vec3 sky = mix(vec3(0.30,0.44,0.36), vec3(0.62,0.74,0.76), sun*0.7);\n  sky *= 0.24 + 0.52*clamp(swell*1.5, 0.0, 1.0);\n  sky = mix(sky, vec3(0.34,0.38,0.40), wet*0.6);\n  sky *= (1.0 - night*0.88);\n  vec3 deep = mix(vec3(0.011,0.030,0.021), vec3(0.030,0.180,0.140), swell*crest*2.0);\n  deep *= 1.0 - night*0.76;\n  vec3 c = mix(deep, sky, fres);\n  c += smoothstep(0.66,0.96, crest*0.69 + swell*0.36) * vec3(0.50,0.62,0.58) * (1.0 - night*0.81);\n  c *= 0.86 + 0.3*n2(q*vec2(6.0, 26.0) + t*0.6);\n  float edge = 1.0 - smoothstep(0.18, 0.52, dd);\n  gl_FragColor = vec4(aerial(w, c), 0.55 + 0.45*edge);\n}\n`;\n\nconst VERT_BEAM = `\nuniform float t;\nuniform vec3 L;\nattribute vec3 aOrigin;\nattribute float aWidth;\nvarying vec2 vUv;\nvoid main(){\n  vec3 dirv = normalize(L);\n  vec3 right = normalize(cross(dirv, vec3(0.0, 1.0, 0.0)));\n  float v = position.y;\n  vec3 p = aOrigin + right * (position.x * aWidth * 0.5 + sin(t*0.32 + v*3.1)*0.1*v) + dirv * (v * 20.0);\n  vUv = vec2(position.x*0.5 + 0.5, v);\n  gl_Position = projectionMatrix * viewMatrix * modelMatrix * vec4(p, 1.0);\n}\n`;\n\nconst FRAG_BEAM = `\nuniform float night, wet, sun, t;\nvarying vec2 vUv;\nvoid main(){\n  float x = vUv.x*2.0 - 1.0;\n  float v = vUv.y;\n  float a = exp(-x*x*6.1) * sin(3.14159265*v) * (1.0 - night) * (1.0 - wet) * 0.105;\n  a *= 0.75 + 0.25*sin(t*0.9 + v*5.0);\n  vec3 c = mix(vec3(1.0,0.69,0.28), vec3(0.914,1.0,0.926), sun);\n  gl_FragColor = vec4(c * a * 2.4, 1.0);\n}\n`;\n\nconst VERT_MOTE = `\nuniform float t, wet, frost, night, sun, uH;\nattribute float aRand;\nvarying vec3 vColor;\nvarying float vAlpha;\nvoid main(){\n  vec3 p = position;\n  float line = wet * (1.0 - frost);\n  float fly = night * (1.0 - wet) * (1.0 - frost);\n  vec3 pos;\n  float size;\n  if (line > 0.5) {\n    float y = fract(p.y - t*0.65) * 16.0;\n    pos = vec3(p.x + sin(t*1.3 + p.z)*0.12, y, p.z);\n    size = 0.11;\n    vColor = vec3(0.72,0.80,0.86);\n    vAlpha = 0.34;\n  } else if (frost > 0.5) {\n    float y = fract(p.y - t*0.061) * 16.0;\n    pos = vec3(p.x + sin(t*0.62 + p.z*1.7)*0.42, y, p.z + cos(t*0.51 + p.x)*0.34);\n    size = 0.05 + 0.045*aRand;\n    vColor = vec3(0.92,0.96,1.0);\n    vAlpha = 0.70;\n  } else if (fly > 0.5) {\n    pos = vec3(p.x*0.7 + sin(t*0.31 + p.y*17.0)*0.9,\n               p.y*4.5 + 0.32 + sin(t*0.81 + p.y*17.0)*0.38,\n               p.z*0.7 + cos(t*0.27 + p.x*11.0)*0.9);\n    size = 0.18 + 0.24*aRand;\n    float flick = pow(0.5 + 0.5*cos(p.x*71.0 + t*3.17), 3.0);\n    vColor = vec3(0.84,1.0,0.19);\n    vAlpha = (0.25 + 0.95*flick) * fly;\n  } else {\n    pos = vec3(p.x + sin(t*0.42 + p.y*11.0)*0.55,\n               p.y*4.5 + 0.32 + sin(t*0.81 + p.y*17.0)*0.38,\n               p.z + cos(t*0.37 + p.x*9.0)*0.55);\n    size = 0.025 + 0.04*aRand;\n    vColor = vec3(0.95,0.96,0.86);\n    vAlpha = 0.26;\n  }\n  vec4 mv = viewMatrix * modelMatrix * vec4(pos, 1.0);\n  gl_Position = projectionMatrix * mv;\n  gl_PointSize = clamp((0.016 + 0.16*fly + size) * uH / max(1.0, -mv.z), 1.0, 62.0);\n}\n`;\n\nconst FRAG_MOTE = `\nvarying vec3 vColor;\nvarying float vAlpha;\nvoid main(){\n  float d = length(gl_PointCoord - 0.5);\n  float m = 1.0 - smoothstep(0.08, 0.5, d);\n  if (m < 0.02) discard;\n  gl_FragColor = vec4(vColor * m * vAlpha * 1.6, 1.0);\n}\n`;\n\nconst VERT_SKY = `\nvarying vec3 vWorld;\nvoid main(){\n  vec4 wp = modelMatrix * vec4(position, 1.0);\n  vWorld = wp.xyz;\n  gl_Position = projectionMatrix * viewMatrix * wp;\n}\n`;\n\nconst FRAG_SKY = `\nuniform float sun, wet, night, t;\nvarying vec3 vWorld;\nvoid main(){\n  vec3 d = normalize(vWorld - cameraPosition);\n  float h = clamp(d.y*0.5 + 0.5, 0.0, 1.0);\n  vec3 top = mix(vec3(0.16,0.27,0.37), vec3(0.31,0.43,0.49), sun);\n  vec3 hor = mix(vec3(0.25,0.35,0.30), vec3(0.86,0.74,0.50), pow(sun, 1.5));\n  vec3 c = mix(hor, top, smoothstep(0.42, 0.98, h));\n  c = mix(c, vec3(0.32,0.37,0.39), wet*0.72);\n  c = mix(c, vec3(0.010,0.030,0.070), night*0.94);\n  gl_FragColor = vec4(c, 1.0);\n}\n`;\n\n/* ------------------------------------------------------------------ *\n * 状态 / uniform\n * ------------------------------------------------------------------ */\n\nfunction applyState(root) {\n  const U = root.userData.uniforms;\n  const s = root.userData.state;\n  if (!U || !s) return;\n  const hour = Number(s.hour) || 0;\n  const season = Number(s.season) || 0;\n  const weather = Number(s.weather) || 0;\n  const h = hour / 10;\n  const sun = Math.max(0, Math.sin(((h - 5.4) * Math.PI) / 13.9));\n  const wet = weather ? 1 : 0;\n  const night = Math.max(0, Math.min(1, 1 - smoothstep(0, 0.22, sun)));\n  U.sun.value = sun;\n  U.wet.value = wet;\n  U.night.value = night;\n  U.breeze.value = (Number(s.wind) || 0) / 10;\n  U.frost.value = season === 3 ? 1 : 0;\n  U.fall.value = season === 2 ? 1 : 0;\n  U.season.value = season;\n  U.L.value.set((12 - h) * 0.088, 0.134 + 0.682 * sun, -0.91).normalize();\n  const bright = Number(s.brightness) || 1;\n  const sunLight = root.userData.sunLight;\n  const ambLight = root.userData.ambLight;\n  if (sunLight) {\n    sunLight.position.copy(U.L.value).multiplyScalar(10);\n    sunLight.intensity = (2.79 - night * 2.47) * bright;\n  }\n  if (ambLight) ambLight.intensity = (1.15 - night * 0.89) * bright;\n}\n\n/* ------------------------------------------------------------------ *\n * create\n * ------------------------------------------------------------------ */\n\nfunction create(storage) {\n  const cfg = {\n    ...initParams,\n    ...(storage && storage.initParams ? storage.initParams : {}),\n    ...(storage || {}),\n  };\n\n  let seedState = Number(cfg.seed) || 21;\n  const rand = () => {\n    seedState = (seedState * 1664525 + 1013904223) >>> 0;\n    return seedState / 4294967296;\n  };\n\n  const root = new THREE.Group();\n  root.name = \"canopy-forest\";\n  const density = Math.max(0.2, Math.min(1.4, Number(cfg.density) || 1));\n\n  const state = {\n    hour: cfg.hour !== undefined ? Number(cfg.hour) : 78,\n    season: cfg.season !== undefined ? Number(cfg.season) : 0,\n    wind: cfg.wind !== undefined ? Number(cfg.wind) : 24,\n    weather: cfg.weather !== undefined ? Number(cfg.weather) : 0,\n    brightness: cfg.brightness !== undefined ? Number(cfg.brightness) : 1,\n  };\n  root.userData.seed = Number(cfg.seed) || 21;\n  root.userData.density = density;\n  root.userData.state = state;\n\n  const U = {\n    t: { value: 0 },\n    wet: { value: 0 },\n    frost: { value: 0 },\n    sun: { value: 1 },\n    night: { value: 0 },\n    season: { value: 0 },\n    breeze: { value: 2.4 },\n    fall: { value: 0 },\n    L: { value: new THREE.Vector3(0.2, 0.8, -0.55) },\n    uH: { value: typeof window !== \"undefined\" ? window.innerHeight : 900 },\n  };\n  root.userData.uniforms = U;\n\n  for (const key of [\"hour\", \"season\", \"wind\", \"weather\", \"brightness\"]) {\n    Object.defineProperty(root.userData, key, {\n      enumerable: true,\n      configurable: true,\n      get() {\n        return state[key];\n      },\n      set(value) {\n        state[key] = Number(value);\n        applyState(root);\n      },\n    });\n  }\n\n  /* ---------------- 世界高度场 ---------------- */\n  const field = makeRandomField((Number(cfg.seed) || 21) + 7);\n  const bed = (z) => 0.89 * Math.sin(z * 0.36) + 0.51 * Math.sin(z * 0.76);\n  const width = (z) => 1.38 + 0.29 * Math.cos(z * 0.92);\n  const land = (x, z) => {\n    const d = Math.abs(x - bed(z)) - width(z);\n    const base =\n      0.19 + d * 0.069 + field(0.33 * x, 0.27 * z) * 0.57 + 0.071 * field(x * 2.36, z * 2, 4);\n    return (\n      -0.424 +\n      smoothstep(-0.51, 0.38, d) * (0.49 + Math.max(0.018, base)) +\n      smoothstep(4, 14, d) * Math.abs(field(x * 0.087, z * 0.056)) * 5\n    );\n  };\n\n  /* ---------------- 天空 ---------------- */\n  const sky = new THREE.Mesh(\n    new THREE.SphereGeometry(900, 24, 16),\n    new THREE.ShaderMaterial({\n      uniforms: U,\n      vertexShader: VERT_SKY,\n      fragmentShader: FRAG_SKY,\n      side: THREE.BackSide,\n      depthWrite: false,\n      depthTest: false,\n    }),\n  );\n  sky.renderOrder = -10;\n  sky.frustumCulled = false;\n  root.add(sky);\n\n  /* ---------------- 地形 ---------------- */\n  const terrainGeo = new THREE.PlaneGeometry(48, 54, 146, 186);\n  terrainGeo.rotateX(-Math.PI / 2);\n  {\n    const pos = terrainGeo.attributes.position;\n    for (let i = 0; i < pos.count; i += 1) {\n      const x = pos.getX(i);\n      const z = pos.getZ(i) - 5.94;\n      pos.setXYZ(i, x, land(x, z), z);\n    }\n    terrainGeo.computeVertexNormals();\n  }\n  const terrainMat = new THREE.ShaderMaterial({\n    uniforms: { ...U, kind: { value: 0 } },\n    vertexShader: VERT_WORLD,\n    fragmentShader: FRAG_SURFACE,\n  });\n  const terrain = new THREE.Mesh(terrainGeo, terrainMat);\n  terrain.name = \"canopy-terrain\";\n  root.add(terrain);\n\n  /* ---------------- 树木 ---------------- */\n  const trunkGeos = [];\n  const clouds = [];\n\n  const tree = (x, z, h, r) => {\n    const y = land(x, z) - 0.34;\n    const a = (rand() - 0.5) * 2;\n    const axis = (tt) => [\n      x + a * tt * tt + 0.13 * Math.sin(tt * 8),\n      y + tt * h,\n      z + 0.94 * Math.sin(tt * 2.6) * a,\n    ];\n    const close = Math.abs(z) < 14 && Math.abs(x) < 10;\n    trunkGeos.push(\n      spine(\n        [axis(0), axis(0.071), axis(0.41), axis(0.72), axis(1)],\n        close ? 21 : 10,\n        close ? 12 : 6,\n        (tt) => r * (1 - 0.91 * tt + 0.86 * Math.exp(-tt * 19)),\n      ),\n    );\n    if (close) {\n      for (let j = 0; j < 5; j += 1) {\n        const k = j * 1.257;\n        const tx = x + Math.cos(k) * 1.75;\n        const tz = z + Math.sin(k) * 1.75;\n        trunkGeos.push(\n          spine(\n            [\n              axis(0.086),\n              [x + Math.cos(k) * 0.49, y + 0.72, z + Math.sin(k) * 0.49],\n              [tx, land(tx, tz) - 0.16, tz],\n            ],\n            6,\n            5,\n            (tt) => r * 0.6 * (1 - 0.9 * tt),\n          ),\n        );\n      }\n    }\n    const total = close ? 9 : 6;\n    for (let i = 0; i < total; i += 1) {\n      const ang = TAU * rand();\n      const tt = 0.41 + (i * 0.55) / total;\n      const start = axis(tt);\n      const kk = 1.19 + rand() * 2.86;\n      const point = [\n        start[0] + kk * Math.cos(ang),\n        start[1] + 0.32 + rand() * 1.45,\n        start[2] + kk * Math.sin(ang),\n      ];\n      if (i < 5) {\n        trunkGeos.push(\n          spine(\n            [\n              start,\n              [(point[0] + start[0]) / 2, point[1] - 0.1, (point[2] + start[2]) / 2],\n              point,\n            ],\n            4,\n            5,\n            (b) => r * 0.337 * (1 - 0.91 * b),\n          ),\n        );\n      }\n      clouds.push([point[0], point[1], point[2], 2.4 + 4.6 * rand(), ang, rand()]);\n    }\n    const top = axis(0.93);\n    clouds.push([top[0], top[1], top[2], 5.83, rand() * TAU, 0.84]);\n  };\n\n  const heroes = [\n    [-3.25, 4, 14, 0.478],\n    [4.94, 3.52, 12.2, 0.423],\n    [3.51, -1.12, 16, 0.5],\n    [-3.46, -2.51, 13, 0.36],\n    [2.54, -6.1, 14, 0.279],\n    [-6.46, 1.82, 13.9, 0.577],\n  ];\n  heroes.forEach(([x, z, h, r]) => tree(x, z, h, r));\n\n  const treeCount = Math.round(179 * density);\n  let placed = 0;\n  for (let i = 0; i < treeCount * 6 && placed < treeCount; i += 1) {\n    const x = (rand() - 0.5) * 62;\n    const z = (rand() - 0.75) * 62;\n    if (Math.abs(x - bed(z)) < 3.31) continue;\n    if (Math.abs(x) < 6.6 && Math.abs(z) < 7.7) continue;\n    tree(x, z, 9.7 + 9.2 * rand(), 0.122 + 0.334 * rand());\n    placed += 1;\n  }\n\n  const trunkGeo = trunkGeos.length ? mergeGeometries(trunkGeos, false) : null;\n  if (trunkGeo) {\n    trunkGeos.forEach((g) => g.dispose());\n    const trunkMat = new THREE.ShaderMaterial({\n      uniforms: { ...U, kind: { value: 1 } },\n      vertexShader: VERT_WORLD,\n      fragmentShader: FRAG_SURFACE,\n    });\n    const trunks = new THREE.Mesh(trunkGeo, trunkMat);\n    trunks.name = \"canopy-trunks\";\n    root.add(trunks);\n  }\n\n  /* ---------------- 树叶实例 ---------------- */\n  const crownCount = Math.round(388 * density);\n  for (let i = 0; i < crownCount; i += 1) {\n    const x = (rand() - 0.5) * 38;\n    const z = rand() * 36 - 26;\n    clouds.push([x, land(x, z) - 0.11, z, 0.62 + 2.87 * rand(), rand() * TAU, rand()]);\n  }\n\n  if (clouds.length) {\n    const leafGeo = new THREE.PlaneGeometry(1, 0.85, 2, 3).translate(0, 0.394, 0);\n    const leafMat = new THREE.ShaderMaterial({\n      uniforms: U,\n      vertexShader: VERT_LEAF,\n      fragmentShader: FRAG_LEAF,\n      side: THREE.DoubleSide,\n    });\n    const leaves = new THREE.InstancedMesh(leafGeo, leafMat, clouds.length);\n    leaves.name = \"canopy-leaves\";\n    leaves.frustumCulled = false;\n    const dummy = new THREE.Object3D();\n    for (let i = 0; i < clouds.length; i += 1) {\n      const c = clouds[i];\n      const size = c[3];\n      dummy.position.set(c[0], c[1], c[2]);\n      dummy.rotation.set((rand() - 0.5) * (size > 2 ? 2.1 : 0.96), c[4], (rand() - 0.5) * 2.4, \"YXZ\");\n      dummy.scale.setScalar(size);\n      dummy.updateMatrix();\n      leaves.setMatrixAt(i, dummy.matrix);\n    }\n    leaves.instanceMatrix.needsUpdate = true;\n    root.add(leaves);\n  }\n\n  /* ---------------- 草 ---------------- */\n  const grassGeos = [];\n  const grassCount = Math.round(320 * density);\n  for (let i = 0; i < grassCount; i += 1) {\n    const z = rand() * 23 - 14;\n    const side = rand() < 0.5 ? -1 : 1;\n    const x = bed(z) + side * (1.71 + Math.pow(rand(), 1.87) * 9);\n    const sc = 0.43 + 0.96 * rand();\n    const gy = land(x, z);\n    const phase = rand() * TAU;\n    for (let j = 0; j < 11; j += 1) {\n      const ang = (TAU * j) / 11 + 0.16 * rand();\n      const l = 0.339 + 0.447 * rand();\n      const k = 0.25 + 0.37 * rand();\n      const g = bladeGeometry(l, k);\n      g.rotateY(ang);\n      g.scale(sc, sc, sc);\n      g.translate(x, gy, z);\n      const cnt = g.attributes.position.count;\n      g.setAttribute(\"aPhase\", new THREE.Float32BufferAttribute(new Float32Array(cnt).fill(phase), 1));\n      grassGeos.push(g);\n    }\n  }\n  if (grassGeos.length) {\n    const grassGeo = mergeGeometries(grassGeos, false);\n    grassGeos.forEach((g) => g.dispose());\n    const grassMat = new THREE.ShaderMaterial({\n      uniforms: U,\n      vertexShader: VERT_GRASS,\n      fragmentShader: FRAG_GRASS,\n      side: THREE.DoubleSide,\n    });\n    const grass = new THREE.Mesh(grassGeo, grassMat);\n    grass.name = \"canopy-grass\";\n    root.add(grass);\n  }\n\n  /* ---------------- 溪石 ---------------- */\n  const rockCount = Math.round(560 * density);\n  const rockGeo = new THREE.IcosahedronGeometry(1, 1);\n  const rockMat = new THREE.ShaderMaterial({\n    uniforms: { ...U, kind: { value: 2 } },\n    vertexShader: VERT_WORLD,\n    fragmentShader: FRAG_SURFACE,\n  });\n  const rocks = new THREE.InstancedMesh(rockGeo, rockMat, rockCount);\n  rocks.name = \"canopy-rocks\";\n  rocks.frustumCulled = false;\n  const rd = new THREE.Object3D();\n  for (let i = 0; i < rockCount; i += 1) {\n    const z = (rand() - 0.66) * 41;\n    const x = bed(z) + (rand() < 0.5 ? -1 : 1) * (0.31 + Math.pow(rand(), 1.11) * 3.74);\n    const r = 0.08 + Math.pow(rand(), 3) * 0.6;\n    rd.position.set(x, Math.max(-0.3, land(x, z) - 0.091), z);\n    rd.rotation.set(rand(), rand() * TAU, 0.11);\n    rd.scale.set(1.16 * r, 0.74 * r, 0.81 * r);\n    rd.updateMatrix();\n    rocks.setMatrixAt(i, rd.matrix);\n  }\n  rocks.instanceMatrix.needsUpdate = true;\n  root.add(rocks);\n\n  /* ---------------- 小花 ---------------- */\n  const flowerGroup = new THREE.Group();\n  flowerGroup.name = \"canopy-flowers\";\n  const cxBase = bed(3.6) - 2.138;\n  const ivory = new THREE.MeshStandardMaterial({ color: 0xe6c58c, metalness: 0.08, roughness: 0.6, side: THREE.DoubleSide });\n  const ochre = new THREE.MeshStandardMaterial({ color: 0xb1430e, metalness: 0.07, roughness: 0.38, side: THREE.DoubleSide });\n  const pollenMat = new THREE.MeshStandardMaterial({ color: 0xffe1a1, emissive: 0x6b4c14, metalness: 0, roughness: 0.8 });\n  const innerProfile = [[0.41, -1.62], [0.36, -0.31], [0.237, 0.65], [0.25, 1], [0.17, 1.6]];\n  const outerProfile = [[0.18, 1.12], [0.59, 1.23], [0.93, 1.17], [0.99, 1.21], [0.82, 1.56], [0.5, 1.77], [0.2, 1.84], [0.001, 1.82]];\n  const toPts = (prof) => prof.map(([x, y]) => new THREE.Vector2(x, y));\n  const latheInner = new THREE.LatheGeometry(toPts(innerProfile), 10);\n  const latheOuter = new THREE.LatheGeometry(toPts(outerProfile), 12);\n  const pollenGeo = new THREE.SphereGeometry(1, 6, 5);\n  for (let i = 0; i < 16; i += 1) {\n    const r = 0.044 + 0.093 * rand();\n    const a = rand() * TAU;\n    const px = cxBase + (rand() - 0.5) * 0.8 + Math.cos(a) * 0.28;\n    const pz = 3.6 + (rand() - 0.5) * 0.69 + Math.sin(a) * 0.28;\n    const py = land(px, pz) + 0.073;\n    const one = new THREE.Group();\n    one.position.set(px, py, pz);\n    one.rotation.set(0.52 * (rand() - 0.5), rand() * TAU, 0.52 * (rand() - 0.5));\n    one.scale.setScalar(r);\n    const stem = new THREE.Mesh(latheInner, ivory);\n    const cup = new THREE.Mesh(latheOuter, i % 2 ? ochre : ivory);\n    one.add(stem, cup);\n    for (let k = 0; k < 6; k += 1) {\n      const pa = (TAU * k) / 6 + rand() * 0.3;\n      const pollen = new THREE.Mesh(pollenGeo, pollenMat);\n      pollen.position.set(Math.cos(pa) * 0.48, 1.775, Math.sin(pa) * 0.48);\n      pollen.scale.set(0.065, 0.048, 0.063);\n      one.add(pollen);\n    }\n    flowerGroup.add(one);\n  }\n  root.add(flowerGroup);\n\n  /* ---------------- 溪流 ---------------- */\n  const waterGeo = new THREE.PlaneGeometry(18, 52, 4, 20);\n  waterGeo.rotateX(-Math.PI / 2);\n  const waterMat = new THREE.ShaderMaterial({\n    uniforms: U,\n    vertexShader: VERT_WATER,\n    fragmentShader: FRAG_WATER,\n    transparent: true,\n  });\n  const water = new THREE.Mesh(waterGeo, waterMat);\n  water.name = \"canopy-stream\";\n  water.position.set(0, -0.27, -4);\n  water.renderOrder = 2;\n  root.add(water);\n\n  /* ---------------- 光束 ---------------- */\n  const beamCount = 63;\n  const bPosition = [];\n  const bOrigin = [];\n  const bWidth = [];\n  const bIndex = [];\n  for (let i = 0; i < beamCount; i += 1) {\n    const r = rand();\n    const x = r * 18 - 12;\n    const z = r * 16 - 12;\n    const w = 0.32 + Math.pow(r, 1.71) * 2.62;\n    const oy = 1.0 + rand() * 2.0;\n    const base = i * 4;\n    const quad = [\n      [-1, 0],\n      [1, 0],\n      [1, 1],\n      [-1, 1],\n    ];\n    for (const [sx, sy] of quad) {\n      bPosition.push(sx, sy, 0);\n      bOrigin.push(x, oy, z);\n      bWidth.push(w);\n    }\n    bIndex.push(base, base + 1, base + 2, base, base + 2, base + 3);\n  }\n  const beamGeo = new THREE.BufferGeometry();\n  beamGeo.setAttribute(\"position\", new THREE.Float32BufferAttribute(bPosition, 3));\n  beamGeo.setAttribute(\"aOrigin\", new THREE.Float32BufferAttribute(bOrigin, 3));\n  beamGeo.setAttribute(\"aWidth\", new THREE.Float32BufferAttribute(bWidth, 1));\n  beamGeo.setIndex(bIndex);\n  const beamMat = new THREE.ShaderMaterial({\n    uniforms: U,\n    vertexShader: VERT_BEAM,\n    fragmentShader: FRAG_BEAM,\n    transparent: true,\n    blending: THREE.AdditiveBlending,\n    depthWrite: false,\n    side: THREE.DoubleSide,\n  });\n  const beams = new THREE.Mesh(beamGeo, beamMat);\n  beams.name = \"canopy-beams\";\n  beams.frustumCulled = false;\n  beams.renderOrder = 5;\n  root.add(beams);\n\n  /* ---------------- 微尘 / 雨 / 雪 / 萤火 ---------------- */\n  const moteCount = Math.round(2600 * Math.min(density, 1));\n  const mPos = new Float32Array(moteCount * 3);\n  const mRand = new Float32Array(moteCount);\n  for (let i = 0; i < moteCount; i += 1) {\n    mPos[i * 3] = (rand() - 0.5) * 30;\n    mPos[i * 3 + 1] = rand();\n    mPos[i * 3 + 2] = (rand() - 0.74) * 30;\n    mRand[i] = rand();\n  }\n  const moteGeo = new THREE.BufferGeometry();\n  moteGeo.setAttribute(\"position\", new THREE.BufferAttribute(mPos, 3));\n  moteGeo.setAttribute(\"aRand\", new THREE.BufferAttribute(mRand, 1));\n  const moteMat = new THREE.ShaderMaterial({\n    uniforms: U,\n    vertexShader: VERT_MOTE,\n    fragmentShader: FRAG_MOTE,\n    transparent: true,\n    blending: THREE.AdditiveBlending,\n    depthWrite: false,\n  });\n  const motes = new THREE.Points(moteGeo, moteMat);\n  motes.name = \"canopy-motes\";\n  motes.frustumCulled = false;\n  motes.renderOrder = 6;\n  root.add(motes);\n\n  /* ---------------- 灯光 ---------------- */\n  const sunLight = new THREE.DirectionalLight(0xffdf99, 2.68);\n  sunLight.name = \"canopy-sun\";\n  const ambLight = new THREE.HemisphereLight(0xc8e6ff, 0x785538, 1.05);\n  ambLight.name = \"canopy-ambient\";\n  root.add(sunLight, sunLight.target, ambLight);\n  root.userData.sunLight = sunLight;\n  root.userData.ambLight = ambLight;\n\n  applyState(root);\n  return root;\n}\n\n/* ------------------------------------------------------------------ */\n\nfunction setStorage(root, storage) {\n  const s = storage || {};\n  if (!root || !root.userData || !root.userData.state) return;\n  const state = root.userData.state;\n  if (s.seed !== undefined) root.userData.seed = Number(s.seed);\n  if (s.density !== undefined) root.userData.density = Number(s.density);\n  for (const key of [\"hour\", \"season\", \"wind\", \"weather\", \"brightness\"]) {\n    if (s[key] !== undefined) state[key] = Number(s[key]);\n  }\n  applyState(root);\n}\n\nfunction getStorage(root) {\n  const s = root.userData.state || {};\n  return {\n    seed: root.userData.seed,\n    density: root.userData.density,\n    hour: s.hour,\n    season: s.season,\n    wind: s.wind,\n    weather: s.weather,\n    brightness: s.brightness,\n  };\n}\n\nfunction update(root, delta, elapsed) {\n  const U = root.userData.uniforms;\n  if (!U) return;\n  U.t.value = elapsed;\n  if (typeof window !== \"undefined\") U.uH.value = window.innerHeight;\n  applyState(root);\n}\n\nexport default {\n  id: \"canopyForest\",\n  name: \"森息 · 程序化森林\",\n  description: \"全程序化森林生态：地形 / 树木 / 树冠 / 草丛 / 溪石 / 小花 / 溪流 / 光束 / 微尘，零外部贴图\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "hotspot",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { createApp, h, reactive } from \"vue\";\nimport { CSS2DObject } from \"three/addons/renderers/CSS2DRenderer.js\";\n\n// 默认配置（cardHeight / mediaAspect 用 0 表示自适应，方便数值面板绑定）\nconst initParams = {\n  title: \"\",\n  description: \"这就是三维编辑器的热点配置组件, 在热点列表点击编辑即可修改内容。\",\n  mediaUrl: \"https://z2586300277.github.io/file-server/video/camera_video.mp4\",\n  mediaType: \"video\",\n  cardWidth: 300,\n  cardHeight: 0,\n  mediaAspect: 0,\n};\n\n// 素材真实尺寸未知时按 16:9 排版，避免视频初始比例塌成一条\nconst FALLBACK_ASPECT = 16 / 9;\n\nconst meta = {\n  props: [\n    { key: \"INFO_CONFIG.title\", type: \"string\", label: \"标题\" },\n    { key: \"INFO_CONFIG.description\", type: \"string\", label: \"描述\" },\n    { key: \"INFO_CONFIG.mediaUrl\", type: \"string\", label: \"媒体URL\" },\n    {\n      key: \"INFO_CONFIG.mediaType\",\n      type: \"select\",\n      label: \"媒体类型\",\n      options: [\n        { label: \"图片\", value: \"image\" },\n        { label: \"视频\", value: \"video\" },\n      ],\n    },\n    { key: \"INFO_CONFIG.cardWidth\", type: \"number\", label: \"卡片宽度\", min: 180, max: 800, step: 1 },\n    { key: \"INFO_CONFIG.cardHeight\", type: \"number\", label: \"卡片高度(0=自适应)\", min: 0, max: 1200, step: 1 },\n    { key: \"INFO_CONFIG.mediaAspect\", type: \"number\", label: \"媒体宽高比(0=自动)\", min: 0, max: 5, step: 0.01 },\n    { key: \"previewCard\", type: \"function\", label: \"显示/隐藏卡片\" },\n    { key: \"editCard\", type: \"function\", label: \"编辑卡片内容\" },\n  ],\n};\n\n// CSS2D 元素在全局 DOM 中，类名和动画名统一加 hs- 前缀避免污染\nconst GLOBAL_STYLE = `\n@keyframes hs-blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.9)}}\n@keyframes hs-ripple{0%{transform:scale(.55);opacity:.9}100%{transform:scale(2.6);opacity:0}}\n@keyframes hs-fadeIn{from{opacity:0;transform:translateY(-50%) translateX(-10px)}to{opacity:1;transform:translateY(-50%) translateX(0)}}\n.hs-dot{position:relative;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#ffffff 22%,#00d4ff 58%,rgba(0,212,255,0) 74%);box-shadow:0 0 14px rgba(0,212,255,.95),0 0 6px rgba(0,212,255,.9);animation:hs-blink 1.6s ease-in-out infinite;}\n.hs-ripple{position:absolute;left:0;top:0;width:18px;height:18px;border:1px solid rgba(0,212,255,.9);border-radius:50%;animation:hs-ripple 2.2s ease-out infinite;}\n`;\n\nconst CARD_BASE = {\n  padding: \"16px\",\n  color: \"#eaf6ff\",\n  background: \"linear-gradient(150deg, rgba(10,22,40,.96) 0%, rgba(20,42,68,.94) 100%)\",\n  borderRadius: \"10px\",\n  border: \"1px solid rgba(0,212,255,.32)\",\n  boxShadow:\n    \"0 0 22px rgba(0,212,255,.16), 0 12px 36px rgba(0,0,0,.55), inset 0 0 30px rgba(0,212,255,.05)\",\n  fontFamily: \"PingFang SC, Microsoft YaHei, sans-serif\",\n  backdropFilter: \"blur(10px)\",\n  position: \"relative\",\n  overflow: \"hidden\",\n  boxSizing: \"border-box\",\n  minWidth: \"180px\",\n  minHeight: \"80px\",\n};\n\nconst TOP_BAR_STYLE = {\n  position: \"absolute\",\n  left: \"0\",\n  top: \"0\",\n  width: \"100%\",\n  height: \"2px\",\n  background: \"linear-gradient(90deg, #00d4ff 0%, rgba(0,212,255,.15) 55%, rgba(0,212,255,0) 100%)\",\n  pointerEvents: \"none\",\n};\n\nconst MEDIA_STYLE = {\n  width: \"100%\",\n  height: \"100%\",\n  objectFit: \"contain\",\n  display: \"block\",\n};\n\nconst INPUT_STYLE = {\n  width: \"100%\",\n  boxSizing: \"border-box\",\n  padding: \"6px 8px\",\n  fontSize: \"13px\",\n  color: \"#eaf6ff\",\n  background: \"rgba(0,20,40,.65)\",\n  border: \"1px solid rgba(0,212,255,.26)\",\n  borderRadius: \"6px\",\n  outline: \"none\",\n  fontFamily: \"inherit\",\n};\n\nconst TEXTAREA_STYLE = {\n  ...INPUT_STYLE,\n  resize: \"vertical\",\n  minHeight: \"64px\",\n  lineHeight: \"1.6\",\n};\n\nconst LABEL_STYLE = {\n  fontSize: \"12px\",\n  letterSpacing: \".5px\",\n  color: \"rgba(160,210,240,.75)\",\n};\n\nconst BTN_BASE = {\n  padding: \"6px 14px\",\n  borderRadius: \"6px\",\n  fontSize: \"12px\",\n  fontWeight: \"600\",\n  cursor: \"pointer\",\n  fontFamily: \"inherit\",\n  transition: \"opacity .2s ease, box-shadow .2s ease\",\n};\n\nconst BTN_PRIMARY = {\n  ...BTN_BASE,\n  border: \"1px solid rgba(0,212,255,.6)\",\n  color: \"#001628\",\n  background: \"linear-gradient(135deg, #00e0ff, #0077ff)\",\n  boxShadow: \"0 0 12px rgba(0,212,255,.45)\",\n};\n\nconst BTN_GHOST = {\n  ...BTN_BASE,\n  border: \"1px solid rgba(255,255,255,.16)\",\n  color: \"rgba(210,232,248,.85)\",\n  background: \"rgba(255,255,255,.06)\",\n};\n\nconst EDIT_BTN_STYLE = {\n  position: \"absolute\",\n  right: \"10px\",\n  top: \"10px\",\n  width: \"26px\",\n  height: \"26px\",\n  padding: \"0\",\n  display: \"flex\",\n  alignItems: \"center\",\n  justifyContent: \"center\",\n  borderRadius: \"7px\",\n  border: \"1px solid rgba(0,212,255,.35)\",\n  background: \"rgba(0,212,255,.12)\",\n  color: \"#8ee9ff\",\n  cursor: \"pointer\",\n  zIndex: 5,\n  transition: \"background .2s ease, box-shadow .2s ease\",\n};\n\nfunction pencilIcon() {\n  return h(\n    \"svg\",\n    {\n      width: 13,\n      height: 13,\n      viewBox: \"0 0 24 24\",\n      fill: \"none\",\n      stroke: \"currentColor\",\n      \"stroke-width\": 2,\n      \"stroke-linecap\": \"round\",\n      \"stroke-linejoin\": \"round\",\n      style: { display: \"block\" },\n    },\n    [h(\"path\", { d: \"M12 20h9\" }), h(\"path\", { d: \"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z\" })]\n  );\n}\n\n// 计算媒体区高度：优先用真实宽高比，未知时按 16:9，并受卡片固定高度约束\nfunction computeMediaHeight(options, contentWidth) {\n  const aspect = options.mediaAspect > 0 ? options.mediaAspect : FALLBACK_ASPECT;\n  let height = Math.round(contentWidth / aspect);\n  // 标题 + 间距 + 描述 + 上下内边距大致占 96px\n  const maxHeight = options.cardHeight ? Math.max(60, options.cardHeight - 96) : Infinity;\n  height = Math.min(height, maxHeight);\n  return Math.max(60, height);\n}\n\nfunction create(storage) {\n  const root = new THREE.Group();\n  root.name = \"热点信息\";\n\n  const incoming = {\n    ...initParams,\n    ...((storage && storage.initParams) ?? {}),\n    ...((storage && storage.INFO_CONFIG) ?? {}),\n  };\n\n  // 响应式配置（tweakpane / 外部脚本直接改属性即可刷新视图）\n  const options = reactive({\n    title: incoming.title || `热点配置${Math.floor(Math.random() * 100)}`,\n    description: incoming.description ?? initParams.description,\n    mediaUrl: incoming.mediaUrl ?? initParams.mediaUrl,\n    mediaType: incoming.mediaType === \"video\" ? \"video\" : \"image\",\n    cardWidth: Number(incoming.cardWidth) || initParams.cardWidth,\n    cardHeight: Number(incoming.cardHeight) || 0,\n    mediaAspect: Number(incoming.mediaAspect) || 0,\n  });\n\n  // 卡片内编辑态\n  const state = reactive({\n    editing: false,\n    draftTitle: \"\",\n    draftDescription: \"\",\n    draftMediaUrl: \"\",\n    draftMediaType: \"video\",\n  });\n\n  // 容器\n  const container = document.createElement(\"div\");\n  container.style.cssText = \"position:relative;pointer-events:auto;cursor:pointer;\";\n\n  const styleEl = document.createElement(\"style\");\n  styleEl.textContent = GLOBAL_STYLE;\n  container.appendChild(styleEl);\n\n  // 热点圆点（内核 + 扩散光环）\n  const hotspot = document.createElement(\"div\");\n  hotspot.style.cssText = \"position:relative;width:18px;height:18px;z-index:1;\";\n  hotspot.innerHTML = `<div class=\"hs-ripple\"></div><div class=\"hs-dot\"></div>`;\n  container.appendChild(hotspot);\n\n  // 卡片 + 折线容器\n  const cardWrap = document.createElement(\"div\");\n  cardWrap.style.cssText = \"position:absolute;left:9px;top:9px;display:none;\";\n  cardWrap.innerHTML = `\n      <svg style=\"position:absolute;left:0;top:0;overflow:visible;filter:drop-shadow(0 0 4px rgba(0,212,255,.65));\" width=\"60\" height=\"120\">\n          <path d=\"M 0 0 L 0 -120 L 60 -120\" stroke=\"#00d4ff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <circle cx=\"0\" cy=\"0\" r=\"3\" fill=\"#7feaff\"/>\n      </svg>\n  `;\n\n  // 卡片挂载点\n  const cardEl = document.createElement(\"div\");\n  cardEl.style.cssText = \"position:absolute;left:60px;top:-120px;transform:translateY(-50%);\";\n\n  let hideTimer = null;\n  let pinned = false;\n\n  const showCard = () => {\n    clearTimeout(hideTimer);\n    cardWrap.style.display = \"block\";\n    cardWrap.style.animation = \"hs-fadeIn .3s ease\";\n  };\n\n  const hideCard = () => {\n    clearTimeout(hideTimer);\n    cardWrap.style.display = \"none\";\n  };\n\n  const startEdit = () => {\n    state.draftTitle = options.title ?? \"\";\n    state.draftDescription = options.description ?? \"\";\n    state.draftMediaUrl = options.mediaUrl ?? \"\";\n    state.draftMediaType = options.mediaType === \"video\" ? \"video\" : \"image\";\n    state.editing = true;\n    showCard();\n  };\n\n  const commitEdit = () => {\n    if (options.mediaUrl !== state.draftMediaUrl) options.mediaAspect = 0;\n    if (options.mediaType !== state.draftMediaType) options.mediaAspect = 0;\n    options.title = state.draftTitle;\n    options.description = state.draftDescription;\n    options.mediaUrl = state.draftMediaUrl;\n    options.mediaType = state.draftMediaType === \"video\" ? \"video\" : \"image\";\n    state.editing = false;\n  };\n\n  const cancelEdit = () => {\n    state.editing = false;\n  };\n\n  const app = createApp({\n    setup() {\n      const field = (text, control) =>\n        h(\"label\", { style: { display: \"grid\", gap: \"5px\" } }, [\n          h(\"span\", { style: LABEL_STYLE }, text),\n          control,\n        ]);\n\n      const renderEditor = () =>\n        h(\"div\", { style: { display: \"grid\", gap: \"10px\" } }, [\n          field(\n            \"标题\",\n            h(\"input\", {\n              value: state.draftTitle,\n              style: INPUT_STYLE,\n              onInput: (e) => {\n                state.draftTitle = e.target.value;\n              },\n            })\n          ),\n          field(\n            \"描述\",\n            h(\"textarea\", {\n              value: state.draftDescription,\n              rows: 3,\n              style: TEXTAREA_STYLE,\n              onInput: (e) => {\n                state.draftDescription = e.target.value;\n              },\n            })\n          ),\n          field(\n            \"媒体地址\",\n            h(\"input\", {\n              value: state.draftMediaUrl,\n              style: INPUT_STYLE,\n              onInput: (e) => {\n                state.draftMediaUrl = e.target.value;\n              },\n            })\n          ),\n          field(\n            \"媒体类型\",\n            h(\n              \"select\",\n              {\n                value: state.draftMediaType,\n                style: { ...INPUT_STYLE, cursor: \"pointer\" },\n                onChange: (e) => {\n                  state.draftMediaType = e.target.value;\n                },\n              },\n              [h(\"option\", { value: \"image\" }, \"图片\"), h(\"option\", { value: \"video\" }, \"视频\")]\n            )\n          ),\n          h(\"div\", { style: { display: \"flex\", gap: \"8px\", justifyContent: \"flex-end\" } }, [\n            h(\"button\", { onClick: cancelEdit, style: BTN_GHOST }, \"取消\"),\n            h(\"button\", { onClick: commitEdit, style: BTN_PRIMARY }, \"保存\"),\n          ]),\n        ]);\n\n      const renderMedia = (mediaHeight) => {\n        const isVideo = options.mediaType === \"video\";\n        return h(\n          \"div\",\n          {\n            style: {\n              width: \"100%\",\n              height: mediaHeight + \"px\",\n              borderRadius: \"8px\",\n              overflow: \"hidden\",\n              border: \"1px solid rgba(0,212,255,.18)\",\n              background: \"rgba(0,0,0,.28)\",\n              boxShadow: \"inset 0 0 18px rgba(0,0,0,.45)\",\n            },\n          },\n          [\n            h(isVideo ? \"video\" : \"img\", {\n              key: isVideo ? \"video\" : \"img\",\n              src: options.mediaUrl,\n              // 卡片收起时也先拉取元数据，尽快拿到真实宽高比\n              preload: \"metadata\",\n              playsinline: true,\n              controls: isVideo,\n              style: MEDIA_STYLE,\n              // 加载后获取真实尺寸并计算宽高比\n              onLoadedmetadata: isVideo\n                ? (e) => {\n                    const vw = e.target.videoWidth;\n                    const vh = e.target.videoHeight;\n                    if (vw && vh) options.mediaAspect = vw / vh;\n                  }\n                : undefined,\n              onLoad: !isVideo\n                ? (e) => {\n                    const iw = e.target.naturalWidth;\n                    const ih = e.target.naturalHeight;\n                    if (iw && ih) options.mediaAspect = iw / ih;\n                  }\n                : undefined,\n            }),\n          ]\n        );\n      };\n\n      const renderView = () => {\n        const hasMedia = !!options.mediaUrl;\n        const contentWidth = Math.max(0, (options.cardWidth || initParams.cardWidth) - 32);\n        const mediaHeight = computeMediaHeight(options, contentWidth);\n\n        return h(\"div\", { style: { display: \"grid\", gap: \"10px\" } }, [\n          // 标题行（右侧留出编辑按钮空间）\n          h(\n            \"div\",\n            {\n              style: {\n                display: \"flex\",\n                alignItems: \"center\",\n                gap: \"8px\",\n                paddingRight: \"30px\",\n                minHeight: \"22px\",\n              },\n            },\n            [\n              h(\"span\", {\n                style: {\n                  flex: \"0 0 auto\",\n                  width: \"4px\",\n                  height: \"16px\",\n                  borderRadius: \"2px\",\n                  background: \"linear-gradient(180deg,#00e5ff,#0066ff)\",\n                  boxShadow: \"0 0 8px rgba(0,212,255,.8)\",\n                },\n              }),\n              h(\n                \"div\",\n                {\n                  style: {\n                    fontSize: \"17px\",\n                    fontWeight: \"600\",\n                    lineHeight: \"1.35\",\n                    letterSpacing: \".3px\",\n                    color: \"#f2fbff\",\n                    overflowWrap: \"anywhere\",\n                    wordBreak: \"break-word\",\n                  },\n                },\n                options.title\n              ),\n            ]\n          ),\n          // 细分隔线（右侧渐隐）\n          h(\"div\", {\n            style: {\n              height: \"1px\",\n              background: \"linear-gradient(90deg, rgba(0,212,255,.45), rgba(0,212,255,0))\",\n            },\n          }),\n          hasMedia && renderMedia(mediaHeight),\n          options.description &&\n            h(\n              \"div\",\n              {\n                style: {\n                  fontSize: \"13px\",\n                  lineHeight: \"1.75\",\n                  color: \"rgba(203,228,247,.75)\",\n                  textAlign: \"justify\",\n                  whiteSpace: \"pre-wrap\",\n                  overflowWrap: \"anywhere\",\n                  wordBreak: \"break-word\",\n                },\n              },\n              options.description\n            ),\n          // 缩放手柄\n          h(\"div\", {\n            style: {\n              position: \"absolute\",\n              right: \"0\",\n              bottom: \"0\",\n              width: \"16px\",\n              height: \"16px\",\n              cursor: \"se-resize\",\n              background:\n                \"linear-gradient(135deg, transparent 44%, rgba(0,212,255,.45) 44%, rgba(0,212,255,.85) 62%, transparent 62%)\",\n            },\n            onMousedown: (e) => {\n              e.stopPropagation();\n              const startX = e.clientX;\n              const startY = e.clientY;\n              const startW = options.cardWidth;\n              const startH = options.cardHeight || e.target.parentElement.offsetHeight;\n              const onMove = (ev) => {\n                options.cardWidth = Math.max(180, Math.round(startW + ev.clientX - startX));\n                options.cardHeight = Math.max(80, Math.round(startH + ev.clientY - startY));\n              };\n              const onUp = () => {\n                document.removeEventListener(\"mousemove\", onMove);\n                document.removeEventListener(\"mouseup\", onUp);\n              };\n              document.addEventListener(\"mousemove\", onMove);\n              document.addEventListener(\"mouseup\", onUp);\n            },\n          }),\n        ]);\n      };\n\n      // 右上角编辑按钮\n      const editButton = () =>\n        h(\n          \"button\",\n          {\n            title: \"编辑内容\",\n            style: EDIT_BTN_STYLE,\n            onMousedown: (e) => e.stopPropagation(),\n            onClick: (e) => {\n              e.stopPropagation();\n              startEdit();\n            },\n            onMouseenter: (e) => {\n              e.currentTarget.style.background = \"rgba(0,212,255,.3)\";\n              e.currentTarget.style.boxShadow = \"0 0 12px rgba(0,212,255,.55)\";\n            },\n            onMouseleave: (e) => {\n              e.currentTarget.style.background = \"rgba(0,212,255,.12)\";\n              e.currentTarget.style.boxShadow = \"none\";\n            },\n          },\n          [pencilIcon()]\n        );\n\n      return () =>\n        h(\n          \"div\",\n          {\n            style: {\n              ...CARD_BASE,\n              width: options.cardWidth + \"px\",\n              height: options.cardHeight ? options.cardHeight + \"px\" : \"auto\",\n            },\n          },\n          [\n            h(\"div\", { style: TOP_BAR_STYLE }),\n            state.editing ? renderEditor() : editButton(),\n            state.editing ? null : renderView(),\n          ].filter(Boolean)\n        );\n    },\n  });\n  app.mount(cardEl);\n  cardWrap.appendChild(cardEl);\n  container.appendChild(cardWrap);\n\n  // 悬浮显示 / 移出延迟隐藏（编辑中常显）\n  container.onmouseenter = () => {\n    showCard();\n  };\n  container.onmouseleave = () => {\n    if (state.editing || pinned) return;\n    clearTimeout(hideTimer);\n    hideTimer = setTimeout(() => {\n      cardWrap.style.display = \"none\";\n    }, 5000);\n  };\n\n  const label = new CSS2DObject(container);\n  label.center.set(0.5, 0.5);\n  root.add(label);\n\n  // 响应式配置直接挂在根对象上，供面板 / 脚本修改\n  root.INFO_CONFIG = options;\n\n  // 面板按钮：切换卡片常显，便于编辑时预览内容\n  Object.defineProperty(root, \"previewCard\", {\n    value: () => {\n      pinned = !pinned;\n      if (pinned) showCard();\n      else hideCard();\n    },\n    enumerable: false,\n    configurable: true,\n  });\n\n  // 面板按钮：直接以编辑态打开卡片\n  Object.defineProperty(root, \"editCard\", {\n    value: () => {\n      pinned = true;\n      startEdit();\n    },\n    enumerable: false,\n    configurable: true,\n  });\n\n  // 组件从场景移除时释放 Vue 实例\n  let disposed = false;\n  const dispose = () => {\n    if (disposed) return;\n    disposed = true;\n    clearTimeout(hideTimer);\n    try {\n      app.unmount();\n    } catch (error) {\n      /* 忽略重复卸载 */\n    }\n    root.remove(label);\n  };\n  root.addEventListener(\"removed\", dispose);\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!root.INFO_CONFIG || !storage) return;\n  const cfg = { ...storage, ...((storage && storage.INFO_CONFIG) ?? {}) };\n  const options = root.INFO_CONFIG;\n\n  if (cfg.title !== undefined) options.title = cfg.title ?? \"\";\n  if (cfg.description !== undefined) options.description = cfg.description ?? \"\";\n  if (cfg.mediaUrl !== undefined) {\n    const nextUrl = cfg.mediaUrl ?? \"\";\n    // 换素材时重置宽高比，等新的 onLoad / onLoadedmetadata 重新计算\n    if (nextUrl !== options.mediaUrl) options.mediaAspect = 0;\n    options.mediaUrl = nextUrl;\n  }\n  if (cfg.mediaType !== undefined) {\n    const nextType = cfg.mediaType === \"video\" ? \"video\" : \"image\";\n    if (nextType !== options.mediaType) options.mediaAspect = 0;\n    options.mediaType = nextType;\n  }\n  if (cfg.cardWidth !== undefined) options.cardWidth = Number(cfg.cardWidth) || initParams.cardWidth;\n  if (cfg.cardHeight !== undefined) options.cardHeight = Number(cfg.cardHeight) || 0;\n  if (cfg.mediaAspect !== undefined) options.mediaAspect = Number(cfg.mediaAspect) || 0;\n}\n\nfunction getStorage(root) {\n  const options = root.INFO_CONFIG ?? {};\n  return {\n    INFO_CONFIG: {\n      title: options.title ?? \"\",\n      description: options.description ?? \"\",\n      mediaUrl: options.mediaUrl ?? \"\",\n      mediaType: options.mediaType ?? \"video\",\n      cardWidth: Number(options.cardWidth) || initParams.cardWidth,\n      cardHeight: Number(options.cardHeight) || 0,\n      mediaAspect: Number(options.mediaAspect) || 0,\n    },\n  };\n}\n\nexport default {\n  id: \"hotspot\",\n  name: \"热点信息\",\n  description: \"CSS2D 悬浮热点卡片：脉冲热点 + 折线引出 + Vue 渲染卡片，右上角可内联编辑标题/描述/媒体\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "css2dLink",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\nimport { CSS2DObject } from \"three/examples/jsm/renderers/CSS2DRenderer.js\";\n\nconst initParams = {\n  text: \"主页\",\n  fontSize: 15,\n  color: \"#d8ecff\",\n  bold: \"600\",\n  url: \"https://z2586300277.github.io\",\n  imgSrc: \"https://z2586300277.github.io/three-cesium-examples/files/author/z2586300277.png\",\n};\n\nconst PARAM_KEYS = [\"text\", \"fontSize\", \"color\", \"bold\", \"url\", \"imgSrc\"];\n\nconst meta = {\n  init: [\n    { key: \"text\", type: \"string\", label: \"文本\" },\n    { key: \"fontSize\", type: \"number\", label: \"字体大小\", min: 10, max: 40, step: 1 },\n    { key: \"color\", type: \"color\", label: \"文字颜色\" },\n    { key: \"url\", type: \"string\", label: \"链接地址\" },\n    { key: \"imgSrc\", type: \"string\", label: \"图片地址\" },\n  ],\n  props: [\n    { key: \"userData.params.text\", type: \"string\", label: \"显示文本\" },\n    { key: \"userData.params.fontSize\", type: \"number\", label: \"字体大小\", min: 10, max: 40, step: 1 },\n    { key: \"userData.params.color\", type: \"color\", label: \"文字颜色\" },\n    {\n      key: \"userData.params.bold\",\n      type: \"select\",\n      label: \"字重\",\n      options: [\n        { label: \"纤细\", value: \"400\" },\n        { label: \"常规\", value: \"500\" },\n        { label: \"加粗\", value: \"600\" },\n        { label: \"特粗\", value: \"700\" },\n      ],\n    },\n    { key: \"userData.params.url\", type: \"string\", label: \"链接地址\" },\n    { key: \"userData.params.imgSrc\", type: \"string\", label: \"图片地址\" },\n  ],\n};\n\nfunction toHexColor(value, fallback = \"#d8ecff\") {\n  if (typeof value === \"string\" && value.trim()) return value;\n  if (typeof value === \"number\") return \"#\" + value.toString(16).padStart(6, \"0\").slice(-6);\n  if (value && typeof value === \"object\") {\n    const hex = (n) => Math.max(0, Math.min(255, Math.round(n))).toString(16).padStart(2, \"0\");\n    const to255 = (n) => (n <= 1 ? n * 255 : n);\n    return \"#\" + hex(to255(value.r ?? 1)) + hex(to255(value.g ?? 1)) + hex(to255(value.b ?? 1));\n  }\n  return fallback;\n}\n\nfunction create(storage, args) {\n  const init = { ...initParams, ...(storage ?? {}), ...(storage?.initParams ?? {}) };\n\n  const state = {\n    text: String(init.text ?? initParams.text),\n    fontSize: Number(init.fontSize ?? initParams.fontSize) || initParams.fontSize,\n    color: toHexColor(init.color, initParams.color),\n    bold: String(init.bold ?? initParams.bold),\n    url: init.url ?? initParams.url,\n    imgSrc: init.imgSrc ?? initParams.imgSrc,\n  };\n\n  const pid = \"c2l\" + Math.random().toString(36).slice(2, 8);\n  const q = \".\" + pid;\n\n  const container = document.createElement(\"div\");\n  container.className = `${pid}-wrap`;\n  container.innerHTML = `\n    <style>\n      ${q}-wrap {\n        pointer-events: none;\n        user-select: none;\n        -webkit-user-select: none;\n        font-family: system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;\n      }\n\n      ${q}-pill {\n        position: relative;\n        display: inline-flex;\n        align-items: center;\n        gap: 9px;\n        padding: 6px 11px 6px 8px;\n        border-radius: 12px;\n        background: linear-gradient(155deg, rgba(38, 56, 82, 0.86) 0%, rgba(12, 19, 31, 0.82) 100%);\n        border: 1px solid rgba(126, 196, 255, 0.2);\n        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.08);\n        backdrop-filter: blur(8px) saturate(140%);\n        -webkit-backdrop-filter: blur(8px) saturate(140%);\n        transition: transform 0.26s cubic-bezier(0.2, 0.8, 0.3, 1), box-shadow 0.26s ease,\n          border-color 0.26s ease, background 0.26s ease;\n      }\n      ${q}-pill:hover {\n        transform: translateY(-1.5px);\n        border-color: rgba(126, 196, 255, 0.46);\n        background: linear-gradient(155deg, rgba(44, 66, 96, 0.9) 0%, rgba(14, 22, 35, 0.86) 100%);\n        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4), 0 0 0 3px rgba(96, 176, 255, 0.09),\n          inset 0 1px 0 rgba(255, 255, 255, 0.13);\n      }\n\n      ${q}-avatar {\n        flex: 0 0 auto;\n        width: 28px;\n        height: 28px;\n        padding: 1.5px;\n        border-radius: 9px;\n        background: linear-gradient(150deg, #63d6ff 0%, #7f8dff 52%, #f08add 100%);\n        box-shadow: 0 2px 8px rgba(96, 176, 255, 0.28);\n        pointer-events: auto;\n        cursor: pointer;\n        transition: transform 0.26s ease, box-shadow 0.26s ease, filter 0.26s ease;\n      }\n      ${q}-avatar:hover {\n        transform: scale(1.08);\n        box-shadow: 0 3px 12px rgba(96, 176, 255, 0.55);\n        filter: brightness(1.08);\n      }\n      ${q}-img {\n        display: block;\n        width: 100%;\n        height: 100%;\n        box-sizing: border-box;\n        padding: 2.5px;\n        border-radius: 7.5px;\n        object-fit: contain;\n        background: linear-gradient(160deg, #1c2a40, #0a111c);\n      }\n\n      ${q}-link {\n        pointer-events: auto;\n        text-decoration: none;\n        font-weight: 600;\n        letter-spacing: 0.3px;\n        line-height: 1;\n        white-space: nowrap;\n        max-width: 140px;\n        overflow: hidden;\n        text-overflow: ellipsis;\n        transition: filter 0.22s ease, transform 0.22s ease;\n      }\n      ${q}-link:hover {\n        transform: translateY(-1px);\n        filter: drop-shadow(0 0 7px currentColor);\n      }\n\n      ${q}-edit {\n        flex: 0 0 auto;\n        pointer-events: auto;\n        width: 18px;\n        height: 18px;\n        display: grid;\n        place-items: center;\n        padding: 0;\n        border-radius: 6px;\n        border: 1px solid rgba(255, 255, 255, 0.12);\n        background: rgba(255, 255, 255, 0.05);\n        color: #d6e6f8;\n        font-size: 9px;\n        line-height: 1;\n        cursor: pointer;\n        opacity: 0;\n        transform: scale(0.85);\n        transition: all 0.2s ease;\n      }\n      ${q}-pill:hover ${q}-edit,\n      ${q}-pill.${pid}-editing ${q}-edit {\n        opacity: 1;\n        transform: scale(1);\n      }\n      ${q}-edit:hover {\n        background: rgba(96, 176, 255, 0.24);\n        border-color: rgba(96, 176, 255, 0.6);\n        box-shadow: 0 0 9px rgba(96, 176, 255, 0.5);\n      }\n\n      ${q}-panel {\n        position: absolute;\n        top: calc(100% + 7px);\n        left: 0;\n        width: 208px;\n        display: flex;\n        flex-direction: column;\n        gap: 6px;\n        padding: 8px;\n        border-radius: 12px;\n        background: rgba(13, 21, 34, 0.96);\n        border: 1px solid rgba(126, 196, 255, 0.26);\n        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.46);\n        backdrop-filter: blur(10px);\n        -webkit-backdrop-filter: blur(10px);\n        opacity: 0;\n        transform: translateY(-4px);\n        pointer-events: none;\n        transition: opacity 0.2s ease, transform 0.2s ease;\n      }\n      ${q}-panel.open {\n        opacity: 1;\n        transform: translateY(0);\n        pointer-events: auto;\n      }\n      ${q}-input {\n        pointer-events: auto;\n        width: 100%;\n        box-sizing: border-box;\n        padding: 6px 9px;\n        border-radius: 8px;\n        border: 1px solid rgba(126, 196, 255, 0.24);\n        background: rgba(8, 14, 24, 0.9);\n        color: #eaf4ff;\n        font-size: 12px;\n        font-family: inherit;\n        outline: none;\n        transition: border-color 0.2s ease, box-shadow 0.2s ease;\n      }\n      ${q}-input::placeholder { color: #6b7c92; }\n      ${q}-input:focus {\n        border-color: #6cb8ff;\n        box-shadow: 0 0 0 3px rgba(108, 184, 255, 0.15);\n      }\n      ${q}-row {\n        display: flex;\n        justify-content: flex-end;\n        gap: 6px;\n      }\n      ${q}-btn {\n        pointer-events: auto;\n        padding: 5px 12px;\n        border-radius: 8px;\n        font-size: 11px;\n        font-weight: 500;\n        font-family: inherit;\n        cursor: pointer;\n        border: 1px solid rgba(255, 255, 255, 0.13);\n        transition: all 0.2s ease;\n      }\n      ${q}-ghost {\n        background: rgba(255, 255, 255, 0.06);\n        color: #cfd8e3;\n      }\n      ${q}-ghost:hover { background: rgba(255, 255, 255, 0.14); }\n      ${q}-primary {\n        border-color: transparent;\n        color: #fff;\n        background: linear-gradient(135deg, #3a7eff, #8b5cff);\n        box-shadow: 0 3px 10px rgba(58, 126, 255, 0.38);\n      }\n      ${q}-primary:hover {\n        transform: translateY(-1px);\n        box-shadow: 0 6px 16px rgba(58, 126, 255, 0.5);\n      }\n      ${q}-primary:active { transform: translateY(0) scale(0.98); }\n    </style>\n\n    <div class=\"${pid}-pill\">\n      <div class=\"${pid}-avatar\" title=\"点击选中并拖动\">\n        <img class=\"${pid}-img\" alt=\"\" draggable=\"false\">\n      </div>\n      <a class=\"${pid}-link\" target=\"_blank\" rel=\"noopener noreferrer\"></a>\n      <button class=\"${pid}-edit\" type=\"button\" title=\"编辑文字 / 链接\">✏️</button>\n\n      <div class=\"${pid}-panel\">\n        <input class=\"${pid}-input\" type=\"text\" placeholder=\"文本——链接地址\">\n        <div class=\"${pid}-row\">\n          <button class=\"${pid}-btn ${pid}-ghost ${pid}-cancel\" type=\"button\">取消</button>\n          <button class=\"${pid}-btn ${pid}-primary ${pid}-confirm\" type=\"button\">确认</button>\n        </div>\n      </div>\n    </div>\n  `;\n\n  const els = {\n    pill: container.querySelector(`${q}-pill`),\n    avatar: container.querySelector(`${q}-avatar`),\n    img: container.querySelector(`${q}-img`),\n    link: container.querySelector(`${q}-link`),\n    edit: container.querySelector(`${q}-edit`),\n    panel: container.querySelector(`${q}-panel`),\n    input: container.querySelector(`${q}-input`),\n    cancel: container.querySelector(`${q}-cancel`),\n    confirm: container.querySelector(`${q}-confirm`),\n  };\n\n  const applyDom = () => {\n    els.link.textContent = state.text;\n    els.link.href = state.url;\n    els.link.title = state.url;\n    els.link.style.fontSize = `${state.fontSize}px`;\n    els.link.style.color = state.color;\n    els.link.style.fontWeight = state.bold;\n    if (els.img.getAttribute(\"src\") !== state.imgSrc) els.img.src = state.imgSrc;\n    els.img.alt = state.text;\n  };\n\n  // params 上的访问器会同步刷新 DOM，便于右侧面板直接修改\n  const params = { editMode: false };\n  for (const key of PARAM_KEYS) {\n    Object.defineProperty(params, key, {\n      enumerable: true,\n      configurable: true,\n      get() { return state[key]; },\n      set(value) {\n        if (key === \"color\") state.color = toHexColor(value, state.color);\n        else if (key === \"fontSize\") state.fontSize = Number(value) || state.fontSize;\n        else if (key === \"bold\") state.bold = String(value);\n        else state[key] = value ?? state[key];\n        applyDom();\n      },\n    });\n  }\n\n  const mesh = new CSS2DObject(container);\n  mesh.userData.params = params;\n  mesh.userData.dom = els;\n  mesh.userData.transformControls = args?.transformControls ?? null;\n\n  const openEditor = () => {\n    params.editMode = true;\n    els.pill.classList.add(`${pid}-editing`);\n    els.input.value = `${state.text}——${state.url}`;\n    els.panel.classList.add(\"open\");\n    requestAnimationFrame(() => {\n      els.input.focus();\n      els.input.select();\n    });\n  };\n\n  const closeEditor = (commit) => {\n    if (commit) {\n      const [rawText, rawUrl] = els.input.value.split(\"——\");\n      if (rawText !== undefined && rawText.trim()) state.text = rawText.trim();\n      if (rawUrl !== undefined && rawUrl.trim()) state.url = rawUrl.trim();\n    }\n    params.editMode = false;\n    els.pill.classList.remove(`${pid}-editing`);\n    els.panel.classList.remove(\"open\");\n    els.input.value = `${state.text}——${state.url}`;\n    applyDom();\n  };\n\n  els.avatar.addEventListener(\"click\", (event) => {\n    event.stopPropagation();\n    const tc = mesh.userData.transformControls;\n    if (tc && typeof tc.attach === \"function\") tc.attach(mesh);\n  });\n\n  els.edit.addEventListener(\"click\", (event) => {\n    event.stopPropagation();\n    if (params.editMode) closeEditor(false);\n    else openEditor();\n  });\n\n  els.cancel.addEventListener(\"click\", (event) => {\n    event.stopPropagation();\n    closeEditor(false);\n  });\n\n  els.confirm.addEventListener(\"click\", (event) => {\n    event.stopPropagation();\n    closeEditor(true);\n  });\n\n  els.input.addEventListener(\"keydown\", (event) => {\n    event.stopPropagation();\n    if (event.key === \"Enter\") closeEditor(true);\n    if (event.key === \"Escape\") closeEditor(false);\n  });\n\n  applyDom();\n  return mesh;\n}\n\nfunction setStorage(root, storage) {\n  storage ??= {};\n  const params = root.userData.params;\n  if (!params) return;\n  for (const key of PARAM_KEYS) {\n    if (storage[key] !== undefined) params[key] = storage[key];\n  }\n}\n\nfunction getStorage(root) {\n  const params = root.userData.params ?? {};\n  return {\n    text: params.text,\n    fontSize: params.fontSize,\n    color: params.color,\n    bold: params.bold,\n    url: params.url,\n    imgSrc: params.imgSrc,\n  };\n}\n\nexport default {\n  id: \"css2dLink\",\n  name: \"2D链接\",\n  description: \"精致小巧的 CSS2D 链接标签，方角柔化+头像圆角呼应，编辑面板悬浮展开\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n};\n"
+    },
+    {
+      "id": "canopyBloom",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { Pass, FullScreenQuad } from \"three/addons/postprocessing/Pass.js\";\n\nconst VERT = `\nvarying vec2 vUv;\nvoid main(){\n  vUv = uv;\n  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);\n}\n`;\n\nconst FRAG_EXTRACT = `\nuniform sampler2D tDiffuse;\nuniform float threshold;\nuniform vec2 uTexel;\nvarying vec2 vUv;\nvoid main(){\n  vec3 c = texture2D(tDiffuse, vUv).rgb;\n  c += texture2D(tDiffuse, vUv + vec2(uTexel.x, 0.0)).rgb;\n  c += texture2D(tDiffuse, vUv + vec2(0.0, uTexel.y)).rgb;\n  c += texture2D(tDiffuse, vUv + uTexel).rgb;\n  c *= 0.25;\n  float m = max(max(c.r, c.g), c.b);\n  float k = smoothstep(threshold*0.44, threshold*1.9, m);\n  gl_FragColor = vec4(c * k, 1.0);\n}\n`;\n\nconst FRAG_BLUR = `\nuniform sampler2D tDiffuse;\nuniform vec2 uDir;\nvarying vec2 vUv;\nvoid main(){\n  vec3 s = texture2D(tDiffuse, vUv).rgb * 0.227027;\n  s += texture2D(tDiffuse, vUv + uDir*1.384615).rgb * 0.316216;\n  s += texture2D(tDiffuse, vUv - uDir*1.384615).rgb * 0.316216;\n  s += texture2D(tDiffuse, vUv + uDir*3.230769).rgb * 0.070270;\n  s += texture2D(tDiffuse, vUv - uDir*3.230769).rgb * 0.070270;\n  gl_FragColor = vec4(s, 1.0);\n}\n`;\n\nconst FRAG_COMPOSITE = `\nuniform sampler2D tDiffuse;\nuniform sampler2D tBloom;\nuniform float strength;\nvarying vec2 vUv;\nvoid main(){\n  vec4 c = texture2D(tDiffuse, vUv);\n  vec3 b = texture2D(tBloom, vUv).rgb;\n  gl_FragColor = vec4(c.rgb + b * strength, c.a);\n}\n`;\n\nclass CanopyBloomPass extends Pass {\n  constructor() {\n    super();\n    this.needsSwap = true;\n    this.strength = 0.25;\n    this.threshold = 0.58;\n    const opts = {\n      type: THREE.HalfFloatType,\n      minFilter: THREE.LinearFilter,\n      magFilter: THREE.LinearFilter,\n      format: THREE.RGBAFormat,\n      depthBuffer: false,\n      stencilBuffer: false,\n    };\n    this.rtA = new THREE.WebGLRenderTarget(1, 1, opts);\n    this.rtB = new THREE.WebGLRenderTarget(1, 1, opts);\n    this.rtW = 1;\n    this.rtH = 1;\n    this.extract = new FullScreenQuad(\n      new THREE.ShaderMaterial({\n        uniforms: {\n          tDiffuse: { value: null },\n          threshold: { value: 0.58 },\n          uTexel: { value: new THREE.Vector2(1 / 512, 1 / 512) },\n        },\n        vertexShader: VERT,\n        fragmentShader: FRAG_EXTRACT,\n        depthTest: false,\n        depthWrite: false,\n      }),\n    );\n    this.blurH = new FullScreenQuad(\n      new THREE.ShaderMaterial({\n        uniforms: { tDiffuse: { value: null }, uDir: { value: new THREE.Vector2() } },\n        vertexShader: VERT,\n        fragmentShader: FRAG_BLUR,\n        depthTest: false,\n        depthWrite: false,\n      }),\n    );\n    this.blurV = new FullScreenQuad(\n      new THREE.ShaderMaterial({\n        uniforms: { tDiffuse: { value: null }, uDir: { value: new THREE.Vector2() } },\n        vertexShader: VERT,\n        fragmentShader: FRAG_BLUR,\n        depthTest: false,\n        depthWrite: false,\n      }),\n    );\n    this.composite = new FullScreenQuad(\n      new THREE.ShaderMaterial({\n        uniforms: { tDiffuse: { value: null }, tBloom: { value: null }, strength: { value: 0.25 } },\n        vertexShader: VERT,\n        fragmentShader: FRAG_COMPOSITE,\n        depthTest: false,\n        depthWrite: false,\n      }),\n    );\n  }\n\n  setSize(width, height) {\n    this.rtW = Math.max(1, Math.floor(width / 4));\n    this.rtH = Math.max(1, Math.floor(height / 4));\n    this.rtA.setSize(this.rtW, this.rtH);\n    this.rtB.setSize(this.rtW, this.rtH);\n    this.extract.material.uniforms.uTexel.value.set(1 / Math.max(1, width), 1 / Math.max(1, height));\n  }\n\n  render(renderer, writeBuffer, readBuffer) {\n    const oldAutoClear = renderer.autoClear;\n    renderer.autoClear = true;\n\n    this.extract.material.uniforms.tDiffuse.value = readBuffer.texture;\n    this.extract.material.uniforms.threshold.value = this.threshold;\n    renderer.setRenderTarget(this.rtA);\n    renderer.clear();\n    this.extract.render(renderer);\n\n    const hx = 1 / this.rtW;\n    const hy = 1 / this.rtH;\n\n    this.blurH.material.uniforms.tDiffuse.value = this.rtA.texture;\n    this.blurH.material.uniforms.uDir.value.set(hx, 0);\n    renderer.setRenderTarget(this.rtB);\n    renderer.clear();\n    this.blurH.render(renderer);\n\n    this.blurV.material.uniforms.tDiffuse.value = this.rtB.texture;\n    this.blurV.material.uniforms.uDir.value.set(0, hy);\n    renderer.setRenderTarget(this.rtA);\n    renderer.clear();\n    this.blurV.render(renderer);\n\n    this.blurH.material.uniforms.tDiffuse.value = this.rtA.texture;\n    this.blurH.material.uniforms.uDir.value.set(hx * 1.6, 0);\n    renderer.setRenderTarget(this.rtB);\n    renderer.clear();\n    this.blurH.render(renderer);\n\n    this.blurV.material.uniforms.tDiffuse.value = this.rtB.texture;\n    this.blurV.material.uniforms.uDir.value.set(0, hy * 1.6);\n    renderer.setRenderTarget(this.rtA);\n    renderer.clear();\n    this.blurV.render(renderer);\n\n    this.composite.material.uniforms.tDiffuse.value = readBuffer.texture;\n    this.composite.material.uniforms.tBloom.value = this.rtA.texture;\n    this.composite.material.uniforms.strength.value = this.strength;\n    renderer.setRenderTarget(this.renderToScreen ? null : writeBuffer);\n    renderer.clear();\n    this.composite.render(renderer);\n\n    renderer.setRenderTarget(null);\n    renderer.autoClear = oldAutoClear;\n  }\n\n  dispose() {\n    this.rtA.dispose();\n    this.rtB.dispose();\n    this.extract.dispose();\n    this.blurH.dispose();\n    this.blurV.dispose();\n    this.composite.dispose();\n  }\n}\n\nconst meta = {\n  props: [\n    { key: \"strength\", type: \"number\", label: \"泛光强度\", min: 0, max: 2, step: 0.005 },\n    { key: \"threshold\", type: \"number\", label: \"亮度阈值\", min: 0, max: 2, step: 0.01 },\n  ],\n};\n\nfunction install() {\n  return new CanopyBloomPass();\n}\n\nconst getStorage = (pass) => ({ strength: pass.strength, threshold: pass.threshold });\n\nconst setStorage = (pass, storage = {}) => {\n  if (storage.strength !== undefined) pass.strength = Number(storage.strength);\n  if (storage.threshold !== undefined) pass.threshold = Number(storage.threshold);\n};\n\nexport default { id: \"canopyBloom\", name: \"森息泛光\", meta, install, getStorage, setStorage };\n"
+    },
+    {
+      "id": "canopyGrade",
+      "type": "effect",
+      "code": "import * as THREE from \"three\";\nimport { Pass, FullScreenQuad } from \"three/addons/postprocessing/Pass.js\";\n\nconst VERT = `\nvarying vec2 vUv;\nvoid main(){\n  vUv = uv;\n  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);\n}\n`;\n\nconst FRAG = `\nuniform sampler2D tDiffuse;\nuniform float exposure, saturation, vignette, grain, warm, time;\nvarying vec2 vUv;\n\nvec3 curve(vec3 x){\n  return clamp((x*(2.51*x + 0.03)) / (x*(2.43*x + 0.59) + 0.14), 0.0, 1.0);\n}\n\nvoid main(){\n  vec4 texel = texture2D(tDiffuse, vUv);\n  vec3 c = curve(texel.rgb * exposure);\n  float l = dot(c, vec3(0.2126, 0.7152, 0.0722));\n  c = mix(vec3(l), c, saturation);\n  c *= vec3(1.0 + warm*0.42, 1.0 + warm*0.05, 1.0 - warm*0.46);\n  float r = length(vUv - 0.5);\n  c *= 1.0 - vignette * smoothstep(0.045, 0.61, r*r) * 0.33;\n  float n = fract(sin(dot(vUv + fract(time), vec2(12.9898, 78.233))) * 43758.5453);\n  c += (n - 0.5) * 0.012 * grain;\n  gl_FragColor = vec4(c, texel.a);\n}\n`;\n\nclass CanopyGradePass extends Pass {\n  constructor() {\n    super();\n    this.needsSwap = true;\n    this.uniforms = {\n      tDiffuse: { value: null },\n      exposure: { value: 1.06 },\n      saturation: { value: 0.94 },\n      vignette: { value: 1.14 },\n      grain: { value: 0.6 },\n      warm: { value: 0.16 },\n      time: { value: 0 },\n    };\n    this.quad = new FullScreenQuad(\n      new THREE.ShaderMaterial({\n        uniforms: this.uniforms,\n        vertexShader: VERT,\n        fragmentShader: FRAG,\n        depthTest: false,\n        depthWrite: false,\n      }),\n    );\n  }\n\n  render(renderer, writeBuffer, readBuffer) {\n    this.uniforms.tDiffuse.value = readBuffer.texture;\n    this.uniforms.time.value = (typeof performance !== \"undefined\" ? performance.now() : Date.now()) / 1000;\n    renderer.setRenderTarget(this.renderToScreen ? null : writeBuffer);\n    this.quad.render(renderer);\n  }\n\n  dispose() {\n    this.quad.dispose();\n  }\n}\n\nconst meta = {\n  props: [\n    { key: \"uniforms.exposure.value\", type: \"number\", label: \"曝光\", min: 0.2, max: 3, step: 0.01 },\n    { key: \"uniforms.saturation.value\", type: \"number\", label: \"饱和度\", min: 0, max: 2, step: 0.005 },\n    { key: \"uniforms.warm.value\", type: \"number\", label: \"暖色偏移\", min: -0.5, max: 0.6, step: 0.01 },\n    { key: \"uniforms.vignette.value\", type: \"number\", label: \"暗角\", min: 0, max: 2, step: 0.01 },\n    { key: \"uniforms.grain.value\", type: \"number\", label: \"颗粒\", min: 0, max: 2, step: 0.01 },\n  ],\n};\n\nfunction install() {\n  return new CanopyGradePass();\n}\n\nconst getStorage = (pass) => ({\n  exposure: pass.uniforms.exposure.value,\n  saturation: pass.uniforms.saturation.value,\n  warm: pass.uniforms.warm.value,\n  vignette: pass.uniforms.vignette.value,\n  grain: pass.uniforms.grain.value,\n});\n\nconst setStorage = (pass, storage = {}) => {\n  for (const key of [\"exposure\", \"saturation\", \"warm\", \"vignette\", \"grain\"]) {\n    if (storage[key] !== undefined) pass.uniforms[key].value = Number(storage[key]);\n  }\n};\n\nexport default { id: \"canopyGrade\", name: \"森息胶片调色\", meta, install, getStorage, setStorage };\n"
+    },
+    {
+      "type": "script",
+      "id": "c3eb4b8d-804a-4f99-84a0-85dc5d3ceefd",
+      "code": "import * as THREE from \"three\";\nimport gsap from \"gsap\";\n\nconst VIEWS = [\n  { name: \"林间漫步\", eye: [0.36, 1.52, 8.7], target: [0.26, 2.21, -4.31], fov: 57 },\n  { name: \"林冠远眺\", eye: [2.63, 31.22, 12.36], target: [-3.4, 12.35, -8.77], fov: 56 },\n  { name: \"蕨下微观\", eye: null, target: null, fov: 45, offset: [0.96, 0.39, 1.123] },\n  { name: \"溪流浅滩\", eye: [-0.1, 0.51, 1.04], target: [0.43, 0.26, -3.51], fov: 62 },\n  { name: \"夜访萤火\", eye: [-0.75, 1.28, 4.99], target: [0.26, 1.26, -2.74], fov: 59 },\n];\n\nexport default {\n  name: \"森息 · 机位与气候切换\",\n  execute(editor) {\n    const { camera, controls, scene } = editor;\n    if (!camera || !controls) return;\n\n    const forest = scene.getObjectByName(\"canopy-forest\");\n    const water = scene.getObjectByName(\"canopy-stream\");\n    const flowers = scene.getObjectByName(\"canopy-flowers\");\n\n    const center = new THREE.Vector3(-1.05, 0.66, 3.57);\n    if (flowers) {\n      new THREE.Box3().setFromObject(flowers).getCenter(center);\n    }\n\n    let savedHour = null;\n\n    const applyView = (index, instant) => {\n      const view = VIEWS[index];\n      if (!view) return;\n      const eye = view.eye\n        ? new THREE.Vector3(view.eye[0], view.eye[1], view.eye[2])\n        : center.clone().add(new THREE.Vector3(...view.offset));\n      const look = view.target\n        ? new THREE.Vector3(view.target[0], view.target[1], view.target[2])\n        : center.clone();\n\n      gsap.killTweensOf(camera.position);\n      gsap.killTweensOf(controls.target);\n      gsap.killTweensOf(camera);\n\n      if (instant) {\n        camera.position.copy(eye);\n        controls.target.copy(look);\n        camera.fov = view.fov;\n        camera.updateProjectionMatrix();\n        controls.update();\n      } else {\n        const dur = 1.04;\n        gsap.to(camera.position, {\n          x: eye.x,\n          y: eye.y,\n          z: eye.z,\n          duration: dur,\n          ease: \"power2.inOut\",\n          onUpdate: () => controls.update(),\n        });\n        gsap.to(controls.target, {\n          x: look.x,\n          y: look.y,\n          z: look.z,\n          duration: dur,\n          ease: \"power2.inOut\",\n          onUpdate: () => controls.update(),\n        });\n        gsap.fromTo(\n          camera,\n          { fov: view.fov * 1.082 },\n          {\n            fov: view.fov,\n            duration: dur,\n            ease: \"power2.out\",\n            onUpdate: () => camera.updateProjectionMatrix(),\n          },\n        );\n      }\n\n      if (water) water.visible = index !== 1;\n\n      if (forest) {\n        if (index === 4) {\n          savedHour = forest.userData.hour;\n          forest.userData.hour = 205;\n          forest.userData.weather = 0;\n          forest.userData.season = 1;\n        } else if (savedHour !== null) {\n          if (forest.userData.hour === 205) forest.userData.hour = 78;\n          savedHour = null;\n        }\n      }\n    };\n\n    if (editor && editor.__canopyKeys) {\n      window.removeEventListener(\"keydown\", editor.__canopyKeys);\n    }\n    const onKey = (event) => {\n      const n = parseInt(event.key, 10);\n      if (n >= 1 && n <= 5) applyView(n - 1, false);\n    };\n    editor.__canopyKeys = onKey;\n    window.addEventListener(\"keydown\", onKey);\n\n    applyView(0, true);\n    console.info(\"[森息] 机位脚本已就绪：按 1–5 切换 林间漫步 / 林冠远眺 / 蕨下微观 / 溪流浅滩 / 夜访萤火\");\n  },\n};\n"
+    }
+  ]
+}
