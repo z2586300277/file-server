@@ -1,0 +1,295 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 18,
+    "near": 0.1,
+    "far": 10000000,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -0.3118561073950157,
+      "y": 10.40336296076686,
+      "z": 25.7087090164812
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 0,
+    "toneMappingExposure": 1,
+    "shadowMap": {
+      "enabled": false,
+      "type": 1
+    },
+    "color": 596519,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.05,
+    "minDistance": 0.01,
+    "maxDistance": 1000000,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": 0.03244009053493493,
+      "y": 3.0129249085316228,
+      "z": -0.6688833047797136
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "renderer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": false,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 1
+      }
+    ],
+    "branchLinkLabels": [
+      {
+        "name": "树枝链接标签",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "show": true,
+        "labelScale": 1,
+        "lead": 26,
+        "dimWithFocus": true
+      }
+    ],
+    "civicPulseTree": [
+      {
+        "name": "城市脉搏 · 市政感知树",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "focus": -1,
+        "district": -1,
+        "playing": true,
+        "speed": 1
+      }
+    ],
+    "snow": [
+      {
+        "name": "下雪",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "particleCount": 9900,
+        "particleSize": 1.4,
+        "fallSpeed": 0.1,
+        "swayFactor": 0.1,
+        "range": 100,
+        "color": 16777215,
+        "animate": true
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "branchLinkLabels",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\n/**\n * 树枝链接标签（CSS2D 层）\n * - 锚点在枝干上，引线垂直向上延伸指向标签（贴顶时自动翻到下方）\n * - 锚点用横向优先的最远点采样，保证 8 个标签在画面上不重叠\n * - 点击标签只做跳转/复制，不再改动树的服务高亮，避免误触把树压暗\n * - 无底衬发光文字；宿主层贴画布裁剪、整数像素定位；added / removed 自动挂载与销毁\n */\n\nconst LINKS = [\n  { icon: \"🏬\", name: \"优悦幻光\", url: \"https://ciyuan3d.com/\" },\n  { icon: \"🐘\", name: \"优雅永不过时\", url: \"https://z2586300277.github.io/\" },\n  { icon: \"📘\", name: \"编辑器文档\", url: \"https://z2586300277.github.io/editor-docs/\" },\n  { icon: \"🍁\", name: \"旧编辑器\", url: \"https://z2586300277.github.io/threejs-editor/\" },\n  { icon: \"☘️\", name: \"合作微信\", url: \"z2586300277\" },\n  { icon: \"🍃\", name: \"开源案例\", url: \"https://threehub.cn/\" },\n  { icon: \"⛪\", name: \"开源组织\", url: \"https://openthree.github.io/three-cesium-links/index.html\" },\n  { icon: \"📺\", name: \"B 站主页\", url: \"https://space.bilibili.com/245165721\" },\n];\n\nconst TONE = [\"#58dce6\", \"#75adff\", \"#ffc67a\", \"#8be1ac\"];\nconst STYLE_ID = \"bl-css2d-style\";\n\nconst CSS = `\n.bl{position:fixed;left:0;top:0;overflow:hidden;pointer-events:none;z-index:20;\n  --s:1;\n  font-family:\"PingFang SC\",\"HarmonyOS Sans SC\",\"Microsoft YaHei\",system-ui,sans-serif;\n  -webkit-font-smoothing:antialiased}\n.bl[hidden]{display:none}\n\n.bl-node{position:absolute;left:0;top:0;width:0;height:0;opacity:0;\n  transition:opacity .25s ease;will-change:transform}\n.bl-node.on{opacity:1}\n.bl-node.dim{opacity:.24}\na.bl-node,button.bl-node{color:inherit;text-decoration:none;border:0;background:none;padding:0;font:inherit}\n\n.bl-dot{position:absolute;left:-3.5px;top:-3.5px;width:7px;height:7px;border-radius:50%;\n  background:var(--c);box-shadow:0 0 0 2px rgba(3,12,20,.5),0 0 10px var(--c)}\n.bl-dot::after{content:\"\";position:absolute;inset:-6px;border-radius:50%;\n  border:1px solid var(--c);opacity:0;animation:bl-pulse 3s ease-out infinite var(--d,0s)}\n@keyframes bl-pulse{0%{opacity:.8;transform:scale(.35)}70%,100%{opacity:0;transform:scale(1.7)}}\n\n.bl-line{position:absolute;left:0;top:-.5px;height:1px;width:0;opacity:.85;\n  transform-origin:0 50%;\n  background:linear-gradient(90deg,var(--c),rgba(215,242,255,.5) 80%,transparent)}\n\n.bl-card{position:absolute;left:0;top:0;display:flex;align-items:center;gap:.38em;\n  transform:translate(-50%,-50%);white-space:nowrap;padding:.14em .18em;\n  font-size:calc(13.5px * var(--s));line-height:1.2;color:#f2fbff;\n  pointer-events:auto;cursor:pointer;\n  text-shadow:0 0 4px rgba(3,12,20,.95),0 0 10px rgba(3,12,20,.9),0 1px 2px rgba(0,0,0,.9);\n  transition:color .2s,text-shadow .2s}\n.bl-card .ic{font-size:.9em;opacity:.92}\n.bl-card b{font-weight:600;letter-spacing:.03em}\n.bl-card:hover{color:#fff;text-shadow:0 0 6px rgba(3,12,20,1),0 0 18px var(--c)}\n.bl-node.act .bl-card{color:var(--c);text-shadow:0 0 4px rgba(3,12,20,.95),0 0 16px var(--c)}\n\n@media (prefers-reduced-motion:reduce){.bl-dot::after{animation:none}}\n`;\n\nlet active = null;\n\nconst toneOf = (group) => TONE[group] || \"#7fd4ff\";\n\n/* 横向优先的最远点采样：标签是横条，先保证左右拉开，再保证上下错开 */\nfunction pickSpots(pool, count) {\n  if (!pool.length) return [];\n  const picked = [];\n\n  let seed = pool[0];\n  let seedScore = -1;\n  for (const p of pool) {\n    const score = Math.abs(p.x) + (p.y - 3.1) * 0.25;\n    if (score > seedScore) {\n      seedScore = score;\n      seed = p;\n    }\n  }\n  picked.push(seed);\n\n  const separation = (p) => {\n    let min = Infinity;\n    for (const q of picked) {\n      const d = Math.hypot((p.x - q.x) / 1.65, (p.y - q.y) / 0.45);\n      if (d < min) min = d;\n    }\n    return min;\n  };\n\n  while (picked.length < count) {\n    let best = null;\n    let bestScore = -1;\n    for (const p of pool) {\n      if (picked.includes(p)) continue;\n      const score = separation(p);\n      if (score > bestScore) {\n        bestScore = score;\n        best = p;\n      }\n    }\n    if (!best) break;\n    picked.push(best);\n  }\n\n  return picked.sort((a, b) => a.x - b.x);\n}\n\nasync function copyText(text) {\n  try {\n    if (navigator.clipboard && navigator.clipboard.writeText) {\n      await navigator.clipboard.writeText(text);\n      return true;\n    }\n  } catch (error) {\n    /* 回退 */\n  }\n  try {\n    const area = document.createElement(\"textarea\");\n    area.value = text;\n    area.style.cssText = \"position:fixed;left:-9999px;opacity:0;\";\n    document.body.appendChild(area);\n    area.select();\n    document.execCommand(\"copy\");\n    area.remove();\n    return true;\n  } catch (error) {\n    return false;\n  }\n}\n\n/* ── 建立宿主层 ── */\nfunction buildLayer() {\n  if (!document.getElementById(STYLE_ID)) {\n    const style = document.createElement(\"style\");\n    style.id = STYLE_ID;\n    style.textContent = CSS;\n    document.head.appendChild(style);\n  }\n\n  const host = document.createElement(\"div\");\n  host.className = \"bl\";\n  document.body.appendChild(host);\n\n  const items = LINKS.map((link, index) => {\n    const external = /^https?:/i.test(link.url);\n    const node = document.createElement(external ? \"a\" : \"button\");\n    node.className = \"bl-node\";\n    node.style.setProperty(\"--c\", toneOf(-1));\n    node.style.setProperty(\"--d\", `${(index * 0.35).toFixed(2)}s`);\n    if (external) {\n      node.href = link.url;\n      node.target = \"_blank\";\n      node.rel = \"noopener noreferrer\";\n      node.title = link.url;\n    } else {\n      node.type = \"button\";\n      node.title = `点击复制微信：${link.url}`;\n    }\n\n    node.innerHTML =\n      '<i class=\"bl-line\"></i><i class=\"bl-dot\"></i>' +\n      '<span class=\"bl-card\"><span class=\"ic\"></span><b></b></span>';\n\n    const card = node.querySelector(\".bl-card\");\n    const line = node.querySelector(\".bl-line\");\n    const icon = node.querySelector(\".ic\");\n    icon.textContent = link.icon;\n    node.querySelector(\".bl-card b\").textContent = link.name;\n\n    const item = {\n      node,\n      card,\n      line,\n      icon,\n      link,\n      group: -1,\n      on: null,\n      dim: null,\n      act: null,\n      key: \"\",\n      width: 72,\n      height: 18,\n    };\n\n    node.addEventListener(\"click\", (event) => {\n      if (external) return;\n      event.preventDefault();\n      copyText(link.url).then((ok) => {\n        if (!ok) return;\n        icon.textContent = \"✓\";\n        window.setTimeout(() => {\n          icon.textContent = link.icon;\n        }, 1200);\n      });\n    });\n\n    host.appendChild(node);\n    return item;\n  });\n\n  const layer = {\n    host,\n    items,\n    canvas: null,\n    pool: null,\n    spots: [],\n    rect: { left: 0, top: 0, width: 0, height: 0 },\n    observer: null,\n    frames: 0,\n    failed: false,\n    disposed: false,\n    syncRect() {\n      const canvas = layer.canvas;\n      if (!canvas || layer.disposed) return;\n      const box = canvas.getBoundingClientRect();\n      const left = Math.round(box.left);\n      const top = Math.round(box.top);\n      const width = Math.round(box.width);\n      const height = Math.round(box.height);\n      const rect = layer.rect;\n      if (rect.left === left && rect.top === top && rect.width === width && rect.height === height) return;\n      rect.left = left;\n      rect.top = top;\n      rect.width = width;\n      rect.height = height;\n      host.style.left = `${left}px`;\n      host.style.top = `${top}px`;\n      host.style.width = `${width}px`;\n      host.style.height = `${height}px`;\n    },\n    attach(canvas) {\n      if (!canvas || layer.canvas === canvas) return;\n      layer.canvas = canvas;\n      layer.syncRect();\n      window.addEventListener(\"resize\", layer.syncRect);\n      window.addEventListener(\"scroll\", layer.syncRect, true);\n      if (typeof ResizeObserver !== \"undefined\") {\n        layer.observer = new ResizeObserver(layer.syncRect);\n        layer.observer.observe(canvas);\n      }\n    },\n    measure() {\n      for (const item of items) {\n        const width = item.card.offsetWidth;\n        const height = item.card.offsetHeight;\n        if (width) item.width = width;\n        if (height) item.height = height;\n        item.key = \"\";\n      }\n    },\n    dispose() {\n      if (layer.disposed) return;\n      layer.disposed = true;\n      window.removeEventListener(\"resize\", layer.syncRect);\n      window.removeEventListener(\"scroll\", layer.syncRect, true);\n      if (layer.observer) layer.observer.disconnect();\n      host.remove();\n      if (active === layer) active = null;\n      if (!active) {\n        const style = document.getElementById(STYLE_ID);\n        if (style) style.remove();\n      }\n    },\n  };\n\n  return layer;\n}\n\n/* ── 组件契约 ── */\nconst meta = {\n  props: [\n    { key: \"userData.show\", type: \"boolean\", label: \"显示标签\" },\n    { key: \"userData.labelScale\", type: \"number\", label: \"文字缩放\", min: 0.6, max: 1.8, step: 0.01 },\n    { key: \"userData.lead\", type: \"number\", label: \"引线长度\", min: 4, max: 80, step: 1 },\n    { key: \"userData.dimWithFocus\", type: \"boolean\", label: \"随服务压暗\" },\n  ],\n};\n\nfunction create(storage) {\n  const input = storage ?? {};\n  const state = {\n    show: input.show !== undefined ? !!input.show : true,\n    labelScale: input.labelScale !== undefined ? Number(input.labelScale) : 1,\n    lead: input.lead !== undefined ? Number(input.lead) : 26,\n    dimWithFocus: input.dimWithFocus !== undefined ? !!input.dimWithFocus : true,\n  };\n\n  const root = new THREE.Group();\n  root.name = \"树枝链接标签\";\n\n  const point = new THREE.Vector3();\n  let layer = null;\n  let tree = null;\n\n  const resolveTree = (scene) => {\n    if (tree && tree.parent) return tree;\n    tree = null;\n    scene.traverse((object) => {\n      if (!tree && object.userData && Array.isArray(object.userData.labelPool)) tree = object;\n    });\n    return tree;\n  };\n\n  const setOn = (item, on) => {\n    if (item.on === on) return;\n    item.on = on;\n    item.node.classList.toggle(\"on\", on);\n  };\n  const setFlag = (item, key, on, cls) => {\n    if (item[key] === on) return;\n    item[key] = on;\n    item.node.classList.toggle(cls, on);\n  };\n\n  const sync = (scene, camera) => {\n    const rect = layer.rect;\n    if (!rect.width || !rect.height) return;\n\n    const target = resolveTree(scene);\n    const pool = target && Array.isArray(target.userData.labelPool) ? target.userData.labelPool : null;\n    if (!pool || !pool.length) {\n      layer.items.forEach((item) => setOn(item, false));\n      return;\n    }\n    if (layer.pool !== pool) {\n      layer.pool = pool;\n      layer.spots = pickSpots(pool, layer.items.length);\n    }\n    const spots = layer.spots;\n\n    target.updateMatrixWorld();\n    const focus = typeof target.userData.focus === \"number\" ? target.userData.focus : -1;\n    const anyFocus = state.dimWithFocus && focus > -0.5;\n    const lead = state.lead;\n\n    for (let i = 0; i < layer.items.length; i += 1) {\n      const item = layer.items[i];\n      const spot = spots[i];\n      if (!spot) {\n        setOn(item, false);\n        continue;\n      }\n\n      point.set(spot.x, spot.y, spot.z).applyMatrix4(target.matrixWorld).project(camera);\n      setOn(item, point.z < 1);\n      if (point.z >= 1) continue;\n\n      const group = typeof spot.group === \"number\" ? spot.group : -1;\n      if (item.group !== group) {\n        item.group = group;\n        item.node.style.setProperty(\"--c\", toneOf(group));\n      }\n\n      const px = Math.round((point.x * 0.5 + 0.5) * rect.width);\n      const py = Math.round((0.5 - point.y * 0.5) * rect.height);\n      if (item.px !== px || item.py !== py) {\n        item.px = px;\n        item.py = py;\n        item.node.style.transform = `translate3d(${px}px,${py}px,0)`;\n      }\n\n      const w = item.width;\n      const h = item.height;\n      let cx = px;\n      let cy = py - (lead + h / 2);\n      if (cy - h / 2 < 4) cy = py + (lead + h / 2);\n      cx = Math.min(Math.max(cx, w / 2 + 4), rect.width - w / 2 - 4);\n      cy = Math.min(Math.max(cy, h / 2 + 4), rect.height - h / 2 - 4);\n\n      const rx = Math.round(cx - px);\n      const ry = Math.round(cy - py);\n      const len = Math.hypot(rx, ry);\n      const edge = len > 0.5 ? 0.5 * (Math.abs(rx / len) * w + Math.abs(ry / len) * h) : 0;\n      const lineWidth = Math.max(0, Math.round(len - edge - 2));\n\n      const key = `${rx}|${ry}|${lineWidth}`;\n      if (item.key !== key) {\n        item.key = key;\n        item.card.style.transform = `translate(-50%,-50%) translate(${rx}px,${ry}px)`;\n        item.line.style.width = `${lineWidth}px`;\n        item.line.style.transform = `rotate(${Math.atan2(ry, rx)}rad)`;\n      }\n\n      const same = item.group >= 0 && Math.abs(focus - item.group) < 0.4;\n      setFlag(item, \"dim\", anyFocus && item.group >= 0 && !same, \"dim\");\n      setFlag(item, \"act\", anyFocus && same, \"act\");\n    }\n  };\n\n  const mount = () => {\n    if (layer && !layer.disposed) return;\n    if (active && active !== layer) active.dispose();\n    layer = buildLayer();\n    active = layer;\n    layer.host.hidden = !state.show;\n    layer.host.style.setProperty(\"--s\", String(state.labelScale));\n    requestAnimationFrame(() => {\n      if (layer && !layer.disposed) layer.measure();\n    });\n  };\n\n  const destroy = () => {\n    if (!layer) return;\n    layer.dispose();\n    layer = null;\n  };\n\n  const probe = new THREE.Mesh(\n    new THREE.PlaneGeometry(0.001, 0.001),\n    new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, depthTest: false }),\n  );\n  probe.name = \"label-probe\";\n  probe.frustumCulled = false;\n  probe.renderOrder = -999;\n  probe.onBeforeRender = (renderer, scene, camera) => {\n    try {\n      if (!layer || layer.disposed || layer.failed) return;\n      layer.attach(renderer.domElement);\n      const hidden = !state.show;\n      if (layer.host.hidden !== hidden) layer.host.hidden = hidden;\n      if (hidden) return;\n      layer.frames += 1;\n      if (layer.frames % 30 === 1) layer.syncRect();\n      sync(scene, camera);\n    } catch (error) {\n      if (layer) layer.failed = true;\n      console.warn(\"[树枝链接标签] 已停止更新：\", error);\n    }\n  };\n  root.add(probe);\n\n  root.addEventListener(\"added\", mount);\n  root.addEventListener(\"removed\", destroy);\n\n  const setVar = (name, value) => {\n    if (layer && !layer.disposed) layer.host.style.setProperty(name, value);\n  };\n\n  Object.defineProperty(root.userData, \"show\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.show,\n    set: (value) => {\n      state.show = !!value;\n      if (layer) layer.host.hidden = !state.show;\n    },\n  });\n  Object.defineProperty(root.userData, \"labelScale\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.labelScale,\n    set: (value) => {\n      const next = Number(value);\n      if (!Number.isFinite(next)) return;\n      state.labelScale = THREE.MathUtils.clamp(next, 0.6, 1.8);\n      setVar(\"--s\", String(state.labelScale));\n      requestAnimationFrame(() => {\n        if (layer && !layer.disposed) layer.measure();\n      });\n    },\n  });\n  Object.defineProperty(root.userData, \"lead\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.lead,\n    set: (value) => {\n      const next = Number(value);\n      if (!Number.isFinite(next)) return;\n      state.lead = THREE.MathUtils.clamp(next, 4, 80);\n      if (layer) layer.items.forEach((item) => (item.key = \"\"));\n    },\n  });\n  Object.defineProperty(root.userData, \"dimWithFocus\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.dimWithFocus,\n    set: (value) => {\n      state.dimWithFocus = !!value;\n      if (!state.dimWithFocus && layer) {\n        layer.items.forEach((item) => {\n          setFlag(item, \"dim\", false, \"dim\");\n          setFlag(item, \"act\", false, \"act\");\n        });\n      }\n    },\n  });\n\n  root.userData.getLayer = () => layer;\n  root.userData.mountLabels = mount;\n  root.userData.destroyLabels = destroy;\n\n  mount();\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!root || !storage) return;\n  if (storage.show !== undefined) root.userData.show = !!storage.show;\n  if (storage.labelScale !== undefined) root.userData.labelScale = Number(storage.labelScale);\n  if (storage.lead !== undefined) root.userData.lead = Number(storage.lead);\n  if (storage.dimWithFocus !== undefined) root.userData.dimWithFocus = !!storage.dimWithFocus;\n}\n\nfunction getStorage(root) {\n  return {\n    show: root.userData.show,\n    labelScale: root.userData.labelScale,\n    lead: root.userData.lead,\n    dimWithFocus: root.userData.dimWithFocus,\n  };\n}\n\nfunction update(root) {\n  const get = root.userData.getLayer;\n  const layer = typeof get === \"function\" ? get() : null;\n  if (!layer || layer.disposed) return;\n  if (!root.visible && !layer.host.hidden) layer.host.hidden = true;\n}\n\nexport default {\n  id: \"branchLinkLabels\",\n  name: \"树枝链接标签\",\n  description: \"树枝锚点上的 CSS2D 链接层：锚点垂直向上引线指向标签，标签横向拉开不重叠，自动挂载与销毁\",\n  meta,\n  initParams: {},\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "civicPulseTree",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\nconst initParams = {};\n\n/* ───────────────── 数据 ───────────────── */\nconst services = [\n  { id: \"water\", name: \"排水管网\", color: \"#58dce6\" },\n  { id: \"roads\", name: \"道路桥梁\", color: \"#75adff\" },\n  { id: \"lights\", name: \"公共照明\", color: \"#ffc67a\" },\n  { id: \"clean\", name: \"市容环卫\", color: \"#8be1ac\" },\n];\nconst districts = [\n  { name: \"鼓楼区\", tickets: [186, 254, 124, 221] },\n  { name: \"台江区\", tickets: [203, 189, 136, 194] },\n  { name: \"仓山区\", tickets: [266, 279, 182, 215] },\n  { name: \"晋安区\", tickets: [187, 228, 143, 192] },\n  { name: \"马尾区\", tickets: [124, 158, 85, 126] },\n  { name: \"长乐区\", tickets: [173, 211, 132, 168] },\n];\nconst records = districts.flatMap((district, d) =>\n  district.tickets.map((total, s) => ({ d, s, total })),\n);\nfunction snapshot(district = -1) {\n  const rows = records.filter((r) => district < 0 || r.d === district);\n  return {\n    byService: services.map((_, s) =>\n      rows.filter((r) => r.s === s).reduce((n, r) => n + r.total, 0),\n    ),\n  };\n}\n\n/* ───────────────── 树体生成 ───────────────── */\nconst tau = Math.PI * 2;\nconst vec = (x, y, z) => new THREE.Vector3(x, y, z);\n\nfunction randomStream() {\n  let state = 370913;\n  return () => {\n    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;\n    return state / 4294967296;\n  };\n}\n\nfunction civicCanopy() {\n  const random = randomStream();\n  const branches = [];\n  const stars = [];\n  const anchors = [];\n\n  function grow(parent, joint, knots, radius, tip, sector, level) {\n    const points = knots.map((p) => vec(...p));\n    if (parent) points.unshift(parent.curve.getPointAt(joint));\n    const curve = new THREE.CatmullRomCurve3(points);\n    const length = curve.getLength();\n    const branch = {\n      curve,\n      length,\n      start: parent ? parent.start + parent.length * joint : 0,\n      radius,\n      tip,\n      sector,\n      level,\n      seed: random() * tau,\n    };\n    branches.push(branch);\n    return branch;\n  }\n\n  // 主干\n  const trunk = grow(\n    null,\n    0,\n    [\n      [0, 0, 0], [-0.21, 0.55, 0.12], [-0.05, 1.19, 0.19], [0.4, 1.91, 0.08],\n      [0.27, 2.48, -0.09], [-0.12, 3.06, -0.16], [0.04, 3.64, -0.18],\n      [0.51, 4.16, -0.3], [0.68, 4.76, -0.24], [0.52, 5.11, -0.08],\n    ],\n    0.39, 0.023, -1, 0,\n  );\n\n  const boughs = [];\n  function bough(joint, coords, r, group, pin = false) {\n    const b = grow(trunk, joint, coords, r, 0.012, group, 1);\n    boughs.push(b);\n    if (pin) anchors[group] = b.curve.getPointAt(0.91);\n  }\n\n  bough(0.23, [\n    [-0.48, 1.4, 0.37], [-1.24, 1.58, 0.56], [-2.1, 1.49, 0.63],\n    [-2.92, 1.85, 0.55], [-3.62, 2.07, 0.72], [-4.29, 2.06, 0.6], [-4.7, 2.4, 0.57],\n  ], 0.205, 0, true);\n  bough(0.4, [\n    [-0.12, 2.3, -0.53], [-0.96, 2.48, -1], [-1.71, 2.82, -1.09],\n    [-2.65, 2.8, -1.28], [-3.46, 3.16, -1.15],\n  ], 0.166, 0);\n  bough(0.36, [\n    [-0.29, 2.36, 0.16], [-0.88, 2.78, 0.25], [-1.24, 3.39, 0.45],\n    [-2.04, 3.78, 0.55], [-2.84, 3.94, 0.62], [-3.42, 4.36, 0.74], [-3.82, 4.68, 0.8],\n  ], 0.228, 1, true);\n  bough(0.58, [\n    [-0.61, 3.32, -0.27], [-1.13, 3.96, -0.13], [-1.25, 4.6, -0.19],\n    [-1.68, 5.11, -0.12], [-2.19, 5.28, 0.07],\n  ], 0.158, 1);\n  bough(0.67, [\n    [0.23, 3.79, 0.18], [0.48, 4.26, 0.51], [0.78, 4.73, 0.69],\n    [0.9, 5.27, 0.54], [1.42, 5.7, 0.46],\n  ], 0.137, 2, true);\n  bough(0.48, [\n    [0.64, 2.75, 0.13], [1.36, 3.07, 0.24], [1.82, 3.66, 0.12],\n    [2.42, 4.12, 0.04], [3.08, 4.25, -0.11], [3.63, 4.66, -0.22],\n  ], 0.207, 2);\n  bough(0.77, [\n    [0.34, 4.36, -0.58], [-0.04, 4.86, -0.85], [-0.26, 5.24, -1.13], [-0.1, 5.67, -1.19],\n  ], 0.109, 1);\n  bough(0.28, [\n    [0.47, 1.66, 0.31], [1.1, 1.95, 0.55], [1.9, 2.03, 0.72],\n    [2.58, 2.48, 0.65], [3.45, 2.53, 0.54], [4.12, 2.76, 0.49], [4.47, 3.13, 0.57],\n  ], 0.202, 3, true);\n  bough(0.43, [\n    [0.87, 2.62, -0.54], [1.41, 2.7, -0.97], [2.15, 3.01, -1.28],\n    [3.02, 3.04, -1.37], [3.89, 3.48, -1.32],\n  ], 0.164, 3);\n  bough(0.35, [\n    [0.38, 1.97, -0.65], [0.18, 2.5, -1.23], [-0.36, 3.1, -1.78], [-0.72, 3.42, -2.13],\n  ], 0.14, 0);\n\n  // 17 根根蘖\n  for (let n = 0; n < 17; n++) {\n    const a = (n * tau) / 17 + random() * 0.18;\n    const extent = 1.18 + random() * 1.16;\n    const points = [0.31, 0.56, 0.83, 1].map((t, i) => [\n      Math.cos(a + t * 0.32) * extent * t,\n      0.018 + (1 - t) ** 3 * 0.47 + Math.sin(i * 2) * 0.018,\n      Math.sin(a + t * 0.32) * extent * t,\n    ]);\n    grow(trunk, 0.06 + random() * 0.047, points, 0.084 + random() * 0.08, 0.005, -1, 2);\n  }\n\n  // 主枝分叉\n  function offshoot(parent, t, dx, dy, dz, r, level) {\n    const base = parent.curve.getPointAt(t);\n    const sway = (random() - 0.5) * 0.5;\n    const points = [0.25, 0.52, 0.78, 1].map((u, i) => [\n      base.x + dx * u + Math.sin(u * Math.PI) * sway,\n      base.y + dy * u + (i === 1 ? -0.08 : 0.045) * Math.abs(dy),\n      base.z + dz * u + Math.sin(u * Math.PI) * 0.19 * (dy - dx * 0.2),\n    ]);\n    return grow(parent, t, points, r, 0.005, parent.sector, level);\n  }\n  for (const b of boughs) {\n    const end = b.curve.getPointAt(1);\n    const side = Math.sign(end.x) || 1;\n    for (let k = 0; k < 6; k++) {\n      const t = 0.23 + k * 0.126 + random() * 0.028;\n      const outward = (k % 3 === 0 ? -0.16 : 0.48) + random() * 0.57;\n      const up = k % 3 === 1 ? 0.22 + random() * 0.37 : 0.64 + random() * 0.57;\n      const dz = (k % 2 === 0 ? -1 : 1) * (0.32 + random() * 0.72);\n      const twig = offshoot(b, t, side * outward, up, dz, 0.033 + (1 - t) * 0.073, 2);\n      for (let j = 0; j < 3; j++)\n        offshoot(twig, 0.35 + j * 0.245, side * (random() * 0.65 - 0.2),\n          0.18 + random() * 0.44, (random() - 0.5) * 0.83, 0.013 + random() * 0.016, 3);\n    }\n  }\n\n  // 星点\n  for (const b of branches) {\n    if (b.level < 2 || b.sector < 0) continue;\n    const end = b.curve.getPointAt(1);\n    stars.push([end.x, end.y, end.z, b.sector, b.start + b.length,\n      1.7 + random() * 0.9, random(), 1]);\n    const count = b.level === 3 ? 90 : 48;\n    for (let i = 0; i < count; i++) {\n      const t = 0.42 + random() * 0.58;\n      const p = b.curve.getPointAt(t);\n      const a = random() * tau;\n      const r = Math.pow(random(), 0.65) * (0.25 + 0.41 * t);\n      p.x += Math.cos(a) * r * (0.95 + random());\n      p.y += (random() - 0.42) * r * 1.39;\n      p.z += Math.sin(a) * r + (random() - 0.5) * 0.16;\n      stars.push([p.x, p.y, p.z, b.sector, b.start + b.length * t,\n        0.48 + random() ** 3 * 1.15, random(), 0]);\n    }\n  }\n  for (let i = 0; i < 1200; i++) {\n    const r = Math.pow(random(), 0.67) * 2.35;\n    const a = random() * tau;\n    stars.push([Math.cos(a) * r, 0.028 + random() ** 3 * 0.13, Math.sin(a) * r,\n      -1, r, 0.38 + random() * 0.64, random(), 0]);\n  }\n  return { branches, stars, anchors };\n}\n\n// 锥形管 + 树皮脊纹\nfunction woodGeometry(branches) {\n  const pos = [];\n  const normal = [];\n  const trace = [];\n  const meta = [];\n  const girth = [];\n  const indices = [];\n  for (const b of branches) {\n    const steps = Math.max(8, Math.ceil(b.length * (b.level < 2 ? 12 : 8)));\n    const sides = [26, 16, 9, 6][b.level];\n    const frames = b.curve.computeFrenetFrames(steps, false);\n    const first = pos.length / 3;\n    for (let j = 0; j <= steps; j++) {\n      const t = j / steps;\n      const p = b.curve.getPointAt(t);\n      const radius = b.tip + (b.radius - b.tip) * (1 - t) ** 0.8;\n      for (let k = 0; k <= sides; k++) {\n        const a = (k / sides) * tau;\n        const d = frames.normals[j].clone().multiplyScalar(Math.cos(a))\n          .addScaledVector(frames.binormals[j], Math.sin(a));\n        const ridge = 1 + 0.12 * Math.cos(5 * a + 2.7 * t + b.seed)\n          + 0.035 * Math.sin(9 * a - 4 * t);\n        pos.push(p.x + d.x * radius * ridge, p.y + d.y * radius * ridge, p.z + d.z * radius * ridge);\n        normal.push(d.x, d.y, d.z);\n        trace.push(k / sides, b.start + b.length * t);\n        meta.push(b.sector, b.seed);\n        girth.push(radius);\n        if (j < steps && k < sides) {\n          const v = first + j * (sides + 1) + k;\n          indices.push(v, v + 1, v + sides + 1, v + 1, v + sides + 2, v + sides + 1);\n        }\n      }\n    }\n  }\n  const geometry = new THREE.BufferGeometry();\n  geometry.setIndex(indices);\n  for (const [name, values, size] of [\n    [\"position\", pos, 3], [\"normal\", normal, 3], [\"trace\", trace, 2],\n    [\"meta\", meta, 2], [\"girth\", girth, 1],\n  ])\n    geometry.setAttribute(name, new THREE.Float32BufferAttribute(values, size));\n  return geometry;\n}\n\n/* ───────────────── 共用 shader 片段 ───────────────── */\nconst signal = `\nuniform float clock, focus, launch;\nuniform vec4 load;\nfloat selected(float group){return focus<-.5||group<-.5||abs(focus-group)<.4?1.:0.;}\nfloat activity(float g){return g<-.5?.65:g<.5?load.x:g<1.5?load.y:g<2.5?load.z:load.w;}\nfloat front(float arc,float group){\n  float cycle=mod(arc-clock*1.42+9.,9.)-4.5;\n  float event=arc-(clock-launch)*2.45;\n  return (.27+.54*activity(group))*exp(-cycle*cycle/.40)+1.22*exp(-event*event/.24)*selected(group);\n}\nvec3 hue(float g){\n  if(g<-.5)return vec3(.045,.39,.65);\n  if(g<.5)return vec3(.035,.60,.66);\n  if(g<1.5)return vec3(.075,.36,.82);\n  if(g<2.5)return vec3(.24,.46,.70);\n  return vec3(.06,.60,.42);\n}`;\n\nfunction sceneObjects(model, uniforms) {\n  const wood = woodGeometry(model.branches);\n  const common = `attribute vec2 trace,meta;attribute float girth;\nvarying vec2 path, info;varying vec3 surface;`;\n\n  // 树体\n  const body = new THREE.Mesh(wood, new THREE.ShaderMaterial({\n    uniforms,\n    vertexShader: `${common}\nvoid main(){path=trace;info=meta;surface=normalize(normalMatrix*normal);\n  gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,\n    fragmentShader: `\nvarying vec2 path,info; varying vec3 surface; ${signal}\nvoid main(){\n  vec3 n=normalize(surface);float arc=path.y,a=path.x*6.283185,seed=info.y;\n  float twist=a+.28*sin(arc*1.47+seed)+.17*sin(arc*2.8-2.*a)+.26*sin(2.*a+arc*.7);\n  float grain=.5+.5*cos(10.*twist+2.8*sin(2.*twist+arc*.96));\n  float hair=pow(.5+.5*cos(31.*twist+2.65*sin(3.*twist-arc)),11.);\n  float silk=pow(grain,4.6)+.27*hair;\n  float light=.5+.5*dot(n,normalize(vec3(-.68,.76,.46)));\n  float rim=pow(1.-clamp(n.z,0.,1.),1.85), pulse=front(arc,info.x);\n  float gloss=pow(max(dot(n,normalize(vec3(-.58,.37,.72))),0.),3.8);\n  vec3 base=mix(vec3(.002,.014,.08),hue(info.x),.13);\n  vec3 color=base*(.25+.76*light)+vec3(.006,.075,.31)*gloss;\n  color+=mix(vec3(.019,.25,.78),hue(info.x)*1.3,.38)*silk*(.48+.88*gloss);\n  color+=vec3(.08,.60,1.05)*(rim*.80+.13*silk);\n  color+=vec3(.29,.95,1.)*pulse*(.10+silk*1.28);\n  color*=mix(.24,1.,selected(info.x));\n  gl_FragColor=vec4(color,1.);\n  #include <colorspace_fragment>\n}`,\n  }));\n\n  // 背面光晕壳\n  const halo = new THREE.Mesh(wood, new THREE.ShaderMaterial({\n    uniforms,\n    transparent: true,\n    depthWrite: false,\n    side: THREE.BackSide,\n    blending: THREE.AdditiveBlending,\n    vertexShader: `${common}\nvoid main(){path=trace;info=meta;surface=normalMatrix*normal;\n  gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normal*(.028+girth*.46),1.);}`,\n    fragmentShader: `varying vec2 path,info;varying vec3 surface;${signal}\nvoid main(){float edge=pow(clamp(abs(normalize(surface).z),0.,1.),1.75);\n  float a=edge*(.14+.22*front(path.y,info.x))*mix(.20,1.,selected(info.x));\n  gl_FragColor=vec4(.025,.57,1.,a);}`,\n  }));\n\n  // 星点 / 地面微尘\n  const xyz = [];\n  const tags = [];\n  const sizes = [];\n  for (const [x, y, z, g, d, size, seed, tip] of model.stars) {\n    xyz.push(x, y, z);\n    tags.push(g, d, seed, tip);\n    sizes.push(size);\n  }\n  const cloud = new THREE.BufferGeometry();\n  for (const [key, list, n] of [\n    [\"position\", xyz, 3], [\"pointMeta\", tags, 4], [\"diameter\", sizes, 1],\n  ])\n    cloud.setAttribute(key, new THREE.Float32BufferAttribute(list, n));\n  const motes = new THREE.Points(cloud, new THREE.ShaderMaterial({\n    uniforms,\n    transparent: true,\n    depthWrite: false,\n    blending: THREE.AdditiveBlending,\n    vertexShader: `attribute vec4 pointMeta;attribute float diameter;\nuniform float resolutionScale;varying vec4 vStar;${signal}\nvoid main(){\n  float flash=front(pointMeta.y,pointMeta.x),sel=selected(pointMeta.x);\n  float twinkle=.72+.28*sin(clock*(.7+pointMeta.z)+pointMeta.z*70.);\n  vStar=vec4(pointMeta.x,pointMeta.z,pointMeta.w,twinkle*(.58+.62*flash)*mix(.18,1.,sel));\n  vec3 p=position; p.y+=sin(clock*.42+p.x*1.6+pointMeta.z*17.)*.014*(1.-pointMeta.w);\n  gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);\n  gl_PointSize=clamp(diameter*resolutionScale*(1.6+pointMeta.w*(3.6+flash*2.3)),1.,34.);}`,\n    fragmentShader: `varying vec4 vStar;${signal}\nvoid main(){\n  vec2 p=gl_PointCoord*2.-1.;float r=dot(p,p);if(r>1.)discard;\n  float core=exp(-r*6.5),tip=vStar.z;\n  vec3 c=mix(hue(vStar.x)*1.5,vec3(.51,.97,1.),.28+core*.38);\n  if(vStar.y>.89||(vStar.x>1.5&&vStar.x<2.5&&vStar.y>.58))\n    c=mix(vec3(.87,.49,.17),vec3(1.,.88,.61),core);\n  float light=mix(exp(-r*2.7),core+.17*exp(-r*2.)+.11*exp(-abs(p.x*p.y)*130.-r*4.),tip);\n  gl_FragColor=vec4(c,light*vStar.w);\n  #include <colorspace_fragment>\n}`,\n  }));\n\n  // 地面\n  const floor = new THREE.Mesh(new THREE.PlaneGeometry(7.3, 7.3), new THREE.ShaderMaterial({\n    uniforms,\n    transparent: true,\n    depthWrite: false,\n    blending: THREE.AdditiveBlending,\n    vertexShader: `varying vec2 local;void main(){local=position.xy;\ngl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,\n    fragmentShader: `varying vec2 local;uniform float clock;\nvoid main(){float rad=length(local),angle=atan(local.y,local.x);\n  float aa=max(.012,fwidth(rad));\n  float r1=1.-smoothstep(.006,aa+.01,abs(rad-2.46));\n  float r2=1.-smoothstep(.006,aa+.012,abs(rad-2.60));\n  float r3=1.-smoothstep(.006,aa+.01,abs(rad-2.90));\n  float ticks=smoothstep(.77,.97,cos(96.*angle))*smoothstep(2.64,2.68,rad)\n             *(1.-smoothstep(2.78,2.81,rad));\n  float phase=mod(clock*.32,2.45);\n  float wave=.12*exp(-pow((rad-phase)/.075,2.))*(1.-rad/2.65);\n  float a=.26*exp(-rad*rad/1.85)+r1*.33\n         +r2*(.12+.36*smoothstep(-.5,.9,cos(3.*angle-.3)))+r3*.14+ticks*.34+max(0.,wave);\n  gl_FragColor=vec4(.055,.72,.81,a); }`,\n  }));\n  floor.rotation.x = -Math.PI / 2;\n  floor.position.y = -0.036;\n  floor.renderOrder = -1;\n\n  // 主干/主枝辉光点带\n  const lights = [];\n  const spec = [];\n  for (const b of model.branches) {\n    if (b.level > 1) continue;\n    const steps = Math.ceil(b.length * 8);\n    for (let i = 0; i <= steps; i++) {\n      const t = i / steps;\n      const p = b.curve.getPointAt(t);\n      lights.push(p.x, p.y, p.z);\n      spec.push(b.sector, b.start + t * b.length, 0.5 + 4.5 * b.radius * (1 - t) ** 0.7);\n    }\n  }\n  const glowGeometry = new THREE.BufferGeometry();\n  glowGeometry.setAttribute(\"position\", new THREE.Float32BufferAttribute(lights, 3));\n  glowGeometry.setAttribute(\"aGlow\", new THREE.Float32BufferAttribute(spec, 3));\n  const glow = new THREE.Points(glowGeometry, new THREE.ShaderMaterial({\n    uniforms,\n    transparent: true,\n    depthTest: false,\n    depthWrite: false,\n    blending: THREE.AdditiveBlending,\n    vertexShader: `attribute vec3 aGlow;uniform float worldScale;varying float strength;${signal}\nvoid main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);\n  gl_PointSize=clamp(worldScale*aGlow.z,2.,196.);\n  strength=(.023+.064*front(aGlow.y,aGlow.x))*mix(.13,1.,selected(aGlow.x));}`,\n    fragmentShader: `varying float strength;void main(){\n  vec2 p=gl_PointCoord*2.-1.;float r=dot(p,p);\n  gl_FragColor=vec4(.012,.38,1.,exp(-r*5.)*(1.-smoothstep(.6,1.,r))*strength);}`,\n  }));\n\n  return { body, halo, glow, motes, floor };\n}\n\n/* ───────────────── 分辨率自适应 ───────────────── */\nfunction refreshScales(uniforms) {\n  const dpr = Math.min(window.devicePixelRatio || 1, 1.65);\n  let h = window.innerHeight || 800;\n  let best = 0;\n  document.querySelectorAll(\"canvas\").forEach((c) => {\n    if (c.clientHeight > best) best = c.clientHeight;\n  });\n  if (best) h = best;\n  const span = 7.98;\n  uniforms.resolutionScale.value = dpr * Math.min(1.8, Math.max(0.72, h / 415));\n  uniforms.worldScale.value = (dpr * h) / span;\n}\n\n/* ───────────────── 标签锚点候选池 ───────────────── */\n// 只给候选点，最终取哪几个由标签组件按角度均分挑选\nfunction labelPool(model) {\n  const spots = [];\n  const push = (point, group) => {\n    if (Math.abs(point.x) < 1.0) return;        // 不压在主干上\n    if (point.y < 2.0 || point.y > 5.6) return; // 不贴地面、不出树冠\n    spots.push({ x: point.x, y: point.y, z: point.z, group });\n  };\n  model.anchors.forEach((point, group) => {\n    if (point) push(point, group);\n  });\n  for (const branch of model.branches) {\n    if (branch.level !== 1 && branch.level !== 2) continue;\n    if (branch.sector < 0) continue;\n    const samples = branch.level === 1 ? [0.78, 0.86, 0.94] : [0.7, 0.82, 0.94];\n    for (const t of samples) push(branch.curve.getPointAt(t), branch.sector);\n  }\n  return spots;\n}\n\n/* ───────────────── 组件契约 ───────────────── */\nconst meta = {\n  props: [\n    {\n      key: \"userData.focus\",\n      type: \"select\",\n      label: \"服务高亮\",\n      options: [\n        { label: \"全部服务\", value: -1 },\n        { label: \"排水管网\", value: 0 },\n        { label: \"道路桥梁\", value: 1 },\n        { label: \"公共照明\", value: 2 },\n        { label: \"市容环卫\", value: 3 },\n      ],\n    },\n    {\n      key: \"userData.district\",\n      type: \"select\",\n      label: \"行政区\",\n      options: [\n        { label: \"全市\", value: -1 },\n        { label: \"鼓楼区\", value: 0 },\n        { label: \"台江区\", value: 1 },\n        { label: \"仓山区\", value: 2 },\n        { label: \"晋安区\", value: 3 },\n        { label: \"马尾区\", value: 4 },\n        { label: \"长乐区\", value: 5 },\n      ],\n    },\n    { key: \"userData.playing\", type: \"boolean\", label: \"播放\" },\n    { key: \"userData.speed\", type: \"number\", label: \"时间流速\", min: 0, max: 3, step: 0.01 },\n  ],\n};\n\nfunction create(storage) {\n  const source = storage ?? {};\n  const state = {\n    focus: source.focus !== undefined ? Number(source.focus) : -1,\n    district: source.district !== undefined ? Number(source.district) : -1,\n    playing: source.playing !== undefined ? !!source.playing : true,\n    speed: source.speed !== undefined ? Number(source.speed) : 1,\n  };\n\n  const root = new THREE.Group();\n  root.name = \"城市脉搏 · 市政感知树\";\n\n  const model = civicCanopy();\n  const uniforms = {\n    clock: { value: 2.15 },\n    focus: { value: -1 },\n    launch: { value: -90 },\n    load: { value: new THREE.Vector4(0.76, 0.85, 0.62, 0.74) },\n    resolutionScale: { value: 1 },\n    worldScale: { value: 1 },\n  };\n\n  const objects = sceneObjects(model, uniforms);\n  for (const [key, object] of Object.entries(objects)) {\n    object.name = `pulse-${key}`;\n    root.add(object);\n  }\n\n  refreshScales(uniforms);\n\n  const applyDistrict = (district, firePulse) => {\n    state.district = district;\n    const counts = snapshot(district).byService;\n    const max = Math.max(1, ...counts);\n    uniforms.load.value.fromArray(counts.map((n) => n / max));\n    if (firePulse) uniforms.launch.value = uniforms.clock.value;\n  };\n  const applyFocus = (focus, firePulse) => {\n    state.focus = focus;\n    uniforms.focus.value = focus;\n    if (firePulse) uniforms.launch.value = uniforms.clock.value;\n  };\n\n  // 初始：全部高亮、全市负载、不发射首帧脉冲\n  uniforms.focus.value = state.focus;\n  applyDistrict(state.district, false);\n\n  root.userData._uniforms = uniforms;\n  root.userData._state = state;\n  root.userData._frames = 0;\n  root.userData.labelPool = labelPool(model);\n\n  Object.defineProperty(root.userData, \"focus\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.focus,\n    set: (value) => {\n      const next = Number(value);\n      if (!Number.isFinite(next) || next === state.focus) return;\n      applyFocus(next, true);\n    },\n  });\n  Object.defineProperty(root.userData, \"district\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.district,\n    set: (value) => {\n      const next = Number(value);\n      if (!Number.isFinite(next) || next === state.district) return;\n      applyDistrict(next, true);\n    },\n  });\n  Object.defineProperty(root.userData, \"playing\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.playing,\n    set: (value) => { state.playing = !!value; },\n  });\n  Object.defineProperty(root.userData, \"speed\", {\n    enumerable: true,\n    configurable: true,\n    get: () => state.speed,\n    set: (value) => {\n      const next = Number(value);\n      if (!Number.isFinite(next)) return;\n      state.speed = THREE.MathUtils.clamp(next, 0, 3);\n    },\n  });\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  if (!root || !storage) return;\n  if (storage.focus !== undefined) root.userData.focus = Number(storage.focus);\n  if (storage.district !== undefined) root.userData.district = Number(storage.district);\n  if (storage.playing !== undefined) root.userData.playing = !!storage.playing;\n  if (storage.speed !== undefined) root.userData.speed = Number(storage.speed);\n}\n\nfunction getStorage(root) {\n  return {\n    focus: root.userData.focus,\n    district: root.userData.district,\n    playing: root.userData.playing,\n    speed: root.userData.speed,\n  };\n}\n\nfunction update(root, delta) {\n  const userData = root.userData;\n  const uniforms = userData._uniforms;\n  if (!uniforms) return;\n  const state = userData._state;\n  if (state.playing) uniforms.clock.value += Math.min(0.14, delta) * state.speed;\n  userData._frames = (userData._frames + 1) % 100000;\n  if (userData._frames % 30 === 1) refreshScales(uniforms);\n}\n\nexport default {\n  id: \"civicPulseTree\",\n  name: \"市政感知树\",\n  description: \"程序化生长的发光数据树：四组服务高亮、负载亮度、沿弧长脉冲、地面圆环与星点微尘\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    },
+    {
+      "id": "snow",
+      "type": "component",
+      "code": "import * as THREE from \"three\";\n\n// 初始参数\nconst initParams = {\n  particleCount: 1000,\n  particleSize: 1,\n  fallSpeed: 0.1,\n  swayFactor: 0.1,\n  range: 100,\n  color: 0xffffff,\n};\n\nconst meta = {\n  init: [\n    { key: \"particleCount\", type: \"number\", label: \"粒子数量\", min: 100, max: 5000, step: 100 },\n    { key: \"particleSize\", type: \"number\", label: \"粒子大小\", min: 1, max: 20, step: 0.1 },\n    { key: \"range\", type: \"number\", label: \"分布范围\", min: 10, max: 500, step: 1 },\n  ],\n  props: [\n    { key: \"userData.particleCount\", type: \"number\", label: \"粒子数量\", min: 100, max: 20000, step: 100 },\n    { key: \"userData.particleSize\", type: \"number\", label: \"粒子大小\", min: 0.1, max: 20, step: 0.1 },\n    { key: \"userData.fallSpeed\", type: \"number\", label: \"下落速度\", min: 0, max: 5, step: 0.01 },\n    { key: \"userData.swayFactor\", type: \"number\", label: \"摇摆幅度\", min: 0, max: 2, step: 0.01 },\n    { key: \"userData.range\", type: \"number\", label: \"分布范围\", min: 10, max: 1000, step: 1 },\n    { key: \"userData.color\", type: \"color\", label: \"雪花颜色\" },\n    { key: \"userData.animate\", type: \"boolean\", label: \"启用动画\" },\n  ],\n};\n\nfunction toHex(value, fallback) {\n  if (value && typeof value === \"object\") {\n    return new THREE.Color(value.r ?? 0, value.g ?? 0, value.b ?? 0).getHex();\n  }\n  if (typeof value === \"number\" && Number.isFinite(value)) return value;\n  if (typeof value === \"string\") return new THREE.Color(value).getHex();\n  return fallback;\n}\n\n// 柔和的白色圆形雪花贴图（与原实现一致）\nfunction createSnowTexture() {\n  const canvas = document.createElement(\"canvas\");\n  canvas.width = 64;\n  canvas.height = 64;\n  const ctx = canvas.getContext(\"2d\");\n\n  const gradient = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);\n  gradient.addColorStop(0, \"rgba(255, 255, 255, 1)\");\n  gradient.addColorStop(0.3, \"rgba(255, 255, 255, 0.8)\");\n  gradient.addColorStop(0.7, \"rgba(255, 255, 255, 0.2)\");\n  gradient.addColorStop(1, \"rgba(255, 255, 255, 0)\");\n\n  ctx.fillStyle = gradient;\n  ctx.fillRect(0, 0, 64, 64);\n\n  const texture = new THREE.Texture(canvas);\n  texture.needsUpdate = true;\n  return texture;\n}\n\nfunction createGeometry(particleCount, range) {\n  const positions = new Float32Array(particleCount * 3);\n  for (let i = 0; i < particleCount * 3; i += 3) {\n    positions[i] = Math.random() * range * 2 - range; // x\n    positions[i + 1] = Math.random() * range * 2 - range; // y\n    positions[i + 2] = Math.random() * range * 2 - range; // z\n  }\n  const geometry = new THREE.BufferGeometry();\n  geometry.setAttribute(\"position\", new THREE.Float32BufferAttribute(positions, 3));\n  return geometry;\n}\n\nfunction createMaterial(params, snowTexture, holder) {\n  const material = new THREE.PointsMaterial({\n    size: params.particleSize,\n    blending: THREE.AdditiveBlending,\n    transparent: true,\n    depthWrite: false, // 防止深度排序问题\n    sizeAttenuation: true, // 粒子大小会随距离衰减\n  });\n\n  material.map = snowTexture;\n  material.alphaMap = snowTexture;\n\n  // 着色器定制：注入 uColor 并处理边缘\n  material.onBeforeCompile = (shader) => {\n    shader.uniforms.uColor = { value: new THREE.Color(params.color) };\n\n    shader.fragmentShader = shader.fragmentShader.replace(\n      `#include <common>`,\n      `\n      #include <common>\n      uniform vec3 uColor;\n      `\n    );\n\n    // three r152+ 把 output_fragment 改名为 opaque_fragment，这里做兼容\n    const outputChunk = shader.fragmentShader.includes(`#include <opaque_fragment>`)\n      ? `#include <opaque_fragment>`\n      : `#include <output_fragment>`;\n\n    shader.fragmentShader = shader.fragmentShader.replace(\n      outputChunk,\n      `\n      ${outputChunk}\n      // 应用颜色\n      gl_FragColor.rgb = uColor * gl_FragColor.a;\n\n      // 平滑边缘\n      float alpha = gl_FragColor.a;\n      if (alpha < 0.05) discard; // 去除边缘杂点\n      `\n    );\n\n    holder.shader = shader;\n  };\n\n  return material;\n}\n\nfunction create(storage) {\n  const init = { ...initParams, ...((storage && storage.initParams) ?? {}) };\n\n  const num = (value, fallback) => {\n    const next = Number(value);\n    return Number.isFinite(next) ? next : fallback;\n  };\n\n  const params = {\n    particleCount: Math.max(1, Math.round(num(storage?.particleCount ?? init.particleCount, initParams.particleCount))),\n    particleSize: Math.max(0.01, num(storage?.particleSize ?? init.particleSize, initParams.particleSize)),\n    fallSpeed: Math.max(0, num(storage?.fallSpeed ?? init.fallSpeed, initParams.fallSpeed)),\n    swayFactor: Math.max(0, num(storage?.swayFactor ?? init.swayFactor, initParams.swayFactor)),\n    range: Math.max(1, num(storage?.range ?? init.range, initParams.range)),\n    color: toHex(storage?.color, initParams.color),\n  };\n\n  const root = new THREE.Group();\n  root.name = \"下雪\";\n\n  const snowTexture = createSnowTexture();\n  const holder = { shader: null };\n  const material = createMaterial(params, snowTexture, holder);\n  const geometry = createGeometry(params.particleCount, params.range);\n\n  const points = new THREE.Points(geometry, material);\n  points.name = \"雪花粒子\";\n  // 粒子位置逐帧变化，避免包围盒裁剪\n  points.frustumCulled = false;\n  root.add(points);\n\n  const state = {\n    params,\n    material,\n    geometry,\n    points,\n    holder,\n    snowTexture,\n  };\n\n  Object.defineProperty(root.userData, \"__snow\", {\n    value: state,\n    enumerable: false,\n    configurable: true,\n  });\n\n  // ---- 面板属性代理 ----\n  Object.defineProperty(root.userData, \"particleCount\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.params.particleCount;\n    },\n    set(value) {\n      const next = Math.max(1, Math.round(Number(value)));\n      if (!Number.isFinite(next) || next === state.params.particleCount) return;\n      state.params.particleCount = next;\n      const oldGeometry = state.points.geometry;\n      const geometryNext = createGeometry(next, state.params.range);\n      state.points.geometry = geometryNext;\n      state.geometry = geometryNext;\n      if (oldGeometry && oldGeometry.dispose) oldGeometry.dispose();\n    },\n  });\n\n  Object.defineProperty(root.userData, \"range\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.params.range;\n    },\n    set(value) {\n      const next = Number(value);\n      if (!Number.isFinite(next) || next <= 0 || next === state.params.range) return;\n      state.params.range = next;\n      const oldGeometry = state.points.geometry;\n      const geometryNext = createGeometry(state.params.particleCount, next);\n      state.points.geometry = geometryNext;\n      state.geometry = geometryNext;\n      if (oldGeometry && oldGeometry.dispose) oldGeometry.dispose();\n    },\n  });\n\n  Object.defineProperty(root.userData, \"particleSize\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.material.size;\n    },\n    set(value) {\n      const next = Number(value);\n      if (!Number.isFinite(next) || next <= 0) return;\n      state.params.particleSize = next;\n      state.material.size = next;\n    },\n  });\n\n  Object.defineProperty(root.userData, \"fallSpeed\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.params.fallSpeed;\n    },\n    set(value) {\n      const next = Number(value);\n      if (!Number.isFinite(next)) return;\n      state.params.fallSpeed = Math.max(0, next);\n    },\n  });\n\n  Object.defineProperty(root.userData, \"swayFactor\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.params.swayFactor;\n    },\n    set(value) {\n      const next = Number(value);\n      if (!Number.isFinite(next)) return;\n      state.params.swayFactor = Math.max(0, next);\n    },\n  });\n\n  Object.defineProperty(root.userData, \"color\", {\n    enumerable: true,\n    configurable: true,\n    get() {\n      return state.params.color;\n    },\n    set(value) {\n      const next = toHex(value, initParams.color);\n      state.params.color = next;\n      // 着色器已编译时更新 uniform，否则等首次编译读取 params.color\n      if (state.holder.shader && state.holder.shader.uniforms.uColor) {\n        state.holder.shader.uniforms.uColor.value.set(next);\n      } else if (state.material) {\n        state.material.color.set(next);\n      }\n    },\n  });\n\n  root.userData.animate = storage?.animate === undefined ? true : !!storage.animate;\n\n  return root;\n}\n\nfunction setStorage(root, storage) {\n  const state = root.userData.__snow;\n  if (!state || !storage) return;\n\n  if (storage.particleCount !== undefined) root.userData.particleCount = storage.particleCount;\n  if (storage.range !== undefined) root.userData.range = storage.range;\n  if (storage.particleSize !== undefined) root.userData.particleSize = storage.particleSize;\n  if (storage.fallSpeed !== undefined) root.userData.fallSpeed = storage.fallSpeed;\n  if (storage.swayFactor !== undefined) root.userData.swayFactor = storage.swayFactor;\n  if (storage.color !== undefined) root.userData.color = storage.color;\n  if (storage.animate !== undefined) root.userData.animate = !!storage.animate;\n}\n\nfunction getStorage(root) {\n  const state = root.userData.__snow;\n  return {\n    particleCount: state ? state.params.particleCount : initParams.particleCount,\n    particleSize: state ? state.material.size : initParams.particleSize,\n    fallSpeed: state ? state.params.fallSpeed : initParams.fallSpeed,\n    swayFactor: state ? state.params.swayFactor : initParams.swayFactor,\n    range: state ? state.params.range : initParams.range,\n    color: state ? state.params.color : initParams.color,\n    animate: root.userData.animate !== false,\n  };\n}\n\nfunction update(root, delta) {\n  const state = root.userData.__snow;\n  if (!state) return;\n  if (root.userData.animate === false) return;\n\n  const attribute = state.points.geometry.getAttribute(\"position\");\n  if (!attribute) return;\n\n  const array = attribute.array;\n  const { fallSpeed, swayFactor, range } = state.params;\n  // 原实现按帧累加，这里换算成真实时间：60fps 时系数为 1，速度与原来一致\n  const factor = Math.min(Number.isFinite(delta) ? delta : 0, 0.1) * 60;\n\n  for (let i = 0; i < array.length; i += 3) {\n    // 下落\n    array[i + 1] -= fallSpeed * factor;\n\n    // 摇摆\n    array[i] -= Math.sin(i) * swayFactor * factor;\n    array[i + 2] -= Math.sin(i) * swayFactor * factor;\n\n    // 当雪花落到底部时，重置到顶部\n    if (array[i + 1] < -range) {\n      array[i + 1] = range;\n    }\n  }\n\n  attribute.needsUpdate = true;\n}\n\nexport default {\n  id: \"snow\",\n  name: \"下雪\",\n  description: \"粒子雪花：柔光贴图 + 叠加混合，随时间下落并在底部回收到顶部，支持颜色与密度调节\",\n  meta,\n  initParams,\n  create,\n  setStorage,\n  getStorage,\n  update,\n};\n"
+    }
+  ]
+}
