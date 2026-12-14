@@ -1,5 +1,14 @@
 [
   {
+    "id": "diqiu",
+    "name": "地球",
+    "description": "",
+    "cover": "/scenes/cover/diqiu.webp",
+    "url": "/scenes/json/diqiu.json",
+    "created_at": "2026-12-14 11:30:01",
+    "updated_at": "2026-12-14 11:30:01"
+  },
+  {
     "id": "jiediantu",
     "name": "拓扑",
     "description": "",
