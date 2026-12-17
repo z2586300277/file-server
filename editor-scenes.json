@@ -1,5 +1,14 @@
 [
   {
+    "id": "gongyequ",
+    "name": "工业区",
+    "description": "",
+    "cover": "/scenes/cover/gongyequ.webp",
+    "url": "/scenes/json/gongyequ.json",
+    "created_at": "2026-12-17 21:33:18",
+    "updated_at": "2026-12-17 21:33:18"
+  },
+  {
     "id": "gongyu",
     "name": "公寓",
     "description": "",
