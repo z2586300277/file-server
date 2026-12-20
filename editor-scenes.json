@@ -1,5 +1,23 @@
 [
   {
+    "id": "chejian",
+    "name": "车间",
+    "description": "",
+    "cover": "/scenes/cover/chejian.webp",
+    "url": "/scenes/json/chejian.json",
+    "created_at": "2026-12-20 18:50:56",
+    "updated_at": "2026-12-20 18:50:56"
+  },
+  {
+    "id": "xiaoqu",
+    "name": "小区",
+    "description": "",
+    "cover": "/scenes/cover/xiaoqu.webp",
+    "url": "/scenes/json/xiaoqu.json",
+    "created_at": "2026-12-20 18:49:47",
+    "updated_at": "2026-12-20 18:49:47"
+  },
+  {
     "id": "gongyequ",
     "name": "工业区",
     "description": "",
