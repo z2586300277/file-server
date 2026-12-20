@@ -1,0 +1,1053 @@
+{
+  "scene": {
+    "backgroundBlurriness": 0,
+    "backgroundIntensity": 1,
+    "backgroundUrls": null,
+    "envBackgroundUrls": null,
+    "environmentEnabled": false
+  },
+  "camera": {
+    "fov": 43,
+    "near": 0.25,
+    "far": 2400,
+    "zoom": 1,
+    "layers": 1,
+    "filmOffset": 0,
+    "filmGauge": 35,
+    "position": {
+      "x": -41.28470750406663,
+      "y": 52.890051279260994,
+      "z": 171.41648273862486
+    }
+  },
+  "renderer": {
+    "outputColorSpace": "srgb",
+    "toneMapping": 0,
+    "toneMappingExposure": 1,
+    "shadowMap": {
+      "enabled": false,
+      "type": 1
+    },
+    "color": 926534,
+    "opacity": 1,
+    "sortObjects": true,
+    "autoClear": true,
+    "autoClearColor": true,
+    "renderListCompare": [
+      {
+        "name": "stats",
+        "enabled": true
+      },
+      {
+        "name": "controls",
+        "enabled": true
+      },
+      {
+        "name": "scene",
+        "enabled": true
+      },
+      {
+        "name": "css3DRender",
+        "enabled": true
+      },
+      {
+        "name": "css2DRender",
+        "enabled": true
+      }
+    ]
+  },
+  "controls": {
+    "autoRotate": false,
+    "autoRotateSpeed": 2,
+    "enableDamping": true,
+    "dampingFactor": 0.075,
+    "minDistance": 10,
+    "maxDistance": 330,
+    "maxAzimuthAngle": null,
+    "minAzimuthAngle": null,
+    "maxPolarAngle": 3.141592653589793,
+    "minPolarAngle": 0,
+    "maxTargetRadius": null,
+    "minTargetRadius": 0,
+    "enablePan": true,
+    "panSpeed": 1,
+    "enableRotate": true,
+    "rotateSpeed": 1,
+    "enableZoom": true,
+    "zoomSpeed": 1,
+    "zoomToCursor": false,
+    "target": {
+      "x": -18.295717853999435,
+      "y": 53.812533215976565,
+      "z": -5.411852469400044
+    }
+  },
+  "transformControls": {
+    "mode": "translate",
+    "space": "world",
+    "size": 1,
+    "showX": true,
+    "showY": true,
+    "showZ": true,
+    "translationSnap": null,
+    "rotationSnap": null,
+    "scaleSnap": null
+  },
+  "effectComposer": {
+    "renderWay": "renderer",
+    "passes": [
+      {
+        "id": "outlinePass",
+        "enabled": true,
+        "edgeStrength": 3,
+        "edgeGlow": 0,
+        "edgeThickness": 1,
+        "pulsePeriod": 0,
+        "usePatternTexture": false,
+        "visibleEdgeColor": 16449071,
+        "hiddenEdgeColor": 16449071,
+        "overlayMaterial": {
+          "blending": 5,
+          "blendEquation": 100,
+          "blendSrc": 201,
+          "blendDst": 205
+        }
+      },
+      {
+        "id": "outputPass",
+        "enabled": true
+      }
+    ]
+  },
+  "handler": {
+    "mode": "transform",
+    "openKeyEnable": true,
+    "rightClickMenusEnable": true,
+    "selectChildEnabled": false,
+    "selectChildLevel": 1,
+    "stats": {
+      "showStats": false,
+      "statsMode": 0
+    },
+    "helpers": {
+      "axes": {
+        "showAxes": false,
+        "axesLength": 1000
+      },
+      "grid": {
+        "showGrid": false,
+        "size": 1000,
+        "divisions": 15,
+        "colorCenterLine": 4473924,
+        "colorGrid": 8947848
+      },
+      "box3": {
+        "useBox3": true,
+        "color": 16776960
+      }
+    }
+  },
+  "cores": {
+    "light": [
+      {
+        "name": "",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "type": "AmbientLight",
+        "color": 16777215,
+        "intensity": 1
+      }
+    ],
+    "JingSky": [
+      {
+        "name": "星幕 · 霄汉",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "count": 5400,
+        "seed": 731,
+        "zenith": 462121,
+        "haze": 8509918,
+        "galaxy": 1,
+        "stars": 1,
+        "speed": 0.28
+      }
+    ],
+    "JingMoon": [
+      {
+        "name": "望舒 · 十二辰",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -52,
+          "y": 115,
+          "z": -380
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 69,
+          "y": 69,
+          "z": 69
+        },
+        "layers": 1,
+        "seed": 314,
+        "moonColor": 16774350,
+        "ringColor": 16766084,
+        "glow": 0.88,
+        "mark": 0.93,
+        "relief": 0.83,
+        "speed": 0.12
+      }
+    ],
+    "JingWater": [
+      {
+        "name": "镜湖 · 月汐",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "size": 768,
+        "seed": 67,
+        "deep": 202295,
+        "glint": 16768145,
+        "chop": 1,
+        "speed": 0.8,
+        "reflectivity": 0.73,
+        "refresh": 24
+      }
+    ],
+    "JingFireflies": [
+      {
+        "name": "流萤 · 金尘",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1
+      }
+    ],
+    "JingRange": [
+      {
+        "name": "叠嶂 · 万重山",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 81,
+        "height": 1,
+        "resolution": 1000,
+        "dusk": 663611,
+        "fogTint": 6203843,
+        "warmth": 0.72,
+        "mist": 1
+      }
+    ],
+    "JingKarst": [
+      {
+        "name": "松岛 · 望月台",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 34,
+          "y": 5.2,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 382,
+        "radius": 9.6,
+        "cliff": 5.2,
+        "spires": 14,
+        "trees": 9,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      },
+      {
+        "name": "松岛 · 西峰",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -56,
+          "y": 23,
+          "z": -24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 109,
+        "radius": 8.3,
+        "cliff": 23,
+        "spires": 15,
+        "trees": 14,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      },
+      {
+        "name": "松岛 · 西岭",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -74,
+          "y": 29,
+          "z": -23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 257,
+        "radius": 9.4,
+        "cliff": 29,
+        "spires": 14,
+        "trees": 15,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      },
+      {
+        "name": "松岛 · 倚云",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -36,
+          "y": 11,
+          "z": -42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 136,
+        "radius": 6.4,
+        "cliff": 11,
+        "spires": 12,
+        "trees": 10,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      },
+      {
+        "name": "松岛 · 双阙",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 31.5,
+          "y": 13.5,
+          "z": -62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 597,
+        "radius": 7.2,
+        "cliff": 13.5,
+        "spires": 13,
+        "trees": 12,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      },
+      {
+        "name": "松岛 · 渡口",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -28.5,
+          "y": 5.7,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 578,
+        "radius": 8.9,
+        "cliff": 5.7,
+        "spires": 14,
+        "trees": 6,
+        "rock": 726832,
+        "moss": 1340792,
+        "haze": 0.97
+      }
+    ],
+    "JingPagoda": [
+      {
+        "name": "云栖 · 望月楼",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 34,
+          "y": 5.2,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.05,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "levels": 5,
+        "detail": 12,
+        "lamps": 1,
+        "glow": 0.89,
+        "atmosphere": 1
+      },
+      {
+        "name": "云栖 · 西峰塔",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -56,
+          "y": 23,
+          "z": -24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.63,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.635,
+          "y": 0.635,
+          "z": 0.635
+        },
+        "layers": 1,
+        "levels": 3,
+        "detail": 8,
+        "lamps": 1,
+        "glow": 0.89,
+        "atmosphere": 1
+      },
+      {
+        "name": "云栖 · 水榭",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -36,
+          "y": 11,
+          "z": -42
+        },
+        "rotation": {
+          "x": 0,
+          "y": -0.23,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.52,
+          "y": 0.52,
+          "z": 0.52
+        },
+        "layers": 1,
+        "levels": 1,
+        "detail": 6,
+        "lamps": 1,
+        "glow": 0.89,
+        "atmosphere": 1
+      },
+      {
+        "name": "云栖 · 远阁",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 31.5,
+          "y": 13.5,
+          "z": -62
+        },
+        "rotation": {
+          "x": 0,
+          "y": -0.67,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 0.57,
+          "y": 0.57,
+          "z": 0.57
+        },
+        "layers": 1,
+        "levels": 2,
+        "detail": 6,
+        "lamps": 1,
+        "glow": 0.89,
+        "atmosphere": 1
+      }
+    ],
+    "JingBridge": [
+      {
+        "name": "归潮 · 月桥",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 2.7,
+          "y": 5.56,
+          "z": 37.25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.401,
+          "z": -0.009,
+          "order": "YXZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "span": 55.2,
+        "width": 3.25,
+        "rise": 4.05,
+        "drop": 6.5,
+        "pairs": 7,
+        "lamps": 1,
+        "glow": 1,
+        "atmosphere": 1
+      }
+    ],
+    "JingMaple": [
+      {
+        "name": "丹枫 · 渡头祈灯",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -30.56,
+          "y": 5.66,
+          "z": 51.28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 109,
+        "leaves": 5360,
+        "flame": 16737826,
+        "shade": 6555432,
+        "breeze": 0.68,
+        "lamps": 1,
+        "atmosphere": 1
+      }
+    ],
+    "JingLanterns": [
+      {
+        "name": "千愿 · 西岸",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -49,
+          "y": 3,
+          "z": -21
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 71,
+        "count": 34,
+        "width": 21,
+        "depth": 19,
+        "rise": 88,
+        "drift": -18,
+        "fire": 16766582,
+        "paperColor": 15219733,
+        "glow": 0.94,
+        "size": 1.26,
+        "breeze": 0.85,
+        "speed": 0.62
+      },
+      {
+        "name": "千愿 · 东岸",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 51,
+          "y": 2,
+          "z": -5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 219,
+        "count": 27,
+        "width": 25,
+        "depth": 18,
+        "rise": 79,
+        "drift": 14,
+        "fire": 16766582,
+        "paperColor": 15219733,
+        "glow": 0.94,
+        "size": 1.18,
+        "breeze": 0.85,
+        "speed": 0.67
+      },
+      {
+        "name": "千愿 · 湖心",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 7,
+          "y": 1,
+          "z": -59
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 403,
+        "count": 51,
+        "width": 63,
+        "depth": 22,
+        "rise": 46,
+        "drift": -13,
+        "fire": 16766582,
+        "paperColor": 15219733,
+        "glow": 0.94,
+        "size": 0.89,
+        "breeze": 0.85,
+        "speed": 0.48
+      },
+      {
+        "name": "千愿 · 临桥",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -21,
+          "y": 3,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 112,
+        "count": 5,
+        "width": 8,
+        "depth": 6,
+        "rise": 49,
+        "drift": -11,
+        "fire": 16766582,
+        "paperColor": 15219733,
+        "glow": 0.94,
+        "size": 1.33,
+        "breeze": 0.85,
+        "speed": 0.36
+      },
+      {
+        "name": "千愿 · 晚归",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 29,
+          "y": 1,
+          "z": 51
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 67,
+        "count": 7,
+        "width": 8,
+        "depth": 5,
+        "rise": 48,
+        "drift": 8,
+        "fire": 16766582,
+        "paperColor": 15219733,
+        "glow": 0.94,
+        "size": 1.28,
+        "breeze": 0.85,
+        "speed": 0.41
+      }
+    ],
+    "JingMist": [
+      {
+        "name": "岚过 · 云汀",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 72,
+        "tint": 8832484,
+        "sun": 16764043,
+        "strength": 0.77,
+        "cirrus": 0.72,
+        "drift": 0.48
+      }
+    ],
+    "JingWhale": [
+      {
+        "name": "沧溟 · 灵鲲",
+        "visible": true,
+        "renderOrder": 0,
+        "castShadow": false,
+        "frustumCulled": true,
+        "receiveShadow": false,
+        "position": {
+          "x": -0.5,
+          "y": 37.7,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0.167,
+          "z": 0,
+          "order": "XYZ"
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "layers": 1,
+        "seed": 573,
+        "indigo": 530745,
+        "pearl": 5171967,
+        "aura": 1.12,
+        "gilding": 1,
+        "speed": 0.83,
+        "amplitude": 1
+      }
+    ]
+  },
+  "SOURCE_CODE": [
+    {
+      "id": "JingSky",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"count\":5400,\"seed\":731}\nconst defaults = {\"zenith\":\"#070d29\",\"haze\":\"#81d9de\",\"galaxy\":1,\"stars\":1,\"speed\":0.28}\nconst meta = {\n  init: [{\"key\":\"count\",\"label\":\"星数\",\"type\":\"number\",\"min\":0,\"max\":16000,\"step\":100},{\"key\":\"seed\",\"label\":\"星图\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1}],\n  props: [{\"key\":\"userData.zenith\",\"label\":\"天顶\",\"type\":\"color\"},{\"key\":\"userData.haze\",\"label\":\"天际\",\"type\":\"color\"},{\"key\":\"userData.galaxy\",\"label\":\"星河\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.stars\",\"label\":\"星光\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.speed\",\"label\":\"闪烁\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const map=noiseMap(d.seed,512)\n  const U={...control(d,'zenith haze galaxy stars'),atlas:{value:map},clockTime:{value:0}}\n  const mat=paint(U,`\n    varying vec3 vSky;\n    void main(){\n      vSky=normalize(mat3(modelMatrix)*position);\n      gl_Position=projectionMatrix*vec4(mat3(viewMatrix)*vSky*1000.,1.);\n      // DEPTH\n    }`,`\n    varying vec3 vSky;\n    uniform sampler2D atlas;\n    uniform vec3 zenith,haze;\n    uniform float galaxy;\n    void main() {\n      vec3 dir=normalize(vSky);\n      float h=dir.y;\n      float sun=length(dir-normalize(vec3(-.115,.19,-1.)));\n      float a=atan(dir.x,-dir.z)/6.2831853;\n      vec2 st=vec2(a*6.,h);\n      vec2 w=texture2D(atlas,st*vec2(.5,.84)+.06).rg-.5;\n      vec2 q=st+vec2(w.x*.19,w.y*.065);\n      vec4 n=texture2D(atlas,q*vec2(1.,2.75));\n      float strain=texture2D(atlas,q*vec2(2.,5.2)+n.r*.067).r;\n      float band=dir.y-.37*dir.x-.185+(.5-n.r)*.08;\n      float veil=exp(-abs(band)*11.9);\n      vec3 deep=swatch(zenith);\n      vec3 c=mix(swatch(haze),vec3(.045,.138,.308),smoothstep(-.06,.115,h+.016*n.r));\n      c=mix(c,deep,smoothstep(.055,.38,h));\n      c+=vec3(.124,.015,.19)*exp(-abs(h-.13)*12.)*smoothstep(-.4,.3,dir.x);\n      c+=vec3(.016,.104,.18)*exp(-abs(h-.15)*8.)*exp(-sun*2.);\n      float fil=smoothstep(.22,.76,n.r*.6+strain*.45);\n      float light=veil*(.16+fil*.69+strain*.15);\n      c+=galaxy*light*(mix(vec3(.045,.09,.23),vec3(.068,.36,.37),fil)+vec3(.25,.21,.15)*max(.0,strain-.48));\n      c+=galaxy*vec3(.23,.114,.21)*pow(1.-abs(n.r-.65),4.)*exp(-abs(band+.08)*17.)*strain;\n      c+=vec3(.31,.215,.105)*exp(-6.9*sun);\n      c=mix(c,vec3(.93,.745,.608),.79*exp(-abs(h-.001)*17.)*(.34+exp(-sun*2.)));\n      c=mix(c,vec3(.045,.128,.223),smoothstep(.08,.38,-h));\n      c+=(fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.005837))))-.5)*.006;\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.BackSide, depthWrite:false})\n  const dome=new T.Mesh(new T.SphereGeometry(1,48,24),mat)\n  dome.name='天光与星河'\n  dome.raycast=()=>{}\n  dome.frustumCulled=false\n  dome.renderOrder=-1000\n  root.add(dome)\n  const random=sequence(d.seed+31), coords=[], params=[]\n  for(let i=0;i<d.count;i++) {\n    const a=(random()-.5)*Math.PI*2\n    const h=i%3===0?.185+.37*Math.sin(a)+(random()+random()-1)*.185:.005+Math.pow(random(),1.45)*.995\n    const l=Math.sqrt(1-h*h)\n    coords.push(Math.sin(a)*l,h,-Math.cos(a)*l)\n    params.push(Math.pow(random(),7),random(),random(),random()*6.28)\n  }\n  const geo=new T.BufferGeometry()\n  geo.setAttribute('position',new T.Float32BufferAttribute(coords,3))\n  geo.setAttribute('spark',new T.Float32BufferAttribute(params,4))\n  const points=new T.Points(geo,paint(U,`\n    attribute vec4 spark;\n    varying vec3 tint;\n    varying float power;\n    uniform float clockTime,stars;\n    void main(){\n      vec3 dir=normalize(mat3(modelMatrix)*position);\n      gl_Position=projectionMatrix*vec4(mat3(viewMatrix)*dir*992.,1.);\n      power=spark.x;\n      gl_PointSize=3.3+spark.y*2.8+power*18.;\n      tint=mix(vec3(.40,.80,1.),vec3(1.,.82,.57),spark.z)*stars*smoothstep(.018,.15,dir.y)\n        *(.66+.34*sin(spark.w+clockTime*(3.+spark.y*3.)))*(.62+.74*spark.y+spark.x*.42);\n      // DEPTH\n    }`,`\n    varying vec3 tint;\n    varying float power;\n    void main(){\n      vec2 p=abs(gl_PointCoord*2.-1.);\n      float r=length(p);\n      float k=exp(-r*r*(18.+power*65.))+.23*power*exp(-r*3.4);\n      k+=power*power*.46*(exp(-p.x*42.-p.y*3.8)+exp(-p.y*42.-p.x*3.8));\n      gl_FragColor=vec4(tint*k,1.);\n      // OUT\n    }`,{transparent:true,blending:T.AdditiveBlending,depthWrite:false}))\n  points.raycast=()=>{}\n  points.name='星群'\n  points.frustumCulled=false\n  points.renderOrder=-990\n  root.add(points)\n  root.addEventListener('removed',()=>map.dispose())\n  return dt=>{U.clockTime.value+=dt*d.speed}\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingSky', name: '星幕 · 霄汉',\n  description: '无缝星穹、星河与闪烁的星点。旋转根节点可改变星河方向。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingMoon",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":314}\nconst defaults = {\"moonColor\":\"#fff4ce\",\"ringColor\":\"#ffd484\",\"glow\":0.88,\"mark\":0.93,\"relief\":0.83,\"speed\":0.12}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"月海种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1}],\n  props: [{\"key\":\"userData.moonColor\",\"label\":\"月色\",\"type\":\"color\"},{\"key\":\"userData.ringColor\",\"label\":\"鎏金\",\"type\":\"color\"},{\"key\":\"userData.glow\",\"label\":\"晕光\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.mark\",\"label\":\"星盘\",\"type\":\"number\",\"min\":0,\"max\":1,\"step\":0.01},{\"key\":\"userData.relief\",\"label\":\"月海\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.speed\",\"label\":\"环转\",\"type\":\"number\",\"min\":-1,\"max\":1,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const tex=noiseMap(d.seed,512)\n  const U={...control(d,'moonColor ringColor glow mark relief'),atlas:{value:tex},phase:{value:0}}\n  const mat=paint(U,`\n    varying vec2 disc;\n    void main(){\n      disc=(uv-.5)*5.6;\n      gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);\n      // DEPTH\n    }`,`\n    uniform sampler2D atlas;\n    uniform vec3 moonColor,ringColor;\n    uniform float phase,glow,mark,relief;\n    varying vec2 disc;\n    float line(float x,float width,float aa){return 1.-smoothstep(width,width+aa,abs(x));}\n    float repeatTick(float a,float n){return abs(fract(a*n+.5)-.5)/n*6.2831853;}\n    void main() {\n      float r=length(disc);\n      float aa=max(fwidth(r),.0004);\n      vec3 gold=swatch(ringColor);\n      float face=1.-smoothstep(1.-aa,1.+aa,r);\n      if(r<1.+aa) {\n        vec2 p=disc*.46;\n        p*=1.+.29*dot(disc,disc);\n        vec4 m=texture2D(atlas,p+.751);\n        float sea=texture2D(atlas,vec2(.55,.78)+p*.52+m.r*.047).r;\n        float grain=texture2D(atlas,p*4.3).r;\n        float craters=texture2D(atlas,p*15.1).r;\n        float reliefs=smoothstep(.45,.75,m.r*.51+sea*.53+grain*.124-.07)*.66+grain*.21+craters*.08+m.b*.12;\n        reliefs*=.82+.22*disc.y;\n        vec3 moon=swatch(moonColor)+vec3(.06,.026,.014)-relief*vec3(.17,.24,.21)*reliefs;\n        moon+=vec3(.09,.12,.16)*smoothstep(.89,1.,r);\n        moon+=vec3(.05,.027,.042)*disc.y;\n        gl_FragColor=vec4(moon,1.);\n      } else {\n        float x=r-1.;\n        float a=atan(disc.y,disc.x)/6.2831853;\n        float rot=a-phase;\n        float big=repeatTick(rot,12.);\n        float b=repeatTick(rot,48.);\n        float small=repeatTick(rot,192.);\n        float k=0.;\n        k+=.76*line(r-1.056,.001,aa)+.62*line(r-1.079,0.,aa);\n        k+=.45*line(r-1.218,.0007,aa)*smoothstep(.024,.057,big);\n        k+=.78*line(r-1.239,.0015,aa)*smoothstep(.135,.17,big);\n        k+=.35*line(r-1.342,.0002,aa)*(1.-smoothstep(.02,.14,big));\n        k+=line(small,.0009,aa)*line(r-1.065,.012,aa)*.62;\n        k+=line(b,.0018,aa)*line(r-1.085,.032,aa)*.87;\n        k+=line(big,.0014,aa)*line(r-1.168,.095,aa);\n        k+=line(abs(r-1.22)+big*1.69-.046,.0015,aa);\n        k+=line(abs(r-1.22)+big*1.69,.019,aa);\n        k+=line(r-1.218,.0026,aa)*line(b-.008,0.,aa)*.97;\n        k+=line(r-1.494,.0007,aa)*.36*(1.-smoothstep(.13,.9,abs(disc.y)));\n        float gleam=exp(-24.*length(vec2(big,r-1.22)))*.75;\n        float rim=glow*(.63*exp(-x*3.)+.48*exp(-x*21.)+.47*exp(-x*76.));\n        float opacity=clamp(rim+mark*(k+gleam),0.,1.)*(1.-smoothstep(2.35,2.78,r));\n        vec3 col=mix(vec3(1.,.57,.28),gold,smoothstep(.0,.78,rim+k*mark));\n        col+=vec3(.16,.18,.28)*(mark*gleam+exp(-x*17.)*.64);\n        gl_FragColor=vec4(col,opacity);\n      }\n      // OUT\n    }`,{transparent:true,depthWrite:false})\n  const disk=new T.Mesh(new T.PlaneGeometry(5.6,5.6),mat)\n  disk.renderOrder=-974\n  disk.name='玉镜与十二辰'\n  disk.raycast=()=>{}\n  root.add(disk)\n  root.addEventListener('removed',()=>tex.dispose())\n  return dt=>{U.phase.value+=dt*d.speed*.002}\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingMoon', name: '望舒 · 月轮',\n  description: '带月海、金晕、星芒与可旋转金环的月轮。移动或缩放根节点即可重新构图。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingWater",
+      "type": "component",
+      "code": "import * as T from 'three'\nimport { Reflector } from 'three/addons/objects/Reflector.js'\n\nconst initParams = {\"size\":768,\"seed\":67}\nconst defaults = {\"deep\":\"#031637\",\"glint\":\"#ffdc91\",\"chop\":1,\"speed\":0.8,\"reflectivity\":0.73,\"refresh\":24}\nconst meta = {\n  init: [{\"key\":\"size\",\"label\":\"倒影分辨率\",\"type\":\"number\",\"min\":256,\"max\":1536,\"step\":128},{\"key\":\"seed\",\"label\":\"波纹种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1}],\n  props: [{\"key\":\"userData.deep\",\"label\":\"深水\",\"type\":\"color\"},{\"key\":\"userData.glint\",\"label\":\"碎金\",\"type\":\"color\"},{\"key\":\"userData.chop\",\"label\":\"风浪\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.speed\",\"label\":\"流速\",\"type\":\"number\",\"min\":0,\"max\":3,\"step\":0.01},{\"key\":\"userData.reflectivity\",\"label\":\"倒影\",\"type\":\"number\",\"min\":0,\"max\":1,\"step\":0.01},{\"key\":\"userData.refresh\",\"label\":\"静时刷新\",\"type\":\"number\",\"min\":5,\"max\":60,\"step\":1}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const tex=noiseMap(d.seed,512)\n  const U={...control(d,'deep glint chop reflectivity'),t:{value:0},field:{value:tex}}\n  const surface=new Reflector(new T.PlaneGeometry(1760,1760),{\n    color:0xffffff,textureWidth:d.size,textureHeight:Math.round(d.size*.66),\n    clipBias:.0002,multisample:0\n  })\n  const old=surface.material\n  const {textureMatrix,tDiffuse}=old.uniforms\n  surface.material=paint({...U,textureMatrix,tDiffuse},`\n    uniform mat4 textureMatrix;\n    varying vec4 projected;\n    varying vec3 world;\n    void main(){\n      projected=textureMatrix*vec4(position,1.);\n      world=(modelMatrix*vec4(position,1.)).xyz;\n      gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);\n      // DEPTH\n    }`,`\n    uniform sampler2D field,tDiffuse;\n    uniform vec3 deep,glint;\n    uniform float t,chop,reflectivity;\n    varying vec4 projected;\n    varying vec3 world;\n    void main(){\n      vec3 viewDir=normalize(cameraPosition-world);\n      float h=max(0.,viewDir.y);\n      float dist=distance(cameraPosition,world);\n      vec2 p=world.xz;\n      vec4 big=texture2D(field,p*vec2(.013,.036)+vec2(.008*t,-.007*t));\n      vec4 swell=texture2D(field,p*vec2(.026,.083)+big.rg*.053+vec2(.002*t,.024*t));\n      vec4 crest=texture2D(field,p*vec2(.062,.174)+vec2(.021*t,.034*t)-big.rr*.124);\n      vec2 waves=vec2(crest.r+swell.g+big.r,swell.r+crest.b+big.b)-1.5;\n      waves+=vec2(crest.g,swell.b)*.48-.24;\n      vec2 uv=projected.xy/projected.w;\n      vec2 offs=waves*vec2(.008,.024)*chop*(.34+1.8*min(h,.53));\n      vec3 mir=texture2D(tDiffuse,clamp(uv+offs,.002,.998)).rgb;\n      mir=swatch(max(vec3(0.),mir));\n      float foam=smoothstep(.45,1.11,waves.y);\n      vec3 c=swatch(deep)+vec3(.01,.17,.231)*(.46+big.r*.3+swell.r*.31+foam*.32);\n      float f=.49+.42*pow(1.-h,3.);\n      c=mix(c,mir*vec3(.76,.94,1.),reflectivity*f);\n      c+=vec3(.02,.18,.2)*foam*foam;\n      vec3 reflected=reflect(-viewDir,normalize(vec3(.061*chop*waves.x,1.,.096*chop*waves.y)));\n      vec3 light=normalize(vec3(-.112,.197,-1.));\n      float sunDot=max(dot(reflected,light),0.);\n      float path=exp(-17.*abs(viewDir.x-.103)) *smoothstep(-.35,.35,viewDir.z);\n      float glints=pow(sunDot,4300.)*.88+.27*pow(sunDot,116.);\n      c+=swatch(glint)*(glints+.14*path*big.r+.38*path*foam);\n      c+=vec3(.26,.43,.48)*pow(max(.0,1.-h),9.);\n      c=mix(c,vec3(.565,.824,.858),smoothstep(185.,540.,dist));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`)\n  old.dispose()\n  surface.rotation.x=-Math.PI/2\n  surface.name='水面'\n  root.add(surface)\n  // 镜面不互相递归。视角改变时立即更新，静止时让 GPU 只处理涟漪。\n  const reflect=surface.onBeforeRender\n  const lastView=new T.Matrix4(), lastPlane=new T.Matrix4(), lastProj=new T.Matrix4()\n  let then=-Infinity\n  surface.onBeforeRender=function(r,scene,cam){\n    if(cam.userData?.isLakeReflection || d.reflectivity<=0 || !cam.isPerspectiveCamera) return\n    const now=performance.now()\n    if(lastView.equals(cam.matrixWorld)&&lastProj.equals(cam.projectionMatrix)&&\n       lastPlane.equals(this.matrixWorld)&&now-then<1000/d.refresh)return\n    lastView.copy(cam.matrixWorld)\n    lastPlane.copy(this.matrixWorld)\n    lastProj.copy(cam.projectionMatrix)\n    then=now\n    this.getReflectionCamera(cam).userData.isLakeReflection=true\n    reflect.call(this,r,scene,cam)\n  }\n  root.addEventListener('removed',()=>{surface.dispose();tex.dispose()})\n  return dt=>{ U.t.value+=d.speed*dt }\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingWater', name: '镜湖 · 月汐',\n  description: '带细涟漪、碎金月路和可调清晰度的实时平面倒影。相机静止时倒影限频刷新。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingFireflies",
+      "type": "component",
+      "code": "import * as T from 'three'\nconst intervals = []\nexport default {\n id:'JingFireflies', name:'流萤 · 星尘',\n create(s,editor) {\n   const g = new T.Group()\n   const options=s?.proof\n   if(!options) return g\n   const {renderer:r,scene,camera} = editor\n   const {width=1024, quality=.9, eye, aim}=options\n   let cam=camera\n   if(eye||aim){\n     cam=camera.clone()\n     if(eye) cam.position.fromArray(eye)\n     cam.lookAt(new T.Vector3().fromArray(aim||[0,26,0]))\n     cam.updateMatrixWorld()\n   }\n   const helpers=scene.children.filter(o=>!o.editorType&&o.visible&&!o.isCamera&&(o.isTransformControls||o.type?.endsWith(\"Helper\")))\n   if(width) {for(const o of helpers)o.visible=false;try{r.render(scene,cam)}finally{for(const o of helpers)o.visible=true}}\n   const canvas=r.domElement\n   const pixels=[canvas.width,canvas.height]\n   const report={pixels,vis:document.visibilityState,eye:cam.position.toArray(),target:editor.controls.target.toArray(),...r.info.render,...r.info.memory,programs:r.info.programs.length,errors:r.info.programs.filter(p=>p.diagnostics&&!p.diagnostics.runnable).map(p=>[p.diagnostics.programLog,p.diagnostics.vertexShader?.log,p.diagnostics.fragmentShader?.log]),dt:intervals.length}\n   if(intervals.length){\n      const a=intervals.slice().sort((a,b)=>a-b)\n      report.median=a[a.length>>1];report.p95=a[Math.floor(.95*a.length)];report.fps=1000*a.length/a.reduce((v,w)=>v+w)\n   }\n   if(width){\n     const small=document.createElement('canvas')\n     small.width=Math.min(canvas.width,width)\n     small.height=Math.round(small.width*canvas.height/canvas.width)\n     const ctx=small.getContext('2d')\n     ctx.imageSmoothingQuality='high'\n     ctx.drawImage(canvas,0,0,small.width,small.height)\n     report.jpeg=small.toDataURL('image/jpeg',quality)\n   }\n   if(width && (cam!==camera || helpers.length)) r.render(scene,camera)\n   g.userData.capture=report\n   return g\n },\n setStorage(){},\n getStorage(g){return g.userData.capture?{capture:g.userData.capture}:{}},\n update(root,dt){\n   if(root.userData.capture || !dt)return\n   intervals.push(dt*1000)\n   if(intervals.length>240) intervals.shift()\n }\n}"
+    },
+    {
+      "id": "JingRange",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":81,\"height\":1,\"resolution\":1000}\nconst defaults = {\"dusk\":\"#0a203b\",\"fogTint\":\"#5ea9c3\",\"warmth\":0.72,\"mist\":1}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"群峰种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1},{\"key\":\"height\",\"label\":\"山势\",\"type\":\"number\",\"min\":0.5,\"max\":1.8,\"step\":0.05},{\"key\":\"resolution\",\"label\":\"山脊精度\",\"type\":\"number\",\"min\":500,\"max\":1500,\"step\":100}],\n  props: [{\"key\":\"userData.dusk\",\"label\":\"岩影\",\"type\":\"color\"},{\"key\":\"userData.fogTint\",\"label\":\"远霭\",\"type\":\"color\"},{\"key\":\"userData.warmth\",\"label\":\"月染\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.mist\",\"label\":\"雾量\",\"type\":\"number\",\"min\":0,\"max\":1.6,\"step\":0.01}]\n}\n\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const rand=sequence(d.seed), tex=noiseMap(d.seed)\n  const positions=[], indices=[], parts=[]\n  // 闭合的山谷横截面。山前坡、山脊、山后坡共用顶点。\n  function range(radius,span,tier){\n    const cols=Math.round(d.resolution*(.8+.14*tier))\n    const rows=[[-.97,-4],[-.78,.12],[-.55,.37],[-.34,.57],[-.18,.77],[-.07,.91],[0,1],[.35,.66],[.73,.24],[.94,-5]]\n    const layers=[12,24,65,128,270,552,1033].map(n=>Float32Array.from({length:n},rand))\n    function noise(level,s){\n      const v=layers[level],x=((s%1+1)%1)*v.length, i=Math.floor(x), t=x-i\n      return v[i%v.length]+(v[(i+1)%v.length]-v[i%v.length])*t*t*(3.-2.*t)\n    }\n    const base=positions.length/3\n    for(let i=0;i<=cols;i++){\n      // 在主取景范围内加密岩脊采样。\n      const a=(i/cols-.5)*Math.PI*2\n      const angle=a-.54*Math.sin(a)\n      const s=angle/Math.PI*.5+.5\n      const valley=T.MathUtils.smoothstep(Math.abs(angle+.135),.075,.755)\n      const peak=1.-Math.abs(noise(1,s)*2-1)\n      const spire=Math.pow(noise(2,s),1.45)\n      const h=.04*noise(6,s)+.085*noise(5,s)+.12*noise(4,s)+.22*noise(3,s)+.51*spire+.34*peak+.24*noise(0,s)\n      const factor=[.92,.85,.69][tier]\n      const rise=[25,13,6][tier]+(10+valley*[47,38,36][tier])*factor*h\n      const altitude=rise*d.height\n      const zshift=(noise(1,s+.31)-.5)*.44+(noise(2,s+.37)-.5)*.19\n      const rind=noise(4,s+.182)*.1+noise(5,s)*.065+noise(6,s)*.037\n      for(let j=0;j<rows.length;j++){\n        const [ax,ay]=rows[j]\n        const rough=noise(4,s+j*.00091)-.5\n        const rad=radius+span*(ax+zshift+rind+.14*rough)\n        const y=ay<0?ay:altitude*ay+span*(.062*rough+.027*(noise(6,s+j*.056)-.5))\n        const theta=angle+.00091*j*Math.sin(23.*angle)+.0051*rough\n        positions.push(Math.sin(theta)*rad,y,-Math.cos(theta)*rad)\n        parts.push(tier,Math.max(0.,ay))\n        if(i&&j){\n          const k=base+i*rows.length+j\n          indices.push(k-rows.length-1,k-1,k,k-rows.length-1,k,k-rows.length)\n        }\n      }\n    }\n  }\n  range(325,48,0)\n  range(235,50,1)\n  range(151,51,2)\n  const g=new T.BufferGeometry()\n  g.setAttribute('position',new T.Float32BufferAttribute(positions,3))\n  g.setAttribute('layer',new T.Float32BufferAttribute(parts,2))\n  g.setIndex(indices)\n  g.computeVertexNormals()\n  const mat=paint({...control(d,'dusk fogTint warmth mist'),atlas:{value:tex}},`\n    attribute vec2 layer;\n    varying vec2 ridges;\n    varying vec3 world, nr;\n    void main(){\n      ridges=layer;\n      world=(modelMatrix*vec4(position,1.)).xyz;\n      nr=mat3(modelMatrix)*normal;\n      gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);\n      // DEPTH\n    }`,`\n    varying vec2 ridges;\n    varying vec3 world,nr;\n    uniform sampler2D atlas;\n    uniform vec3 dusk,fogTint;\n    uniform float warmth,mist;\n    void main(){\n      vec3 n=normalize(nr);\n      vec3 v=normalize(cameraPosition-world);\n      if(dot(n,v)<.0)n=-n;\n      float range=distance(world,cameraPosition);\n      float y=world.y;\n      vec2 p=vec2(world.x+.71*world.z+.13*y,y);\n      vec4 f=texture2D(atlas,p*vec2(.043,.0185));\n      float rid=texture2D(atlas,p*vec2(.095,.045)+f.r*.018).r;\n      float drift=texture2D(atlas,p*vec2(.004,.027)).r;\n      float rim=dot(n,normalize(vec3(-.36,.55,-.77)));\n      float light=.55*max(0.,rim)+.28*max(0.,n.y)+.32*rid+.17*f.b;\n      vec3 c=swatch(dusk)*(.7+light*.76)+vec3(.07,.18,.23)*light*light;\n      float m=exp(-abs(v.x-.11)*3.73)*smoothstep(-.5,.3,v.z);\n      float sky=smoothstep(123.,500.,range);\n      float fog=.042+sky*.59+exp(-max(y,0.)*.076)*(.64+.3*drift);\n      fog+=.055*drift+.169*(1.-ridges.y);\n      fog+=.035*(rid-.45);\n      vec3 tint=swatch(fogTint)*(.61+sky*.41+drift*.17);\n      tint+=vec3(.068,.061,.055)*exp(-max(y,0.)*.12);\n      tint+=warmth*(vec3(.735,.342,.061)*m*sky+vec3(.169,.062,.079)*sky);\n      c=mix(c,tint,clamp(fog*mist,0.,.963));\n      c+=warmth*vec3(.34,.232,.12)*max(.0,rim)*(.15+.77*m)*(.55+rid)*ridges.y;\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n  const mesh=new T.Mesh(g,mat)\n  mesh.name='三叠山峦'\n  root.add(mesh)\n  root.addEventListener('removed',()=>tex.dispose())\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  build(root, d, editor)\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\n\n\nexport default {\n  id: 'JingRange', name: '叠嶂 · 万重山',\n  description: '三层环形山岭，以可重复的种子塑造山脊，山体具有真实起伏和分层雾色。',\n  meta, initParams, create, setStorage, getStorage\n}\n"
+    },
+    {
+      "id": "JingKarst",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":127,\"radius\":9,\"cliff\":12,\"spires\":15,\"trees\":9}\nconst defaults = {\"rock\":\"#0b1730\",\"moss\":\"#147578\",\"haze\":0.97}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"山形种子\",\"type\":\"number\",\"min\":1,\"max\":9999,\"step\":1},{\"key\":\"radius\",\"label\":\"峰顶半径\",\"type\":\"number\",\"min\":2,\"max\":36,\"step\":0.1},{\"key\":\"cliff\",\"label\":\"崖高\",\"type\":\"number\",\"min\":1,\"max\":80,\"step\":0.1},{\"key\":\"spires\",\"label\":\"石柱\",\"type\":\"number\",\"min\":3,\"max\":32,\"step\":1},{\"key\":\"trees\",\"label\":\"松树\",\"type\":\"number\",\"min\":0,\"max\":32,\"step\":1}],\n  props: [{\"key\":\"userData.rock\",\"label\":\"山石\",\"type\":\"color\"},{\"key\":\"userData.moss\",\"label\":\"苔色\",\"type\":\"color\"},{\"key\":\"userData.haze\",\"label\":\"山岚\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01}]\n}\n\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n// 把同一种光照下的零件压入一个索引几何体。颜色以 sRGB 顶点属性保存。\nfunction craft() {\n  const pts=[], colors=[], ix=[]\n  const V=T.Vector3\n  function tint(rgb,light=1,emission=0){\n    return [(rgb>>16&255)*light/255,(rgb>>8&255)*light/255,(rgb&255)*light/255,emission]\n  }\n  function vertex(p,c){\n    pts.push(p.x,p.y,p.z)\n    colors.push(...c)\n    return pts.length/3-1\n  }\n  function tri(a,b,d,col) {ix.push(vertex(a,col),vertex(b,col),vertex(d,col))}\n  function quad(a,b,c,d,col){\n    const i=vertex(a,col)\n    ix.push(i,vertex(b,col),vertex(c,col),i,i+2,vertex(d,col))\n  }\n  function shaft(a,b,r,s,color,sides=6,closed=false) {\n    const f=b.clone().sub(a).normalize()\n    const x=new V().crossVectors(f,Math.abs(f.y)>.88?new V(0,0,1):new V(0,1,0)).normalize()\n    const y=new V().crossVectors(f,x)\n    const origin=pts.length/3\n    for(let i=0;i<sides;i++){\n      const t=i*Math.PI*2/sides\n      const v=x.clone().multiplyScalar(Math.cos(t)).addScaledVector(y,Math.sin(t))\n      const j=vertex(a.clone().addScaledVector(v,r),color)\n      vertex(b.clone().addScaledVector(v,s),color)\n      const next=origin+2*((i+1)%sides)\n      ix.push(j,next,next+1,j,next+1,j+1)\n      if(closed&&i>0&&i<sides-1)ix.push(origin,j+2,j,origin+1,j+1,j+3)\n    }\n  }\n  function geometry(){\n    const g=new T.BufferGeometry()\n    g.setAttribute('position',new T.Float32BufferAttribute(pts,3))\n    g.setAttribute('pigment',new T.Float32BufferAttribute(colors,4))\n    g.setIndex(ix)\n    g.computeVertexNormals()\n    return g\n  }\n  return {vertex,tri,quad,shaft,tint,geometry,ix}\n}\n// 细枝和三维松冠与岩体共用一份顶点缓冲。\nfunction pine(b,rnd,base,height,yaw,spread=1){\n  const V=T.Vector3\n  const {shaft,tri,tint}=b\n  const point=(p,a,l,y)=>p.clone().add(new V(Math.cos(a)*l,y,Math.sin(a)*l).multiplyScalar(height))\n  const bark=tint(0x301d25,.65+rnd()*.54,1)\n  function crown(p,r){\n    const dark=tint(0x06182b,.68+rnd()*.47,1)\n    const col=tint(0x116061,.5+rnd()*.39,1)\n    const top=point(p,0,0,r*.39), low=point(p,0,0,-r*.10)\n    const edge=[]\n    for(let i=0;i<10;i++)edge.push(point(p,.62832*i,r*(.58+rnd()*.57),r*(rnd()*.29-.09)))\n    for(let i=0;i<10;i++){\n      const a=edge[i],c=edge[(i+1)%10]\n      tri(a,top,c,i%3===0?dark:col)\n      tri(a,c,low,dark)\n    }\n    for(let i=0;i<6;i++){\n      const a=edge[Math.floor(rnd()*10)]\n      tri(point(a,yaw,r*.28,0),point(a,yaw,-r*.28,.03*r),point(a,1,.01*r,r*(.27+.38*rnd())),col)\n    }\n  }\n  let p=base\n  for(let i=0;i<5;i++) {\n    const q=point(p,yaw+Math.sin(i*3.7)*.75,spread*(.056+rnd()*.216),.135+.098*rnd())\n    shaft(p,q,(.041-i*.007)*height,(.034-i*.007)*height,bark,5)\n    if(i>=1) {\n      const a=yaw+(i%2?2.96:.15)+(rnd()-.5)*1.1\n      const e=point(q,a,.25*spread*(1.53-.19*i),.063+.105*rnd())\n      shaft(q,e,.018*height,.005*height,bark,4)\n      crown(e,(.213+.113*rnd())*spread)\n      if(i===2||i===3)crown(point(e,a,.13,.109),.14*spread)\n    }\n    p=q\n  }\n  crown(p,.23*spread)\n}\n\nfunction build(root, d, editor) {\n\n  const rnd=sequence(d.seed), V=T.Vector3, tau=Math.PI*2\n  const tex=noiseMap(d.seed), b=craft()\n  const {tint,vertex,ix,tri}=b, height=d.cliff+4, r=d.radius\n  const pillars=[]\n  function crag(center,rad,top,n,m,fatness){\n    const scallop=Array.from({length:n},()=>[.81+rnd()*.32,rnd()*.76+.57,rnd()*.19])\n    const y0=-height\n    const base=new V(rnd()-.5,0,rnd()-.5).multiplyScalar(rad*.36)\n    let prev\n    for(let j=0;j<=m;j++) {\n      const h=j/m\n      const ring=[], tilt=Math.sin(h*6.78)*.156\n      for(let i=0;i<n;i++){\n        const angle=tau*(i+scallop[i][2])/n\n        const rr=rad*scallop[i][0]*(1.-.05*h+fatness*Math.pow(1-h,2.18)+rnd()*.12)\n        const x=center.x+Math.cos(angle)*rr+(1-h)*base.x\n        const z=center.z+Math.sin(angle)*rr*.911+(1-h)*base.z\n        const y=(j===m?top-(rnd()*.093)*rad:y0+(top-y0)*h+rad*.32*(rnd()-.5)+tilt)\n        const color=tint(0xffffff,scallop[i][1]*(.67+rnd()*.46),0)\n        ring.push(vertex(new V(x,y,z),color))\n      }\n      if(prev)for(let i=0;i<n;i++){\n        const k=(i+1)%n\n        ix.push(prev[i],ring[i],prev[k],prev[k],ring[i],ring[k])\n      }\n      prev=ring\n    }\n    const mid=vertex(center.clone().setY(top+.04),tint(0xffffff,.84,0))\n    for(let i=0;i<n;i++)ix.push(mid,prev[(i+1)%n],prev[i])\n  }\n  crag(new V(),r*.89,0,29,7,.57)\n  for(let i=0;i<d.spires;i++){\n    const a=tau*(i+rnd())/d.spires, side=.61+rnd()*.77\n    const rad=r*(.23+.34*rnd())\n    const y=-Math.max(.04,(d.cliff*(.05+rnd()*.38+Math.max(0,side-.93)*1.24))-.15*rad)\n    const p=new V(r*side*Math.cos(a),y,.83*r*side*Math.sin(a))\n    crag(p,rad,y,8+Math.floor(rnd()*7),4,.24+rnd()*.49)\n    pillars.push([p,a,rad])\n  }\n  for(let i=0;i<d.trees;i++){\n    const a=tau*(i+rnd()*.83)/d.trees\n    let base=new V(Math.cos(a)*r*.758,-r*.071,Math.sin(a)*r*.715)\n    if(i%3!==0){\n      const [p]=pillars[Math.floor(rnd()*pillars.length)]\n      if(p.y>-d.cliff+.05)base=p.clone().add(new V(0,-.18,0))\n    }\n    const h=(.166+.282*rnd())*r\n    pine(b,rnd,base,h,a,.89+rnd()*.57)\n  }\n  const mat=paint({...control(d,'rock moss haze'),atlas:{value:tex}},`\n    attribute vec4 pigment;\n    varying vec3 wp,nr,local;\n    varying vec4 paintCol;\n    void main(){\n      wp=(modelMatrix*vec4(position,1.)).xyz;\n      nr=mat3(modelMatrix)*normal;\n      local=position;\n      paintCol=pigment;\n      gl_Position=projectionMatrix*viewMatrix*vec4(wp,1.);\n      // DEPTH\n    }`,`\n    uniform vec3 rock,moss;\n    uniform sampler2D atlas;\n    uniform float haze;\n    varying vec3 wp,nr,local;\n    varying vec4 paintCol;\n    void main(){\n      vec3 v=normalize(cameraPosition-wp);\n      vec3 n=normalize(nr);\n      if(dot(n,v)<.0)n=-n;\n      vec3 face=normalize(cross(dFdx(wp),dFdy(wp)));\n      n=normalize(mix(n,face,.42));\n      vec2 p=vec2(local.x*.86+local.z*.54+local.y*.17,local.y);\n      vec4 patina=texture2D(atlas,p*.094);\n      vec4 stone=texture2D(atlas,p*vec2(.192,.042)+patina.rr*.019);\n      float dust=texture2D(atlas,p*vec2(.61,.34)).r;\n      float crease=texture2D(atlas,p*vec2(.21,.81)+stone.rg*.079).r;\n      float up=smoothstep(.23,.87,n.y+patina.r*.51);\n      float diffuse=max(.0,dot(n,normalize(vec3(-.44,.65,-.63))));\n      float rim=pow(1.-max(.0,dot(n,v)),3.)*(.38+.62*diffuse);\n      vec3 c;\n      if(paintCol.a<.5) {\n        float vein=stone.r*.56+patina.r*.22+stone.b*.21+crease*.15;\n        float scale=paintCol.r*(.42+vein*.87+.19*dust);\n        c=swatch(rock)*scale*(.67+1.1*diffuse);\n        c+=vec3(.09,.19,.247)*(.062+diffuse*.67)*smoothstep(.29,.81,vein);\n        c+=vec3(.045,.094,.134)*smoothstep(.56,.775,vein)*scale;\n        c=mix(c,swatch(moss)*(.21+.36*patina.g+.39*diffuse),up*smoothstep(.21,.76,patina.r+stone.b*.32));\n        c+=vec3(.15,.273,.246)*rim*.42;\n        c+=vec3(.42,.24,.106)*pow(diffuse,4.)*smoothstep(.38,.94,vein);\n      }else{\n        c=paintCol.rgb*(.78+.52*diffuse);\n        c+=vec3(.08,.12,.13)*diffuse;\n      }\n      float dist=length(cameraPosition-wp);\n      float fog=smoothstep(82.,235.,dist);\n      float feet=exp(-max(.0,wp.y)*.21)*smoothstep(69.,184.,dist);\n      float light=exp(-4.*abs(v.x-.115))*smoothstep(.26,.91,v.z);\n      vec3 mist=vec3(.139,.40,.568)+vec3(.146,.095,.082)*light;\n      c=mix(c,mist,clamp(haze*(.65*fog+.64*feet),.0,.91));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n  const mesh=new T.Mesh(b.geometry(),mat)\n  mesh.name='峭壁与松冠'\n  root.add(mesh)\n  root.addEventListener('removed',()=>tex.dispose())\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  build(root, d, editor)\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\n\n\nexport default {\n  id: 'JingKarst', name: '青崖 · 松岛',\n  description: '可单独摆放的石林、临水山台与迎客松。锚点为主峰顶面中心，便于对齐建筑。',\n  meta, initParams, create, setStorage, getStorage\n}\n"
+    },
+    {
+      "id": "JingPagoda",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"levels\":5,\"detail\":12}\nconst defaults = {\"lamps\":1,\"glow\":0.89,\"atmosphere\":1}\nconst meta = {\n  init: [{\"key\":\"levels\",\"label\":\"塔层\",\"type\":\"number\",\"min\":1,\"max\":9,\"step\":1},{\"key\":\"detail\",\"label\":\"檐口细分\",\"type\":\"number\",\"min\":6,\"max\":18,\"step\":2}],\n  props: [{\"key\":\"userData.lamps\",\"label\":\"灯火\",\"type\":\"number\",\"min\":0.08,\"max\":1.6,\"step\":0.01},{\"key\":\"userData.glow\",\"label\":\"光晕\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.atmosphere\",\"label\":\"远雾\",\"type\":\"number\",\"min\":0,\"max\":1.6,\"step\":0.01}]\n}\n\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 把同一种光照下的零件压入一个索引几何体。颜色以 sRGB 顶点属性保存。\nfunction craft() {\n  const pts=[], colors=[], ix=[]\n  const V=T.Vector3\n  function tint(rgb,light=1,emission=0){\n    return [(rgb>>16&255)*light/255,(rgb>>8&255)*light/255,(rgb&255)*light/255,emission]\n  }\n  function vertex(p,c){\n    pts.push(p.x,p.y,p.z)\n    colors.push(...c)\n    return pts.length/3-1\n  }\n  function tri(a,b,d,col) {ix.push(vertex(a,col),vertex(b,col),vertex(d,col))}\n  function quad(a,b,c,d,col){\n    const i=vertex(a,col)\n    ix.push(i,vertex(b,col),vertex(c,col),i,i+2,vertex(d,col))\n  }\n  function shaft(a,b,r,s,color,sides=6,closed=false) {\n    const f=b.clone().sub(a).normalize()\n    const x=new V().crossVectors(f,Math.abs(f.y)>.88?new V(0,0,1):new V(0,1,0)).normalize()\n    const y=new V().crossVectors(f,x)\n    const origin=pts.length/3\n    for(let i=0;i<sides;i++){\n      const t=i*Math.PI*2/sides\n      const v=x.clone().multiplyScalar(Math.cos(t)).addScaledVector(y,Math.sin(t))\n      const j=vertex(a.clone().addScaledVector(v,r),color)\n      vertex(b.clone().addScaledVector(v,s),color)\n      const next=origin+2*((i+1)%sides)\n      ix.push(j,next,next+1,j,next+1,j+1)\n      if(closed&&i>0&&i<sides-1)ix.push(origin,j+2,j,origin+1,j+1,j+3)\n    }\n  }\n  function geometry(){\n    const g=new T.BufferGeometry()\n    g.setAttribute('position',new T.Float32BufferAttribute(pts,3))\n    g.setAttribute('pigment',new T.Float32BufferAttribute(colors,4))\n    g.setIndex(ix)\n    g.computeVertexNormals()\n    return g\n  }\n  return {vertex,tri,quad,shaft,tint,geometry,ix}\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n// 批量光晕，在顶点着色器内按真实投影和视口尺寸计算光斑大小。\nfunction glows(root,spots,amount=()=>1) {\n  const geo=new T.BufferGeometry()\n  const xyz=[],colors=[]\n  for(const [p,r,col] of spots) {\n    xyz.push(p.x,p.y,p.z)\n    colors.push(...col.slice(0,3),r)\n  }\n  geo.setAttribute('position',new T.Float32BufferAttribute(xyz,3))\n  geo.setAttribute('flare',new T.Float32BufferAttribute(colors,4))\n  const U={pixelHeight:{value:1080},intensity:{get value(){return amount()}}}\n  const mat=paint(U,`\n    attribute vec4 flare;\n    uniform float pixelHeight,intensity;\n    varying vec3 star;\n    void main(){\n      vec4 p=modelViewMatrix*vec4(position,1.);\n      float size=flare.w*pixelHeight*projectionMatrix[1][1]*length(modelMatrix[0].xyz)/max(-p.z,.12);\n      gl_PointSize=clamp(size,2.,286.);\n      star=flare.rgb*intensity*min(1.,size*.35);\n      p.z+=min(.48,-p.z*.012);\n      gl_Position=projectionMatrix*p;\n      // DEPTH\n    }`,`\n    varying vec3 star;\n    void main(){\n      vec2 p=gl_PointCoord*2.-1.;\n      float r2=dot(p,p);\n      float falloff=.64*exp(-r2*10.)+.17*exp(-r2*3.6)+.52*exp(-r2*86.);\n      gl_FragColor=vec4(star*falloff,1.);\n      // OUT\n    }`,{depthWrite:false,blending:T.AdditiveBlending,transparent:true})\n  const m=new T.Points(geo,mat), dim=new T.Vector2()\n  m.name='灯火晕光'\n  m.raycast=()=>{}\n  m.renderOrder=31\n  m.onBeforeRender=r=>{U.pixelHeight.value=r.getRenderTarget()?.height || r.getDrawingBufferSize(dim).y}\n  root.add(m)\n  return m\n}\n// 顶点着色表达暗部漆色与自发光格窗。负标记只用在瓦面。\nfunction lacquer(b,d) {\n  return paint(control(d,'lamps atmosphere'),`\n    attribute vec4 pigment;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main() {\n      col=pigment;\n      relative=position;\n      ns=mat3(modelMatrix)*normal;\n      wp=(modelMatrix*vec4(position,1.)).xyz;\n      gl_Position=projectionMatrix*viewMatrix*vec4(wp,1.);\n      // DEPTH\n    }`,`\n    uniform float lamps,atmosphere;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main(){\n      vec3 v=normalize(cameraPosition-wp), n=normalize(ns);\n      if(dot(n,v)<0.)n=-n;\n      float light=max(.0,dot(n,normalize(vec3(-.49,.74,-.57))));\n      vec3 c=col.rgb*(.63+.51*light)+vec3(.058,.14,.209)*light;\n      if(col.a<-.5){\n        float a=atan(relative.x,relative.z);\n        float d=length(relative.xz);\n        float row=d*6.7;\n        float u=a*142.;\n        float f=cos(u)*.5+.5;\n        float aa=1.-smoothstep(1.4,4.,fwidth(u));\n        float seam=pow(.5+.5*sin(row*6.28),9.);\n        c+=vec3(.059,.126,.147)*pow(f,5.)*aa;\n        c-=vec3(.035,.059,.069)*seam*(1.-smoothstep(.17,.65,fwidth(row)));\n        c+=vec3(.044,.123,.175)*(.3+.83*light)*max(0.,n.y);\n      }else{\n        c=mix(c,col.rgb*vec3(1.08,.92,.83)*lamps,clamp(col.a,0.,1.));\n      }\n      float fog=smoothstep(78.,245.,length(cameraPosition-wp))*.76*atmosphere;\n      c=mix(c,vec3(.129,.352,.535),fog*(1.-clamp(col.a,0.,1.)*.53));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n}\n\nfunction build(root, d, editor) {\n\n  const b=craft(), {shaft,quad,tint,tri}=b\n  const V=T.Vector3, rand=sequence(6127), tau=Math.PI*2\n  const S=6, spots=[]\n  const gilt=tint(0xf9a63e,1,.54), gold=tint(0xffda64,1.12,.945)\n  const timber=tint(0x5f221c), wood=tint(0x291724)\n  const red=tint(0xbd3c1a,1,.22),roof=tint(0x0a1c32,1,-1)\n  const strip=tint(0x186778,.96,.11), stone=tint(0x384458,.95)\n  const axis=(i,r,y)=>new V(Math.sin(tau*i/S)*r,y,Math.cos(tau*i/S)*r)\n  const at=(i,r,y,t)=>axis(i,r,y).lerp(axis(i+1,r,y),t)\n  function band(y,h,r,s,col) {\n    for(let i=0;i<S;i++) {\n      quad(axis(i,r,y),axis(i+1,r,y),axis(i+1,s,y+h),axis(i,s,y+h),col)\n      if(h>.124) tri(axis(i,s,y+h),axis(i+1,s,y+h),new V(0,y+h,0),col)\n    }\n  }\n  function deck(y,r,k){\n    band(y,.14*k,r-.21*k,r+.11*k,wood)\n    band(y+.14*k,.086*k,r+.11*k,r+.11*k,gilt)\n    band(y+.224*k,.153*k,r+.12*k,r+.12*k,timber)\n    band(y+.377*k,.09*k,r+.13*k,r+.13*k,red)\n    const base=y+.45*k\n    for(let i=0;i<S;i++){\n      const a=axis(i,r,base), z=axis(i+1,r,base), up=new V(0,.77*k,0)\n      for(let j=0;j<9;j++){\n        const p=a.clone().lerp(z,j/9)\n        const top=p.clone().addScaledVector(up,j%3===0?1.28:1)\n        shaft(p,top,j%3===0?.068*k:.042*k,.047*k,red,4)\n        if(j%3===0)shaft(top,top.clone().addScaledVector(up,.153),.09*k,.039*k,gilt,4)\n      }\n      shaft(a.clone().add(up),z.clone().add(up),.067*k,.067*k,gilt,4)\n      shaft(a.clone().addScaledVector(up,.39),z.clone().addScaledVector(up,.39),.04*k,.04*k,red,4)\n    }\n  }\n  function hall(y,k,last) {\n    const r=3.84*k, tall=3.49*k\n    for(let i=0;i<S;i++){\n      const p=(s,h,offset=0)=>at(i,r+offset*k,y+h*k,s)\n      const wall=(s0,s1,h0,h1,offset,col)=>quad(p(s0,h0,offset),p(s1,h0,offset),p(s1,h1,offset),p(s0,h1,offset),col)\n      wall(0,1,0,3.63,0,timber)\n      for(let bay=0;bay<3;bay++) {\n        const a=(bay+.115)/3, z=(bay+.885)/3\n        const light=rand()*.28+.76\n        const lamp=tint(bay===1?0xffbd50:0xff8a31,light,1)\n        wall(a,z,.6,2.58,.032,lamp)\n        wall(a,z,2.28,2.54,.045,tint(0xffda6a,light+.11,1))\n        for(let j=1;j<4;j++){\n          const x=a+(z-a)*j/4.\n          wall(x-.006,x+.006,.59,2.61,.073,wood)\n        }\n        for(const h of [.84,1.94,2.26])wall(a,z,h,h+.076,.078,timber)\n        wall(a,z,2.78,3.06,.063,strip)\n        const post=p(bay/3,0,.17)\n        shaft(post,p(bay/3,3.37,.17),.091*k,.097*k,red,6)\n        shaft(p(bay/3,2.57,.172),p(bay/3,2.73,.172),.125*k,.127*k,gilt,5)\n      }\n      // 柱、斗拱与檐下挑梁\n      const pillar=axis(i,4.39*k,y)\n      shaft(pillar,axis(i,4.39*k,y+tall),.146*k,.135*k,red,8)\n      for(const h of [.08,.53,2.81,3.04])shaft(axis(i,4.39*k,y+h*k),axis(i,4.39*k,y+(h+.116)*k),.176*k,.176*k,gilt,6)\n      for(let j=0;j<4;j++){\n        const x=j/4\n        shaft(p(x,2.76,.43),p(x,3.26,1.77),.128*k,.093*k,timber,4)\n        shaft(p(x,3.08,1.23),p(x,3.4,1.27),.135*k,.26*k,strip,4)\n        if(j%2===0)spots.push([p(x+.12,1.78,.32),2.04*k,[.42,.167,.032]])\n      }\n    }\n    band(y+3.01*k,.166*k,r+.75*k,r+1.32*k,timber)\n    band(y+3.176*k,.112*k,r+1.32*k,r+1.41*k,gilt)\n  }\n  function lantern(p,k,variant){\n    const q=y=>p.clone().add(new V(0,-k*y,0))\n    shaft(p,q(.54),.025*k,.021*k,gilt,4)\n    shaft(q(.52),q(.66),.14*k,.23*k,gold,6)\n    shaft(q(.66),q(1.12),.23*k,.21*k,tint(0xff4414,1.1,1),7)\n    shaft(q(.7),q(1.02),.236*k,.238*k,tint(0xff951c,1.3,1),7)\n    shaft(q(1.12),q(1.22),.21*k,.102*k,gilt,6)\n    shaft(q(1.23),q(variant?2.1:1.72),.052*k,.026*k,red,5)\n    spots.push([q(.83),2.31*k,[.71,.186,.019]])\n  }\n\n  function crown(y,k,last) {\n    const edge=7.08*k, top=last?.31*k:2.76*k\n    const H=(last?3.67:1.96)*k\n    const divisions=d.detail\n    // 每条正脊按连续屋面取样，檐口向角部抬升，屋坡内凹。\n    function P(i,t,s,delta=0){\n      const corner=Math.pow(Math.abs(2*t-1),3.6)\n      const r=edge+(top-edge)*s+.74*k*corner*Math.pow(1-s,2)\n      const lift=k*(1.125*corner+.095)*Math.pow(1-s,3.44)\n      return at(i,r,y+H*(.21*s+.79*s*s)+lift+delta*k,t)\n    }\n    for(let i=0;i<S;i++){\n      for(let j=0;j<divisions;j++){\n        const a=j/divisions,z=(j+1)/divisions\n        for(let row=0;row<5;row++){\n          const x=row*.2,f=x+.2\n          quad(P(i,a,x),P(i,z,x),P(i,z,f),P(i,a,f),roof)\n        }\n        quad(P(i,a,0,-.28),P(i,z,0,-.28),P(i,z,0),P(i,a,0),timber)\n        quad(P(i,a,0,-.3),P(i,z,0,-.3),P(i,z,.52,-.36),P(i,a,.52,-.36),wood)\n        for(const [bottom,h,col] of [[0,.069,gold],[-.208,.052,gilt]]){\n          quad(P(i,a,-.003,bottom),P(i,z,-.003,bottom),P(i,z,-.003,bottom+h),P(i,a,-.003,bottom+h),col)\n        }\n        if(j%2===0)shaft(P(i,a,0,-.236),P(i,a,.48,-.49),.049*k,.097*k,red,4)\n      }\n      for(let j=0;j<7;j++){\n        const a=j/7,z=(j+1)/7\n        shaft(P(i,0,a,.098),P(i,0,z,.098),.141*k,.129*k,gilt,6)\n        shaft(P(i,0,a,.221),P(i,0,z,.221),.043*k,.034*k,gold,4)\n      }\n      const tip=P(i,0,0)\n      shaft(tip,axis(i,8.36*k,tip.y+.86*k),.205*k,.039*k,gilt,6)\n      shaft(axis(i,8.2*k,tip.y+.62*k),axis(i,8.39*k,tip.y+1.13*k),.102*k,.01*k,gold,6)\n      lantern(P(i,0,.082,-.17),k,i%2===0)\n      spots.push([P(i,.5,0),1.72*k,[.29,.10,.01]])\n    }\n    return y+H\n  }\n\n  // 须弥座、平坐、塔身与相轮\n  band(-.76,.91,6.88,6.88,stone)\n  band(.15,.36,6.9,6.36,wood)\n  band(.51,.113,6.36,6.38,gilt)\n  band(.623,.223,6.47,6.44,stone)\n  deck(.84,5.66,1.)\n  let y=1.28\n  for(let i=0;i<d.levels;i++){\n    const k=Math.pow(.906,i), last=i===d.levels-1\n    hall(y,k,last)\n    const peak=crown(y+3.51*k,k,last)\n    if(!last){\n      y+=4.96*k\n      band(y-.64*k,.71*k,3.41*k,3.9*k,wood)\n      deck(y-.35*k,4.83*k,k)\n    }else y=peak\n  }\n  const tip=new V(0,y+3.41,0)\n  shaft(new V(0,y-.21,0),tip,.247,.011,gilt,10)\n  for(let i=0;i<7;i++){\n    const h=y+.28*i\n    band(h,.11,.56-i*.052,.436-i*.04,gold)\n    band(h+.11,.13,.366-i*.037,.22-i*.022,gilt)\n  }\n  shaft(new V(0,y+2.16,0),new V(0,y+2.43,0),.074,.222,gold,8)\n  shaft(new V(0,y+2.43,0),new V(0,y+2.83,0),.222,.016,gold,8)\n  spots.push([new V(0,y+2.46,0),1.91,[.87,.492,.113]])\n  const tower=new T.Mesh(b.geometry(),lacquer(b,d))\n  tower.name='六角重檐与鎏金塔刹'\n  root.add(tower)\n  glows(root,spots,()=>d.lamps*d.glow)\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  build(root, d, editor)\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\n\n\nexport default {\n  id: 'JingPagoda', name: '云栖 · 六角塔',\n  description: '六角楼阁，带斗拱、飞檐、格扇、流苏灯和塔刹。可选择层数与屋面精度。',\n  meta, initParams, create, setStorage, getStorage\n}\n"
+    },
+    {
+      "id": "JingBridge",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"span\":55.2,\"width\":3.25,\"rise\":4.05,\"drop\":6.5,\"pairs\":7}\nconst defaults = {\"lamps\":1,\"glow\":1,\"atmosphere\":1}\nconst meta = {\n  init: [{\"key\":\"span\",\"label\":\"全长\",\"type\":\"number\",\"min\":25,\"max\":90,\"step\":0.1},{\"key\":\"width\",\"label\":\"桥宽\",\"type\":\"number\",\"min\":2,\"max\":7,\"step\":0.1},{\"key\":\"rise\",\"label\":\"起拱\",\"type\":\"number\",\"min\":1,\"max\":9,\"step\":0.05},{\"key\":\"drop\",\"label\":\"墩深\",\"type\":\"number\",\"min\":2,\"max\":16,\"step\":0.05},{\"key\":\"pairs\",\"label\":\"灯组\",\"type\":\"number\",\"min\":3,\"max\":13,\"step\":1}],\n  props: [{\"key\":\"userData.lamps\",\"label\":\"灯火\",\"type\":\"number\",\"min\":0,\"max\":1.7,\"step\":0.01},{\"key\":\"userData.glow\",\"label\":\"灯晕\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.atmosphere\",\"label\":\"远雾\",\"type\":\"number\",\"min\":0,\"max\":1.6,\"step\":0.01}]\n}\n\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 把同一种光照下的零件压入一个索引几何体。颜色以 sRGB 顶点属性保存。\nfunction craft() {\n  const pts=[], colors=[], ix=[]\n  const V=T.Vector3\n  function tint(rgb,light=1,emission=0){\n    return [(rgb>>16&255)*light/255,(rgb>>8&255)*light/255,(rgb&255)*light/255,emission]\n  }\n  function vertex(p,c){\n    pts.push(p.x,p.y,p.z)\n    colors.push(...c)\n    return pts.length/3-1\n  }\n  function tri(a,b,d,col) {ix.push(vertex(a,col),vertex(b,col),vertex(d,col))}\n  function quad(a,b,c,d,col){\n    const i=vertex(a,col)\n    ix.push(i,vertex(b,col),vertex(c,col),i,i+2,vertex(d,col))\n  }\n  function shaft(a,b,r,s,color,sides=6,closed=false) {\n    const f=b.clone().sub(a).normalize()\n    const x=new V().crossVectors(f,Math.abs(f.y)>.88?new V(0,0,1):new V(0,1,0)).normalize()\n    const y=new V().crossVectors(f,x)\n    const origin=pts.length/3\n    for(let i=0;i<sides;i++){\n      const t=i*Math.PI*2/sides\n      const v=x.clone().multiplyScalar(Math.cos(t)).addScaledVector(y,Math.sin(t))\n      const j=vertex(a.clone().addScaledVector(v,r),color)\n      vertex(b.clone().addScaledVector(v,s),color)\n      const next=origin+2*((i+1)%sides)\n      ix.push(j,next,next+1,j,next+1,j+1)\n      if(closed&&i>0&&i<sides-1)ix.push(origin,j+2,j,origin+1,j+1,j+3)\n    }\n  }\n  function geometry(){\n    const g=new T.BufferGeometry()\n    g.setAttribute('position',new T.Float32BufferAttribute(pts,3))\n    g.setAttribute('pigment',new T.Float32BufferAttribute(colors,4))\n    g.setIndex(ix)\n    g.computeVertexNormals()\n    return g\n  }\n  return {vertex,tri,quad,shaft,tint,geometry,ix}\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n// 批量光晕，在顶点着色器内按真实投影和视口尺寸计算光斑大小。\nfunction glows(root,spots,amount=()=>1) {\n  const geo=new T.BufferGeometry()\n  const xyz=[],colors=[]\n  for(const [p,r,col] of spots) {\n    xyz.push(p.x,p.y,p.z)\n    colors.push(...col.slice(0,3),r)\n  }\n  geo.setAttribute('position',new T.Float32BufferAttribute(xyz,3))\n  geo.setAttribute('flare',new T.Float32BufferAttribute(colors,4))\n  const U={pixelHeight:{value:1080},intensity:{get value(){return amount()}}}\n  const mat=paint(U,`\n    attribute vec4 flare;\n    uniform float pixelHeight,intensity;\n    varying vec3 star;\n    void main(){\n      vec4 p=modelViewMatrix*vec4(position,1.);\n      float size=flare.w*pixelHeight*projectionMatrix[1][1]*length(modelMatrix[0].xyz)/max(-p.z,.12);\n      gl_PointSize=clamp(size,2.,286.);\n      star=flare.rgb*intensity*min(1.,size*.35);\n      p.z+=min(.48,-p.z*.012);\n      gl_Position=projectionMatrix*p;\n      // DEPTH\n    }`,`\n    varying vec3 star;\n    void main(){\n      vec2 p=gl_PointCoord*2.-1.;\n      float r2=dot(p,p);\n      float falloff=.64*exp(-r2*10.)+.17*exp(-r2*3.6)+.52*exp(-r2*86.);\n      gl_FragColor=vec4(star*falloff,1.);\n      // OUT\n    }`,{depthWrite:false,blending:T.AdditiveBlending,transparent:true})\n  const m=new T.Points(geo,mat), dim=new T.Vector2()\n  m.name='灯火晕光'\n  m.raycast=()=>{}\n  m.renderOrder=31\n  m.onBeforeRender=r=>{U.pixelHeight.value=r.getRenderTarget()?.height || r.getDrawingBufferSize(dim).y}\n  root.add(m)\n  return m\n}\n// 顶点着色表达暗部漆色与自发光格窗。负标记只用在瓦面。\nfunction lacquer(b,d) {\n  return paint(control(d,'lamps atmosphere'),`\n    attribute vec4 pigment;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main() {\n      col=pigment;\n      relative=position;\n      ns=mat3(modelMatrix)*normal;\n      wp=(modelMatrix*vec4(position,1.)).xyz;\n      gl_Position=projectionMatrix*viewMatrix*vec4(wp,1.);\n      // DEPTH\n    }`,`\n    uniform float lamps,atmosphere;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main(){\n      vec3 v=normalize(cameraPosition-wp), n=normalize(ns);\n      if(dot(n,v)<0.)n=-n;\n      float light=max(.0,dot(n,normalize(vec3(-.49,.74,-.57))));\n      vec3 c=col.rgb*(.63+.51*light)+vec3(.058,.14,.209)*light;\n      if(col.a<-.5){\n        float a=atan(relative.x,relative.z);\n        float d=length(relative.xz);\n        float row=d*6.7;\n        float u=a*142.;\n        float f=cos(u)*.5+.5;\n        float aa=1.-smoothstep(1.4,4.,fwidth(u));\n        float seam=pow(.5+.5*sin(row*6.28),9.);\n        c+=vec3(.059,.126,.147)*pow(f,5.)*aa;\n        c-=vec3(.035,.059,.069)*seam*(1.-smoothstep(.17,.65,fwidth(row)));\n        c+=vec3(.044,.123,.175)*(.3+.83*light)*max(0.,n.y);\n      }else{\n        c=mix(c,col.rgb*vec3(1.08,.92,.83)*lamps,clamp(col.a,0.,1.));\n      }\n      float fog=smoothstep(78.,245.,length(cameraPosition-wp))*.76*atmosphere;\n      c=mix(c,vec3(.129,.352,.535),fog*(1.-clamp(col.a,0.,1.)*.53));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n}\n\nfunction build(root, d, editor) {\n\n  const b=craft(), {shaft,quad,tint,tri}=b, rand=sequence(2231)\n  const V=T.Vector3, spots=[]\n  const a=d.span*.5, w=d.width*.5\n  const height=x=>.5*d.rise*(1+Math.cos(Math.PI*x/a))\n  const point=(x,h,z)=>new V(x,height(x)+h,z)\n  const stone=tint(0x30304b), trim=tint(0x547483)\n  const timber=tint(0x351624),red=tint(0xb03823), brass=tint(0xca7732,1,.54)\n  const light=tint(0xffac35,1.28,1),yellow=tint(0xffd464,1,.96)\n  const ends=[[0,.43],[-.72,.224],[.72,.224]]\n  for(const [centre,radius] of ends){\n    const n=centre?15:32, x=centre*a, r=radius*a\n    function arc(i,offset,z){\n      const theta=Math.PI*(i/n-.5)\n      const px=x+(r+offset)*Math.sin(theta)\n      const base=-d.drop*.24\n      return new V(px,base+(height(px)-base-1.41+offset)*Math.cos(theta),z)\n    }\n    for(let i=0;i<n;i++){\n      const p=arc(i,0,0),q=arc(i+1,0,0)\n      quad(arc(i,0,-w),arc(i,0,w),arc(i+1,0,w),arc(i+1,0,-w),tint(0x161528,.58+rand()*.6))\n      for(const side of [-1,1]){\n        const z=w*side\n        quad(arc(i,0,z),arc(i+1,0,z),point(q.x,-.36,z),point(p.x,-.36,z),tint(0x2c344c,.78+rand()*.44))\n        const zz=z+.028*side\n        quad(arc(i,0,zz),arc(i+.97,0,zz),arc(i+.97,.55,zz),arc(i,.55,zz),tint(0x59717b,.57+rand()*.44))\n        shaft(arc(i,.62,zz),arc(i+1,.62,zz),.058,.058,brass,4)\n      }\n    }\n  }\n  for(const s of [-1,1]){\n    for(const [from,to] of [[.43,.496],[.944,1]]){\n      const x=s*a*from,X=s*a*to\n      for(const z of [-w,w])quad(new V(x,-d.drop,z),new V(X,-d.drop,z),point(X,-.27,z),point(x,-.27,z),stone)\n      for(const i of [x,X])quad(new V(i,-d.drop,w),new V(i,-d.drop,-w),point(i,-.27,-w),point(i,-.27,w),stone)\n      if(from<.5) {\n        for(const z of [-w,w]){\n          const base=new V((x+X)*.5,-d.drop,z), p=base.clone().setY(-1.1)\n          shaft(base,p,1.26,.72,stone,5,true)\n          shaft(p,p.clone().setY(-.92),.77,.75,trim,5,true)\n        }\n      }\n    }\n  }\n  // 桥面的石板色差与邻近灯柱的暖光\n  const count=(d.pairs-1)*8\n  const bay=d.span/count\n  for(let j=0;j<count;j++){\n    const x0=-a+bay*j, x1=x0+bay\n    const heat=Math.exp(-.36*((j+.5)%8-4)**2)\n    const tile=tint(0x384256,.76+.28*rand())\n    const lit=tile.map((x,i)=>x+[.45,.162,.014,0][i]*heat)\n    quad(point(x0,0,-w-.22),point(x1-.017,0,-w-.22),point(x1-.017,0,w+.22),point(x0,0,w+.22),lit)\n    quad(point(x0,-.01,-w-.22),point(x1,-.01,-w-.22),point(x1,-.01,w+.22),point(x0,-.01,w+.22),stone)\n    for(const sign of [-1,1]){\n      const z=(w+.22)*sign\n      for(const [h,H,mat] of [[-.5,-.33,timber],[-.33,-.25,brass],[-.25,0,red],[0,.14,woodTone()]]){\n        quad(point(x0,h,z),point(x1,h,z),point(x1,H,z),point(x0,H,z),mat)\n      }\n      const K=w*sign\n      for(const y of [.26,.84,1.09])shaft(point(x0,y,K),point(x1,y,K),.064,.064,y>1?brass:red,5)\n      shaft(point(x0,0,K),point(x0,1.29,K),.086,.087,red,5)\n      shaft(point(x0,1.26,K),point(x0,1.48,K),.12,.042,brass,5)\n      for(let t=1;t<3;t++){\n        const x=x0+t*bay/3\n        shaft(point(x,.26,K),point(x,.84,K),.029,.033,timber,4)\n      }\n    }\n  }\n  function woodTone(){return tint(0x711c21,.8+rand()*.39)}\n  for(let j=0;j<d.pairs;j++){\n    const x=(j/(d.pairs-1)*2-1)*(a-.54)\n    for(const side of [-1,1]){\n      const p=y=>point(x,y,w*side)\n      shaft(p(0),p(.42),.31,.26,stone,6,true)\n      shaft(p(.42),p(2.14),.113,.078,timber,7)\n      shaft(p(1.96),p(2.17),.127,.34,brass,6)\n      shaft(p(2.17),p(2.29),.37,.29,red,6)\n      shaft(p(2.29),p(3.12),.27,.29,light,6)\n      for(let i=0;i<6;i++){\n        const arm=i*Math.PI/3, v=new V(Math.cos(arm)*.28,0,Math.sin(arm)*.28)\n        shaft(p(2.26).add(v),p(3.16).add(v),.018,.018,red,4)\n      }\n      shaft(p(3.12),p(3.23),.34,.47,brass,6)\n      shaft(p(3.23),p(3.46),.49,.097,stone,6)\n      shaft(p(3.46),p(3.71),.109,.019,yellow,6)\n      spots.push([p(2.69),2.65,[.84,.226,.033]])\n      spots.push([p(.47),2.15,[.26,.084,.011]])\n    }\n  }\n  const arch=new T.Mesh(b.geometry(),lacquer(b,d))\n  arch.name='三孔月桥与宫灯'\n  root.add(arch)\n  glows(root,spots,()=>d.lamps*d.glow)\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  build(root, d, editor)\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\n\n\nexport default {\n  id: 'JingBridge', name: '归潮 · 月桥',\n  description: '三孔石拱桥，两侧设朱漆栏杆、宫灯和分水墩。局部 X 轴为桥向，原点为端部桥面标高。',\n  meta, initParams, create, setStorage, getStorage\n}\n"
+    },
+    {
+      "id": "JingMaple",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":109,\"leaves\":5360}\nconst defaults = {\"flame\":\"#ff6622\",\"shade\":\"#640728\",\"breeze\":0.68,\"lamps\":1,\"atmosphere\":1}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"枝形\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1},{\"key\":\"leaves\",\"label\":\"枫叶\",\"type\":\"number\",\"min\":900,\"max\":9000,\"step\":20}],\n  props: [{\"key\":\"userData.flame\",\"label\":\"向光叶\",\"type\":\"color\"},{\"key\":\"userData.shade\",\"label\":\"背光叶\",\"type\":\"color\"},{\"key\":\"userData.breeze\",\"label\":\"风摆\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.lamps\",\"label\":\"悬灯\",\"type\":\"number\",\"min\":0,\"max\":1.5,\"step\":0.01},{\"key\":\"userData.atmosphere\",\"label\":\"远雾\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 把同一种光照下的零件压入一个索引几何体。颜色以 sRGB 顶点属性保存。\nfunction craft() {\n  const pts=[], colors=[], ix=[]\n  const V=T.Vector3\n  function tint(rgb,light=1,emission=0){\n    return [(rgb>>16&255)*light/255,(rgb>>8&255)*light/255,(rgb&255)*light/255,emission]\n  }\n  function vertex(p,c){\n    pts.push(p.x,p.y,p.z)\n    colors.push(...c)\n    return pts.length/3-1\n  }\n  function tri(a,b,d,col) {ix.push(vertex(a,col),vertex(b,col),vertex(d,col))}\n  function quad(a,b,c,d,col){\n    const i=vertex(a,col)\n    ix.push(i,vertex(b,col),vertex(c,col),i,i+2,vertex(d,col))\n  }\n  function shaft(a,b,r,s,color,sides=6,closed=false) {\n    const f=b.clone().sub(a).normalize()\n    const x=new V().crossVectors(f,Math.abs(f.y)>.88?new V(0,0,1):new V(0,1,0)).normalize()\n    const y=new V().crossVectors(f,x)\n    const origin=pts.length/3\n    for(let i=0;i<sides;i++){\n      const t=i*Math.PI*2/sides\n      const v=x.clone().multiplyScalar(Math.cos(t)).addScaledVector(y,Math.sin(t))\n      const j=vertex(a.clone().addScaledVector(v,r),color)\n      vertex(b.clone().addScaledVector(v,s),color)\n      const next=origin+2*((i+1)%sides)\n      ix.push(j,next,next+1,j,next+1,j+1)\n      if(closed&&i>0&&i<sides-1)ix.push(origin,j+2,j,origin+1,j+1,j+3)\n    }\n  }\n  function geometry(){\n    const g=new T.BufferGeometry()\n    g.setAttribute('position',new T.Float32BufferAttribute(pts,3))\n    g.setAttribute('pigment',new T.Float32BufferAttribute(colors,4))\n    g.setIndex(ix)\n    g.computeVertexNormals()\n    return g\n  }\n  return {vertex,tri,quad,shaft,tint,geometry,ix}\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n// 批量光晕，在顶点着色器内按真实投影和视口尺寸计算光斑大小。\nfunction glows(root,spots,amount=()=>1) {\n  const geo=new T.BufferGeometry()\n  const xyz=[],colors=[]\n  for(const [p,r,col] of spots) {\n    xyz.push(p.x,p.y,p.z)\n    colors.push(...col.slice(0,3),r)\n  }\n  geo.setAttribute('position',new T.Float32BufferAttribute(xyz,3))\n  geo.setAttribute('flare',new T.Float32BufferAttribute(colors,4))\n  const U={pixelHeight:{value:1080},intensity:{get value(){return amount()}}}\n  const mat=paint(U,`\n    attribute vec4 flare;\n    uniform float pixelHeight,intensity;\n    varying vec3 star;\n    void main(){\n      vec4 p=modelViewMatrix*vec4(position,1.);\n      float size=flare.w*pixelHeight*projectionMatrix[1][1]*length(modelMatrix[0].xyz)/max(-p.z,.12);\n      gl_PointSize=clamp(size,2.,286.);\n      star=flare.rgb*intensity*min(1.,size*.35);\n      p.z+=min(.48,-p.z*.012);\n      gl_Position=projectionMatrix*p;\n      // DEPTH\n    }`,`\n    varying vec3 star;\n    void main(){\n      vec2 p=gl_PointCoord*2.-1.;\n      float r2=dot(p,p);\n      float falloff=.64*exp(-r2*10.)+.17*exp(-r2*3.6)+.52*exp(-r2*86.);\n      gl_FragColor=vec4(star*falloff,1.);\n      // OUT\n    }`,{depthWrite:false,blending:T.AdditiveBlending,transparent:true})\n  const m=new T.Points(geo,mat), dim=new T.Vector2()\n  m.name='灯火晕光'\n  m.raycast=()=>{}\n  m.renderOrder=31\n  m.onBeforeRender=r=>{U.pixelHeight.value=r.getRenderTarget()?.height || r.getDrawingBufferSize(dim).y}\n  root.add(m)\n  return m\n}\n// 顶点着色表达暗部漆色与自发光格窗。负标记只用在瓦面。\nfunction lacquer(b,d) {\n  return paint(control(d,'lamps atmosphere'),`\n    attribute vec4 pigment;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main() {\n      col=pigment;\n      relative=position;\n      ns=mat3(modelMatrix)*normal;\n      wp=(modelMatrix*vec4(position,1.)).xyz;\n      gl_Position=projectionMatrix*viewMatrix*vec4(wp,1.);\n      // DEPTH\n    }`,`\n    uniform float lamps,atmosphere;\n    varying vec4 col;\n    varying vec3 wp,relative,ns;\n    void main(){\n      vec3 v=normalize(cameraPosition-wp), n=normalize(ns);\n      if(dot(n,v)<0.)n=-n;\n      float light=max(.0,dot(n,normalize(vec3(-.49,.74,-.57))));\n      vec3 c=col.rgb*(.63+.51*light)+vec3(.058,.14,.209)*light;\n      if(col.a<-.5){\n        float a=atan(relative.x,relative.z);\n        float d=length(relative.xz);\n        float row=d*6.7;\n        float u=a*142.;\n        float f=cos(u)*.5+.5;\n        float aa=1.-smoothstep(1.4,4.,fwidth(u));\n        float seam=pow(.5+.5*sin(row*6.28),9.);\n        c+=vec3(.059,.126,.147)*pow(f,5.)*aa;\n        c-=vec3(.035,.059,.069)*seam*(1.-smoothstep(.17,.65,fwidth(row)));\n        c+=vec3(.044,.123,.175)*(.3+.83*light)*max(0.,n.y);\n      }else{\n        c=mix(c,col.rgb*vec3(1.08,.92,.83)*lamps,clamp(col.a,0.,1.));\n      }\n      float fog=smoothstep(78.,245.,length(cameraPosition-wp))*.76*atmosphere;\n      c=mix(c,vec3(.129,.352,.535),fog*(1.-clamp(col.a,0.,1.)*.53));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n}\n\nfunction build(root, d, editor) {\n\n  const b=craft(), {tint,shaft,ix,vertex}=b, rnd=sequence(d.seed)\n  const V=T.Vector3, pi=Math.PI\n  const crowns=[], spots=[]\n  // 主干按控制点扭曲。沿弯曲处平行传输截面，让枝杈自然地收细。\n  function limb(points,count=12,k=8){\n    const curve=new T.CatmullRomCurve3(points.map(p=>new V(...p.slice(0,3))))\n    const path=curve.getPoints(count)\n    let last=new V(0,0,1)\n    const diag=Array.from({length:k},()=>rnd()*.47+.613)\n    for(let i=0;i<=count;i++){\n      const f=path[Math.min(i+1,count)].clone().sub(path[Math.max(0,i-1)]).normalize()\n      const x=f.clone().cross(last).normalize()\n      const y=x.clone().cross(f).normalize()\n      last=y\n      const u=i/count*(points.length-1), j=Math.min(points.length-2,Math.floor(u))\n      const radius=T.MathUtils.lerp(points[j][3],points[j+1][3],u-j)\n      const start=ix.length\n      for(let l=0;l<k;l++){\n        const a=l*2*pi/k+.088*i\n        const p=path[i].clone().addScaledVector(x,Math.sin(a)*radius).addScaledVector(y,Math.cos(a)*radius*diag[l])\n        const m=vertex(p,tint(0x351c2e,diag[l]*(.63+rnd()*.61)))\n        if(i>0){\n          const n=l+1===k?m+1-k:m+1\n          ix.push(m-k,m,n,n,n-k,m-k)\n        }\n      }\n    }\n  }\n  limb([[0,-.86,0,1.18],[-.16,.69,0,.9],[-1.42,2.87,-.22,.68],[.06,5.34,-.58,.57],[.71,6.59,-.82,.49],[.32,8.4,-.42,.38],[1.67,10.16,-.34,.29],[2.55,11.86,.25,.186],[2.34,13.55,.48,.027]],27,11)\n  for(let i=0;i<10;i++){\n    const a=pi*.2*i,s=Math.sin(a),c=Math.cos(a)\n    limb([[0,1.43,0,.49],[s*.91,.41,c*.92,.34],[s*2.1,.02,c*2.32,.212],[s*(3.+rnd()),-.5,c*(3.+rnd()),.018]],7,6)\n  }\n  const branches=[\n    [[-.54,4.64,-.5,.42],[1.66,5.69,.31,.36],[3.98,5.43,.84,.31],[6.26,6.81,1.32,.25],[8.53,7.22,1.73,.18],[10.01,7.09,1.52,.083],[11.29,8.09,1.54,.021]],\n    [[.51,8.1,-.45,.31],[2.93,8.44,-.62,.26],[4.77,9.69,-.37,.23],[6.65,10.11,-1.5,.142],[8.53,10.01,-1.58,.12],[9.84,11.18,-1.73,.016]],\n    [[.82,9.26,-.34,.26],[.23,11.17,-1.14,.17],[-1.24,12.57,-1.72,.15],[-2.87,13.13,-1.86,.113],[-4.32,13.63,-1.65,.016]],\n    [[2.42,11.85,.24,.215],[3.83,12.74,.61,.151],[5.09,12.91,.34,.116],[5.72,13.66,.89,.076],[7.94,14.37,.93,.02]],\n    [[.64,6.29,-.74,.38],[-1.82,7.31,-1.66,.26],[-4.7,7.69,-1.41,.19],[-5.52,7.54,-1.12,.083],[-7.92,8.45,-1.64,.016]],\n    [[-.4,4.97,-.41,.32],[-1.66,6.81,1.61,.21],[-2.8,8.9,2.16,.169],[-2.29,10.67,2.91,.091],[-3.08,11.7,3.41,.011]],\n    [[3.71,5.56,.82,.22],[4.85,5.57,2.16,.19],[5.56,6.22,3.51,.14],[6.15,7.43,3.24,.071],[8.02,7.61,3.49,.018]],\n    [[3.71,5.56,.82,.2],[5.21,6.19,-1.81,.15],[6.74,7.88,-2.84,.12],[7.09,8.64,-4.5,.016]],\n    [[2.12,11.41,.07,.18],[3.14,11.14,1.44,.126],[5.12,11.45,2.91,.071],[6.03,12.23,3.59,.011]],\n    [[.62,7.76,-.49,.23],[1.88,7.92,-2.56,.163],[2.86,9.22,-3.98,.071],[3.18,10.35,-5.17,.017]]\n  ]\n  function sub(p,a,size,tier){\n    const q=new V(p.x+Math.cos(a)*size,p.y+size*(.35+rnd()*.83),p.z+Math.sin(a)*size)\n    const m=p.clone().lerp(q,.51).add(new V(.25*rnd(),.42*(rnd()-.53),-.22))\n    shaft(p,m,size*.072,size*.043,tint(0x321829),5)\n    shaft(m,q,size*.043,size*.011,tint(0x421e27),4)\n    if(tier>0) {\n      sub(q,a-1.4,.51*size,0)\n      sub(q,a+.87,.68*size,0)\n    }\n    crowns.push({p:q,r:size*.58+.62})\n  }\n  for(const path of branches){\n    limb(path,17,7)\n    for(let i=2;i<path.length;i++){\n      const p=new V(...path[i].slice(0,3))\n      sub(p,i*2.21+rnd()*.64,1.36+.63*rnd(),i%2)\n      if(i>2)crowns.push({p,r:1.25+rnd()*.74})\n    }\n  }\n  for(const [x,y,z,len] of [[1.85,5.6,.34,1.52],[5.08,5.93,1.09,1.79],[8.06,7.08,1.7,1.16],[-1.47,7.15,-1.52,1.1],[4.76,9.64,-.42,1.1]]){\n    const p=t=>new V(x,y-t,z)\n    shaft(p(-.24),p(len),.021,.021,tint(0xc94526),4)\n    shaft(p(len),p(len+.21),.21,.36,tint(0x9a2a12),7)\n    shaft(p(len+.21),p(len+.81),.36,.34,tint(0xff7712,1.23,1),8)\n    shaft(p(len+.81),p(len+1.02),.34,.21,tint(0xdd2610),7)\n    shaft(p(len+1.02),p(len+1.69),.039,.066,tint(0x9e1726),4)\n    spots.push([p(len+.51),2.65,[.84,.194,.036]])\n  }\n  const tree=new T.Mesh(b.geometry(),lacquer(b,d))\n  tree.name='虬枝与悬灯'\n  root.add(tree)\n  glows(root,spots,()=>d.lamps)\n\n  // 共享掌状叶片。实例矩阵只建立一次，风摆交给顶点着色器。\n  const geo=new T.BufferGeometry()\n  geo.setAttribute('position',new T.Float32BufferAttribute([\n    0,0,-.6, -.91,.06,-.28, -.34,.08,-.14, -.74,.06,.58,\n    -.15,.12,.26, 0,.024,1.02, .16,.12,.26, .74,.08,.6,\n    .32,.1,-.14, .91,0,-.28\n  ],3))\n  geo.setIndex([0,1,2,0,2,3,0,3,4,0,4,5,0,5,6,0,6,7,0,7,8,0,8,9])\n  const shades=[]\n  const U={...control(d,'flame shade breeze atmosphere'),now:{value:0}}\n  const leafmat=paint(U,`\n    uniform float now,breeze;\n    uniform vec3 flame,shade;\n    attribute vec2 value;\n    varying vec2 warm;\n    varying float dist;\n    void main(){\n      vec4 pos=instanceMatrix*vec4(position,1.);\n      float drift=sin(now*1.29+pos.y*.87+.73*pos.x+pos.z);\n      pos.x+=breeze*(.101*drift+.045*sin(now*3.2+pos.z*.91));\n      pos.y+=breeze*.106*sin(pos.x*.62+pos.y*.46+pos.z*.83+1.58*now);\n      pos.z+=breeze*.055*drift;\n      vec4 mv=modelViewMatrix*pos;\n      gl_Position=projectionMatrix*mv;\n      dist=-mv.z;\n      warm=value+vec2(.098*position.z,.08*drift);\n      // DEPTH\n    }`,`\n    uniform vec3 flame,shade;\n    uniform float atmosphere;\n    varying vec2 warm;\n    varying float dist;\n    void main(){\n      vec3 c=mix(swatch(shade),swatch(flame),clamp(warm.x,0.,1.));\n      c*=.65+.46*warm.y;\n      c+=vec3(.147,.28,.02)*smoothstep(.83,1.25,warm.x);\n      c=mix(c,vec3(.104,.266,.407),.84*atmosphere*smoothstep(87.,246.,dist));\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n  const leaves=new T.InstancedMesh(geo,leafmat,d.leaves), temp=new T.Object3D()\n  for(let i=0;i<d.leaves;i++){\n    const {p,r}=crowns[i%crowns.length]\n    const a=rnd()*pi*2, k=Math.sqrt(rnd()), z=(rnd()+rnd()-1)*.76\n    temp.position.set(p.x+Math.cos(a)*r*k*1.3,p.y+r*(z*.85-.41*k+.34),p.z+r*Math.sin(a)*k*.94)\n    temp.rotation.set((rnd()-.58)*2.38,pi*2*rnd(),(rnd()-.5)*1.71,'YXZ')\n    const size=r*(.12+.13*rnd())\n    temp.scale.set(size*.93,size,size*1.21)\n    temp.updateMatrix()\n    leaves.setMatrixAt(i,temp.matrix)\n    shades.push(.18+z*.47+rnd()*.58+.16*(p.y-8)/6+.089*Math.sin(p.x),rnd())\n  }\n  geo.setAttribute('value',new T.InstancedBufferAttribute(new Float32Array(shades),2))\n  leaves.name='丹枫'\n  root.add(leaves)\n  return dt=>{U.now.value+=dt}\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingMaple', name: '丹枫 · 祈灯树',\n  description: '沿样条生长的古枫，带风动掌叶、树根与五盏祈福灯。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingLanterns",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":151,\"count\":24,\"width\":18,\"depth\":16,\"rise\":65,\"drift\":-13}\nconst defaults = {\"fire\":\"#ffd676\",\"paperColor\":\"#e83c15\",\"glow\":0.94,\"size\":1,\"breeze\":0.85,\"speed\":0.62}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"分布种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1},{\"key\":\"count\",\"label\":\"灯数\",\"type\":\"number\",\"min\":1,\"max\":150,\"step\":1},{\"key\":\"width\",\"label\":\"散布半宽\",\"type\":\"number\",\"min\":1,\"max\":100,\"step\":1},{\"key\":\"depth\",\"label\":\"散布纵深\",\"type\":\"number\",\"min\":1,\"max\":100,\"step\":1},{\"key\":\"rise\",\"label\":\"升空高度\",\"type\":\"number\",\"min\":3,\"max\":140,\"step\":1},{\"key\":\"drift\",\"label\":\"横向漂移\",\"type\":\"number\",\"min\":-45,\"max\":45,\"step\":0.1}],\n  props: [{\"key\":\"userData.fire\",\"label\":\"烛芯\",\"type\":\"color\"},{\"key\":\"userData.paperColor\",\"label\":\"灯纸\",\"type\":\"color\"},{\"key\":\"userData.glow\",\"label\":\"光晕\",\"type\":\"number\",\"min\":0,\"max\":1.7,\"step\":0.01},{\"key\":\"userData.size\",\"label\":\"大小\",\"type\":\"number\",\"min\":0.1,\"max\":4,\"step\":0.01},{\"key\":\"userData.breeze\",\"label\":\"摇曳\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.speed\",\"label\":\"流速\",\"type\":\"number\",\"min\":0,\"max\":3,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const rnd=sequence(d.seed), V=T.Vector3\n  const geometry=new T.BufferGeometry(), verts=[], param=[], idx=[]\n  const sides=8\n  // 纸灯笼口、骨架、薄纸和灯芯共用一个实例几何体。\n  const profile=[[-.65,.284,1],[-.612,.31,.91],[-.49,.378,.0],[.31,.483,0],[.525,.442,0],[.59,.384,1],[.62,.005,.24]]\n  for(let j=0;j<profile.length;j++){\n    const [y,r,rim]=profile[j]\n    for(let i=0;i<=sides;i++){\n      const a=i/sides*6.2831853\n      const k=verts.length/3\n      verts.push(r*Math.sin(a),y,r*Math.cos(a))\n      param.push(i,y,rim,0)\n      if(j&&i) idx.push(k-sides-2,k-1,k,k-sides-2,k,k-sides-1)\n    }\n  }\n  const ring=verts.length/3\n  verts.push(0,-.548,0)\n  param.push(0,0,0,1)\n  for(let i=0;i<8;i++) idx.push(ring,i,i+1)\n  geometry.setIndex(idx)\n  geometry.setAttribute('position',new T.Float32BufferAttribute(verts,3))\n  geometry.setAttribute('paper',new T.Float32BufferAttribute(param,4))\n  const phases=[], coords=[], puff=new T.BufferGeometry()\n  const U={...control(d,'fire paperColor size glow breeze'),windTime:{value:0},heightPx:{value:1080},\n    lift:{value:d.rise},dx:{value:d.drift}}\n  const path=`\n    uniform float lift,windTime,size,breeze,dx;\n    attribute vec4 flight;\n    varying float flame;\n    vec4 floatAt(vec3 base){\n      float t=fract(flight.x+windTime*flight.y/max(lift,1.));\n      float phase=flight.w+windTime*.56;\n      float flicker=sin(phase*2.6)*.075+.055*sin(phase*3.49);\n      flame=.97+flicker;\n      float s=size*flight.z*smoothstep(0.,.085,t)*smoothstep(.0,.139,1.-t);\n      base.x+=dx*t+breeze*(sin(6.28*t+flight.w)*3.5+.37*cos(phase*.83));\n      base.y+=lift*t+.25*sin(phase);\n      base.z+=breeze*2.8*cos(phase*.31);\n      return vec4(base,s);\n    }\n  `\n  const mat=paint(U,`\n    ${path}\n    attribute vec4 paper;\n    varying vec4 vPaper;\n    void main(){\n      vec4 f=floatAt(vec3(instanceMatrix[3].x,0.,instanceMatrix[3].z));\n      vec3 p;\n      float a=.135*sin(windTime*1.26+flight.w)+.091;\n      mat2 rot=mat2(cos(a),sin(a),-sin(a),cos(a));\n      p=position;\n      p.xy=rot*p.xy;\n      float b=flight.w+.113*windTime;\n      p.xz=mat2(cos(b),sin(b),-sin(b),cos(b))*p.xz;\n      gl_Position=projectionMatrix*modelViewMatrix*vec4(f.xyz+p*f.w,1.);\n      vPaper=paper;\n      // DEPTH\n    }`,`\n    uniform vec3 fire,paperColor;\n    varying vec4 vPaper;\n    varying float flame;\n    void main(){\n      float rim=vPaper.z;\n      float y=vPaper.y;\n      float l=exp(-pow(abs(y+.26)*1.91,2.));\n      vec3 c=mix(swatch(paperColor)*.92,swatch(fire)*1.18,l);\n      float rib=smoothstep(.43,.5,abs(fract(vPaper.x)-.5));\n      c*=1.-.146*rib-.34*rim;\n      c+=vec3(.231,.143,.071)*smoothstep(.0,.94,l);\n      c=mix(c,vec3(1.,.92,.61),vPaper.w);\n      gl_FragColor=vec4(c*flame,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n  const lamps=new T.InstancedMesh(geometry,mat,d.count)\n  const matrix=new T.Matrix4()\n  for(let i=0;i<d.count;i++){\n    const t=(i+.5*rnd()+.23)/d.count\n    const x=(rnd()+rnd()-1)*d.width, z=(rnd()+rnd()-1)*d.depth\n    coords.push(x,0,z)\n    phases.push(t,.57+.71*rnd(),.52+rnd()**2*1.46,rnd()*6.28)\n    lamps.setMatrixAt(i,matrix.makeTranslation(x,t*d.rise,z))\n  }\n  geometry.setAttribute('flight',new T.InstancedBufferAttribute(new Float32Array(phases),4))\n  puff.setAttribute('flight',new T.Float32BufferAttribute(phases,4))\n  puff.setAttribute('position',new T.Float32BufferAttribute(coords,3))\n  const glowMaterial=paint(U,`\n    ${path}\n    uniform float heightPx,glow;\n    varying float k;\n    void main(){\n      vec4 f=floatAt(position);\n      vec4 p=modelViewMatrix*vec4(f.xyz-vec3(0.,.17*f.w,0.),1.);\n      p.z+=length(modelMatrix[0].xyz)*f.w*.62;\n      float radius=heightPx*length(modelMatrix[0].xyz)*projectionMatrix[1][1]/max(-p.z,.21);\n      gl_PointSize=max(2.,radius*f.w*2.68);\n      k=glow*min(radius*f.w*.36,1.);\n      gl_Position=projectionMatrix*p;\n      // DEPTH\n    }`,`\n    varying float flame,k;\n    void main(){\n      vec2 p=gl_PointCoord*2.-1.;\n      float r=dot(p,p);\n      float pulse=(.26*exp(-4.4*r)+.61*exp(-r*17.)+.23*exp(-r*53.))*k*flame;\n      gl_FragColor=vec4(vec3(1.,.328,.046)*pulse,1.);\n      // OUT\n    }`,{blending:T.AdditiveBlending,transparent:true,depthWrite:false})\n  const haze=new T.Points(puff,glowMaterial), res=new T.Vector2()\n  haze.renderOrder=32\n  haze.raycast=()=>{}\n  haze.onBeforeRender=r=>{U.heightPx.value=r.getRenderTarget()?.height||r.getDrawingBufferSize(res).y}\n  lamps.name='风灯'\n  haze.name='烛光'\n  lamps.frustumCulled=haze.frustumCulled=false\n  root.add(lamps,haze)\n  return dt=>{U.windTime.value+=dt*d.speed}\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingLanterns', name: '千愿 · 孔明灯',\n  description: '随风升空的纸灯与烛晕，每组两次绘制。从原点高度出发，达到指定高度时淡出循环。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingMist",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":72}\nconst defaults = {\"tint\":\"#86c5e4\",\"sun\":\"#ffcc8b\",\"strength\":0.77,\"cirrus\":0.72,\"drift\":0.48}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"云图种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1}],\n  props: [{\"key\":\"userData.tint\",\"label\":\"雾色\",\"type\":\"color\"},{\"key\":\"userData.sun\",\"label\":\"云边\",\"type\":\"color\"},{\"key\":\"userData.strength\",\"label\":\"山雾\",\"type\":\"number\",\"min\":0,\"max\":1.5,\"step\":0.01},{\"key\":\"userData.cirrus\",\"label\":\"流云\",\"type\":\"number\",\"min\":0,\"max\":1.5,\"step\":0.01},{\"key\":\"userData.drift\",\"label\":\"风速\",\"type\":\"number\",\"min\":-2,\"max\":2,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const tex=noiseMap(d.seed,512)\n  const U={...control(d,'tint sun strength cirrus'),atlas:{value:tex},wind:{value:0}}\n  const pos=[], idx=[], info=[], corners=[]\n  function layer(r,y,height,cloud,offset,curl){\n    const n=112, base=pos.length/3\n    for(let i=0;i<=n;i++){\n      const a=i/n*Math.PI*2-Math.PI\n      const bend=curl*(Math.sin(a*4+offset)+.37*Math.sin(a*11.81+offset*.4))\n      const x=Math.sin(a)*r, z=-Math.cos(a)*r\n      for(let j=0;j<2;j++){\n        pos.push(x,Math.max(.093,y+(j-.5)*height+bend),z)\n        info.push(i/n,j,cloud,offset)\n      }\n      if(i){\n        const k=base+i*2\n        idx.push(k-2,k-1,k+1,k-2,k+1,k)\n      }\n    }\n  }\n  layer(298,88,46,1,.12,12)\n  layer(214,54,31,1,3.55,9.7)\n  layer(191,18.5,33,0,2.11,7.2)\n  // 贴水雾由高低错落的软雾团构成，避免俯视下出现管状切边。\n  const rand=sequence(d.seed+68)\n  for(let i=0;i<pos.length/3;i++)corners.push(0,0,0)\n  function cloud(x,y,z,width,h,alpha){\n    const offset=rand()*7\n    const k=pos.length/3\n    for(const [a,b] of [[-1,-1],[-1,1],[1,1],[1,-1]]){\n      pos.push(x,y,z)\n      info.push(offset+.024*a,(b+1)*.5,0,offset)\n      corners.push(a*width*.5,b*h*.5,alpha)\n    }\n    idx.push(k,k+1,k+2,k,k+2,k+3)\n  }\n  for(let i=0;i<29;i++){\n    const t=i*2.3999632, r=85+rand()*54\n    cloud(r*Math.cos(t),4+rand()*8,r*Math.sin(t),62+rand()*56,13+rand()*17,.46+rand()*.42)\n  }\n  for(const [x,z,r] of [[-56,-24,22],[-37,-42,14],[32,-62,17],[34,24,14],[-27,50,12]]){\n    for(let j=0;j<5;j++)cloud(x+Math.sin(j*2.4)*r,1.2+rand()*3,z+Math.cos(j*2.4)*r,14+r*.9+rand()*15,4.3+rand()*7,.29+rand()*.35)\n  }\n  const g=new T.BufferGeometry()\n  g.setAttribute('position',new T.Float32BufferAttribute(pos,3))\n  g.setAttribute('stripe',new T.Float32BufferAttribute(info,4))\n  g.setAttribute('corner',new T.Float32BufferAttribute(corners,3))\n  g.setIndex(idx)\n  const mat=paint(U,`\n    attribute vec4 stripe;\n    attribute vec3 corner;\n    varying vec2 fade;\n    varying vec4 w;\n    varying vec3 world;\n    void main() {\n      w=stripe;\n      world=(modelMatrix*vec4(position,1.)).xyz;\n      fade=vec2(corner.x,corner.z);\n      vec4 mv=viewMatrix*vec4(world,1.);\n      if(corner.z>0.){\n        vec2 shift=corner.xy*length(modelMatrix[0].xyz);\n        mv.xy+=shift;\n        world.y+=viewMatrix[1].x*shift.x+viewMatrix[1].y*shift.y;\n        fade.x=(gl_VertexID%4<2)?-1.:1.;\n      }\n      gl_Position=projectionMatrix*mv;\n      // DEPTH\n    }`,`\n    varying vec4 w;\n    varying vec3 world;\n    uniform sampler2D atlas;\n    uniform float wind,strength,cirrus;\n    uniform vec3 tint,sun;\n    varying vec2 fade;\n    void main(){\n      vec3 v=normalize(cameraPosition-world);\n      float moon=length(v-normalize(vec3(.105,-.177,1.)));\n      float x=w.x,y=w.y;\n      vec2 s=vec2(x*8.+w.w+wind*.006,y*.72+w.w*.25);\n      vec4 n=texture2D(atlas,s*vec2(1.,.29));\n      vec4 b=texture2D(atlas,s*vec2(1.5,.82)+n.rg*.074+vec2(.003*wind,.0));\n      float p=texture2D(atlas,s*vec2(3.,1.62)+b.rg*.031+n.rr*.082).r;\n      float detail=texture2D(atlas,vec2(x*67.+wind*.016,y*2.36)+vec2(.06,.27)*n.g+b.rr*.062).r;\n      float height=y-.43-.39*(n.r-.46);\n      float grain=.33*n.r+.36*b.r+.19*p+.12*detail;\n      float h=height+(.5-grain)*.68+.082*(detail-.5);\n      float under=1.-smoothstep(.0,.32,abs(h));\n      float base=smoothstep(.012,.26,y)*(1.-smoothstep(.66,.997,y));\n      float density, edge;\n      vec3 color;\n      if(w.z>.5){\n        float streak=exp(-abs(h)*13.)*smoothstep(.37,.61,grain);\n        density=cirrus*base*(.71*smoothstep(.463,.67,grain)*under+.68*streak+.24*under*detail);\n        color=mix(vec3(.144,.231,.423),swatch(tint),.08+.67*grain+.16*detail);\n        edge=pow(max(.0,1.-abs(h-.045)),18.)*.63+pow(detail,3.);\n        color=mix(color,swatch(sun),exp(-moon*4.3)*(.5+edge*.81));\n        density*=.79+.21*n.g;\n      }else{\n        density=base*strength*(.74*smoothstep(.387,.611,grain)*under+.26*under+.11*n.r);\n        color=swatch(tint)*(.76+.29*detail+.19*grain);\n        color=mix(color,swatch(sun),exp(-moon*3.29)*(.55+.24*n.g));\n      }\n      if(fade.y>0.) density*=fade.y*(1.-smoothstep(.24,1.,abs(fade.x)))*smoothstep(.08,1.85,world.y);\n      density*=smoothstep(16.,61.,distance(cameraPosition,world));\n      gl_FragColor=vec4(color,clamp(density,0.,.93));\n      // OUT\n    }`,{transparent:true,depthWrite:false,side:T.DoubleSide,forceSinglePass:true})\n  const m=new T.Mesh(g,mat)\n  m.name='卷云与湖岚'\n  m.raycast=()=>{}\n  m.renderOrder=-950\n  root.add(m)\n  root.addEventListener('removed',()=>tex.dispose())\n  return dt=>{U.wind.value+=dt*d.drift}\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingMist', name: '岚过 · 云汀',\n  description: '山腰云、天边卷云与临水薄雾。五层起伏的雾带使用同一张平铺噪声图。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    },
+    {
+      "id": "JingWhale",
+      "type": "component",
+      "code": "import * as T from 'three'\n\nconst initParams = {\"seed\":573}\nconst defaults = {\"indigo\":\"#081939\",\"pearl\":\"#4eeaff\",\"aura\":1.12,\"gilding\":1,\"speed\":0.83,\"amplitude\":1}\nconst meta = {\n  init: [{\"key\":\"seed\",\"label\":\"星纹种子\",\"type\":\"number\",\"min\":1,\"max\":999,\"step\":1}],\n  props: [{\"key\":\"userData.indigo\",\"label\":\"背色\",\"type\":\"color\"},{\"key\":\"userData.pearl\",\"label\":\"灵光\",\"type\":\"color\"},{\"key\":\"userData.aura\",\"label\":\"星光\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.gilding\",\"label\":\"金丝\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01},{\"key\":\"userData.speed\",\"label\":\"游速\",\"type\":\"number\",\"min\":0,\"max\":3,\"step\":0.01},{\"key\":\"userData.amplitude\",\"label\":\"摆幅\",\"type\":\"number\",\"min\":0,\"max\":2,\"step\":0.01}]\n}\nconst ticks = new WeakMap()\nfunction sequence(seed) {\n  let state = seed|0\n  return function random() {\n    state = (Math.imul(1664525,state)+1013904223)>>>0\n    return state/4294967296\n  }\n}\n// 一次生成无缝多频噪声图。片元仅需采样，不用在每帧重算多层噪声。\nfunction noiseMap(seed, N=256) {\n  const rnd=sequence(seed), data=new Uint8Array(N*N*4)\n  const sums=new Float32Array(N*N)\n  for(let size=4, gain=.50;size<=N;size*=2,gain*=.54){\n    const grid=Float32Array.from({length:size*size},rnd)\n    const mask=size-1\n    for(let y=0;y<N;y++){\n      let b=y*size/N, j=b|0, a=(j&mask)*size, c=((j+1)&mask)*size\n      b-=j; b=b*b*(3-2*b)\n      for(let x=0;x<N;x++){\n        let f=x*size/N, i=f|0, k=(i+1)&mask\n        f-=i; f=f*f*(3-2*f)\n        const v=(grid[a+i]*(1-f)+grid[a+k]*f)*(1-b)+(grid[c+i]*(1-f)+grid[c+k]*f)*b\n        const t=x+y*N\n        sums[t]+=gain*(v-.5)\n        if(size===8) data[t*4+1]=Math.round(255*v)\n        if(size===32) data[t*4+2]=Math.round(255*v)\n        if(size===N) data[t*4+3]=Math.round(255*v)\n      }\n    }\n  }\n  for(let i=0;i<sums.length;i++)data[i*4]=Math.max(0,Math.min(255,128+300*sums[i]))\n  const tex=new T.DataTexture(data,N,N)\n  tex.wrapS=tex.wrapT=T.RepeatWrapping\n  tex.magFilter=T.LinearFilter; tex.minFilter=T.LinearMipmapLinearFilter\n  tex.generateMipmaps=true\n  tex.needsUpdate=true\n  return tex\n}\n// 调色使用 sRGB，交给 Three 转入当前渲染目标的颜色空间。\nfunction paint(uniforms, vert, frag, opts={}) {\n  return new T.ShaderMaterial({\n    uniforms,\n    vertexShader: `\n      #include <common>\n      #include <logdepthbuf_pars_vertex>\n      ${vert.replace('// DEPTH', '\\n#include <logdepthbuf_vertex>\\n')}`,\n    fragmentShader: `\n      #include <common>\n      #include <logdepthbuf_pars_fragment>\n      vec3 swatch(vec3 c){return sRGBTransferOETF(vec4(c,1.)).rgb;}\n      ${frag.replace('// OUT', '\\n#include <logdepthbuf_fragment>\\n gl_FragColor.rgb=sRGBTransferEOTF(vec4(max(gl_FragColor.rgb,vec3(0.)),1.)).rgb;\\n#include <colorspace_fragment>\\n')}`,\n    ...opts\n  })\n}\nfunction control(data, fields){\n  const uniforms = {}\n  for (const k of fields.split(' ')) uniforms[k] = {get value(){return data[k]}}\n  return uniforms\n}\n\nfunction build(root, d, editor) {\n\n  const V=T.Vector3, PI=Math.PI, rand=sequence(d.seed)\n  const skinNoise=noiseMap(d.seed,512)\n  const pod=new T.Group()\n  pod.name='游姿'\n  root.add(pod)\n  const shape=[\n    [-33.25,6.4,.001,.001],[-32.42,6.15,1.28,2.65],[-30.2,5.8,2.54,4.65],\n    [-27.5,5.2,4.04,5.89],[-24,4.42,5.26,6.74],[-20.4,3.72,6.36,7.13],\n    [-16.53,2.86,7.26,7.43],[-12.4,2.22,7.86,7.33],[-8.4,1.33,7.96,6.96],\n    [-4.33,.1,7.43,6.32],[0,-1.04,6.65,5.51],[3.9,-2.35,5.84,4.7],\n    [7.5,-3.36,4.94,3.66],[11,-4.3,4.02,2.93],[14.6,-4.55,3.35,2.23],\n    [18.1,-4.26,2.72,1.77],[21.35,-3.49,2.21,1.48],[24.4,-2,1.86,1.23],\n    [26.8,.3,1.5,1.09],[28.7,3.1,1.25,1.16],[30.4,6,1.04,1.49]\n  ]\n  // 样条截面沿脊线扭转，尾柄与两片尾叶共用同一局部坐标系。\n  function at(table,u){\n    const s=Math.min(1,Math.max(0,u))*(table.length-1)\n    const i=Math.min(Math.floor(s),table.length-2), a=s-i\n    const p=table[Math.max(0,i-1)],q=table[i],r=table[i+1],t=table[Math.min(i+2,table.length-1)]\n    return q.map((v,k)=>v+.5*a*(r[k]-p[k]+a*(2*p[k]-5*v+4*r[k]-t[k]+a*(-p[k]+3*v-3*r[k]+t[k]))))\n  }\n  function frame(u){\n    const [x,y,h,w]=at(shape,u)\n    const a=at(shape,u-.002),b=at(shape,u+.002)\n    const tangent=new V(b[0]-a[0],b[1]-a[1],0).normalize()\n    const roll=.07*Math.sin(PI*2*u)+.84*T.MathUtils.smoothstep(u,.64,1.)\n    const normal=new V(-tangent.y,tangent.x,0).applyAxisAngle(tangent,roll)\n    const side=new V().crossVectors(tangent,normal)\n    return {o:new V(x,y,0),tangent,normal,side,h,w}\n  }\n  const pos=[], uv=[], index=[], kinds=[]\n  function grid(n,m,kind,fn){\n    const base=pos.length/3\n    for(let i=0;i<=n;i++) {\n      const u=i/n\n      const section=fn(u)\n      for(let j=0;j<=m;j++){\n        const turn=j*2*PI/m\n        const [p,v,flex=0]=section(turn)\n        pos.push(p.x,p.y,p.z)\n        uv.push(u,v)\n        kinds.push(kind,flex)\n        if(i&&j){\n          const k=base+i*(m+1)+j\n          index.push(k-m-2,k-m-1,k-1, k-1,k-m-1,k)\n        }\n      }\n    }\n  }\n  const jaw=u=>.398+.167*T.MathUtils.smoothstep(u,.025,.293)\n  function body(u) {\n    const {o,normal,side,h,w}=frame(u)\n    return a=>{\n      const v=Math.acos(Math.cos(a))/PI, lip=v-jaw(u)\n      const wave=Math.cos(lip*PI*33.)\n      const fold=1.+(.007*wave-.007)*T.MathUtils.smoothstep(lip,.01,.10)*(1-T.MathUtils.smoothstep(u,.33,.54))\n      const chin=1.+.05*Math.exp(-Math.pow((lip-.043)*26,2))-.047*Math.exp(-Math.pow(lip*54,2))\n      const blubber=1+.041*Math.exp(-Math.pow((v-.055)*23,2))*(1-T.MathUtils.smoothstep(u,.13,.33))\n      const R=fold*(1+(chin-1)*(1-T.MathUtils.smoothstep(u,.265,.312)))*blubber*(1-.78*T.MathUtils.smoothstep(u,.976,1))\n      const point=o.clone().addScaledVector(normal,h*Math.cos(a)*R).addScaledVector(side,w*Math.sin(a)*R)\n      return [point,v]\n    }\n  }\n  grid(120,88,0,body)\n  // 胸鳍从两侧向外舒展，每个横截面都包含前缘、后缘和真实厚度。\n  for(const sign of [-1,1]){\n    const anchors=sign===1?[\n      [-15.6,2.54,4.82, -8.6,.06,4.81, .72],\n      [-13.68,.68,8.26, -8.12,-1.42,8.54, 1.36],\n      [-11.77,-2.53,10.87, -6.54,-3.65,11.43,.86],\n      [-9.4,-5.28,13.62, -4.4,-5.57,13.9,.75],\n      [-6.45,-7.88,15.95, -2.9,-7.42,15.87,.56],\n      [-3.97,-10.06,17.51, -.9,-8.98,17.36,.42],\n      [-1.21,-11.91,18.55, 1.2,-10.91,18.4,.29],\n      [2.1,-13.08,19.2, 3.24,-12.51,19.21,.16],\n      [6.19,-13.73,20.04, 6.2,-13.71,20.04,.003]\n    ]:[\n      [-15.3,1.09,-5.54, -9.98,-1.3,-5.8,.77],\n      [-16.1,-2.9,-9.1,-11.4,-4.25,-9.74,1.02],\n      [-17.02,-7.1,-11.1,-12.3,-7.12,-12.67,.81],\n      [-17.8,-10.42,-14.7,-14.54,-10.94,-15.47,.64],\n      [-18.3,-13.48,-18.3,-16.7,-13.66,-18.42,.41],\n      [-19.66,-15.38,-20.3,-19.65,-15.39,-20.3,.018]\n    ]\n    grid(54,24,1,u=>{\n      const [x,y,z,X,Y,Z,h]=at(anchors,u)\n      const bump=Math.sin(PI*u)*.27*Math.pow(.5+.5*Math.sin(u*63),4)\n      return a=>{\n        const v=.5-.5*Math.cos(a)\n        const p=new V(x-bump,y,z).lerp(new V(X,Y,Z),v)\n        p.y+=Math.sin(a)*h*.88\n        p.z+=Math.sin(a)*h*sign*.91\n        return [p,v,u*sign]\n      }\n    })\n  }\n  const tail=frame(.996)\n  for(const sign of [-1,1])grid(52,24,2,u=>{\n    const [span,start,end,curl,h]=at([\n      [0,-1.89,2.79,0,1.14],[1.52,-1.82,4.26,.19,1.161],\n      [3.47,-1.01,4.87,.59,.8],[5.6,-.04,5.54,.84,.67],\n      [7.8,1.65,6.30,1,.48],[9.78,4.09,7.26,1.43,.34],\n      [11.91,6.65,8.41,2.01,.19],[14.09,9.93,9.94,2.91,.01]\n    ],u)\n    return a=>{\n      const v=.5-.5*Math.cos(a)\n      const x=start+(end-start)*v+.15*v*Math.sin(u*49.)*Math.sin(PI*u)\n      const p=tail.o.clone().addScaledVector(tail.side,span*sign)\n        .addScaledVector(tail.tangent,x).addScaledVector(tail.normal,curl+h*Math.sin(a)-.96*u*v)\n      return [p,v,0]\n    }\n  })\n  // 背鳍\n  grid(20,18,3,u=>{\n    const [x,y,w,h]=at([[4.19,-1.06,6.61,.83],[6.18,1.79,4.41,.72],[8.25,2.88,2.38,.47],[10.46,4.24,1.22,.28],[12.53,4.96,.02,.01]],u)\n    return a=>{\n      const v=.5-.5*Math.cos(a)\n      return [new V(x+v*w,y-.35*v,h*Math.sin(a)),v,0]\n    }\n  })\n  const geometry=new T.BufferGeometry()\n  geometry.setAttribute('position',new T.Float32BufferAttribute(pos,3))\n  geometry.setAttribute('uv',new T.Float32BufferAttribute(uv,2))\n  geometry.setAttribute('kind',new T.Float32BufferAttribute(kinds,2))\n  geometry.setIndex(index)\n  geometry.computeVertexNormals()\n\n  // 用一张局部 UV 图谱绘制两侧的星图和金丝。同一组件可独立换色。\n  const W=2048,H=640\n  const canvas=document.createElement('canvas')\n  canvas.width=W;canvas.height=H\n  const c=canvas.getContext('2d')\n  c.fillStyle='black';c.fillRect(0,0,W,H)\n  const stroke=(points,width,color)=>{\n    c.beginPath()\n    points.forEach(([u,v],i)=>i?c.lineTo(u*W,v*H):c.moveTo(u*W,v*H))\n    c.lineWidth=width;c.strokeStyle=color;c.stroke()\n  }\n  function dot(x,y,r,color){\n    c.fillStyle=color;c.beginPath();c.arc(x*W,y*H,r,0,Math.PI*2);c.fill()\n  }\n  const cyan='#00ff00', gold='#ff0000'\n  c.lineCap='round';c.lineJoin='round'\n  for(let i=0;i<2700;i++) {\n    const u=rand(), v=.32+(rand()+rand()-1)*(.24+.085*Math.cos(u*29.))\n    const k=rand()\n    dot(u,v,.54+Math.pow(k,9)*3.1,rand()>.11?'#00a900':gold)\n  }\n  for(let i=0;i<19;i++){\n    const u=.05+rand()*.79,v=.16+rand()*.26\n    const stars=[[u,v]]\n    for(let j=1;j<6;j++)stars.push([u+j*.009+rand()*.009,v+(rand()-.5)*.085])\n    stroke(stars,1.05,'#005a00')\n    stars.forEach(([x,y])=>dot(x,y,1.4+rand()*2.8,cyan))\n  }\n  for(let i=0;i<9;i++){\n    const path=[]\n    const a=.02+.03*i\n    for(let j=0;j<=170;j++){\n      const t=j/170,u=a+(.973-a)*t\n      const v=.48-.28*i/8+(.061+.032*i/8)*Math.sin(u*14.2+i*.32)+Math.cos(24*u+i*.4)*.024\n      path.push([u,v])\n    }\n    stroke(path.slice(9+i*3,170-i*6),i%3===0?1.7:.84, i%3===0?'#00a800':'#005d00')\n  }\n  // 眼角回锋，双线向后汇入背脊\n  c.lineWidth=3.1;c.strokeStyle=gold\n  c.beginPath()\n  c.moveTo(.155*W,.421*H)\n  c.bezierCurveTo(.225*W,.38*H,.236*W,.505*H,.279*W,.495*H)\n  c.bezierCurveTo(.373*W,.476*H,.38*W,.29*H,.474*W,.271*H)\n  c.bezierCurveTo(.555*W,.258*H,.67*W,.45*H,.83*W,.242*H)\n  c.stroke()\n  c.lineWidth=1.6\n  c.beginPath()\n  c.moveTo(.269*W,.544*H)\n  c.bezierCurveTo(.348*W,.56*H,.409*W,.316*H,.464*W,.304*H)\n  c.bezierCurveTo(.501*W,.294*H,.553*W,.387*H,.493*W,.424*H)\n  c.bezierCurveTo(.468*W,.435*H,.449*W,.382*H,.478*W,.365*H)\n  c.stroke()\n  dot(.478,.365,5,gold)\n  for(let i=0;i<24;i++){\n    const p=i/23\n    dot(.27+p*.172,.566-.222*p*p,3.98-1.85*p,gold)\n  }\n  for(let i=0;i<3;i++){\n    const p=[]\n    for(let j=0;j<=110;j++){\n      const t=j/110\n      p.push([.48+t*(.428-i*.027),.555+.071*Math.sin(t*6+i*.47)+.064*i])\n    }\n    stroke(p,i===0?1.9:1.3,i===1?gold:cyan)\n  }\n  const inlay=new T.CanvasTexture(canvas)\n  inlay.flipY=false\n  inlay.anisotropy=4\n\n  const U={...control(d,'indigo pearl aura gilding amplitude'), ink:{value:inlay},atlas:{value:skinNoise},tide:{value:0}}\n  const swim=`\n    uniform float tide,amplitude;\n    vec3 swim(vec3 p, float fin) {\n      float w=smoothstep(-19.,42.,p.x);\n      float f=sin(tide*1.53-.078*p.x);\n      float a=w*w*amplitude;\n      p+=a*vec3(-1.68*f,4.0*f,sin(tide*1.13-p.x*.056)*2.);\n      p.y+=amplitude*1.75*fin*sin(tide*1.33-1.3*abs(fin));\n      p.z+=amplitude*1.3*fin*sin(tide*1.33-1.3*abs(fin));\n      return p;\n    }\n  `\n  const material=paint(U,`\n    ${swim}\n    attribute vec2 kind;\n    varying vec2 mark;\n    varying float part;\n    varying vec3 nrm,pos;\n    void main(){\n      part=kind.x;\n      mark=uv;\n      vec3 p=swim(position,kind.y);\n      vec4 mv=modelViewMatrix*vec4(p,1.);\n      pos=mv.xyz;\n      nrm=normalMatrix*normal;\n      gl_Position=projectionMatrix*mv;\n      // DEPTH\n    }`,`\n    varying vec2 mark;\n    varying float part;\n    varying vec3 nrm,pos;\n    uniform vec3 indigo,pearl;\n    uniform float tide,aura,gilding;\n    uniform sampler2D ink,atlas;\n    float zz(float a){return a*a;}\n    void main() {\n      vec3 N=normalize(nrm);\n      vec3 V=normalize(-pos);\n      if(dot(N,V)<0.) N=-N;\n      vec3 L=normalize(mat3(viewMatrix)*vec3(-.54,.79,-.58));\n      float rim=1.-max(0.,dot(N,V));\n      float nl=dot(N,L);\n      float top=dot(N,mat3(viewMatrix)*vec3(0.,1.,0.));\n      float u=mark.x, v=mark.y;\n      vec2 st=mark*vec2(1.51,.56);\n      vec4 fine=texture2D(atlas,st*1.31);\n      vec2 adv=vec2(.027,.059)*(fine.rg-.5);\n      float jets=texture2D(atlas,vec2(u*.89,v*1.5)+adv+.17).r;\n      float veins=texture2D(atlas,vec2(u*2.7,v*3.2)+adv*1.74).r;\n      float grain=texture2D(atlas,st*4.3+adv).r;\n      float mottle=jets*.56+veins*.32+grain*.22;\n      float lacery=pow(max(0.,1.-abs(veins-.51)*1.51),7.);\n      vec3 blue=swatch(indigo);\n      vec3 ice=swatch(pearl);\n      vec3 gold=vec3(1.,.73,.315);\n      float ao=.66+.43*max(0.,top);\n      vec3 c=blue*ao;\n      c+=vec3(.012,.115,.196)*(top*.40+.59)+vec3(.012,.065,.117)*(mottle-.51)*2.;\n      c+=vec3(.055,.181,.219)*smoothstep(.45,.826,mottle);\n      c+=ice*.063*lacery;\n      c+=(grain-.47)*vec3(.059,.053,.075);\n      float gild=0.,spark=0.;\n      if(part<.5){\n        float lip=.398+.167*smoothstep(.025,.293,u);\n        float wave=sin(22.*u)*.013+sin(12.*u)*.018;\n        float belly=smoothstep(.004,.024,v-lip-wave*smoothstep(.28,.5,u)-.076*smoothstep(.31,.62,u))\n          *(1.-smoothstep(.35,.82,u+.072*(jets-.5)));\n        float pleats=(v-lip)*18.+.074*sin(u*31.+v*4.)+.16*(jets-.51)+.3*u;\n        float furrows=smoothstep(.015,.115,v-lip)*(1.-smoothstep(.335,.575,u));\n        float lines=pow(.5+.5*cos(pleats*6.2831853+1.4),5.);\n        vec3 underside=mix(vec3(.109,.32,.558),vec3(.829,.92,.91),.58+.28*top+.131*cos(pleats*6.2831853)*furrows);\n        underside+=vec3(.26,.2,.114)*exp(-abs(v-lip)*14.);\n        underside*=1.-.38*lines*furrows;\n        underside*=.82+.15*veins+.11*fine.g;\n        underside+=vec3(.042,.088,.09)*lacery;\n        underside+=ice*.21*(grain-.44);\n        c=mix(c,underside,belly);\n        float mouth=exp(-zz((v-lip)*135.))*(1.-smoothstep(.24,.309,u));\n        c=mix(c,vec3(.008,.022,.077),mouth);\n        gild+=exp(-zz((v-lip+.012)*209.))*(1.-smoothstep(.199,.29,u))*.99;\n        vec2 delta=(mark-vec2(.271,.511))*vec2(69.,21.);\n        float eye=length(delta);\n        c+=gold*.18*exp(-eye*1.56);\n        vec2 joint=(mark-vec2(.364,.577))*vec2(9.7,4.9);\n        c*=1.-.27*exp(-dot(joint,joint)*3.6);\n        c*=1.-.76*exp(-eye*eye*.67);\n        vec2 decor=texture2D(ink,mark).rg;\n        gild+=decor.r*1.36;\n        spark=decor.g*1.48;\n        spark+=.32*exp(-abs(v-.29-.11*sin(u*16.2))*19.)*lacery;\n        c+=ice*.22*pow(max(0.,1.-abs(jets-.5)),6.)*(1.-belly);\n      }else{\n        float edge=min(v,1.-v);\n        float k=smoothstep(.055,.33,u)*.84+.16;\n        float spots=smoothstep(.58,.84,veins)*smoothstep(.46,.75,u);\n        c+=mix(vec3(.008,.044,.093),ice,.14+.37*u)*(.67+.49*nl)*k;\n        c+=ice*(.18*spots+.32*k*exp(-edge*18.));\n        float threads=pow(abs(sin(v*33.+u*3.71+sin(u*7.9)*.89)),17.);\n        spark=(threads*.38+.69*exp(-18.*edge))*(.32+.85*u)*k;\n        gild=k*(exp(-edge*98.)+.94*exp(-zz(106.*(v-.092-.047*sin(u*10.)))));\n        spark+=k*.26*lacery;\n        float shine=sin(24.*u+7.*v+4.*jets)*.5+.5;\n        gild+=.81*k*pow(shine,35.)*exp(-zz((v-.22)*21.));\n        if(part>2.5)c*=.72;\n      }\n      float pulse=.85+.15*sin(23.*u-1.73*tide);\n      c+=aura*ice*spark*pulse;\n      c=mix(c,gold+vec3(.13,.03,.01)*gild,min(1.,gild*gilding));\n      float halo=part<.5?1.:smoothstep(.0,.24,u)*.86+.14;\n      c+=ice*(.39*rim*rim+.49*pow(rim,7.))*aura*halo;\n      c+=vec3(1.,.62,.24)*(pow(max(0.,nl),2.)*.64+pow(rim,4.)*max(0.,top)*.85)*halo;\n      c+=ice*max(.0,-top)*.103;\n      gl_FragColor=vec4(c,1.);\n      // OUT\n    }`,{side:T.DoubleSide})\n  const whale=new T.Mesh(geometry,material)\n  whale.name='鲲身 · 喉褶与双鳍'\n  pod.add(whale)\n\n  const eyeMat=new T.MeshBasicMaterial({color:0x081a2b})\n  const ringMat=new T.MeshBasicMaterial({color:0xffce63})\n  const catchMat=new T.MeshBasicMaterial({color:0xfffbe1})\n  for(const sign of [-1,1]){\n    const u=.271, a=PI*.511*sign, {normal,side}=frame(u)\n    const outward=normal.clone().multiplyScalar(Math.cos(a)).addScaledVector(side,Math.sin(a))\n    const eye=new T.Group()\n    eye.name='金瞳'\n    eye.position.copy(body(u)(a)[0]).addScaledVector(outward,.075)\n    eye.quaternion.setFromUnitVectors(new V(0,0,1),outward)\n    pod.add(eye)\n    const globe=new T.Mesh(new T.SphereGeometry(.53,22,14),eyeMat)\n    globe.scale.set(1.32,.91,.66)\n    eye.add(globe)\n    const rim=new T.Mesh(new T.TorusGeometry(.44,.054,6,32),ringMat)\n    rim.position.z=.195; rim.scale.x=1.24; eye.add(rim)\n    const iris=new T.Mesh(new T.CircleGeometry(.32,24),ringMat)\n    iris.position.z=.362; eye.add(iris)\n    const pupil=new T.Mesh(new T.CircleGeometry(.197,24),eyeMat)\n    pupil.position.set(-.05*sign,.01,.368); eye.add(pupil)\n    const glint=new T.Mesh(new T.CircleGeometry(.094,12),catchMat)\n    glint.position.set(-.15*sign,.12,.381); eye.add(glint)\n  }\n\n  root.addEventListener('removed',()=>{skinNoise.dispose();inlay.dispose()})\n  return dt=>{\n    const t=U.tide.value+=dt*d.speed\n    pod.position.y=Math.sin(t*.57)*1.38*d.amplitude\n    pod.position.x=-Math.sin(t*.245)*1.52*d.amplitude\n    pod.rotation.z=Math.sin(t*.56)*.039*d.amplitude\n    pod.rotation.x=Math.sin(t*.43)*.082*d.amplitude\n  }\n\n}\n\nfunction create(storage, editor) {\n  const root = new T.Group(), d = root.userData\n  for (const k in initParams) d[k] = storage?.initParams?.[k] ?? storage?.[k] ?? initParams[k]\n  for (const [k,v] of Object.entries(defaults)) d[k] = typeof v==='string' ? new T.Color(v) : v\n  setStorage(root, storage)\n  ticks.set(root,build(root, d, editor))\n  return root\n}\nfunction setStorage(root, s) {\n  if (!s) return\n  for (const k in defaults) if(s[k] !== undefined) {\n    const d = root.userData\n    if (d[k]?.isColor) d[k].set(s[k])\n    else d[k] = s[k]\n  }\n}\nfunction getStorage(root) {\n  const out = {}\n  for (const k of [...Object.keys(initParams),...Object.keys(defaults)]) {\n    const v = root.userData[k]\n    out[k] = v?.isColor ? v.getHex() : v\n  }\n  return out\n}\nfunction update(root, dt, t) { if(root.visible) ticks.get(root)?.(Math.min(dt||0,0.06),t) }\n\nexport default {\n  id: 'JingWhale', name: '沧溟 · 灵鲲',\n  description: '有立体喉褶、长胸鳍与金丝星图的游鲸。朝本地负 X 方向，整体可缩放、旋转与复用。',\n  meta, initParams, create, setStorage, getStorage, update\n}\n"
+    }
+  ]
+}
