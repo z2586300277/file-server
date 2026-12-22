@@ -1,5 +1,14 @@
 [
   {
+    "id": "gangchang",
+    "name": "钢厂",
+    "description": "",
+    "cover": "/scenes/cover/gangchang.webp",
+    "url": "/scenes/json/gangchang.json",
+    "created_at": "2026-12-22 14:57:25",
+    "updated_at": "2026-12-22 14:57:25"
+  },
+  {
     "id": "jifang",
     "name": "机房",
     "description": "",
