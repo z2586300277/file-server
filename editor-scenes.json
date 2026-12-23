@@ -1,5 +1,14 @@
 [
   {
+    "id": "yiyuan",
+    "name": "医院",
+    "description": "",
+    "cover": "/scenes/cover/yiyuan.webp",
+    "url": "/scenes/json/yiyuan.json",
+    "created_at": "2026-12-23 15:15:21",
+    "updated_at": "2026-12-23 15:15:21"
+  },
+  {
     "id": "jichang",
     "name": "机场",
     "description": "",
