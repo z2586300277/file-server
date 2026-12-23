@@ -1,5 +1,14 @@
 [
   {
+    "id": "nongye",
+    "name": "农业",
+    "description": "",
+    "cover": "/scenes/cover/nongye.webp",
+    "url": "/scenes/json/nongye.json",
+    "created_at": "2026-12-23 17:59:27",
+    "updated_at": "2026-12-23 17:59:27"
+  },
+  {
     "id": "kuangshan",
     "name": "矿山",
     "description": "",
