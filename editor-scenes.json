@@ -1,5 +1,14 @@
 [
   {
+    "id": "cangchuwuliu",
+    "name": "仓储物流",
+    "description": "",
+    "cover": "/scenes/cover/cangchuwuliu.webp",
+    "url": "/scenes/json/cangchuwuliu.json",
+    "created_at": "2026-12-23 22:42:56",
+    "updated_at": "2026-12-23 22:42:56"
+  },
+  {
     "id": "gangkou",
     "name": "港口",
     "description": "",
