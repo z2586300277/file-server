@@ -1,5 +1,14 @@
 [
   {
+    "id": "shuichang",
+    "name": "水厂",
+    "description": "",
+    "cover": "/scenes/cover/shuichang.webp",
+    "url": "/scenes/json/shuichang.json",
+    "created_at": "2026-12-24 13:27:57",
+    "updated_at": "2026-12-24 13:27:57"
+  },
+  {
     "id": "loutianmeikuang",
     "name": "露天煤矿",
     "description": "",
