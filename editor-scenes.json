@@ -1,5 +1,23 @@
 [
   {
+    "id": "loutianmeikuang",
+    "name": "露天煤矿",
+    "description": "",
+    "cover": "/scenes/cover/loutianmeikuang.webp",
+    "url": "/scenes/json/loutianmeikuang.json",
+    "created_at": "2026-12-24 12:55:56",
+    "updated_at": "2026-12-24 12:55:56"
+  },
+  {
+    "id": "youku",
+    "name": "油库",
+    "description": "",
+    "cover": "/scenes/cover/youku.webp",
+    "url": "/scenes/json/youku.json",
+    "created_at": "2026-12-24 12:46:23",
+    "updated_at": "2026-12-24 12:46:37"
+  },
+  {
     "id": "cangchuwuliu",
     "name": "仓储物流",
     "description": "",
