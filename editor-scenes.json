@@ -1,5 +1,14 @@
 [
   {
+    "id": "dianchigongchang",
+    "name": "电池工厂",
+    "description": "",
+    "cover": "/scenes/cover/dianchigongchang.webp",
+    "url": "/scenes/json/dianchigongchang.json",
+    "created_at": "2026-12-24 20:23:24",
+    "updated_at": "2026-12-24 20:23:24"
+  },
+  {
     "id": "city",
     "name": "城市",
     "description": "",
