@@ -1,5 +1,14 @@
 [
   {
+    "id": "jushenzhineng",
+    "name": "具身智能",
+    "description": "",
+    "cover": "/scenes/cover/jushenzhineng.webp",
+    "url": "/scenes/json/jushenzhineng.json",
+    "created_at": "2026-12-25 18:53:18",
+    "updated_at": "2026-12-25 18:53:18"
+  },
+  {
     "id": "dungouji",
     "name": "盾构机",
     "description": "",
