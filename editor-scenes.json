@@ -1,5 +1,14 @@
 [
   {
+    "id": "dungouji",
+    "name": "盾构机",
+    "description": "",
+    "cover": "/scenes/cover/dungouji.webp",
+    "url": "/scenes/json/dungouji.json",
+    "created_at": "2026-12-25 17:56:18",
+    "updated_at": "2026-12-25 17:56:18"
+  },
+  {
     "id": "guangkeji",
     "name": "光刻机",
     "description": "",
