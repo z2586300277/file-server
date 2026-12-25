@@ -1,5 +1,14 @@
 [
   {
+    "id": "fengdianchang",
+    "name": "风电",
+    "description": "",
+    "cover": "/scenes/cover/fengdianchang.webp",
+    "url": "/scenes/json/fengdianchang.json",
+    "created_at": "2026-12-11 20:31:40",
+    "updated_at": "2026-12-25 14:41:00"
+  },
+  {
     "id": "dianchigongchang",
     "name": "电池工厂",
     "description": "",
@@ -295,15 +304,6 @@
     "url": "/scenes/json/huiyi.json",
     "created_at": "2026-12-12 12:53:09",
     "updated_at": "2026-12-12 19:35:12"
-  },
-  {
-    "id": "fengdianchang",
-    "name": "风电",
-    "description": "",
-    "cover": "/scenes/cover/fengdianchang.webp",
-    "url": "/scenes/json/fengdianchang.json",
-    "created_at": "2026-12-11 20:31:40",
-    "updated_at": "2026-12-11 20:31:40"
   },
   {
     "id": "yuanqu",
