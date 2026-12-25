@@ -1,5 +1,14 @@
 [
   {
+    "id": "guangkeji",
+    "name": "光刻机",
+    "description": "",
+    "cover": "/scenes/cover/guangkeji.webp",
+    "url": "/scenes/json/guangkeji.json",
+    "created_at": "2026-12-25 16:59:32",
+    "updated_at": "2026-12-25 16:59:32"
+  },
+  {
     "id": "jingpianzhizao",
     "name": "晶片制造",
     "description": "",
