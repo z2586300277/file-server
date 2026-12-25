@@ -1,5 +1,14 @@
 [
   {
+    "id": "chongdianzhan",
+    "name": "充电站",
+    "description": "",
+    "cover": "/scenes/cover/chongdianzhan.webp",
+    "url": "/scenes/json/chongdianzhan.json",
+    "created_at": "2026-12-25 21:13:57",
+    "updated_at": "2026-12-25 21:13:57"
+  },
+  {
     "id": "yixuerenti",
     "name": "医学人体",
     "description": "",
