@@ -1,5 +1,23 @@
 [
   {
+    "id": "xiaofang",
+    "name": "消防",
+    "description": "",
+    "cover": "/scenes/cover/xiaofang.webp",
+    "url": "/scenes/json/xiaofang.json",
+    "created_at": "2026-12-26 16:29:21",
+    "updated_at": "2026-12-26 16:29:21"
+  },
+  {
+    "id": "dianzhan",
+    "name": "电站",
+    "description": "",
+    "cover": "/scenes/cover/dianzhan.webp",
+    "url": "/scenes/json/dianzhan.json",
+    "created_at": "2026-12-26 15:21:09",
+    "updated_at": "2026-12-26 15:21:09"
+  },
+  {
     "id": "chongdianzhan",
     "name": "充电站",
     "description": "",
